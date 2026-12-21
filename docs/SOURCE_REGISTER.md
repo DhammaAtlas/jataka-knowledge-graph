@@ -66,3 +66,5 @@ Both new stories use the same three layers as the pilot. Only one complete four-
 ### Temporary witness outages
 
 Online checks make at most three bounded attempts to fetch and verify the **same** pinned witness. A timeout, unexpected HTML or changed fingerprint cannot pass. Local fixtures are attempted once. The university catalogue is read once per attempt, and all published rows must pass checks against the same copy. This changes retrieval only, not any edition, hash, paragraph, or required source proof.
+
+For Ja 547, the online gate now checks the publisher’s [same-edition PDF](https://ancient-buddhist-texts.net/English-Texts/Jataka/The-Jataka.pdf#page=3179), PDF pages 3179–3180 (printed 3131–3132), because the HTML rendering proved unreliable in CI. It requires the approved full PDF SHA-256, both exact printed headers, the named section, and the same existing stanza 224 and 226 fingerprints. The original HTML remains the reader link and a supported independent local fixture. No edition or alignment changed.

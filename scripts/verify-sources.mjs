@@ -1,6 +1,10 @@
-import {sha256,commentaryContent,catalogueContent,attest,verifyCanonicalStanza,fixtureName,verifyAppearanceEvidence,verifyEditionAlignment} from './source-content.mjs';
+import {sha256,commentaryContent,catalogueContent,attest,verifyCanonicalStanza,fixtureName,verifyAppearanceEvidence,verifyEditionAlignment,extractEnglishPdfStanza} from './source-content.mjs';
 import {retrieveChecked} from './source-retrieval.mjs';
-import {readFile,writeFile} from 'node:fs/promises';
+import {readFile,writeFile,mkdtemp,rm} from 'node:fs/promises';
+import {execFile} from 'node:child_process';
+import {promisify} from 'node:util';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
 import {validateCorpus,shapeGraph} from '../web/model.mjs';
 const source=new URL('../web/stories.json',import.meta.url);
 const corpus=validateCorpus(JSON.parse(await readFile(source,'utf8')));
@@ -9,14 +13,38 @@ const alignmentRegistry=JSON.parse(await readFile(new URL('../packs/verse-alignm
 if(alignmentRegistry.schema_version!==1||!Array.isArray(alignmentRegistry.alignments)||
   new Set(alignmentRegistry.alignments.map(a=>a.story)).size!==alignmentRegistry.alignments.length||
   alignmentRegistry.alignments.some(a=>a.story!=='ja547'||a.englishUrl!=='https://ancient-buddhist-texts.net/English-Texts/Jataka/547.htm'||
-   !corpus.stories.some(s=>s.id===a.story)))throw Error('Invalid edition alignment register');
+   !corpus.stories.some(s=>s.id===a.story)||
+   a.publisherPdf?.url!=='https://ancient-buddhist-texts.net/English-Texts/Jataka/The-Jataka.pdf'||
+   !/^[a-f0-9]{64}$/.test(a.publisherPdf?.sha256)||a.publisherPdf?.firstPage!==3179||a.publisherPdf?.lastPage!==3180||
+   a.publisherPdf?.printedPages?.join(',')!=='3131,3132'))throw Error('Invalid edition alignment register');
 const alignments=new Map(alignmentRegistry.alignments.map(a=>[a.story,a]));
 const options=snapshotsDir?{attempts:1}:undefined;
 async function loadEnglishAlignment(alignment){
  if(snapshotsDir)return readFile(snapshotsDir+'/cowell-rouse-ja547.html','utf8');
- const res=await fetch(alignment.englishUrl,{signal:AbortSignal.timeout(20000)});
- if(!res.ok)throw Error('English witness HTTP '+res.status);
- return res.text();
+ const pin=alignment.publisherPdf;
+ const res=await fetch(pin.url,{signal:AbortSignal.timeout(75000),redirect:'error'});
+ if(!res.ok)throw Error('English publisher PDF HTTP '+res.status);
+ const max=28*1024*1024;
+ const reader=res.body.getReader();
+ const chunks=[];
+ let size=0;
+ for(;;){
+  const {value,done}=await reader.read();
+  if(done)break;
+  size+=value.byteLength;
+  if(size>max){await reader.cancel();throw Error('English publisher PDF exceeded size limit');}
+  chunks.push(value);
+ }
+ const bytes=Buffer.concat(chunks);
+ if(sha256(bytes)!==pin.sha256)throw Error('Unpinned English publisher PDF bytes');
+ const dir=await mkdtemp(join(tmpdir(),'jataka-witness-'));
+ try {
+  const file=join(dir,'witness.pdf');
+  await writeFile(file,bytes);
+  const {stdout}=await promisify(execFile)('pdftotext',['-f',String(pin.firstPage),'-l',String(pin.lastPage),'-layout',file,'-'],
+   {encoding:'utf8',timeout:10000,maxBuffer:256*1024});
+  return stdout;
+ } finally { await rm(dir,{recursive:true,force:true}); }
 }
 const load=async (story,receipt)=>{
  const snapshot=fixtureName(story.id,receipt);
@@ -63,7 +91,8 @@ const output=await Promise.all(corpus.stories.map(async story=>{
   if(receipt.kind==='pali'){
    const alignment=alignments.get(story.id);
    if(alignment)editionAlignment=await retrieveChecked(story.id+' English edition witness',
-      ()=>loadEnglishAlignment(alignment),html=>verifyEditionAlignment(story,result,html,alignment),options);
+      ()=>loadEnglishAlignment(alignment),text=>verifyEditionAlignment(story,result,text,alignment,
+       snapshotsDir?undefined:(pages,section,number)=>extractEnglishPdfStanza(pages,alignment.publisherPdf,section,number)),options);
   }
 
  }

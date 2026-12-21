@@ -108,14 +108,33 @@ export function extractEnglishWitnessStanza(html,section,number){
  return exact(verses.filter(v=>v.startsWith(number+'. ')),'English witness stanza '+number);
 }
 
-export function verifyEditionAlignment(story,canonical,english,alignment){
+/** Extract only the two pinned publisher PDF pages, with page/section checks. */
+export function extractEnglishPdfStanza(text,pdf,section,number){
+ const pages=text.split('\f');
+ if(pages.at(-1)?.trim()==='')pages.pop();
+ if(pages.length!==2||!Array.isArray(pdf.printedPages)||pdf.printedPages.length!==2||
+  pages.some((page,index)=>page.trimStart().split('\n')[0].trim()!==
+   'Ja 547 The Story about (the Great King) Vessantara – '+pdf.printedPages[index]))
+  throw Error('Unexpected English witness printed pages');
+ const verseRows=pages.map((page,index)=>{
+  const lines=page.split('\n');
+  const heading=lines.flatMap((line,i)=>line.trim()===section?[i]:[]);
+  if(heading.length!==(index===0?1:0))throw Error('Unexpected English witness PDF section');
+  return lines.slice(index===0?heading[0]+1:1).join('\n');
+ });
+ const grammar=new RegExp('^ {3}'+number+'\\. [^\\n]+(?:\\n {3}(?![0-9]+\\. )[^\\s][^\\n]*)*','gm');
+ const hits=verseRows.flatMap(page=>[...page.matchAll(grammar)]);
+ return canonicalSpace(exact(hits,'English PDF witness stanza '+number)[0]);
+}
+
+export function verifyEditionAlignment(story,canonical,english,alignment,extract=extractEnglishWitnessStanza){
  const {canonicalRef,canonicalContrastRef,englishStanza,englishContrastStanza,section,englishSha256,englishContrastSha256,canonicalContrastSha256}=alignment;
  if(story.id!==alignment.story||story.verse.ref!==canonicalRef||englishStanza===englishContrastStanza||
     englishContrastStanza!==Number(canonicalRef?.match(/:(\d+)\.1$/)?.[1])||
     canonicalContrastRef===canonicalRef||!canonicalContrastRef?.startsWith(story.id+':'))
   throw Error('Inconsistent edition alignment or same-number control');
- const nominated=extractEnglishWitnessStanza(english,section,englishStanza);
- const contrast=extractEnglishWitnessStanza(english,section,englishContrastStanza);
+ const nominated=extract(english,section,englishStanza);
+ const contrast=extract(english,section,englishContrastStanza);
  const contrastPrefix=canonicalContrastRef.replace(/\.1$/,'.');
  const contrastKeys=Object.keys(canonical).filter(k=>k.startsWith(contrastPrefix)&&/^\d+$/.test(k.slice(contrastPrefix.length)))
   .sort((a,b)=>Number(a.slice(contrastPrefix.length))-Number(b.slice(contrastPrefix.length)));

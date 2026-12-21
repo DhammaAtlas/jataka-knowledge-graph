@@ -23,6 +23,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
+      - run: sudo apt-get update -qq && sudo apt-get install -y poppler-utils
       - run: |
           node scripts/verify-sources.mjs
           git diff --exit-code -- graph/verification_report.json

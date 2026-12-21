@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {commentaryContent,catalogueContent,attest,fixtureName,verifyCanonicalStanza,verifyAppearanceEvidence,sha256,extractEnglishWitnessStanza,verifyEditionAlignment} from '../scripts/source-content.mjs';
+import {commentaryContent,catalogueContent,attest,fixtureName,verifyCanonicalStanza,verifyAppearanceEvidence,sha256,extractEnglishWitnessStanza,extractEnglishPdfStanza,verifyEditionAlignment} from '../scripts/source-content.mjs';
 const p='<p>The merchant found the bowl.</p><p>The house was small.</p><p>The girl asked a question.</p><p>The second merchant made an offer.</p><p>The owner agreed.</p><p>The story ends here.</p>';
 const fixture='<header>changed advertising</header><h1 id="title">Jataka 3: Example</h1><div id="scontent"><a name="page-12"></a>'+p+'<a name="page-13"></a><section class="footnotes">outside the story</section>';
 const args={canonical:3,mirrorPageMarkers:[12,13]};
@@ -73,4 +73,15 @@ test('a verified edition alignment rejects the plausible same-number substitutio
  assert.throws(()=>verifyEditionAlignment(story,pali,html,{...a,englishStanza:224}),/same-number/);
  assert.throws(()=>verifyEditionAlignment(story,pali,html.replace('reaches Ceta','sees Vaṅka'),a),/numbered contrast changed/);
  assert.throws(()=>verifyEditionAlignment(story,{'ja547:222.1':'wrong passage'},html,a),/numbered contrast changed/);
+});
+
+test('publisher PDF witnesses bind to the printed pages and named section',()=>{
+ const head='Ja 547 The Story about (the Great King) Vessantara – ';
+ const pdf={printedPages:[3131,3132]};
+ const text=head+'3131\n   Entering the Forest\n   224. Synthetic control,\n   second line.\n\f'+head+'3132\n   226. Synthetic match,\n   second line.\n\f';
+ assert.equal(extractEnglishPdfStanza(text,pdf,'Entering the Forest',226),'226. Synthetic match, second line.');
+ assert.equal(extractEnglishPdfStanza(text,pdf,'Entering the Forest',224),'224. Synthetic control, second line.');
+ assert.throws(()=>extractEnglishPdfStanza(text.replace('3131','3130'),pdf,'Entering the Forest',224),/printed pages/);
+ assert.throws(()=>extractEnglishPdfStanza(text.replace('the Forest','the City'),pdf,'Entering the Forest',224),/PDF section/);
+ assert.throws(()=>extractEnglishPdfStanza(text.replace('226.','224.'),pdf,'Entering the Forest',224),/received 2/);
 });
