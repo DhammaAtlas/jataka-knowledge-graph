@@ -85,6 +85,16 @@
       "source_receipts": 3,
       "paragraph_pinned_appearances": 3,
       "review_note": "Literal USJ 007 and native MS Ja 7 independently checked; the canonical appeal and the commentary’s wider plot are kept separate."
+    },
+    {
+      "id": "ja8",
+      "status": "source_verified",
+      "title": "Gāmaṇijātaka",
+      "sinhala_catalog_no": 8,
+      "exact_pali_segments": 4,
+      "source_receipts": 3,
+      "paragraph_pinned_appearances": 3,
+      "review_note": "Literal USJ 008 and native MS Ja 8 independently checked; the five-paragraph Chalmers entry points to Ja 462 but gives a different stanza."
     }
   ]
 }

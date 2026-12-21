@@ -85,3 +85,15 @@ test('publisher PDF witnesses bind to the printed pages and named section',()=>{
  assert.throws(()=>extractEnglishPdfStanza(text.replace('the Forest','the City'),pdf,'Entering the Forest',224),/PDF section/);
  assert.throws(()=>extractEnglishPdfStanza(text.replace('226.','224.'),pdf,'Entering the Forest',224),/received 2/);
 });
+
+test('only the exact short Gāmani locator can use the five-paragraph shape',()=>{
+ const story=(label,n=5,page=30)=>'<h1 id="title">'+label+'</h1><div id="scontent">'+
+  Array.from({length:n},(_,i)=>'<p>Section '+(i+1)+'</p>').join('')+
+  '<a name="page-'+page+'"></a><section class="footnotes">';
+ const title='Jataka 8: Gāmani-jātaka';
+ assert.equal(commentaryContent(story(title),{canonical:8,mirrorPageMarkers:[30]}).paragraphs.length,5);
+ for(const [html,canonical,pages] of [[story(title,4),8,[30]],[story(title,6),8,[30]],
+   [story(title,5,31),8,[31]],[story('Jataka 9: Unknown'),9,[30]]]){
+  assert.throws(()=>commentaryContent(html,{canonical,mirrorPageMarkers:pages}),/Invalid commentary paragraphs/);
+ }
+});

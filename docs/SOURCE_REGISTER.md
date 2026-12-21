@@ -80,3 +80,9 @@ For Ja 547, the online gate now checks the publisher’s [same-edition PDF](http
 - [Native MS Ja 7](https://suttacentral.net/ja7/pli/ms), exact stanza ja7:1.1–1.4, is a request for support from a child to a king. The pinned Sujato translation has the same IDs.
 - [USJ handle 2157](https://dr.lib.sjp.ac.lk/handle/123456789/2157) is literally indexed as **007 Katahari Jathakaya**. The Sinhala scan is linked, not reproduced.
 - [Chalmers I story 7](https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80053.html), mirror 28–29; source markers [134–136]. Paragraphs 9, 11 and 13 support the three appearances; the closing identification in paragraph 14 is commentary, not a verified historical link.
+
+### Gāmaṇi (Ja 8; Sinhala 008)
+
+- [Native MS Ja 8](https://suttacentral.net/ja8/pli/ms), exact stanza ja8:1.1–1.4; the pinned Sujato translation has the same IDs. First-person Pāli line 3 is not silently harmonized to Chalmers’s rendering.
+- [USJ handle 2158](https://dr.lib.sjp.ac.lk/handle/123456789/2158) is literally indexed as **008 Gamini Jathakaya**. The Sinhala scan is linked only.
+- [Chalmers I story 8](https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80054.html), mirror p. 30 and Fausbøll marker [137], has five bounded paragraphs. Paragraphs 2 and 5 support the three graph appearances. The entry links its main narratives to Ja 462 and explicitly distinguishes the verses. No Ja 462 verse, characters or episodes were imported.

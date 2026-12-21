@@ -931,6 +931,145 @@
       }
     },
     {
+      "id": "ja8",
+      "sinhalaNumber": 8,
+      "title": {
+        "si": "ගාමණී ජාතකය",
+        "pi": "Gāmaṇijātaka",
+        "en": "The Chief"
+      },
+      "themes": [
+        {
+          "id": "patience",
+          "si": "ඉවසීම",
+          "en": "Patience"
+        }
+      ],
+      "summaries": {
+        "si": "ඉතා කෙටි අටුවා සටහන අනුව ගාමණී කුමරු තම ගුරුවරයාගේ උපදෙස් අනුව කටයුතු කළේය. රජ වූ පසු ඔහු තම ගුරුවරයාගේ උපකාරය කෘතඥව සිහි කළේය. සිදුවීම්වල සම්පූර්ණ විස්තරය සඳහා සටහන සංවර ජාතකය (462) වෙත යොමු කරයි.",
+        "en": "In the short commentary entry, Prince Gāmani follows his teacher’s advice. After becoming king, he looks back with gratitude for that guidance. The entry refers readers to the Saṃvara Jātaka (Ja 462) for the fuller narrative."
+      },
+      "question": {
+        "si": "ඉක්මන් නොවීමත් උත්සාහය අත්හැරීමත් අතර වෙනස කුමක්ද?",
+        "en": "What is the difference between not rushing and giving up?"
+      },
+      "caveats": {
+        "si": "පාලි ගාථාව ඉක්මන් නොවී ඵල අපේක්ෂා කිරීම ගැනයි. තෙවැනි පදය පාලියෙන් පළමු පුරුෂයෙන් කියැවේ. රජකම පිළිබඳ කතාව එම ගාථාවේ නැත. අටුවාව 462 කතාවට යොමු කළත් ගාථා වෙනස් බව කියයි.",
+        "en": "The Pāli stanza contrasts not hurrying with attaining the hoped-for fruit. Its third line is in the first person, unlike Chalmers’s rendering. The accession narrative is not in the stanza. The commentary cross-refers to Ja 462 but explicitly distinguishes the verses."
+      },
+      "sources": [
+        {
+          "kind": "pali",
+          "title": "SuttaCentral · Mahāsaṅgīti edition (Bilara)",
+          "url": "https://suttacentral.net/ja8/pli/ms",
+          "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja8_root-pli-ms.json",
+          "locator": "Selected complete stanza: ja8:1.1–1.4",
+          "license": "CC0-1.0",
+          "sha256": "4331a88b6c22bbc78cc4335de26a9c9f89ed79fe790d9451767e9a8306fd25fd"
+        },
+        {
+          "kind": "commentary",
+          "title": "Robert Chalmers (trans.), E.B. Cowell (ed.), The Jātaka, vol. I (Cambridge, 1895)",
+          "url": "https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80054.html",
+          "pin_url": "https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80054.html",
+          "locator": "Chalmers I, story 8, bounded mirror page 30; Fausbøll I [137].",
+          "license": "1895 English translation: public domain. Modern mirror linked, not reproduced.",
+          "sha256": "1325aeef1db45f90ec30da2376cb2e65999638c5fb5e06e44181abfc0dc4b6a5",
+          "fingerprint": "wisdomlib-story-content-v1",
+          "mirror_page_markers": [
+            30
+          ],
+          "fixture": "80054.html"
+        },
+        {
+          "kind": "sinhala_catalog",
+          "title": "University of Sri Jayewardenepura · Pansiyapanas Jātaka index",
+          "url": "https://dr.lib.sjp.ac.lk/handle/123456789/2158",
+          "pin_url": "https://www.sjp.ac.lk/buddhism/download-buddhist-555-jathaka-katha-free-pdf/",
+          "locator": "University index no. 008, Gamini Jathakaya",
+          "license": "Link-only: modern Sinhala edition and scan redistribution rights unverified.",
+          "sha256": "95e475f8058d45ee90859d2450ac5bec0cdcb3c936df417afd2b813d04c3f2df",
+          "fingerprint": "usj-catalogue-row-v1"
+        }
+      ],
+      "characters": [
+        {
+          "id": "prince-gamani",
+          "name": {
+            "si": "ගාමණී කුමරු",
+            "en": "Prince Gāmani"
+          },
+          "role": {
+            "si": "රජ වූ පසු ගුරුවරයාගේ උපකාරය කෘතඥව සිහි කරයි.",
+            "en": "After becoming king, credits his teacher’s advice."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 8, bounded commentary paragraph 2.",
+          "evidence": {
+            "paragraph": 2,
+            "sha256": "dbbfdbde82ca87b24e66bc0c1663638720b4efa47812625e436b6e44c2ae541e"
+          }
+        },
+        {
+          "id": "bodhisatta-teacher",
+          "name": {
+            "si": "බෝසත් ගුරුවරයා",
+            "en": "The Bodhisatta as teacher"
+          },
+          "role": {
+            "si": "ගාමණී කුමරු පිළිපදින උපදෙස් ලබා දෙයි.",
+            "en": "Gives the advice that Prince Gāmani follows."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 8, bounded commentary paragraph 2.",
+          "evidence": {
+            "paragraph": 2,
+            "sha256": "dbbfdbde82ca87b24e66bc0c1663638720b4efa47812625e436b6e44c2ae541e"
+          }
+        },
+        {
+          "id": "discouraged-monk",
+          "name": {
+            "si": "උත්සාහය අත්හැර සිටි භික්ෂුව",
+            "en": "The discouraged monk"
+          },
+          "role": {
+            "si": "අටුවාවේ අවසානයේ දේශනාව අසා රහත් ඵලය ලබන බව කියැවේ.",
+            "en": "In the closing frame, hears the teaching and is said to attain arahantship."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 8, bounded commentary paragraph 5.",
+          "evidence": {
+            "paragraph": 5,
+            "sha256": "15e4aa5681d78c1b053fc5205a8e15d9f18baf4da2918735836a84c1a5bdcd00"
+          }
+        }
+      ],
+      "verse": {
+        "text": "“Api ataramānānaṁ,\nphalāsāva samijjhati;\nVipakkabrahmacariyosmi,\nevaṁ jānāhi gāmaṇī”ti.",
+        "ref": "ja8:1.1",
+        "segments": [
+          {
+            "ref": "ja8:1.1",
+            "text": "“Api ataramānānaṁ, "
+          },
+          {
+            "ref": "ja8:1.2",
+            "text": "phalāsāva samijjhati; "
+          },
+          {
+            "ref": "ja8:1.3",
+            "text": "Vipakkabrahmacariyosmi, "
+          },
+          {
+            "ref": "ja8:1.4",
+            "text": "evaṁ jānāhi gāmaṇī”ti. "
+          }
+        ],
+        "scope": "selected_complete_stanza"
+      }
+    },
+    {
       "id": "ja12",
       "sinhalaNumber": 16,
       "title": {

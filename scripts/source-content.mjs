@@ -30,7 +30,11 @@ export function commentaryContent(html,{canonical,mirrorPageMarkers}){
  const pages=[...new Set([...story.matchAll(/\b(?:id|name)=["']page-(\d+)["']/gi)].map(m=>Number(m[1])))];
  if(!Array.isArray(mirrorPageMarkers)||pages.join(',')!==mirrorPageMarkers.join(','))throw Error('Incorrect printed-page bounds for JA'+canonical);
  const paragraphs=[...story.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)].map(p=>visible(p[1])).filter(p=>p&&!/^_{3,}$/.test(p));
- if(paragraphs.length<6||paragraphs.some(p=>p.length>25000))throw Error('Invalid commentary paragraphs');
+ // Ja 8's Chalmers entry explicitly refers the main narratives to Ja 462.
+ // Its independently pinned abridged witness has exactly five paragraphs.
+ const abridgedGamani=canonical===8&&title==='Jataka 8: Gāmani-jātaka'&&pages.join(',')==='30';
+ if((abridgedGamani?paragraphs.length!==5:paragraphs.length<6)||paragraphs.some(p=>p.length>25000))
+  throw Error('Invalid commentary paragraphs');
  return {title,pages,paragraphs};
 }
 

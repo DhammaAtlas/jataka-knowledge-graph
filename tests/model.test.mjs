@@ -3,8 +3,8 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {findStories,simplify,shapeGraph,readLocator,validateCorpus} from '../web/model.mjs';
 const corpus=validateCorpus(JSON.parse(await readFile(new URL('../web/stories.json',import.meta.url),'utf8')));
-test('the ten reviewed stories retain distinct edition numbers',()=>{
- assert.deepEqual(corpus.stories.map(s=>[s.id,s.sinhalaNumber]),[['ja1',1],['ja3',3],['ja4',4],['ja5',5],['ja6',6],['ja7',7],['ja12',16],['ja316',308],['ja407',396],['ja547',541]]);
+test('the eleven reviewed stories retain distinct edition numbers',()=>{
+ assert.deepEqual(corpus.stories.map(s=>[s.id,s.sinhalaNumber]),[['ja1',1],['ja3',3],['ja4',4],['ja5',5],['ja6',6],['ja7',7],['ja8',8],['ja12',16],['ja316',308],['ja407',396],['ja547',541]]);
  assert.equal(readLocator('JA12',corpus.stories).sinhalaNumber,16);
  assert.equal(readLocator('ja16',corpus.stories),null);
  assert.equal(readLocator('JA407',corpus.stories).sinhalaNumber,396);
@@ -94,4 +94,16 @@ test('Kaṭṭhahāri preserves the child’s canonical request without attribut
  assert.ok(s.characters.every(a=>a.source==='commentary'));
  assert.ok(s.contentNote.en.includes('child in danger'));
  assert.ok(!/danger|supernatural|threw|ring/i.test(s.familyExcerpt.en));
+});
+
+test('Gāmaṇi keeps the shorter entry separate from the Saṃvara narrative it references',()=>{
+ const s=readLocator('ja8',corpus.stories);
+ assert.equal(findStories(corpus.stories,'#008')[0].id,'ja8');
+ assert.equal(findStories(corpus.stories,'Gamani')[0].id,'ja8');
+ assert.equal(findStories(corpus.stories,'ගාමණී')[0].id,'ja8');
+ assert.deepEqual(s.verse.segments.map(p=>p.ref),['ja8:1.1','ja8:1.2','ja8:1.3','ja8:1.4']);
+ assert.match(s.caveats.en,/first person/);
+ assert.match(s.summaries.en,/Ja 462/);
+ assert.deepEqual(s.characters.map(a=>a.evidence.paragraph),[2,2,5]);
+ assert.equal(s.sources.find(x=>x.kind==='commentary').mirror_page_markers[0],30);
 });
