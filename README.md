@@ -4,7 +4,7 @@ A Sinhala-first explorer for discovering Jātaka stories, exploring story charac
 
 [Open Jātaka Cosmos](https://jataka-cosmos.laceypigeon64.chatgpt.site/)
 
-The current collection has six verified stories, 24 exact Pāli segments, 18 primary source receipts and 25 story-scoped character appearances. Fourteen appearances have pinned commentary-paragraph receipts.
+The current collection has seven verified stories, 28 exact Pāli segments, 21 primary source receipts and 30 story-scoped character appearances. Nineteen appearances have pinned commentary-paragraph receipts.
 
 ```sh
 npm test
@@ -20,6 +20,6 @@ Reviewed source register -> Versioned story data -> Verify shape + scope -> Stat
                                       |-> Keyboard-accessible appearance graph
 ```
 
-See [Architecture](docs/ARCHITECTURE.md) and [Ontology](docs/ONTOLOGY.md). This is a six-story collection, not a complete catalogue or independent translation. The optional manual 3D perspective preserves an accessible flat view; linked themes are editorial, and character links stay inside their own commentary story. Vessantara opens with a clearly marked family excerpt and a bilingual content note; the full editorial summary is optional. Its [edition registry](packs/verse-alignments.json) keeps the selected MS stanza 224 distinct from Cowell/Rouse 226. A quiz and an MCP server are not yet part of this release.
+See [Architecture](docs/ARCHITECTURE.md) and [Ontology](docs/ONTOLOGY.md). This is a seven-story collection, not a complete catalogue or independent translation. The optional manual 3D perspective preserves an accessible flat view; linked themes are editorial, and character links stay inside their own commentary story. Vessantara opens with a clearly marked family excerpt and a bilingual content note; the full editorial summary is optional. Its [edition registry](packs/verse-alignments.json) keeps the selected MS stanza 224 distinct from Cowell/Rouse 226. A quiz and an MCP server are not yet part of this release.
 
 Pinned source verification: `node scripts/verify-sources.mjs` (network needed; `JATAKA_SOURCE_FIXTURES` can point to an authorized local snapshot). See [Source register](docs/SOURCE_REGISTER.md) and [verification report](graph/verification_report.json). For GitHub Pages, select GitHub Actions as the publishing source; the Pages workflow builds and tests before uploading the artifact. Report a live link only after checking the actual deployment.

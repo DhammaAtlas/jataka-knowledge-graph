@@ -3,8 +3,8 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {findStories,simplify,shapeGraph,readLocator,validateCorpus} from '../web/model.mjs';
 const corpus=validateCorpus(JSON.parse(await readFile(new URL('../web/stories.json',import.meta.url),'utf8')));
-test('the six reviewed stories retain distinct edition numbers',()=>{
- assert.deepEqual(corpus.stories.map(s=>[s.id,s.sinhalaNumber]),[['ja1',1],['ja3',3],['ja12',16],['ja316',308],['ja407',396],['ja547',541]]);
+test('the seven reviewed stories retain distinct edition numbers',()=>{
+ assert.deepEqual(corpus.stories.map(s=>[s.id,s.sinhalaNumber]),[['ja1',1],['ja3',3],['ja4',4],['ja12',16],['ja316',308],['ja407',396],['ja547',541]]);
  assert.equal(readLocator('JA12',corpus.stories).sinhalaNumber,16);
  assert.equal(readLocator('ja16',corpus.stories),null);
  assert.equal(readLocator('JA407',corpus.stories).sinhalaNumber,396);
@@ -47,4 +47,16 @@ test('source registry remains synchronized with published edition IDs and verse 
  }
  const broken=structuredClone(corpus);broken.stories.at(-1).characters[0].evidence.paragraph=0;
  assert.throws(()=>validateCorpus(broken),/paragraph receipt/);
+});
+
+test('Cūḷaseṭṭhi resolves by Sinhala and Romanized Pāli and keeps the trade plot outside the verse',()=>{
+ const s=readLocator('JA4',corpus.stories);
+ assert.equal(s.sinhalaNumber,4);
+ assert.equal(findStories(corpus.stories,'#004')[0].id,'ja4');
+ assert.equal(findStories(corpus.stories,'චුල්ලසෙට්ඨි')[0].id,'ja4');
+ assert.equal(findStories(corpus.stories,'Culasetthi')[0].id,'ja4');
+ assert.deepEqual(s.verse.segments.map(v=>v.ref),['ja4:1.1','ja4:1.2','ja4:1.3','ja4:1.4']);
+ assert.equal(shapeGraph(s).edges.length,5);
+ assert.ok(s.characters.every(a=>a.source==='commentary' && [39,41,42].includes(a.evidence.paragraph)));
+ assert.ok(s.caveats.en.includes('not historical'));
 });

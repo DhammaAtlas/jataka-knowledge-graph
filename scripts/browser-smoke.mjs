@@ -107,4 +107,17 @@ assert.ok(await evalJS("document.querySelector('[data-evidence-paragraph]')?.dat
 assert.ok(await evalJS("document.querySelector('#graph-list .read-section a')?.href.includes('doc80577')"));
 assert.ok(await evalJS('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));
 console.log('Ja407 bilingual locator and paragraph-scoped atlas receipt verified');
+await command('Page.navigate',{url:new URL('?story=ja4&lang=si',origin).href});
+await wait("document.querySelector('#reader blockquote small')?.textContent==='ja4:1.1'");
+assert.ok(await evalJS("document.querySelector('#reader .catalog-code').textContent.includes('004')"));
+assert.equal(await evalJS('document.querySelectorAll("#graph-list button").length'),5);
+await evalJS("document.querySelector('[data-character]').click()");
+assert.ok(await evalJS("document.querySelector('#graph-list .read-section a')?.href.includes('doc80050')"));
+assert.ok(await evalJS("document.querySelector('[data-evidence-paragraph]')?.dataset.evidenceParagraph>0"));
+assert.ok(await evalJS("Array.from(document.querySelectorAll('.atlas-themes a')).some(a=>a.href.includes('story=ja3'))"));
+assert.ok(await evalJS('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));
+await evalJS("document.querySelector('#lang').click()");
+assert.equal(await evalJS("document.documentElement.lang"),'en');
+assert.ok(await evalJS("document.querySelector('#reader').textContent.includes('Young Trader')"));
+console.log('Ja4 Sinhala and English deep link, five scoped appearances, and judgment theme navigation verified');
 socket.close();

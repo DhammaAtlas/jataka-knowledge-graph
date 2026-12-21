@@ -278,6 +278,184 @@
       }
     },
     {
+      "id": "ja4",
+      "sinhalaNumber": 4,
+      "title": {
+        "si": "චුල්ලසෙට්ඨි ජාතකය",
+        "pi": "Cūḷaseṭṭhijātaka",
+        "en": "The Young Trader’s Small Start"
+      },
+      "themes": [
+        {
+          "id": "judgment",
+          "si": "විමසිලිමත් බව",
+          "en": "Careful judgment"
+        }
+      ],
+      "summaries": {
+        "si": "අටුවා කතාවේ තරුණයෙක් භාණ්ඩාගාරිකයාගේ ඉඟියක් අසා ඉතා සුළු මුදලකින් වෙළෙඳාම පටන් ගනී. ඔහු මල් එකතු කරන පිරිසට පැණි සහ දිය පිරිනමයි. ඔවුහු ඔහුට මල් දුන්හ. පසුව සුළඟින් වැටුණු අතු ඉවත් කිරීමට ඔහු උයන්පල්ලා සමඟ එකඟ වෙයි. ඒ දර කුඹල්කරුට විකුණයි. තරුණයා තමන් ලැබූ උපදෙස සිහි කර භාණ්ඩාගාරිකයාට ස්තුති කිරීමට යයි.",
+        "en": "In the commentary, a young man acts on a treasurer’s suggestion and starts trading with very little. He offers water and molasses to flower gatherers, who give him flowers. Later he agrees to clear fallen branches from a garden and sells the wood to a potter. He goes back to thank the treasurer for the advice that started him off."
+      },
+      "question": {
+        "si": "ඔයාට පුංචි දෙයකින් පටන් ගන්න පුළුවන්, තවත් කෙනෙකුට උදව් වෙන වැඩක් මොකක්ද?",
+        "en": "What small thing could you start that would also help someone else?"
+      },
+      "caveats": {
+        "si": "පාලි ගාථාවේ ඇත්තේ සුළු ආරම්භයකින් දියුණු වීම, පුංචි ගිනිදැල්ලක් පිඹ ලොකු කරන උපමාවෙන් කියන එකයි. මල්, වත්ත සහ වෙළෙඳාම අටුවා කතාවට අයත්ය. අටුවාවේ අවසාන චරිත හඳුනාගැනීම් ඓතිහාසික තහවුරු කිරීම් නොවේ.",
+        "en": "The canonical verse compares growing from a small start to fanning a tiny flame. The flowers, garden and exchanges belong to the commentary. Its closing character identifications are traditional, not historical findings."
+      },
+      "sources": [
+        {
+          "kind": "pali",
+          "title": "SuttaCentral · Mahāsaṅgīti edition (Bilara)",
+          "url": "https://suttacentral.net/ja4/pli/ms",
+          "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja4_root-pli-ms.json",
+          "locator": "Selected whole stanza: ja4:1.1–1.4",
+          "license": "CC0-1.0",
+          "sha256": "4ac3381f9162889f420330809739b73488f8971999863b13bfc78574aecc6cd1"
+        },
+        {
+          "kind": "commentary",
+          "title": "Robert Chalmers (trans.), E.B. Cowell (ed.), The Jātaka, vol. I (Cambridge, 1895)",
+          "url": "https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80050.html",
+          "pin_url": "https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80050.html",
+          "locator": "Chalmers I, story 4, bounded mirror pages 15–20; Fausbøll I [114–123].",
+          "license": "1895 English translation: public domain. Modern mirror linked, not reproduced.",
+          "sha256": "833de50b36aae87612abb59c32818d1188e0e7f234a1a887c65fa2a35e982e81",
+          "fingerprint": "wisdomlib-story-content-v1",
+          "mirror_page_markers": [
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "fixture": "80050.html"
+        },
+        {
+          "kind": "sinhala_catalog",
+          "title": "University of Sri Jayewardenepura · Pansiyapanas Jātaka index",
+          "url": "https://dr.lib.sjp.ac.lk/handle/123456789/2154",
+          "pin_url": "https://www.sjp.ac.lk/buddhism/download-buddhist-555-jathaka-katha-free-pdf/",
+          "locator": "University index no. 004, Chullasetti Jathakaya",
+          "license": "Link-only: modern Sinhala edition and scan redistribution rights unverified.",
+          "sha256": "20c15b0bb061fa564cab0a0030e34cbdce0819b026de8daa115fe5565697a7e7",
+          "fingerprint": "usj-catalogue-row-v1"
+        }
+      ],
+      "characters": [
+        {
+          "id": "treasurer",
+          "name": {
+            "si": "චුල්ලසෙට්ඨි භාණ්ඩාගාරිකයා",
+            "en": "Treasurer Cullaka"
+          },
+          "role": {
+            "si": "තරුණයාට අලුත් ආරම්භයක් ගැන ඉඟියක් දෙයි.",
+            "en": "Makes the observation that gives the young man his start."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 4, bounded commentary paragraph 39.",
+          "evidence": {
+            "paragraph": 39,
+            "sha256": "0b866fbe73e4f5072bfaeef14793ad60e3ce7166450ae7a9e0917a9df8737c55"
+          }
+        },
+        {
+          "id": "apprentice",
+          "name": {
+            "si": "තරුණ වෙළෙන්දා",
+            "en": "Young trader"
+          },
+          "role": {
+            "si": "මල් එකතු කරන්නන්ට දිය හා පැණි පිරිනමයි.",
+            "en": "Offers water and molasses to the flower gatherers."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 4, bounded commentary paragraph 41.",
+          "evidence": {
+            "paragraph": 41,
+            "sha256": "9fed5543387d2dd06ddd1e4f36f4a0275b09bba6ffc1fcf5ee3780e303535b62"
+          }
+        },
+        {
+          "id": "flower-gatherers",
+          "name": {
+            "si": "මල් එකතු කරන්නෝ",
+            "en": "Flower gatherers"
+          },
+          "role": {
+            "si": "තරුණයාට මල් ලබා දෙති.",
+            "en": "Give flowers to the young trader."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 4, bounded commentary paragraph 41.",
+          "evidence": {
+            "paragraph": 41,
+            "sha256": "9fed5543387d2dd06ddd1e4f36f4a0275b09bba6ffc1fcf5ee3780e303535b62"
+          }
+        },
+        {
+          "id": "gardener",
+          "name": {
+            "si": "උයන්පල්ලා",
+            "en": "Gardener"
+          },
+          "role": {
+            "si": "වැටුණු අතු ඉවත් කිරීමට තරුණයා සමඟ එකඟ වෙයි.",
+            "en": "Agrees that the young trader may take the fallen branches in return for clearing them."
+          },
+          "source": "commentary",
+          "locator": "Fausbøll I [121]; Chalmers bounded commentary paragraph 42.",
+          "evidence": {
+            "paragraph": 42,
+            "sha256": "51e89100e389b9819bd516c54a687601a3f6c6dbd5727a95babc31552c0a59a9"
+          }
+        },
+        {
+          "id": "potter",
+          "name": {
+            "si": "රජුගේ කුඹල්කරු",
+            "en": "King’s potter"
+          },
+          "role": {
+            "si": "බඳුන් පුළුස්සන උඳුනට ඉන්ධන ලෙස දර ගනී.",
+            "en": "Buys the wood as fuel for firing bowls."
+          },
+          "source": "commentary",
+          "locator": "Fausbøll I [121]; Chalmers bounded commentary paragraph 42.",
+          "evidence": {
+            "paragraph": 42,
+            "sha256": "51e89100e389b9819bd516c54a687601a3f6c6dbd5727a95babc31552c0a59a9"
+          }
+        }
+      ],
+      "verse": {
+        "text": "“Appakenapi medhāvī,\npābhatena vicakkhaṇo;\nSamuṭṭhāpeti attānaṁ,\naṇuṁ aggiṁva sandhaman”ti.",
+        "ref": "ja4:1.1",
+        "segments": [
+          {
+            "ref": "ja4:1.1",
+            "text": "“Appakenapi medhāvī, "
+          },
+          {
+            "ref": "ja4:1.2",
+            "text": "pābhatena vicakkhaṇo; "
+          },
+          {
+            "ref": "ja4:1.3",
+            "text": "Samuṭṭhāpeti attānaṁ, "
+          },
+          {
+            "ref": "ja4:1.4",
+            "text": "aṇuṁ aggiṁva sandhaman”ti. "
+          }
+        ],
+        "scope": "selected_complete_stanza"
+      }
+    },
+    {
       "id": "ja12",
       "sinhalaNumber": 16,
       "title": {
