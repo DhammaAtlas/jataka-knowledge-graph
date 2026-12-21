@@ -5,4 +5,5 @@
 - 21 December 2026, second expansion: pinned Vessantara as Ja 547 / Sinhala 541. Added a reviewed native-MS 224 ↔ Cowell/Rouse 226 alignment with a wrong-224 counterexample; six extra paragraph-bound appearances and a bilingual family excerpt.
 - 21 December 2026, third expansion: added Cūḷaseṭṭhi (Ja 4 / Sinhala 004), one complete MS stanza and five paragraph-bound appearances. The flame simile is canonical; the trading episodes are commentary.
 - 21 December 2026, fourth expansion: added Taṇḍulanāḷi (Ja 5 / Sinhala 005), one complete MS stanza and four paragraph-bound appearances. Wealth, appointment and bribery details stay outside the canonical stanza.
+- 21 December 2026, fifth expansion: added Devadhamma (Ja 6 / Sinhala 006), one complete MS stanza and four paragraph-bound appearances. The qualities named in the verse are separate from the narrator’s story about the princes and the pool.
 - Next: independently verify the next catalogue crosswalks before extending the eligible queue.

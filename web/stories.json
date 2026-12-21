@@ -619,6 +619,170 @@
       }
     },
     {
+      "id": "ja6",
+      "sinhalaNumber": 6,
+      "title": {
+        "si": "දේවධර්ම ජාතකය",
+        "pi": "Devadhammajātaka",
+        "en": "What Makes Conduct Noble?"
+      },
+      "themes": [
+        {
+          "id": "judgment",
+          "si": "විමසිලිමත් බව",
+          "en": "Careful judgment"
+        },
+        {
+          "id": "compassion",
+          "si": "කරුණාව",
+          "en": "Compassion"
+        }
+      ],
+      "summaries": {
+        "si": "අටුවා කතාවේ කුමාරවරු තිදෙනෙක් වනයට යති. පොකුණක් රකින යක්ෂයෙක් සොහොයුරන් දෙදෙනකු අල්ලා ගනී. මහිංසාස කුමරු යහපත් ගුණ ගැන පැහැදිලි කරයි. එක් සොහොයුරකු නිදහස් කර දෙන බව කී විට, ඔහු බාල සොහොයුරා තෝරාගත් හේතුව කියයි. ඔහුගේ වචන හා ක්‍රියාව ගැළපෙන බව දුටු යක්ෂයා දෙදෙනාම නිදහස් කරයි.",
+        "en": "In the commentary, three princes travel into the forest. A guardian at a pool seizes two of them. Prince Mahiṃsāsa explains what makes conduct noble. When offered the release of one brother, he explains why he chooses the youngest. The guardian sees that the prince acts on what he teaches and frees both."
+      },
+      "question": {
+        "si": "හරි දේ දන්නවා කියන එකත් ඒ අනුව වැඩ කරන එකත් අතර වෙනස මොකක්ද?",
+        "en": "What is the difference between knowing what is right and doing it?"
+      },
+      "caveats": {
+        "si": "පාලි ගාථාවේ යහපත් චරිතය, වරදට ලජ්ජාව හා වරදේ ප්‍රතිවිපාක ගැන සැලකිල්ල සඳහන් වේ. කුමාරවරුන්, පොකුණ සහ අවසාන චරිත හඳුනාගැනීම් අටුවා කතාවේ අංගයි.",
+        "en": "The Pāli stanza describes morally responsible conduct: conscience, concern about wrongdoing, and goodness. The princes, the pool and the closing character identifications belong to the commentary, not the stanza."
+      },
+      "sources": [
+        {
+          "kind": "pali",
+          "title": "SuttaCentral · Mahāsaṅgīti edition (Bilara)",
+          "url": "https://suttacentral.net/ja6/pli/ms",
+          "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja6_root-pli-ms.json",
+          "locator": "Selected complete stanza: ja6:1.1–1.4",
+          "license": "CC0-1.0",
+          "sha256": "673212b48221508fe0e67e8b49cc8176941efac379a3bf21c9322d10f7bdb79e"
+        },
+        {
+          "kind": "commentary",
+          "title": "Robert Chalmers (trans.), E.B. Cowell (ed.), The Jātaka, vol. I (Cambridge, 1895)",
+          "url": "https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80052.html",
+          "pin_url": "https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80052.html",
+          "locator": "Chalmers I, story 6, bounded mirror pages 24–27; Fausbøll I [127–133].",
+          "license": "1895 English translation: public domain. Modern mirror linked, not reproduced.",
+          "sha256": "2c605632fb7ea48b88495876eb9c79725604a4500712c14ee59e4b1fbf6169d3",
+          "fingerprint": "wisdomlib-story-content-v1",
+          "mirror_page_markers": [
+            24,
+            25,
+            26,
+            27
+          ],
+          "fixture": "80052.html"
+        },
+        {
+          "kind": "sinhala_catalog",
+          "title": "University of Sri Jayewardenepura · Pansiyapanas Jātaka index",
+          "url": "https://dr.lib.sjp.ac.lk/handle/123456789/2156",
+          "pin_url": "https://www.sjp.ac.lk/buddhism/download-buddhist-555-jathaka-katha-free-pdf/",
+          "locator": "University index no. 006, Dewa darma Jathakaya",
+          "license": "Link-only: modern Sinhala edition and scan redistribution rights unverified.",
+          "sha256": "c243b7af0e715d5e3b0ba1750a0d5a3673709cbc1cb641bef4542dd4ea25c04f",
+          "fingerprint": "usj-catalogue-row-v1"
+        }
+      ],
+      "characters": [
+        {
+          "id": "mahisasa",
+          "name": {
+            "si": "මහිංසාස කුමරු",
+            "en": "Prince Mahiṃsāsa"
+          },
+          "role": {
+            "si": "බාල සොහොයුරා බේරාගැනීමට තෝරාගත් හේතුව පැහැදිලි කරයි.",
+            "en": "Explains why he chooses to save his youngest brother."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 6, bounded commentary paragraph 19.",
+          "evidence": {
+            "paragraph": 19,
+            "sha256": "0ea716d21d0ecdebdfec3a1a22fa54b2f00cd192f6148c2fc5bdf7f38d66f7c2"
+          }
+        },
+        {
+          "id": "prince-moon",
+          "name": {
+            "si": "චන්ද්‍ර කුමරු",
+            "en": "Prince Moon"
+          },
+          "role": {
+            "si": "විමසූ යහපත් ගුණ වෙනුවට සිව් දිශා ගැන පිළිතුරු දෙයි.",
+            "en": "Answers the guardian’s question by naming the four directions."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 6, bounded commentary paragraph 15.",
+          "evidence": {
+            "paragraph": 15,
+            "sha256": "abc7913ab7d36c3cadaf54c66424047cd378db64f0c0d67f9b9165e61d4d53a4"
+          }
+        },
+        {
+          "id": "prince-sun",
+          "name": {
+            "si": "සූර්ය කුමරු",
+            "en": "Prince Sun"
+          },
+          "role": {
+            "si": "සොහොයුරන් සමඟ පිටත්ව යෑමට තීරණය කරයි.",
+            "en": "Chooses to leave with his brothers."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 6, bounded commentary paragraph 12.",
+          "evidence": {
+            "paragraph": 12,
+            "sha256": "81beada04f1bab025633ef95c411e23d3eb571b28d7bfedbec419d3ecfd22665"
+          }
+        },
+        {
+          "id": "pool-guardian",
+          "name": {
+            "si": "පොකුණේ යක්ෂයා",
+            "en": "Guardian of the pool"
+          },
+          "role": {
+            "si": "කුමරුගේ ක්‍රියාව අගය කර සොහොයුරන් දෙදෙනාම නිදහස් කරයි.",
+            "en": "Recognises the prince’s conduct and frees both brothers."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 6, bounded commentary paragraph 20.",
+          "evidence": {
+            "paragraph": 20,
+            "sha256": "16f5c45a829be7b390e38d205503ff92068d4978582b72e0b6d0eb3ff1e9f54f"
+          }
+        }
+      ],
+      "verse": {
+        "text": "“Hiriottappasampannā,\nsukkadhammasamāhitā;\nSanto sappurisā loke,\ndevadhammāti vuccare”ti.",
+        "ref": "ja6:1.1",
+        "segments": [
+          {
+            "ref": "ja6:1.1",
+            "text": "“Hiriottappasampannā, "
+          },
+          {
+            "ref": "ja6:1.2",
+            "text": "sukkadhammasamāhitā; "
+          },
+          {
+            "ref": "ja6:1.3",
+            "text": "Santo sappurisā loke, "
+          },
+          {
+            "ref": "ja6:1.4",
+            "text": "devadhammāti vuccare”ti. "
+          }
+        ],
+        "scope": "selected_complete_stanza"
+      }
+    },
+    {
       "id": "ja12",
       "sinhalaNumber": 16,
       "title": {

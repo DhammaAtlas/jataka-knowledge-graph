@@ -3,8 +3,8 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {findStories,simplify,shapeGraph,readLocator,validateCorpus} from '../web/model.mjs';
 const corpus=validateCorpus(JSON.parse(await readFile(new URL('../web/stories.json',import.meta.url),'utf8')));
-test('the eight reviewed stories retain distinct edition numbers',()=>{
- assert.deepEqual(corpus.stories.map(s=>[s.id,s.sinhalaNumber]),[['ja1',1],['ja3',3],['ja4',4],['ja5',5],['ja12',16],['ja316',308],['ja407',396],['ja547',541]]);
+test('the nine reviewed stories retain distinct edition numbers',()=>{
+ assert.deepEqual(corpus.stories.map(s=>[s.id,s.sinhalaNumber]),[['ja1',1],['ja3',3],['ja4',4],['ja5',5],['ja6',6],['ja12',16],['ja316',308],['ja407',396],['ja547',541]]);
  assert.equal(readLocator('JA12',corpus.stories).sinhalaNumber,16);
  assert.equal(readLocator('ja16',corpus.stories),null);
  assert.equal(readLocator('JA407',corpus.stories).sinhalaNumber,396);
@@ -71,4 +71,15 @@ test('Taṇḍulanāḷi distinguishes native verse, separate Sinhala catalogue 
  assert.deepEqual(s.characters.map(a=>a.evidence.paragraph),[8,9,10,11]);
  assert.ok(s.characters.every(a=>a.source==='commentary'));
  assert.ok(s.caveats.en.includes('not advice'));
+});
+
+test('Devadhamma keeps the ethical stanza separate from the pool narrative',()=>{
+ const s=findStories(corpus.stories,'#006')[0];
+ assert.equal(s.id,'ja6');
+ assert.equal(findStories(corpus.stories,'දේවධර්ම')[0].id,'ja6');
+ assert.equal(s.verse.segments.length,4);
+ assert.equal(s.verse.ref,'ja6:1.1');
+ assert.match(s.verse.text,/Hiriottappa/);
+ assert.ok(s.characters.every(x=>x.source==='commentary'&&x.evidence?.paragraph));
+ assert.equal(s.characters.find(x=>x.id==='pool-guardian').evidence.paragraph,20);
 });

@@ -68,3 +68,9 @@ Both new stories use the same three layers as the pilot. Only one complete four-
 Online checks make at most three bounded attempts to fetch and verify the **same** pinned witness. A timeout, unexpected HTML or changed fingerprint cannot pass. Local fixtures are attempted once. The university catalogue is read once per attempt, and all published rows must pass checks against the same copy. This changes retrieval only, not any edition, hash, paragraph, or required source proof.
 
 For Ja 547, the online gate now checks the publisher’s [same-edition PDF](https://ancient-buddhist-texts.net/English-Texts/Jataka/The-Jataka.pdf#page=3179), PDF pages 3179–3180 (printed 3131–3132), because the HTML rendering proved unreliable in CI. It requires the approved full PDF SHA-256, both exact printed headers, the named section, and the same existing stanza 224 and 226 fingerprints. The original HTML remains the reader link and a supported independent local fixture. No edition or alignment changed.
+
+### Devadhamma (Ja 6; Sinhala 006)
+
+- [SuttaCentral MS](https://suttacentral.net/ja6/pli/ms) identifies Devadhamma and preserves the stanza at ja6:1.1–1.4. It names ethical qualities; it does not mention princes, a forest pool or their rescue. The pinned Sujato English translation provides a verse-level check, not a commentary crosswalk.
+- The [university record](https://dr.lib.sjp.ac.lk/handle/123456789/2156) is indexed literally as **006 Dewa darma Jathakaya**; the modern Sinhala scan stays link-only.
+- [Chalmers I, story 6](https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80052.html), mirror pages 24–27 and Fausbøll pages [127–133]. Four character appearances are pinned to bounded paragraphs 12, 15, 19 and 20. Its closing identifications belong to the narrative (paragraph 23), not independent biography.
