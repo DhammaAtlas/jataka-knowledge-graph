@@ -1210,6 +1210,163 @@
       }
     },
     {
+      "id": "ja10",
+      "sinhalaNumber": 10,
+      "title": {
+        "si": "සුඛවිහාරී ජාතකය",
+        "pi": "Sukhavihārijātaka",
+        "en": "Living at Ease"
+      },
+      "themes": [
+        {
+          "id": "renunciation",
+          "si": "අත්හැරීම",
+          "en": "Renunciation"
+        }
+      ],
+      "summaries": {
+        "si": "අටුවාවේ භද්දිය තෙරුන් සිහි කරන්නේ රජකම දැරූ කාලයේ බොහෝ මුරකරුවන් සිටියත් තමන් බියෙන් සිටි බවයි. පැවිදි වූ පසු වනයේදී ඒ බිය නැති බව දැන ඔහු සතුට ප්‍රකාශ කරයි. පෙර කතාවේ රජකම අත්හළ ශිෂ්‍යයෙක් තම ගුරුවරයා ළඟ සතුටින් වැතිර සිටියි. ඔහු එසේ සතුටු වන්නේ ඇයිදැයි පැමිණි රජුට ගුරුවරයා පැහැදිලි කරයි.",
+        "en": "In the commentary, the elder Bhaddiya recalls feeling afraid as a king despite his many guards. After going forth, he notices that he no longer feels that fear in the forest. In the past-life tale, a disciple who gave up a kingdom rests happily beside his teacher. The teacher explains the source of that happiness to a visiting king."
+      },
+      "question": {
+        "si": "අලුත් දෙයක් ලබා නොගෙනම ඔබට සැනසිල්ලක් දැනුණු අවස්ථාවක් මතකද?",
+        "en": "Can you remember a time you felt at ease without getting anything new?"
+      },
+      "caveats": {
+        "si": "පාලි ගාථාවෙහි රජෙකු අමතා කියවෙන්නේ කාම සැප කෙරෙහි ඇල්මක් නැති තැනැත්තා සුවසේ නිදන බවයි. භද්දිය තෙරුන් හා පෙර කතාවේ චරිත අටුවාවෙන් ලැබේ. අටුවාවේ චරිත හඳුනාගැනීම් තහවුරු කළ ඉතිහාස කරුණු ලෙස මෙහි නොදක්වයි.",
+        "en": "The Pāli stanza addresses a king and connects peaceful sleep with not hankering after sensual pleasures. The commentary supplies Bhaddiya and the past-life cast. Its closing identifications are traditional attributions, not verified historical identities."
+      },
+      "sources": [
+        {
+          "kind": "pali",
+          "title": "SuttaCentral · Mahāsaṅgīti edition (Bilara)",
+          "url": "https://suttacentral.net/ja10/pli/ms",
+          "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja10_root-pli-ms.json",
+          "locator": "Selected complete stanza: ja10:1.1–1.4; chapter colophon and mnemonic excluded.",
+          "license": "CC0-1.0",
+          "sha256": "e19e77eb83c5557dea9de46312970abca41ad0cf51fef8708de4f649e3dbfaa7"
+        },
+        {
+          "kind": "commentary",
+          "title": "Robert Chalmers (trans.), E.B. Cowell (ed.), The Jātaka, vol. I (Cambridge, 1895)",
+          "url": "https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80056.html",
+          "pin_url": "https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80056.html",
+          "locator": "Chalmers I, story 10, bounded mirror pages 33–34; Fausbøll markers [140]–[142].",
+          "license": "1895 English translation: public domain. Modern mirror linked, not reproduced.",
+          "sha256": "1abd69cfb9ab16d1116d9ba7041fcdf7f788189aca23e78cfd882f46ba1267aa",
+          "fingerprint": "wisdomlib-story-content-v1",
+          "mirror_page_markers": [
+            33,
+            34
+          ],
+          "fixture": "80056.html"
+        },
+        {
+          "kind": "sinhala_catalog",
+          "title": "University of Sri Jayewardenepura · Pansiyapanas Jātaka index",
+          "url": "https://dr.lib.sjp.ac.lk/handle/123456789/2160",
+          "pin_url": "https://www.sjp.ac.lk/buddhism/download-buddhist-555-jathaka-katha-free-pdf/",
+          "locator": "University index no. 010, Suka vihari Jathakaya",
+          "license": "Link-only: modern Sinhala edition and scan redistribution rights unverified.",
+          "sha256": "8d4a5127517ccf9fd6e8cfd9de3aab0f266ece1b02afe87ba75122aa87228a00",
+          "fingerprint": "usj-catalogue-row-v1"
+        }
+      ],
+      "characters": [
+        {
+          "id": "bhaddiya",
+          "name": {
+            "si": "භද්දිය තෙරුන්",
+            "en": "Elder Bhaddiya"
+          },
+          "role": {
+            "si": "රජකාලයේ බිය හා පැවිදි ජීවිතයේ සැනසිල්ල සසඳයි.",
+            "en": "Contrasts the fear of his royal life with his present ease."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 10, bounded commentary paragraph 2.",
+          "evidence": {
+            "paragraph": 2,
+            "sha256": "d067f5fe562079228ee8c56d956155f86436bff0fe329c16dbed58548d1cecd2"
+          }
+        },
+        {
+          "id": "ascetic-teacher",
+          "name": {
+            "si": "තාපස ගුරුවරයා",
+            "en": "The ascetic teacher"
+          },
+          "role": {
+            "si": "ශිෂ්‍යයාගේ සතුටට හේතුව රජුට පහදයි.",
+            "en": "Explains his disciple’s happiness to the king."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 10, bounded commentary paragraph 11.",
+          "evidence": {
+            "paragraph": 11,
+            "sha256": "86a4fd6fbf596e128d2caf809aeeefb151b625de8ba87c394283db4603c6b7c1"
+          }
+        },
+        {
+          "id": "former-king-disciple",
+          "name": {
+            "si": "රජකම අත්හළ ශිෂ්‍යයා",
+            "en": "The disciple who gave up a kingdom"
+          },
+          "role": {
+            "si": "ගුරුවරයා බැලීමට පැමිණෙයි.",
+            "en": "Gives up a kingdom and later comes to see his teacher."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 10, bounded commentary paragraph 8.",
+          "evidence": {
+            "paragraph": 8,
+            "sha256": "e6e870cbeaa82219425a28dcf985555af18b21152cd81e803e457a3d49c31292"
+          }
+        },
+        {
+          "id": "visiting-king",
+          "name": {
+            "si": "පැමිණි රජු",
+            "en": "The visiting king"
+          },
+          "role": {
+            "si": "ශිෂ්‍යයාගේ සතුටට හේතුව වරදවා වටහා ගනී.",
+            "en": "Misreads the reason for the disciple’s happiness."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 10, bounded commentary paragraph 10.",
+          "evidence": {
+            "paragraph": 10,
+            "sha256": "3aff7e38a021866f07c00503f1aa2069c3c8a864f467f9dab90dfa398f5618b0"
+          }
+        }
+      ],
+      "verse": {
+        "text": "“Yañca aññe na rakkhanti,\nyo ca aññe na rakkhati;\nSa ve rāja sukhaṁ seti,\nkāmesu anapekkhavā”ti.",
+        "ref": "ja10:1.1",
+        "segments": [
+          {
+            "ref": "ja10:1.1",
+            "text": "“Yañca aññe na rakkhanti, "
+          },
+          {
+            "ref": "ja10:1.2",
+            "text": "yo ca aññe na rakkhati; "
+          },
+          {
+            "ref": "ja10:1.3",
+            "text": "Sa ve rāja sukhaṁ seti, "
+          },
+          {
+            "ref": "ja10:1.4",
+            "text": "kāmesu anapekkhavā”ti. "
+          }
+        ],
+        "scope": "selected_complete_stanza"
+      }
+    },
+    {
       "id": "ja12",
       "sinhalaNumber": 16,
       "title": {

@@ -21,3 +21,19 @@ jobs:
       - run: git diff --exit-code -- graph/verification_report.json
       - run: npm test
       - run: npm run build
+      - name: Verify desktop and mobile readers
+        env:
+          JATAKA_URL: http://127.0.0.1:4198/
+          JATAKA_CDP: http://127.0.0.1:4199/
+          JATAKA_FAMILY_ID: ja7
+        run: |
+          set -euo pipefail
+          chrome=$(command -v google-chrome || command -v chromium)
+          profile=$(mktemp -d)
+          python3 -m http.server 4198 --bind 127.0.0.1 --directory dist > "$RUNNER_TEMP/jataka-http.log" 2>&1 &
+          web_pid=$!
+          "$chrome" --headless --no-sandbox --disable-dev-shm-usage --remote-debugging-port=4199 --user-data-dir="$profile" about:blank > "$RUNNER_TEMP/jataka-chrome.log" 2>&1 &
+          browser_pid=$!
+          trap 'kill "$web_pid" "$browser_pid" 2>/dev/null || true' EXIT
+          curl -fsS --retry 12 --retry-connrefused --retry-delay 1 --max-time 5 http://127.0.0.1:4199/json >/dev/null
+          node scripts/browser-smoke.mjs

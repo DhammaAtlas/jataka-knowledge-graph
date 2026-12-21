@@ -92,3 +92,9 @@ For Ja 547, the online gate now checks the publisher’s [same-edition PDF](http
 - [Native MS Ja 9](https://suttacentral.net/ja9/pli/ms), exact ja9:1.1–1.4, spells the title Maghadevajātaka. The pinned Sujato translation has the same four segment IDs.
 - [USJ handle 2159](https://dr.lib.sjp.ac.lk/handle/123456789/2159) is literally indexed as **009 Makadewa Jathakaya**. Modern Sinhala text and scan remain link-only.
 - [Chalmers I story 9](https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80055.html) spells the name Makhādeva. In bounded mirror pages 31–32, paragraphs 5–6 support the three appearances. Paragraph 11 gives traditional identities; none is added as a historical relationship. The king’s grey hair, family and succession are narrative details, not explicit identities in the Pāli stanza.
+
+### Sukhavihāri (Ja 10; Sinhala 010)
+
+- [Native MS Ja 10](https://suttacentral.net/ja10/pli/ms): exact complete stanza `ja10:1.1–1.4`. The chapter colophon and mnemonic that follow it are not part of this stanza. Sujato's pinned translation independently confirms the same segment boundaries.
+- [USJ catalogue 010](https://dr.lib.sjp.ac.lk/handle/123456789/2160): literal index entry “010 Suka vihari Jathakaya”; modern Sinhala scan remains link-only.
+- [Chalmers I story 10](https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80056.html): bounded mirror pages 33–34 and Fausbøll markers [140]–[142]. Paragraphs 2, 8, 10 and 11 support the four story-scoped roles. Paragraph 14 gives the traditional past-life identifications; these are not imported as historical facts.

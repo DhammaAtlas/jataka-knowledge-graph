@@ -13,3 +13,5 @@
 - 2026-12-21: Verified Ja 8 / Sinhala 008, four native Pāli segments, three source receipts and three scoped narrative appearances. Added a fail-closed exact exception for the genuinely short Chalmers entry.
 
 - 2026-12-21: Verified Ja 9 / Sinhala 009, four canonical Pāli segments, three source receipts and three paragraph-pinned appearances. Preserved the edition-specific spelling and canonical/commentary distinction.
+
+- 2026-12-21: Verified Ja 10 / Sinhala 010 with four exact canonical lines, three source receipts and four paragraph-pinned appearances. Kept the commentary frame and past-life plot separate from the canonical stanza.

@@ -105,6 +105,16 @@
       "source_receipts": 3,
       "paragraph_pinned_appearances": 3,
       "review_note": "MS Maghadeva and Chalmers Makhādeva verified independently; USJ catalogue 009 is link-only. Court characters and plot come from commentary, not the canonical stanza."
+    },
+    {
+      "id": "ja10",
+      "status": "source_verified",
+      "title": "Sukhavihārijātaka",
+      "sinhala_catalog_no": 10,
+      "exact_pali_segments": 4,
+      "source_receipts": 3,
+      "paragraph_pinned_appearances": 4,
+      "review_note": "Native Ja 10 and literal USJ 010 verified independently. The stanza is separate from the commentary frame and past-life characters."
     }
   ]
 }

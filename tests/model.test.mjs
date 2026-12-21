@@ -4,7 +4,7 @@ import {readFile} from 'node:fs/promises';
 import {findStories,simplify,shapeGraph,readLocator,validateCorpus} from '../web/model.mjs';
 const corpus=validateCorpus(JSON.parse(await readFile(new URL('../web/stories.json',import.meta.url),'utf8')));
 test('the twelve reviewed stories retain distinct edition numbers',()=>{
- assert.deepEqual(corpus.stories.map(s=>[s.id,s.sinhalaNumber]),[['ja1',1],['ja3',3],['ja4',4],['ja5',5],['ja6',6],['ja7',7],['ja8',8],['ja9',9],['ja12',16],['ja316',308],['ja407',396],['ja547',541]]);
+ assert.deepEqual(corpus.stories.map(s=>[s.id,s.sinhalaNumber]),[['ja1',1],['ja3',3],['ja4',4],['ja5',5],['ja6',6],['ja7',7],['ja8',8],['ja9',9],['ja10',10],['ja12',16],['ja316',308],['ja407',396],['ja547',541]]);
  assert.equal(readLocator('JA12',corpus.stories).sinhalaNumber,16);
  assert.equal(readLocator('ja16',corpus.stories),null);
  assert.equal(readLocator('JA407',corpus.stories).sinhalaNumber,396);
@@ -116,4 +116,13 @@ test('Makhādeva keeps the native title and the three commentary-only roles',()=
  assert.deepEqual(s.verse.segments.map(p=>p.ref),['ja9:1.1','ja9:1.2','ja9:1.3','ja9:1.4']);
  assert.deepEqual(s.sources.map(x=>x.kind),['pali','commentary','sinhala_catalog']);
  assert.deepEqual(s.characters.map(a=>[a.source,a.evidence.paragraph]),[['commentary',6],['commentary',5],['commentary',6]]);
+});
+
+test('Living at Ease distinguishes frame and past-life characters from the four canonical lines',()=>{
+ const s=readLocator('ja10',corpus.stories);
+ assert.equal(findStories(corpus.stories,'#010')[0].id,'ja10');
+ assert.equal(findStories(corpus.stories,'Sukhavihari')[0].id,'ja10');
+ assert.deepEqual(s.verse.segments.map(x=>x.ref),['ja10:1.1','ja10:1.2','ja10:1.3','ja10:1.4']);
+ assert.deepEqual(s.characters.map(x=>x.evidence.paragraph),[2,11,8,10]);
+ assert.ok(s.characters.every(x=>x.source==='commentary'));
 });
