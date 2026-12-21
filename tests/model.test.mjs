@@ -3,8 +3,8 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {findStories,simplify,shapeGraph,readLocator,validateCorpus} from '../web/model.mjs';
 const corpus=validateCorpus(JSON.parse(await readFile(new URL('../web/stories.json',import.meta.url),'utf8')));
-test('the nine reviewed stories retain distinct edition numbers',()=>{
- assert.deepEqual(corpus.stories.map(s=>[s.id,s.sinhalaNumber]),[['ja1',1],['ja3',3],['ja4',4],['ja5',5],['ja6',6],['ja12',16],['ja316',308],['ja407',396],['ja547',541]]);
+test('the ten reviewed stories retain distinct edition numbers',()=>{
+ assert.deepEqual(corpus.stories.map(s=>[s.id,s.sinhalaNumber]),[['ja1',1],['ja3',3],['ja4',4],['ja5',5],['ja6',6],['ja7',7],['ja12',16],['ja316',308],['ja407',396],['ja547',541]]);
  assert.equal(readLocator('JA12',corpus.stories).sinhalaNumber,16);
  assert.equal(readLocator('ja16',corpus.stories),null);
  assert.equal(readLocator('JA407',corpus.stories).sinhalaNumber,396);
@@ -82,4 +82,16 @@ test('Devadhamma keeps the ethical stanza separate from the pool narrative',()=>
  assert.match(s.verse.text,/Hiriottappa/);
  assert.ok(s.characters.every(x=>x.source==='commentary'&&x.evidence?.paragraph));
  assert.equal(s.characters.find(x=>x.id==='pool-guardian').evidence.paragraph,20);
+});
+
+test('Kaṭṭhahāri preserves the child’s canonical request without attributing the folklore to the stanza',()=>{
+ const s=readLocator('ja7',corpus.stories);
+ assert.equal(findStories(corpus.stories,'#007')[0].id,'ja7');
+ assert.equal(findStories(corpus.stories,'Katthahari')[0].id,'ja7');
+ assert.equal(findStories(corpus.stories,'කට්ඨහාරී')[0].id,'ja7');
+ assert.deepEqual(s.verse.segments.map(p=>p.ref),['ja7:1.1','ja7:1.2','ja7:1.3','ja7:1.4']);
+ assert.deepEqual(s.characters.map(a=>a.evidence.paragraph),[9,11,13]);
+ assert.ok(s.characters.every(a=>a.source==='commentary'));
+ assert.ok(s.contentNote.en.includes('child in danger'));
+ assert.ok(!/danger|supernatural|threw|ring/i.test(s.familyExcerpt.en));
 });

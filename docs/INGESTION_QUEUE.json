@@ -75,6 +75,16 @@
       "source_receipts": 3,
       "paragraph_pinned_appearances": 4,
       "review_note": "Native MS Ja 6 independently crosswalked to exact USJ row 006. The stanza’s ethical qualities and the guardian narrative belong to distinct evidence layers."
+    },
+    {
+      "id": "ja7",
+      "status": "source_verified",
+      "title": "Kaṭṭhahārijātaka",
+      "sinhala_catalog_no": 7,
+      "exact_pali_segments": 4,
+      "source_receipts": 3,
+      "paragraph_pinned_appearances": 3,
+      "review_note": "Literal USJ 007 and native MS Ja 7 independently checked; the canonical appeal and the commentary’s wider plot are kept separate."
     }
   ]
 }

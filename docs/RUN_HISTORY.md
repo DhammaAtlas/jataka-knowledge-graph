@@ -7,3 +7,5 @@
 - 21 December 2026, fourth expansion: added Taṇḍulanāḷi (Ja 5 / Sinhala 005), one complete MS stanza and four paragraph-bound appearances. Wealth, appointment and bribery details stay outside the canonical stanza.
 - 21 December 2026, fifth expansion: added Devadhamma (Ja 6 / Sinhala 006), one complete MS stanza and four paragraph-bound appearances. The qualities named in the verse are separate from the narrator’s story about the princes and the pool.
 - Next: independently verify the next catalogue crosswalks before extending the eligible queue.
+
+- 2026-12-21: Verified Ja 7 / Sinhala 007, four native Pāli segments, three source receipts and three commentary appearance pins. Added an optional fuller reading with a child-safe default excerpt and bilingual content note.

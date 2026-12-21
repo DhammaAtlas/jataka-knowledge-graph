@@ -74,3 +74,9 @@ For Ja 547, the online gate now checks the publisher’s [same-edition PDF](http
 - [SuttaCentral MS](https://suttacentral.net/ja6/pli/ms) identifies Devadhamma and preserves the stanza at ja6:1.1–1.4. It names ethical qualities; it does not mention princes, a forest pool or their rescue. The pinned Sujato English translation provides a verse-level check, not a commentary crosswalk.
 - The [university record](https://dr.lib.sjp.ac.lk/handle/123456789/2156) is indexed literally as **006 Dewa darma Jathakaya**; the modern Sinhala scan stays link-only.
 - [Chalmers I, story 6](https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80052.html), mirror pages 24–27 and Fausbøll pages [127–133]. Four character appearances are pinned to bounded paragraphs 12, 15, 19 and 20. Its closing identifications belong to the narrative (paragraph 23), not independent biography.
+
+### Kaṭṭhahāri (Ja 7; Sinhala 007)
+
+- [Native MS Ja 7](https://suttacentral.net/ja7/pli/ms), exact stanza ja7:1.1–1.4, is a request for support from a child to a king. The pinned Sujato translation has the same IDs.
+- [USJ handle 2157](https://dr.lib.sjp.ac.lk/handle/123456789/2157) is literally indexed as **007 Katahari Jathakaya**. The Sinhala scan is linked, not reproduced.
+- [Chalmers I story 7](https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80053.html), mirror 28–29; source markers [134–136]. Paragraphs 9, 11 and 13 support the three appearances; the closing identification in paragraph 14 is commentary, not a verified historical link.

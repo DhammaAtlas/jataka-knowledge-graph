@@ -783,6 +783,154 @@
       }
     },
     {
+      "id": "ja7",
+      "sinhalaNumber": 7,
+      "title": {
+        "si": "කට්ඨහාරී ජාතකය",
+        "pi": "Kaṭṭhahārijātaka",
+        "en": "The Wood Gatherer"
+      },
+      "themes": [
+        {
+          "id": "compassion",
+          "si": "කරුණාව",
+          "en": "Compassion"
+        }
+      ],
+      "summaries": {
+        "si": "අටුවා කතාවේ දර එකතු කරන කාන්තාවක් තම පුතා රජු ඉදිරියට ගෙන එයි. රජු මුලින් දරුවා තම පුතා බව පිළිගන්නේ නැත. දරුවා රජුගෙන් තමාව රැකබලා ගන්නා ලෙස ඉල්ලයි. අවසානයේ රජු ඔහු පිළිගෙන ඔහුගේ වගකීම භාර ගනී.",
+        "en": "In the commentary, a wood gatherer brings her son before the king. The king first refuses to acknowledge the boy, who asks him for support. In the end the king recognises him and accepts responsibility for his care."
+      },
+      "question": {
+        "si": "වැඩිහිටියකුගෙන් උදව් ඉල්ලන දරුවකුට සවන් දීම වැදගත් වන්නේ ඇයි?",
+        "en": "Why does it matter that adults listen when a child asks them for help?"
+      },
+      "caveats": {
+        "si": "පාලි ගාථාවේ දරුවා රජුගෙන් රැකවරණය ඉල්ලයි. මුද්ද, ආශ්චර්යමත් සිදුවීම සහ අවසාන හඳුනාගැනීම් අටුවා කතාවේ අංග පමණි.",
+        "en": "In the Pāli stanza, the child asks the king for support. The ring, the supernatural episode and the closing identifications belong to the commentary, not the stanza."
+      },
+      "contentNote": {
+        "si": "සම්පූර්ණ අටුවා කතාවේ දරුවකුට අනතුරක් වන දර්ශනයක් සහ පවුල් පසුබිම අනුව වෙනස්කම් කිරීම ගැන සඳහන් වේ. පවුලේ කියවීම දරුවාගේ ඉල්ලීමට පමණක් සීමා වේ.",
+        "en": "The full commentary includes a child in danger and discrimination based on family background. The family excerpt focuses only on the child’s request for care."
+      },
+      "familyExcerpt": {
+        "si": "දරුවෙක් තමා රැකබලා ගන්නා ලෙස රජුගෙන් ඉල්ලයි. රජු වෙනත් අය රැකබලා ගන්නා සේ තම දරුවාත් රැකබලා ගත යුතු බව ඔහු පවසයි.",
+        "en": "A child asks the king to look after him. He points out that the king cares for other people and asks why he should not care for his own child too."
+      },
+      "sources": [
+        {
+          "kind": "pali",
+          "title": "SuttaCentral · Mahāsaṅgīti edition (Bilara)",
+          "url": "https://suttacentral.net/ja7/pli/ms",
+          "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja7_root-pli-ms.json",
+          "locator": "Selected complete stanza: ja7:1.1–1.4",
+          "license": "CC0-1.0",
+          "sha256": "f71de069af2ea6c552e16972da528a501b9564badfa0bb7161a033ab0424bca3"
+        },
+        {
+          "kind": "commentary",
+          "title": "Robert Chalmers (trans.), E.B. Cowell (ed.), The Jātaka, vol. I (Cambridge, 1895)",
+          "url": "https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80053.html",
+          "pin_url": "https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80053.html",
+          "locator": "Chalmers I, story 7, bounded mirror pages 28–29; Fausbøll I [134–136].",
+          "license": "1895 English translation: public domain. Modern mirror linked, not reproduced.",
+          "sha256": "28fbb719609e60d28621dc615d80d4a11f7af2b3ec0edba7ced688bdf272fb5b",
+          "fingerprint": "wisdomlib-story-content-v1",
+          "mirror_page_markers": [
+            28,
+            29
+          ],
+          "fixture": "80053.html"
+        },
+        {
+          "kind": "sinhala_catalog",
+          "title": "University of Sri Jayewardenepura · Pansiyapanas Jātaka index",
+          "url": "https://dr.lib.sjp.ac.lk/handle/123456789/2157",
+          "pin_url": "https://www.sjp.ac.lk/buddhism/download-buddhist-555-jathaka-katha-free-pdf/",
+          "locator": "University index no. 007, Katahari Jathakaya",
+          "license": "Link-only: modern Sinhala edition and scan redistribution rights unverified.",
+          "sha256": "eb71b68a8315c6a400db8e4b39d1c1fc401f0179cd8a432b875e9fdc161caef0",
+          "fingerprint": "usj-catalogue-row-v1"
+        }
+      ],
+      "characters": [
+        {
+          "id": "wood-gatherer",
+          "name": {
+            "si": "දර එකතු කරන මව",
+            "en": "The wood gatherer"
+          },
+          "role": {
+            "si": "පුතා රජු ඉදිරියට ගෙන එයි.",
+            "en": "Brings her son before the king."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 7, bounded commentary paragraph 9.",
+          "evidence": {
+            "paragraph": 9,
+            "sha256": "bf56d701629d41ad0213025bef95c28f388fddcb1d76a6fed31947622488c2fa"
+          }
+        },
+        {
+          "id": "katthavahana",
+          "name": {
+            "si": "කට්ඨවාහන කුමරු",
+            "en": "Prince Kaṭṭhavāhana"
+          },
+          "role": {
+            "si": "රජුගෙන් රැකවරණය ඉල්ලයි.",
+            "en": "Asks the king for support."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 7, bounded commentary paragraph 11.",
+          "evidence": {
+            "paragraph": 11,
+            "sha256": "dfd54ab72e39f1b99b5e15866808ba3469612e5996bd4a478e7b9d19912da6c3"
+          }
+        },
+        {
+          "id": "king-of-benares",
+          "name": {
+            "si": "බරණැස් රජු",
+            "en": "The king of Benares"
+          },
+          "role": {
+            "si": "දරුවා පිළිගෙන ඔහු රැකබලා ගැනීමට එකඟ වේ.",
+            "en": "Acknowledges the child and agrees to care for him."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 7, bounded commentary paragraph 13.",
+          "evidence": {
+            "paragraph": 13,
+            "sha256": "ab59aaed0ddb3dc44057c14004fc557e72fcf3c43661fabf6a336354959f6e85"
+          }
+        }
+      ],
+      "verse": {
+        "text": "“Putto tyāhaṁ mahārāja,\ntvaṁ maṁ posa janādhipa;\nAññepi devo poseti,\nkiñca devo sakaṁ pajan”ti.",
+        "ref": "ja7:1.1",
+        "segments": [
+          {
+            "ref": "ja7:1.1",
+            "text": "“Putto tyāhaṁ mahārāja, "
+          },
+          {
+            "ref": "ja7:1.2",
+            "text": "tvaṁ maṁ posa janādhipa; "
+          },
+          {
+            "ref": "ja7:1.3",
+            "text": "Aññepi devo poseti, "
+          },
+          {
+            "ref": "ja7:1.4",
+            "text": "kiñca devo sakaṁ pajan”ti. "
+          }
+        ],
+        "scope": "selected_complete_stanza"
+      }
+    },
+    {
       "id": "ja12",
       "sinhalaNumber": 16,
       "title": {
