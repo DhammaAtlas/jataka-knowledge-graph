@@ -1070,6 +1070,146 @@
       }
     },
     {
+      "id": "ja9",
+      "sinhalaNumber": 9,
+      "title": {
+        "si": "මඛාදේව ජාතකය",
+        "pi": "Maghadevajātaka",
+        "en": "King Makhādeva and the Grey Hair"
+      },
+      "themes": [
+        {
+          "id": "renunciation",
+          "si": "අත්හැරීම",
+          "en": "Renunciation"
+        }
+      ],
+      "summaries": {
+        "si": "අටුවාව අනුව මඛාදේව රජු තම හිසෙහි පළමු පැසුණු කෙස් ගස දුටු විට වයසට යාම ගැන සිතුවේය. ඔහු වැඩිමහල් පුතුට රාජ්‍යය භාර දී අඹ උයනක පැවිදි ජීවිතයක් ගත කිරීමට පිටත් විය.",
+        "en": "In the commentary, King Makhādeva takes his first grey hair as a reminder that he is growing old. He hands the kingdom over to his eldest son and leaves for a life of renunciation in a mango grove."
+      },
+      "question": {
+        "si": "අපට වැදගත් දේ ගැන නැවත සිතන්නට මතක් කරන කුඩා ලකුණක් මොන වගේද?",
+        "en": "What small sign might make you stop and think about what matters most to you?"
+      },
+      "caveats": {
+        "si": "ගාථාවේ කථකයා හිසෙහි මතු වූ ලකුණු තමන් පැවිදි විය යුතු බව සිහි කරන දේවදූතයන් ලෙස හඳුන්වයි. ඒ පැසුණු කෙස් බවත්, කරණවෑමියා හා රජ පුතු පිළිබඳ සිදුවීම්ත් විස්තර කරන්නේ අටුවාවයි. පාලි සංස්කරණයේ නම Maghadeva ලෙසත්, චාමර්ස් පරිවර්තනයේ Makhādeva ලෙසත් දැක්වේ.",
+        "en": "In the Pāli stanza the speaker calls the signs that have appeared on his head divine messengers and says it is time to go forth. The commentary names the grey hair and supplies the barber, the son, and the succession. The MS edition spells the name Maghadeva; Chalmers has Makhādeva."
+      },
+      "sources": [
+        {
+          "kind": "pali",
+          "title": "SuttaCentral · Mahāsaṅgīti edition (Bilara)",
+          "url": "https://suttacentral.net/ja9/pli/ms",
+          "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja9_root-pli-ms.json",
+          "locator": "Selected complete stanza: ja9:1.1–1.4",
+          "license": "CC0-1.0",
+          "sha256": "e05e331bd8c5973a9dd59ea748f29ea25e9023ef144566d059eb227ebea0fc93"
+        },
+        {
+          "kind": "commentary",
+          "title": "Robert Chalmers (trans.), E.B. Cowell (ed.), The Jātaka, vol. I (Cambridge, 1895)",
+          "url": "https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80055.html",
+          "pin_url": "https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80055.html",
+          "locator": "Chalmers I, story 9, bounded mirror pages 31–32; Fausbøll markers [138] and [139].",
+          "license": "1895 English translation: public domain. Modern mirror linked, not reproduced.",
+          "sha256": "c517ca28713b4d39a1a709b3d30ddf94ee0cb0e8b870e07efbdb54f18fadacf3",
+          "fingerprint": "wisdomlib-story-content-v1",
+          "mirror_page_markers": [
+            31,
+            32
+          ],
+          "fixture": "80055.html"
+        },
+        {
+          "kind": "sinhala_catalog",
+          "title": "University of Sri Jayewardenepura · Pansiyapanas Jātaka index",
+          "url": "https://dr.lib.sjp.ac.lk/handle/123456789/2159",
+          "pin_url": "https://www.sjp.ac.lk/buddhism/download-buddhist-555-jathaka-katha-free-pdf/",
+          "locator": "University index no. 009, Makadewa Jathakaya",
+          "license": "Link-only: modern Sinhala edition and scan redistribution rights unverified.",
+          "sha256": "71129977c16ab2f483c7799ef1a669c38cb2cb67d2e4077fbd30452e8d9a9b86",
+          "fingerprint": "usj-catalogue-row-v1"
+        }
+      ],
+      "characters": [
+        {
+          "id": "king-makhadeva",
+          "name": {
+            "si": "මඛාදේව රජු",
+            "en": "King Makhādeva"
+          },
+          "role": {
+            "si": "වැඩිමහල් පුතුට රාජ්‍යය භාර දෙයි.",
+            "en": "Entrusts his kingdom to his eldest son."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 9, bounded commentary paragraph 6.",
+          "evidence": {
+            "paragraph": 6,
+            "sha256": "7b5619c418a941e7a56959b6d55a8d51d6d4e8a71794f8c74fa46508d9a734a8"
+          }
+        },
+        {
+          "id": "royal-barber",
+          "name": {
+            "si": "රජුගේ කරණවෑමියා",
+            "en": "The royal barber"
+          },
+          "role": {
+            "si": "රජුගේ පැසුණු කෙස් ගස දකී.",
+            "en": "Spots the king’s grey hair."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 9, bounded commentary paragraph 5.",
+          "evidence": {
+            "paragraph": 5,
+            "sha256": "55fdd1dc8b1ad756872e829976af0d773fa427875cbc5dbbd279ca5d65c15826"
+          }
+        },
+        {
+          "id": "eldest-son",
+          "name": {
+            "si": "වැඩිමහල් පුතු",
+            "en": "The eldest son"
+          },
+          "role": {
+            "si": "පියාගෙන් රාජ්‍යය භාර ගැනීමට කැඳවනු ලබයි.",
+            "en": "Is asked by his father to take over the kingdom."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 9, bounded commentary paragraph 6.",
+          "evidence": {
+            "paragraph": 6,
+            "sha256": "7b5619c418a941e7a56959b6d55a8d51d6d4e8a71794f8c74fa46508d9a734a8"
+          }
+        }
+      ],
+      "verse": {
+        "text": "“Uttamaṅgaruhā mayhaṁ,\nime jātā vayoharā;\nPātubhūtā devadūtā,\npabbajjāsamayo mamā”ti.",
+        "ref": "ja9:1.1",
+        "segments": [
+          {
+            "ref": "ja9:1.1",
+            "text": "“Uttamaṅgaruhā mayhaṁ, "
+          },
+          {
+            "ref": "ja9:1.2",
+            "text": "ime jātā vayoharā; "
+          },
+          {
+            "ref": "ja9:1.3",
+            "text": "Pātubhūtā devadūtā, "
+          },
+          {
+            "ref": "ja9:1.4",
+            "text": "pabbajjāsamayo mamā”ti. "
+          }
+        ],
+        "scope": "selected_complete_stanza"
+      }
+    },
+    {
       "id": "ja12",
       "sinhalaNumber": 16,
       "title": {

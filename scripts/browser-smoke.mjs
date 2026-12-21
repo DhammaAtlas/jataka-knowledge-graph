@@ -170,4 +170,9 @@ assert.equal(await evalJS("document.documentElement.lang"),'en');
 assert.ok(await evalJS("document.querySelector('#reader').textContent.includes('The Chief')"));
 assert.ok(await evalJS("document.querySelector('#reader').textContent.includes('Ja 462')"));
 console.log('Ja8 native verse, Sinhala 008, scoped short commentary and separate Ja462 cross-reference verified');
+
+await command('Page.navigate',{url:new URL('?story=ja9&lang=si',origin).href});
+await wait("document.querySelector('#reader blockquote small')?.textContent==='ja9:1.1'");
+if(!await evalJS("document.querySelector('#reader').innerText.includes('මඛාදේව ජාතකය') && document.documentElement.scrollWidth<=innerWidth"))throw Error('Makhādeva Sinhala reader or viewport regression');
+console.log('Verified Ja 9 native verse and separate Sinhala title');
 socket.close();

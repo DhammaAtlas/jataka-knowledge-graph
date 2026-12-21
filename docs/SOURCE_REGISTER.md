@@ -86,3 +86,9 @@ For Ja 547, the online gate now checks the publisher’s [same-edition PDF](http
 - [Native MS Ja 8](https://suttacentral.net/ja8/pli/ms), exact stanza ja8:1.1–1.4; the pinned Sujato translation has the same IDs. First-person Pāli line 3 is not silently harmonized to Chalmers’s rendering.
 - [USJ handle 2158](https://dr.lib.sjp.ac.lk/handle/123456789/2158) is literally indexed as **008 Gamini Jathakaya**. The Sinhala scan is linked only.
 - [Chalmers I story 8](https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80054.html), mirror p. 30 and Fausbøll marker [137], has five bounded paragraphs. Paragraphs 2 and 5 support the three graph appearances. The entry links its main narratives to Ja 462 and explicitly distinguishes the verses. No Ja 462 verse, characters or episodes were imported.
+
+### Maghadeva / Makhādeva (Ja 9; Sinhala 009)
+
+- [Native MS Ja 9](https://suttacentral.net/ja9/pli/ms), exact ja9:1.1–1.4, spells the title Maghadevajātaka. The pinned Sujato translation has the same four segment IDs.
+- [USJ handle 2159](https://dr.lib.sjp.ac.lk/handle/123456789/2159) is literally indexed as **009 Makadewa Jathakaya**. Modern Sinhala text and scan remain link-only.
+- [Chalmers I story 9](https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80055.html) spells the name Makhādeva. In bounded mirror pages 31–32, paragraphs 5–6 support the three appearances. Paragraph 11 gives traditional identities; none is added as a historical relationship. The king’s grey hair, family and succession are narrative details, not explicit identities in the Pāli stanza.

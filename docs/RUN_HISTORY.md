@@ -11,3 +11,5 @@
 - 2026-12-21: Verified Ja 7 / Sinhala 007, four native Pāli segments, three source receipts and three commentary appearance pins. Added an optional fuller reading with a child-safe default excerpt and bilingual content note.
 
 - 2026-12-21: Verified Ja 8 / Sinhala 008, four native Pāli segments, three source receipts and three scoped narrative appearances. Added a fail-closed exact exception for the genuinely short Chalmers entry.
+
+- 2026-12-21: Verified Ja 9 / Sinhala 009, four canonical Pāli segments, three source receipts and three paragraph-pinned appearances. Preserved the edition-specific spelling and canonical/commentary distinction.

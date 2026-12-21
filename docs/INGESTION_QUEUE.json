@@ -95,6 +95,16 @@
       "source_receipts": 3,
       "paragraph_pinned_appearances": 3,
       "review_note": "Literal USJ 008 and native MS Ja 8 independently checked; the five-paragraph Chalmers entry points to Ja 462 but gives a different stanza."
+    },
+    {
+      "id": "ja9",
+      "status": "source_verified",
+      "title": "Maghadevajātaka",
+      "sinhala_catalog_no": 9,
+      "exact_pali_segments": 4,
+      "source_receipts": 3,
+      "paragraph_pinned_appearances": 3,
+      "review_note": "MS Maghadeva and Chalmers Makhādeva verified independently; USJ catalogue 009 is link-only. Court characters and plot come from commentary, not the canonical stanza."
     }
   ]
 }

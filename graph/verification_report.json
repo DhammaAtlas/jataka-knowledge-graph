@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "audit": "passed",
-  "verified_stories": 11,
-  "exact_pali_segments": 44,
-  "source_receipts": 33,
-  "commentary_appearances": 44,
-  "paragraph_pinned_appearances": 33,
+  "verified_stories": 12,
+  "exact_pali_segments": 48,
+  "source_receipts": 36,
+  "commentary_appearances": 47,
+  "paragraph_pinned_appearances": 36,
   "cross_story_historical_identifications": 0,
   "reviewed_edition_alignments": 1,
   "scope": "Exact pinned Pāli stanzas, bounded English commentary edition fingerprints, and exact Sinhala catalogue records. Paragraph pins identify the evidence for specific commentary appearances; legacy story-level locators are counted separately. Neither editorial summaries nor appearances are historical identifications.",
@@ -61,6 +61,14 @@
     {
       "id": "ja8",
       "sinhala_catalog_no": 8,
+      "pali_segments": 4,
+      "source_receipts": 3,
+      "commentary_appearances": 3,
+      "paragraph_pinned_appearances": 3
+    },
+    {
+      "id": "ja9",
+      "sinhala_catalog_no": 9,
       "pali_segments": 4,
       "source_receipts": 3,
       "commentary_appearances": 3,

@@ -280,6 +280,46 @@
     ]
   },
   {
+    "id": "ja9",
+    "paliName": "Maghadevajātaka",
+    "number_by_edition": {
+      "suttacentral": 9,
+      "fausboll": 9,
+      "chalmers": 9,
+      "usj_sinhala_index": 9
+    },
+    "usj_catalog": "https://dr.lib.sjp.ac.lk/handle/123456789/2159",
+    "usj_republication": "unverified-link-only",
+    "verse_segment_ids": [
+      "ja9:1.1",
+      "ja9:1.2",
+      "ja9:1.3",
+      "ja9:1.4"
+    ],
+    "sources": [
+      {
+        "layer": "canonical_verse",
+        "language": "pli",
+        "edition": "ms",
+        "license": "Public domain; SuttaCentral curation CC0-1.0",
+        "sourceRevision": "8105c9fa86e604e7aa7399fc3b2453faceac9686",
+        "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja9_root-pli-ms.json",
+        "sha256": "e05e331bd8c5973a9dd59ea748f29ea25e9023ef144566d059eb227ebea0fc93",
+        "bytes": 350
+      },
+      {
+        "layer": "canonical_verse_translation",
+        "language": "en",
+        "edition": "sujato",
+        "license": "CC0-1.0",
+        "sourceRevision": "8105c9fa86e604e7aa7399fc3b2453faceac9686",
+        "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/translation/en/sujato/sutta/kn/ja/ja9_translation-en-sujato.json",
+        "sha256": "10720893dc01f1a1e303f8beae536a62315ded220ee67df63f2d2cdb704c9999",
+        "bytes": 372
+      }
+    ]
+  },
+  {
     "id": "ja12",
     "paliName": "Nigrodhamigajātaka",
     "number_by_edition": {
