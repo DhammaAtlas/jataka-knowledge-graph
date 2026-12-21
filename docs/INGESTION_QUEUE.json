@@ -55,6 +55,16 @@
       "source_receipts": 3,
       "paragraph_pinned_appearances": 5,
       "review_note": "SuttaCentral MS Ja 4 and USJ 004 independently checked. Canonical flame simile kept separate from the commentary plot."
+    },
+    {
+      "id": "ja5",
+      "status": "source_verified",
+      "title": "Taṇḍulanāḷijātaka",
+      "sinhala_catalog_no": 5,
+      "exact_pali_segments": 4,
+      "source_receipts": 3,
+      "paragraph_pinned_appearances": 4,
+      "review_note": "MS Ja 5 independently crosswalked to USJ Sinhala 005. Canonical valuation stanza distinguished from Chalmers prose, including the bribery and traditional identifications."
     }
   ]
 }

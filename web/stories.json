@@ -456,6 +456,169 @@
       }
     },
     {
+      "id": "ja5",
+      "sinhalaNumber": 5,
+      "title": {
+        "si": "තණ්ඩුලනාළි ජාතකය",
+        "pi": "Taṇḍulanāḷijātaka",
+        "en": "A Measure of Rice"
+      },
+      "themes": [
+        {
+          "id": "judgment",
+          "si": "විමසිලිමත් බව",
+          "en": "Careful judgment"
+        },
+        {
+          "id": "honesty",
+          "si": "අවංකකම",
+          "en": "Honesty"
+        }
+      ],
+      "summaries": {
+        "si": "අටුවා කතාවේ බරණැස රජු සාධාරණ මිල නියම කළ තක්සේරුකරු වෙනුවට අලුත් අයෙකු පත් කරයි. අලුත් තක්සේරුකරු අශ්වයන් පන්සියයකට හාල් නැළියක් පමණක් වටිනා බව කියයි. අශ්ව වෙළෙන්දා රජු ඉදිරියේ එම හාල් නැළියේ වටිනාකම ගැන අසයි. තක්සේරුකරු එය මුළු බරණැසටත් එහි අවට පෙදෙස්වලටත් සමාන යැයි කියූ විට ඔහුගේ මිල ගණන්වල නොගැළපීම පෙනේ. රජු කලින් තක්සේරුකරු නැවත පත් කරයි.",
+        "en": "In the commentary story, the king replaces his fair appraiser. The new appraiser prices five hundred horses at one measure of rice. The horse dealer asks what that rice is worth. Before the king, the appraiser says it is worth the whole city of Benares and its suburbs. The contradiction exposes the unfair pricing, and the king restores the former appraiser."
+      },
+      "question": {
+        "si": "ගනුදෙනුවක මිල සාධාරණදැයි බලන්න ඔයා අහන ප්‍රශ්න දෙක මොනවාද?",
+        "en": "What two questions would you ask to check whether a price is fair?"
+      },
+      "caveats": {
+        "si": "ගාථාවේ ඇත්තේ අශ්වයන්ටත් හාල් නැළියටත් නියම කළ මිල ගැන ප්‍රශ්නයයි. රජු තක්සේරුකරුවන් මාරු කිරීම, අල්ලස සහ අවසාන චරිත හඳුනාගැනීම් අටුවාවේ විස්තරයයි. අල්ලස මෙහි අනුගමනය කළ යුතු ක්‍රමයක් නොවේ.",
+        "en": "The Pāli stanza asks about the valuation of the horses and the rice. The change of appraiser, the bribe and the closing character identifications belong to the commentary. The bribe is part of the plot, not advice to follow."
+      },
+      "sources": [
+        {
+          "kind": "pali",
+          "title": "SuttaCentral · Mahāsaṅgīti edition (Bilara)",
+          "url": "https://suttacentral.net/ja5/pli/ms",
+          "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja5_root-pli-ms.json",
+          "locator": "Selected whole stanza: ja5:1.1–1.4",
+          "license": "CC0-1.0",
+          "sha256": "291b6db8ce0be5eed8741381544dca7c2a76af9b8eb762e625cebed72b39a575"
+        },
+        {
+          "kind": "commentary",
+          "title": "Robert Chalmers (trans.), E.B. Cowell (ed.), The Jātaka, vol. I (Cambridge, 1895)",
+          "url": "https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80051.html",
+          "pin_url": "https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80051.html",
+          "locator": "Chalmers I, story 5, bounded mirror pages 21–23; Fausbøll I [123–126].",
+          "license": "1895 English translation: public domain. Modern mirror linked, not reproduced.",
+          "sha256": "b59d290c8bed6df34e6d53f4862138ba24b832ee23b2e6cf589694390e7d1510",
+          "fingerprint": "wisdomlib-story-content-v1",
+          "mirror_page_markers": [
+            21,
+            22,
+            23
+          ],
+          "fixture": "80051.html"
+        },
+        {
+          "kind": "sinhala_catalog",
+          "title": "University of Sri Jayewardenepura · Pansiyapanas Jātaka index",
+          "url": "https://dr.lib.sjp.ac.lk/handle/123456789/2155",
+          "pin_url": "https://www.sjp.ac.lk/buddhism/download-buddhist-555-jathaka-katha-free-pdf/",
+          "locator": "University index no. 005, Thandula naali Jathakaya",
+          "license": "Link-only: modern Sinhala edition and scan redistribution rights unverified.",
+          "sha256": "ecc00177387af87e81091930adf6d442a44253b315e7368383cb8dc534795950",
+          "fingerprint": "usj-catalogue-row-v1"
+        }
+      ],
+      "characters": [
+        {
+          "id": "former-appraiser",
+          "name": {
+            "si": "කලින් තක්සේරුකරු",
+            "en": "Former appraiser"
+          },
+          "role": {
+            "si": "භාණ්ඩවලට සාධාරණ මිලක් නියම කර හිමිකරුවන්ට එය ගෙවයි.",
+            "en": "Assigns fair values and pays the owners accordingly."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 5, bounded commentary paragraph 8.",
+          "evidence": {
+            "paragraph": 8,
+            "sha256": "1352fe72212d4ec828084286dfc24281c9dee59d8a9f13f2087ad1339a69f820"
+          }
+        },
+        {
+          "id": "king-brahmadatta",
+          "name": {
+            "si": "බ්‍රහ්මදත්ත රජු",
+            "en": "King Brahmadatta"
+          },
+          "role": {
+            "si": "සාධාරණ මිල ගෙවීමෙන් ධනය අඩුවේ යැයි සිතා වෙනත් තක්සේරුකරුවෙකු පත් කරයි.",
+            "en": "Replaces the appraiser because he fears that fair payments will diminish his wealth."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 5, bounded commentary paragraph 9.",
+          "evidence": {
+            "paragraph": 9,
+            "sha256": "9ee3d5644e55e814cfae743f8bdddb18b7fe1a4237a8a504fd2bde694b2294e1"
+          }
+        },
+        {
+          "id": "replacement-appraiser",
+          "name": {
+            "si": "අලුත් තක්සේරුකරු",
+            "en": "Replacement appraiser"
+          },
+          "role": {
+            "si": "අශ්වයන් පන්සියයක වටිනාකම හාල් නැළියක් යැයි කියයි.",
+            "en": "Values the five hundred horses at one measure of rice."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 5, bounded commentary paragraph 10.",
+          "evidence": {
+            "paragraph": 10,
+            "sha256": "133e1534b654617cdca7d382be36233f86b29bc15fc6869150a3079c5c455287"
+          }
+        },
+        {
+          "id": "horse-dealer",
+          "name": {
+            "si": "අශ්ව වෙළෙන්දා",
+            "en": "Horse dealer"
+          },
+          "role": {
+            "si": "එම හාල් නැළිය කොපමණ වටිනවාදැයි රජු ඉදිරියේ අසයි.",
+            "en": "Asks in court how much that measure of rice is worth."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 5, bounded commentary paragraph 11.",
+          "evidence": {
+            "paragraph": 11,
+            "sha256": "dc32c97a4860750c43b86f319d5688dd12373e830f8ce209c507d77e5fd4e82c"
+          }
+        }
+      ],
+      "verse": {
+        "text": "“Kimagghati taṇḍulanāḷikāyaṁ,\nAssāna mūlāya vadehi rāja;\nBārāṇasiṁ santarabāhirantaṁ,\nAyamagghati taṇḍulanāḷikā”ti.",
+        "ref": "ja5:1.1",
+        "segments": [
+          {
+            "ref": "ja5:1.1",
+            "text": "“Kimagghati taṇḍulanāḷikāyaṁ, "
+          },
+          {
+            "ref": "ja5:1.2",
+            "text": "Assāna mūlāya vadehi rāja; "
+          },
+          {
+            "ref": "ja5:1.3",
+            "text": "Bārāṇasiṁ santarabāhirantaṁ, "
+          },
+          {
+            "ref": "ja5:1.4",
+            "text": "Ayamagghati taṇḍulanāḷikā”ti. "
+          }
+        ],
+        "scope": "selected_complete_stanza"
+      }
+    },
+    {
       "id": "ja12",
       "sinhalaNumber": 16,
       "title": {
