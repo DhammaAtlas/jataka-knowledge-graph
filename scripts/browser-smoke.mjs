@@ -35,7 +35,7 @@ await wait("!document.querySelector('#reader').hidden && location.search.include
 assert.equal(await evalJS("document.querySelectorAll('#reader details').length"),3);
 assert.ok(await evalJS("document.querySelector('#reader blockquote small').textContent.includes('ja1:2.1')"));
 await evalJS("document.querySelector('[data-character]').click()");
-assert.ok(await evalJS("document.querySelector('#graph-list .read-section a')?.href.includes('doc80047')"));
+assert.ok(await evalJS("document.querySelector('#graph-list .read-section a')?.href.includes('/sc2016/sc/en/ja1.html')"));
 await evalJS("document.querySelector('#lang').click()");
 assert.equal(await evalJS("document.documentElement.lang"),'en');
 await command('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});
@@ -48,7 +48,7 @@ const firstNode=await evalJS("document.querySelector('#graph .graph-node:not(.se
 await evalJS(`document.querySelector('.atlas-toolbar button[aria-label="Turn right"]').click()`);
 assert.equal(await evalJS("document.querySelector('#graph svg').dataset.angle"),'1');
 assert.notEqual(await evalJS("document.querySelector('#graph .graph-node:not(.selected)').getAttribute('cx')"),firstNode);
-assert.ok(await evalJS("document.querySelector('#graph-list .read-section a')?.href.includes('doc80047')"));
+assert.ok(await evalJS("document.querySelector('#graph-list .read-section a')?.href.includes('/sc2016/sc/en/ja1.html')"));
 assert.ok(await evalJS("document.querySelector('.atlas-themes a')?.href.includes('story=ja3')"));
 await evalJS("document.querySelector('.atlas-toolbar > button').click()");
 assert.equal(await evalJS("document.querySelector('#graph svg').dataset.atlasView"),'flat');
@@ -104,7 +104,7 @@ await wait("document.querySelector('#reader blockquote small')?.textContent==='j
 assert.ok(await evalJS("document.querySelector('#reader .catalog-code').textContent.includes('396')"));
 await evalJS("document.querySelector('[data-character]').click()");
 assert.ok(await evalJS("document.querySelector('[data-evidence-paragraph]')?.dataset.evidenceParagraph>0"));
-assert.ok(await evalJS("document.querySelector('#graph-list .read-section a')?.href.includes('doc80577')"));
+assert.ok(await evalJS("document.querySelector('#graph-list .read-section a')?.href.includes('/sc2016/sc/en/ja407.html')"));
 assert.ok(await evalJS('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));
 console.log('Ja407 bilingual locator and paragraph-scoped atlas receipt verified');
 await command('Page.navigate',{url:new URL('?story=ja4&lang=si',origin).href});
@@ -112,7 +112,7 @@ await wait("document.querySelector('#reader blockquote small')?.textContent==='j
 assert.ok(await evalJS("document.querySelector('#reader .catalog-code').textContent.includes('004')"));
 assert.equal(await evalJS('document.querySelectorAll("#graph-list button").length'),5);
 await evalJS("document.querySelector('[data-character]').click()");
-assert.ok(await evalJS("document.querySelector('#graph-list .read-section a')?.href.includes('doc80050')"));
+assert.ok(await evalJS("document.querySelector('#graph-list .read-section a')?.href.includes('/sc2016/sc/en/ja4.html')"));
 assert.ok(await evalJS("document.querySelector('[data-evidence-paragraph]')?.dataset.evidenceParagraph>0"));
 assert.ok(await evalJS("Array.from(document.querySelectorAll('.atlas-themes a')).some(a=>a.href.includes('story=ja3'))"));
 assert.ok(await evalJS('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));
@@ -125,7 +125,7 @@ await wait("document.querySelector('#reader blockquote small')?.textContent==='j
 assert.ok(await evalJS("document.querySelector('#reader .catalog-code').textContent.includes('005')"));
 assert.equal(await evalJS('document.querySelectorAll("#graph-list button").length'),4);
 await evalJS("document.querySelector('[data-character]').click()");
-assert.ok(await evalJS("document.querySelector('#graph-list .read-section a')?.href.includes('doc80051')"));
+assert.ok(await evalJS("document.querySelector('#graph-list .read-section a')?.href.includes('/sc2016/sc/en/ja5.html')"));
 assert.ok(await evalJS("document.querySelector('[data-evidence-paragraph]')?.dataset.evidenceParagraph>=8"));
 assert.ok(await evalJS("Array.from(document.querySelectorAll('.atlas-themes a')).some(a=>a.href.includes('story=ja3'))"));
 assert.ok(await evalJS('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));
@@ -138,7 +138,7 @@ await wait("document.querySelector('#reader blockquote small')?.textContent==='j
 assert.ok(await evalJS("document.querySelector('#reader .catalog-code').textContent.includes('006')"));
 assert.equal(await evalJS('document.querySelectorAll("#graph-list button").length'),4);
 await evalJS("document.querySelector('[data-character]').click()");
-assert.ok(await evalJS("document.querySelector('#graph-list .read-section a')?.href.includes('doc80052')"));
+assert.ok(await evalJS("document.querySelector('#graph-list .read-section a')?.href.includes('/sc2016/sc/en/ja6.html')"));
 assert.ok(await evalJS("document.querySelector('[data-evidence-paragraph]')?.dataset.evidenceParagraph>=12"));
 assert.ok(await evalJS('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));
 await evalJS("document.querySelector('#lang').click()");
@@ -150,7 +150,7 @@ await wait("document.querySelector('#reader blockquote small')?.textContent==='j
 assert.ok(await evalJS("document.querySelector('#reader .catalog-code').textContent.includes('007')"));
 assert.equal(await evalJS('document.querySelectorAll("#graph-list button").length'),3);
 await evalJS("document.querySelector('[data-character]').click()");
-assert.ok(await evalJS("document.querySelector('#graph-list .read-section a')?.href.includes('doc80053')"));
+assert.ok(await evalJS("document.querySelector('#graph-list .read-section a')?.href.includes('/sc2016/sc/en/ja7.html')"));
 assert.equal(await evalJS("document.querySelector('[data-evidence-paragraph]')?.dataset.evidenceParagraph"),'9');
 assert.ok(await evalJS('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));
 await evalJS("document.querySelector('#lang').click()");
@@ -162,7 +162,7 @@ await wait("document.querySelector('#reader blockquote small')?.textContent==='j
 assert.ok(await evalJS("document.querySelector('#reader .catalog-code').textContent.includes('008')"));
 assert.equal(await evalJS('document.querySelectorAll("#graph-list button").length'),3);
 await evalJS("document.querySelector('[data-character]').click()");
-assert.ok(await evalJS("document.querySelector('#graph-list .read-section a')?.href.includes('doc80054')"));
+assert.ok(await evalJS("document.querySelector('#graph-list .read-section a')?.href.includes('/sc2016/sc/en/ja8.html')"));
 assert.equal(await evalJS("document.querySelector('[data-evidence-paragraph]')?.dataset.evidenceParagraph"),'2');
 assert.ok(await evalJS('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));
 await evalJS("document.querySelector('#lang').click()");
@@ -182,7 +182,7 @@ assert.ok(await evalJS("document.querySelector('#reader .catalog-code').textCont
 assert.equal(await evalJS('document.querySelectorAll("#graph-list button").length'),4);
 await evalJS("document.querySelector('[data-character]').click()");
 assert.equal(await evalJS("document.querySelector('[data-evidence-paragraph]')?.dataset.evidenceParagraph"),'2');
-assert.ok(await evalJS("document.querySelector('#graph-list .read-section a')?.href.includes('doc80056')"));
+assert.ok(await evalJS("document.querySelector('#graph-list .read-section a')?.href.includes('/sc2016/sc/en/ja10.html')"));
 assert.ok(await evalJS('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));
 await evalJS("document.querySelector('#lang').click()");
 assert.equal(await evalJS("document.documentElement.lang"),'en');
