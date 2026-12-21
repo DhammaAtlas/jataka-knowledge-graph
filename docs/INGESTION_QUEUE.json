@@ -135,6 +135,16 @@
       "source_receipts": 3,
       "paragraph_pinned_appearances": 5,
       "review_note": "MS Ja 13 is Kaṇḍijātaka; Chalmers uses Kaṇḍina. Literal Sinhala catalogue row 017. Original family excerpt addresses listening to warnings; the verse and commentary are separate, with a content note."
+    },
+    {
+      "id": "ja14",
+      "status": "source_verified",
+      "title": "Vātamigajātaka",
+      "sinhala_catalog_no": 18,
+      "exact_pali_segments": 4,
+      "source_receipts": 3,
+      "paragraph_pinned_appearances": 4,
+      "review_note": "Literal USJ row 018. Chalmers I checked through the archived SuttaCentral transcription; the stanza and commentary’s release scene remain separate."
     }
   ]
 }

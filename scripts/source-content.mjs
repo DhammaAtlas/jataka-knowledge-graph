@@ -38,6 +38,23 @@ export function commentaryContent(html,{canonical,mirrorPageMarkers}){
  return {title,pages,paragraphs};
 }
 
+/** Exact Chalmers Ja 14 in the independently hosted SuttaCentral archive. */
+export function archivedJa14Content(html){
+ const start=exact([...html.matchAll(/<section class="sutta" id="ja14"><div class="hgroup">([\s\S]*?)<\/div>/g)],'Ja 14 archive title');
+ if(!/<h1>14\. Vatamiga Jātaka<\/h1>/.test(start[1]))throw Error('Wrong archived Ja 14 title');
+ const court=html.slice(start.index+start[0].length);
+ const end=exact([...court.matchAll(/<aside id="metaarea">/g)],'Ja 14 archive end');
+ const body=court.slice(0,end.index);
+ const attribution=court.slice(end.index,court.indexOf('</aside>',end.index));
+ if(!/Vol\. 1, translated by <span class="author">Robert Chalmers<\/span>, 1895\./.test(attribution))throw Error('Wrong Ja 14 archived edition');
+ const pages=[...body.matchAll(/id="pts-vp-pi(\d+)"/g)].map(m=>+m[1]);
+ const englishPages=[...body.matchAll(/id="pts-vp-en(\d+)"/g)].map(m=>+m[1]);
+ const paragraphs=[...body.matchAll(/<p>([\s\S]*?)<\/p>/g)].map(m=>visible(m[1]));
+ if(pages.join(',')!=='157,158,159'||englishPages.join(',')!=='45,46'||paragraphs.length!==16||paragraphs.some(p=>!p||p.length>25000))
+  throw Error('Wrong Ja 14 commentary scope');
+ return {title:'14. Vatamiga Jātaka',pages,englishPages,paragraphs};
+}
+
 /** Exact catalogue row edition number, label and stable host/path; HTML chrome is out of scope. */
 export function catalogueContent(html,{expectedUrl,sinhalaNumber,numberSeparator='space'}){
  const target=new URL(expectedUrl);
@@ -78,6 +95,7 @@ export function fixtureName(storyId,receipt){
  if(receipt.kind==='pali'&&/^ja[1-9]\d*$/.test(storyId)&&url.hostname==='raw.githubusercontent.com'&&
     new RegExp('^/suttacentral/bilara-data/[a-f0-9]{40}/root/pli/ms/sutta/kn/ja/'+storyId+'_root-pli-ms\\.json$').test(url.pathname))
   return storyId+'.json';
+ if(storyId==='ja14'&&receipt.kind==='commentary'&&receipt.fingerprint==='sc2016-ja14-content-v1'&&url.hostname==='www.dhammatalks.net'&&url.pathname==='/suttacentral/sc2016/sc/en/ja14.html')return 'sc2016-ja14.html';
  if(receipt.kind==='commentary'&&url.hostname==='www.wisdomlib.org'){
   const slug=url.pathname.match(/^\/buddhism\/book\/jataka-tales-english\/d\/doc([0-9]+)\.html$/);
   if(slug)return slug[1]+'.html';

@@ -1,4 +1,4 @@
-import {sha256,commentaryContent,catalogueContent,attest,verifyCanonicalStanza,fixtureName,verifyAppearanceEvidence,verifyEditionAlignment,extractEnglishPdfStanza} from './source-content.mjs';
+import {sha256,commentaryContent,archivedJa14Content,catalogueContent,attest,verifyCanonicalStanza,fixtureName,verifyAppearanceEvidence,verifyEditionAlignment,extractEnglishPdfStanza} from './source-content.mjs';
 import {retrieveChecked} from './source-retrieval.mjs';
 import {readFile,writeFile,mkdtemp,rm} from 'node:fs/promises';
 import {execFile} from 'node:child_process';
@@ -80,8 +80,9 @@ const output=await Promise.all(corpus.stories.map(async story=>{
     return canonical;
    }
    if(receipt.kind==='commentary'){
-    if(receipt.fingerprint!=='wisdomlib-story-content-v1')throw Error('Unknown commentary fingerprint');
-    const core=commentaryContent(bytes.toString('utf8'),{canonical:Number(story.id.slice(2)),mirrorPageMarkers:receipt.mirror_page_markers});
+    const archived=story.id==='ja14'&&receipt.fingerprint==='sc2016-ja14-content-v1';
+    if(!archived&&receipt.fingerprint!=='wisdomlib-story-content-v1')throw Error('Unknown commentary fingerprint');
+    const core=archived?archivedJa14Content(bytes.toString('utf8')):commentaryContent(bytes.toString('utf8'),{canonical:Number(story.id.slice(2)),mirrorPageMarkers:receipt.mirror_page_markers});
     if(attest(core)!==receipt.sha256)throw Error('Unpinned commentary text: '+story.id);
     return verifyAppearanceEvidence(story,core);
    }

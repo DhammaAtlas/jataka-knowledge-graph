@@ -1895,6 +1895,166 @@
       }
     },
     {
+      "id": "ja14",
+      "sinhalaNumber": 18,
+      "title": {
+        "si": "වාතමිග ජාතකය",
+        "pi": "Vātamigajātaka",
+        "en": "Vātamiga and the Palace Garden"
+      },
+      "themes": [
+        {
+          "id": "discernment",
+          "si": "විචාර බුද්ධිය",
+          "en": "Discernment"
+        }
+      ],
+      "familyExcerpt": {
+        "si": "වනයේ සිටි මුවෙක් රජ උයනට නිතර ආවේය. රසවත් කෑමක් නිසා ඌ කෙමෙන් රජ මැදුරට ළං විය. මැදුර ඇතුළේ දී මුවා බියට පත් විය. රජු මුවා යළි වනයට මුදා හැරියේය.",
+        "en": "A deer from the forest visited the royal garden. A tasty treat drew it closer and closer to the palace. Inside, the deer became frightened. The king let it go back to the forest."
+      },
+      "summaries": {
+        "si": "අටුවාවේ සඤ්ජය උයන්පල්ලා රසවත් ආහාරයෙන් වාත මුවා රජ මැදුරට කැඳවා ගනියි. දොර වැසූ විට මුවා බියට පත් වෙයි. රසයට ඇලීම නිසා ඌ අනතුර නොදුටු අයුරු රජු පෙන්වා දෙයි. ඉන් පසු ඔහු මුවා වනයට යවයි. රාමු කතාවේ තිස්ස තෙරුන්ට රසවත් දානය දීමෙන් ඔහුගේ තීරණ වෙනස් කිරීමට උත්සාහ කෙරේ.",
+        "en": "In the commentary, the gardener Sañjaya draws the wind-deer into the palace with food. The doors close and the deer panics. The king reflects on how attachment to taste can hide danger, then lets the animal return to the forest. The framing tale describes how gifts of food are used to influence Elder Tissa’s decisions."
+      },
+      "question": {
+        "si": "ඔබට රසවත් දෙයක් පෙනෙන විට, එය තෝරාගන්නට කලින් මොනවා ගැන හිතන්න පුළුවන්ද?",
+        "en": "When something looks especially tempting, what could you check before going after it?"
+      },
+      "contentNote": {
+        "si": "සම්පූර්ණ කතාවේ මුවෙකු සිර කිරීම හා තිස්ස තෙරුන්ගේ තීරණ වෙනස් කිරීමට බලපෑම් කිරීම සඳහන් වෙයි. මුවා අවසානයේ නිදහස් වෙයි.",
+        "en": "The full story describes trapping an animal and pressuring a person. The story ends with the deer being let go."
+      },
+      "caveats": {
+        "si": "පාලි ගාථාව සඤ්ජය හා වාත මුවා සඳහන් කරයි. රජු මුවා නිදහස් කිරීම සහ තිස්ස තෙරුන් පිළිබඳ සිද්ධි අටුවාවෙන් ලැබේ. පාලි අංක 14 සහ සිංහල නාමාවලි අංක 018 වෙනස් සංස්කරණවල අංක වේ.",
+        "en": "Sañjaya and the wind-deer occur in the Pāli stanza; the king’s release of the deer and the episode about Tissa are commentary. The Sinhala catalogue’s 018 is an edition-specific number, not the canonical Ja 14 ID."
+      },
+      "sources": [
+        {
+          "kind": "pali",
+          "title": "SuttaCentral · Mahāsaṅgīti edition (Bilara)",
+          "url": "https://suttacentral.net/ja14/pli/ms",
+          "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja14_root-pli-ms.json",
+          "locator": "Complete four-line stanza ja14:1.1–1.4, excluding the closing marker ja14:2.1.",
+          "license": "CC0-1.0",
+          "sha256": "298f3317fa4233ba576649cba8eaa2cd081549a2fd9600c7955c874e88aeafc6"
+        },
+        {
+          "kind": "commentary",
+          "title": "Robert Chalmers (trans.), The Jātaka I (1895), SuttaCentral 2016 archive",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja14.html",
+          "pin_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja14.html",
+          "locator": "Chalmers I, story 14, pp. 44–46; archived English waypoints 45–46 and Pāli waypoints 157–159.",
+          "license": "1895 English translation: public domain. Archived witness linked, not reproduced.",
+          "sha256": "b6c71d0bd12c8a3e6635a0577ce532b3ee97e5c4d4039156530bdc41f36b8535",
+          "fingerprint": "sc2016-ja14-content-v1"
+        },
+        {
+          "kind": "sinhala_catalog",
+          "title": "University of Sri Jayewardenepura · Pansiyapanas Jātaka index",
+          "url": "https://dr.lib.sjp.ac.lk/handle/123456789/2168",
+          "pin_url": "https://www.sjp.ac.lk/buddhism/download-buddhist-555-jathaka-katha-free-pdf/",
+          "locator": "University index no. 018, Watha miga Jathakaya",
+          "license": "Link-only: modern Sinhala edition and scan redistribution rights unverified.",
+          "sha256": "7afd747ea299ba7f56363f320866fbd6ab7fc5905154c772e157a9ebb1fa08bd",
+          "fingerprint": "usj-catalogue-row-v1"
+        }
+      ],
+      "characters": [
+        {
+          "id": "wind-deer-ja14",
+          "name": {
+            "si": "වාත මුවා",
+            "en": "The wind-deer"
+          },
+          "role": {
+            "si": "රජ මැදුර තුළ සිර වී බියට පත් වෙයි.",
+            "en": "Is shut inside the palace and becomes frightened."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 14, archived commentary paragraph 13.",
+          "evidence": {
+            "paragraph": 13,
+            "sha256": "f329148e17a370a570f39f5bd0e1bf8f6fda6594782b5cc32fdde3c015c56f90"
+          }
+        },
+        {
+          "id": "sanjaya-ja14",
+          "name": {
+            "si": "සඤ්ජය උයන්පල්ලා",
+            "en": "Sañjaya the gardener"
+          },
+          "role": {
+            "si": "රජුට උයනට පැමිණි මුවා ගැන කියයි.",
+            "en": "Tells the king about the deer visiting the garden."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 14, archived commentary paragraph 12.",
+          "evidence": {
+            "paragraph": 12,
+            "sha256": "e845d6f732d4be79aa53c97a5a460fc93731c0ca6f74b31f9468b8b9d679ffad"
+          }
+        },
+        {
+          "id": "brahmadatta-ja14",
+          "name": {
+            "si": "බ්‍රහ්මදත්ත රජු",
+            "en": "King Brahmadatta"
+          },
+          "role": {
+            "si": "මුවා යළි වනයට මුදා හරියි.",
+            "en": "Lets the deer return to the forest."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 14, archived commentary paragraph 15.",
+          "evidence": {
+            "paragraph": 15,
+            "sha256": "c63a94b20e5a92d754ae53a2329d0320b9cae2abfca232a8b997e36f7653719c"
+          }
+        },
+        {
+          "id": "tissa-ja14",
+          "name": {
+            "si": "තිස්ස තෙරුන්",
+            "en": "Elder Tissa"
+          },
+          "role": {
+            "si": "අටුවාවේ රාමු කතාව තිස්ස තෙරුන් ගැනයි.",
+            "en": "Is the subject of the commentary’s framing story."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 14, archived commentary paragraph 1.",
+          "evidence": {
+            "paragraph": 1,
+            "sha256": "033310f8a64aa87c851970dbca9a985a3c60d9235a33ba3dacb513bde0dd11a1"
+          }
+        }
+      ],
+      "verse": {
+        "text": "“Na kiratthi rasehi pāpiyo,\nĀvāsehi va santhavehi vā;\nVātamigaṁ gahananissitaṁ,\nVasamānesi rasehi sañjayo”ti.",
+        "ref": "ja14:1.1",
+        "segments": [
+          {
+            "ref": "ja14:1.1",
+            "text": "“Na kiratthi rasehi pāpiyo, "
+          },
+          {
+            "ref": "ja14:1.2",
+            "text": "Āvāsehi va santhavehi vā; "
+          },
+          {
+            "ref": "ja14:1.3",
+            "text": "Vātamigaṁ gahananissitaṁ, "
+          },
+          {
+            "ref": "ja14:1.4",
+            "text": "Vasamānesi rasehi sañjayo”ti. "
+          }
+        ],
+        "scope": "selected_complete_stanza"
+      }
+    },
+    {
       "id": "ja316",
       "sinhalaNumber": 308,
       "title": {

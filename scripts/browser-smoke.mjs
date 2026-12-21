@@ -220,4 +220,17 @@ await evalJS("document.querySelector('[aria-controls=family-story-text]').click(
 await wait("document.querySelector('#family-story-text').dataset.reading==='full'");
 assert.ok(await evalJS("document.querySelector('#family-story-text').textContent.includes('A hunter kills the stag')"));
 console.log('Ja13: Sinhala 017, native verse, bilingual framing note and family disclosure passed on mobile');
+await command('Page.navigate',{url:new URL('?story=ja14&lang=si',origin).href});
+await wait("document.querySelector('#reader blockquote small')?.textContent==='ja14:1.1'");
+assert.ok(await evalJS("document.querySelector('#reader .catalog-code').textContent.includes('018')"));
+assert.ok(await evalJS("document.querySelector('#family-story-text').textContent.includes('මුදා')"));
+assert.equal(await evalJS("document.querySelector('#family-story-text').dataset.reading"),'excerpt');
+assert.ok(await evalJS('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));
+await evalJS("document.querySelector('#lang').click()");
+assert.ok(await evalJS("document.querySelector('#reader').textContent.includes('Vātamiga and the Palace Garden')"));
+assert.ok(await evalJS("document.querySelector('#family-story-text').textContent.includes('let it go back to the forest')"));
+await evalJS("document.querySelector('[data-character]').click()");
+assert.equal(await evalJS("document.querySelector('[data-evidence-paragraph]')?.dataset.evidenceParagraph"),'13');
+assert.ok(await evalJS("document.querySelector('#graph-list .read-section a')?.href.includes('/sc2016/sc/en/ja14.html')"));
+console.log('Ja14: native Pāli, Sinhala 018, family reading, and archive citation checked on mobile');
 socket.close();

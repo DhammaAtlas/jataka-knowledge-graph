@@ -110,3 +110,9 @@ For Ja 547, the online gate now checks the publisher’s [same-edition PDF](http
 - [Native MS Pāli](https://suttacentral.net/ja13/pli/ms) titles the story *Kaṇḍijātaka*. Bilara Pāli and Sujato English agree on the six IDs `ja13:1.1–1.6`; `ja13:2.1` is a closing marker.
 - [Chalmers I](https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80059.html) calls it *Kaṇḍina-jātaka*, pp. 42–43 with mirror waypoint 43. It has 12 bounded paragraphs. The five graph appearances use paragraphs 1, 3, 4, 5 and 6. Paragraph 11's traditional identifications are not historical claims.
 - [USJ 017](https://dr.lib.sjp.ac.lk/handle/123456789/2167) is literally “017 Kandina Jathakaya”. The Sinhala scan is linked only. The original bilingual family reader avoids graphic detail and distinguishes an age-appropriate discussion from the stanza’s historical views about women.
+
+### Ja 14 / Sinhala 018 · Vātamiga
+
+- [Native MS Pāli](https://suttacentral.net/ja14/pli/ms) and the pinned Sujato translation support four stanza IDs, `ja14:1.1–1.4`. `ja14:2.1` is the closing marker. The stanza mentions Sañjaya and the wind-deer but does not narrate the deer’s release.
+- [Chalmers I](https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja14.html) is witnessed by the independent SuttaCentral 2016 archive. The exact 16-paragraph boundary stops before the attribution, checks translator and English waypoints 45–46 and Pāli waypoints 157–159, and fingerprints the narrative. Paragraphs 1, 12, 13 and 15 support the four character appearances. Paragraph 16's traditional identifications are not historical links.
+- [USJ 018](https://dr.lib.sjp.ac.lk/handle/123456789/2168) is literally “018 Watha miga Jathakaya”. The modern Sinhala scan remains link-only. Family and full summaries are original and do not reproduce the archive.

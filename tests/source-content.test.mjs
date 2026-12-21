@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {commentaryContent,catalogueContent,attest,fixtureName,verifyCanonicalStanza,verifyAppearanceEvidence,sha256,extractEnglishWitnessStanza,extractEnglishPdfStanza,verifyEditionAlignment} from '../scripts/source-content.mjs';
+import {commentaryContent,archivedJa14Content,catalogueContent,attest,fixtureName,verifyCanonicalStanza,verifyAppearanceEvidence,sha256,extractEnglishWitnessStanza,extractEnglishPdfStanza,verifyEditionAlignment} from '../scripts/source-content.mjs';
 const p='<p>The merchant found the bowl.</p><p>The house was small.</p><p>The girl asked a question.</p><p>The second merchant made an offer.</p><p>The owner agreed.</p><p>The story ends here.</p>';
 const fixture='<header>changed advertising</header><h1 id="title">Jataka 3: Example</h1><div id="scontent"><a name="page-12"></a>'+p+'<a name="page-13"></a><section class="footnotes">outside the story</section>';
 const args={canonical:3,mirrorPageMarkers:[12,13]};
@@ -96,4 +96,23 @@ test('only the exact short Gāmani locator can use the five-paragraph shape',()=
    [story(title,5,31),8,[31]],[story('Jataka 9: Unknown'),9,[30]]]){
   assert.throws(()=>commentaryContent(html,{canonical,mirrorPageMarkers:pages}),/Invalid commentary paragraphs/);
  }
+});
+
+test('the bounded Chalmers Ja 14 archive rejects wrong identity, edition and locators',()=>{
+ const header='<section class="sutta" id="ja14"><div class="hgroup"><h1>14. Vatamiga Jātaka</h1></div>';
+ const markers='<a id="pts-vp-pi157"></a><a id="pts-vp-pi158"></a><a id="pts-vp-pi159"></a><a id="pts-vp-en45"></a><a id="pts-vp-en46"></a>';
+ const attribution='<aside id="metaarea">Vol. 1, translated by <span class="author">Robert Chalmers</span>, 1895.</aside>';
+ const body=Array.from({length:16},(_,i)=>'<p>Paragraph '+(i+1)+'.</p>').join('');
+ const html=header+markers+body+attribution;
+ assert.equal(archivedJa14Content(html).paragraphs.length,16);
+ const h=attest(archivedJa14Content(html));
+ assert.equal(attest(archivedJa14Content(html.replace('</aside>','<p>More credits</p></aside>'))),h);
+ assert.notEqual(attest(archivedJa14Content(html.replace('Paragraph 13','Changed narrative'))),h);
+ assert.throws(()=>archivedJa14Content(html.replace('id="ja14"','id="ja13"')));
+ assert.throws(()=>archivedJa14Content(html.replace('Chalmers','Other')));
+ assert.throws(()=>archivedJa14Content(html.replace('pts-vp-pi159','pts-vp-pi160')));
+ const source={kind:'commentary',fingerprint:'sc2016-ja14-content-v1',pin_url:'https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja14.html'};
+ assert.equal(fixtureName('ja14',source),'sc2016-ja14.html');
+ assert.throws(()=>fixtureName('ja15',source));
+ assert.throws(()=>fixtureName('ja14',{...source,pin_url:source.pin_url.replace('www.dhammatalks.net','example.org')}));
 });
