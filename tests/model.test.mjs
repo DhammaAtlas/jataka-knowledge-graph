@@ -90,7 +90,7 @@ test('Kaṭṭhahāri preserves the child’s canonical request without attribut
  assert.equal(findStories(corpus.stories,'Katthahari')[0].id,'ja7');
  assert.equal(findStories(corpus.stories,'කට්ඨහාරී')[0].id,'ja7');
  assert.deepEqual(s.verse.segments.map(p=>p.ref),['ja7:1.1','ja7:1.2','ja7:1.3','ja7:1.4']);
- assert.deepEqual(s.characters.map(a=>a.evidence.paragraph),[9,11,13]);
+ assert.deepEqual(s.characters.map(a=>a.evidence.paragraph),[9,12,13]);
  assert.ok(s.characters.every(a=>a.source==='commentary'));
  assert.ok(s.contentNote.en.includes('child in danger'));
  assert.ok(!/danger|supernatural|threw|ring/i.test(s.familyExcerpt.en));
@@ -105,7 +105,7 @@ test('Gāmaṇi keeps the shorter entry separate from the Saṃvara narrative it
  assert.match(s.caveats.en,/first person/);
  assert.match(s.summaries.en,/Ja 462/);
  assert.deepEqual(s.characters.map(a=>a.evidence.paragraph),[2,2,5]);
- assert.equal(s.sources.find(x=>x.kind==='commentary').mirror_page_markers[0],30);
+ assert.equal(s.sources.find(x=>x.kind==='commentary').archive_english_markers[0],30);
 });
 
 test('Makhādeva keeps the native title and the three commentary-only roles',()=>{

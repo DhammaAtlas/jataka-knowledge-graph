@@ -21,3 +21,4 @@
 - 2026-12-21: Verified Ja 13 / Sinhala 017 with six exact Pāli segments, three source citations and five paragraph-pinned commentary appearances. Added an original bilingual family excerpt about listening to warnings, with a content note separating the historical stanza's gender prejudice from the reader's teaching prompt.
 
 - 2026-12-21: Vātamiga (Ja 14 / Sinhala 018) adds four native Pāli segments, three source citations and four scoped commentary appearances. The independently hosted Chalmers witness is tested by exact archive boundaries. The default family reading ends with the deer being let go.
+- 2026-12-21: Reviewed and pinned an independent archival witness for the fifteen prior commentary readings after intermittent upstream HTTP 403. Preserved prior witness fingerprints and audited character anchors separately from the canonical and Sinhala catalogue checks.

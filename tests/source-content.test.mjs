@@ -116,3 +116,21 @@ test('the bounded Chalmers Ja 14 archive rejects wrong identity, edition and loc
  assert.throws(()=>fixtureName('ja15',source));
  assert.throws(()=>fixtureName('ja14',{...source,pin_url:source.pin_url.replace('www.dhammatalks.net','example.org')}));
 });
+
+test('general archived commentary gate binds title, source identity and both page sequences',async()=>{
+ const {archivedCommentaryContent: parse}=await import('../scripts/source-content.mjs');
+ const html='<section class="sutta" id="ja407"><div class="hgroup"><h1>407. Mahakapi Jātaka</h1></div>'+
+  '<p><a id="pts-vp-pi373"></a>Confirmed paragraph.</p>'+
+  '<aside id="metaarea">edited by <span class="author">E.B. Cowell</span></aside>';
+ const pin={archive_title:'407. Mahakapi Jātaka',archive_pali_markers:[373],archive_english_markers:[],archive_paragraph_count:1,
+  kind:'commentary',pin_url:'https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja407.html',fingerprint:'sc2016-story-content-v1'};
+ const result=parse(html,'ja407',pin);
+ assert.deepEqual(result.paragraphs,['Confirmed paragraph.']);
+ assert.notEqual(attest(result),attest(parse(html.replace('Confirmed','Altered'),'ja407',pin)));
+ assert.throws(()=>parse(html,'ja516',pin),/archive story title/);
+ assert.throws(()=>parse(html.replace('373','372'),'ja407',pin),/page scope/);
+ assert.throws(()=>parse(html.replace('E.B. Cowell','Other'),'ja407',pin),/Wrong archived edition/);
+ assert.equal(fixtureName('ja407',pin),'sc2016-ja407.html');
+ assert.throws(()=>fixtureName('ja516',pin),/Unexpected source/);
+ assert.throws(()=>fixtureName('ja407',{...pin,pin_url:pin.pin_url.replace('www.dhammatalks.net','example.org')}),/Unexpected source/);
+});

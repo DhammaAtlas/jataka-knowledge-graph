@@ -38,6 +38,28 @@ export function commentaryContent(html,{canonical,mirrorPageMarkers}){
  return {title,pages,paragraphs};
 }
 
+/** Independently pinned public-domain edition in the 2016 SuttaCentral archive.
+ * Page arrays are native archive markers, not claimed printed range endpoints. */
+export function archivedCommentaryContent(html,storyId,{archive_title,archive_pali_markers,archive_english_markers,archive_paragraph_count}){
+ if(!/^ja[1-9]\d*$/.test(storyId))throw Error('Unsafe archive story ID');
+ const boundary=new RegExp('<section class="sutta" id="'+storyId+'"><div class="hgroup">([\\s\\S]*?)</div>','g');
+ const start=exact([...html.matchAll(boundary)],'archive story title');
+ const heading=visible(exact([...start[1].matchAll(/<h1>([\s\S]*?)<\/h1>/g)],'archive heading')[1]);
+ if(heading!==archive_title||!heading.startsWith(storyId.slice(2)+'. '))throw Error('Wrong archived story title');
+ const tail=html.slice(start.index+start[0].length);
+ const end=exact([...tail.matchAll(/<aside id="metaarea">/g)],'archive commentary end');
+ if(!tail.slice(end.index).includes('edited by <span class="author">E.B. Cowell</span>'))throw Error('Wrong archived edition');
+ const body=tail.slice(0,end.index);
+ const pages=[...body.matchAll(/id="pts-vp-pi(\d+)"/g)].map(m=>+m[1]);
+ const englishPages=[...body.matchAll(/id="pts-vp-en(\d+)"/g)].map(m=>+m[1]);
+ const paragraphs=[...body.matchAll(/<p>([\s\S]*?)<\/p>/g)].map(m=>visible(m[1]));
+ if(!Array.isArray(archive_pali_markers)||!Array.isArray(archive_english_markers)||!pages.length||
+    pages.join(',')!==archive_pali_markers.join(',')||englishPages.join(',')!==archive_english_markers.join(',')||
+    !Number.isSafeInteger(archive_paragraph_count)||paragraphs.length!==archive_paragraph_count||
+    paragraphs.some(p=>!p||p.length>25000))throw Error('Wrong archived page scope');
+ return {title:heading,pages,englishPages,paragraphs};
+}
+
 /** Exact Chalmers Ja 14 in the independently hosted SuttaCentral archive. */
 export function archivedJa14Content(html){
  const start=exact([...html.matchAll(/<section class="sutta" id="ja14"><div class="hgroup">([\s\S]*?)<\/div>/g)],'Ja 14 archive title');
@@ -95,6 +117,7 @@ export function fixtureName(storyId,receipt){
  if(receipt.kind==='pali'&&/^ja[1-9]\d*$/.test(storyId)&&url.hostname==='raw.githubusercontent.com'&&
     new RegExp('^/suttacentral/bilara-data/[a-f0-9]{40}/root/pli/ms/sutta/kn/ja/'+storyId+'_root-pli-ms\\.json$').test(url.pathname))
   return storyId+'.json';
+ if(/^ja[1-9]\d*$/.test(storyId)&&receipt.kind==='commentary'&&receipt.fingerprint==='sc2016-story-content-v1'&&url.hostname==='www.dhammatalks.net'&&url.pathname===('/suttacentral/sc2016/sc/en/'+storyId+'.html'))return 'sc2016-'+storyId+'.html';
  if(storyId==='ja14'&&receipt.kind==='commentary'&&receipt.fingerprint==='sc2016-ja14-content-v1'&&url.hostname==='www.dhammatalks.net'&&url.pathname==='/suttacentral/sc2016/sc/en/ja14.html')return 'sc2016-ja14.html';
  if(receipt.kind==='commentary'&&url.hostname==='www.wisdomlib.org'){
   const slug=url.pathname.match(/^\/buddhism\/book\/jataka-tales-english\/d\/doc([0-9]+)\.html$/);
