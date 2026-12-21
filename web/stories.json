@@ -1706,6 +1706,195 @@
       }
     },
     {
+      "id": "ja13",
+      "sinhalaNumber": 17,
+      "title": {
+        "si": "කණ්ඩින ජාතකය",
+        "pi": "Kaṇḍijātaka",
+        "en": "Kaṇḍina and the Mountain Stag"
+      },
+      "themes": [
+        {
+          "id": "discernment",
+          "si": "විචාර බුද්ධිය",
+          "en": "Discernment"
+        }
+      ],
+      "familyExcerpt": {
+        "si": "කඳුකර මුවෙක් මුවදෙනක් සමඟ ගමනකට යන්නට කැමති විය. ගම් අසල අනතුරු ඇති බව ඇය ඔහුට කීවාය. ඒත් ඔහු තමන්ට යන්නට තිබූ කැමැත්තට වැඩි ඉඩ දුන්නේය. අපට යමක් තදින් ඕනෑ වුණත් මඳක් නතර වී අනතුරු ගැන සිතා බලන්න පුළුවන්.",
+        "en": "A mountain stag wanted to travel with a doe. She warned him that it was dangerous near the villages, but he wanted to go so much that he did not stop to think it through. Wanting something can be a good moment to pause and listen."
+      },
+      "summaries": {
+        "si": "අටුවාවේ කඳුකර මුවා, මුවදෙනගේ අනතුරු ඇඟවීම නොතකා ඇය සමඟ ගමට ළං වෙයි. දඩයක්කාරයෙක් මුවා මරා දමයි. මුවදෙන පලා යයි. වන දෙවියෙක් සිදු වූ දේ දැක, ආශාව නිසා අනතුර නොසලකා හැරීම ගැන කතා කරයි. අටුවාව මුලදී මෙම කතාව ජේතවනාරාමයේ භික්ෂුවකට කළ දේශනාවකට සම්බන්ධ කරයි.",
+        "en": "In the commentary, the stag joins the doe on her return journey despite her warning. A hunter kills the stag and the doe escapes. A grove deity witnesses what happens and speaks about passion and its consequences. The framing story links the tale to a teaching addressed to a monk at Jetavana."
+      },
+      "question": {
+        "si": "ඔබට යමක් තදින් ඕනෑ වූ විට, වෙනත් කෙනෙකුගේ අනතුරු ඇඟවීමකට සවන් දෙන්නේ කොහොමද?",
+        "en": "When you really want to do something, how can you stop and listen if someone warns you?"
+      },
+      "contentNote": {
+        "si": "සම්පූර්ණ කතාවේ සතෙකු මිය යයි. මුල් ගාථාවේ ස්ත්‍රීන් ගැන අවමානාත්මක අදහස් ඇත. පවුලේ කියවීමට තෝරාගත් කොටස අනතුරු ඇඟවීම්වලට සවන් දීම ගැනයි.",
+        "en": "The full story mentions an animal’s death. The historical verse contains disparaging generalisations about women; the family excerpt does not endorse or repeat them."
+      },
+      "caveats": {
+        "si": "මුවා, මුවදෙන සහ වන දෙවියා පිළිබඳ සිද්ධි අටුවාවේය; පාලි ගාථාවේ එම කතාව විස්තර නොවේ. ස්ත්‍රීන් ගැන ගාථාවේ අදහස් අද දින පොදු සත්‍ය ලෙස නොගත යුතුය. පාලි 13 හා සිංහල නාමාවලි 017 වෙනස් අංකන දෙකකි.",
+        "en": "The deer story and its past-life identifications belong to commentary, not the canonical stanza. The stanza preserves period gender prejudice, not a rule endorsed by this reader. Pāli Ja 13 and Sinhala catalogue 017 belong to different numbering systems."
+      },
+      "sources": [
+        {
+          "kind": "pali",
+          "title": "SuttaCentral · Mahāsaṅgīti edition (Bilara)",
+          "url": "https://suttacentral.net/ja13/pli/ms",
+          "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja13_root-pli-ms.json",
+          "locator": "Complete six-line stanza ja13:1.1–1.6, excluding the closing marker ja13:2.1.",
+          "license": "CC0-1.0",
+          "sha256": "139da081f57b364eb31eb5be52f284bffab0399a9d252e9c09b62a7d9077a045"
+        },
+        {
+          "kind": "commentary",
+          "title": "Robert Chalmers (trans.), E.B. Cowell (ed.), The Jātaka, vol. I (Cambridge, 1895)",
+          "url": "https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80059.html",
+          "pin_url": "https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80059.html",
+          "locator": "Chalmers I, story 13, printed pp. 42–43 (bounded mirror waypoint 43); Fausbøll markers [154]–[156].",
+          "license": "1895 English translation: public domain. Modern mirror linked, not reproduced.",
+          "sha256": "a8acef5b03c721ef6ef6a261bd1a3bb0b2919f076da06aa98851134d060bc245",
+          "fingerprint": "wisdomlib-story-content-v1",
+          "mirror_page_markers": [
+            43
+          ],
+          "fixture": "80059.html"
+        },
+        {
+          "kind": "sinhala_catalog",
+          "title": "University of Sri Jayewardenepura · Pansiyapanas Jātaka index",
+          "url": "https://dr.lib.sjp.ac.lk/handle/123456789/2167",
+          "pin_url": "https://www.sjp.ac.lk/buddhism/download-buddhist-555-jathaka-katha-free-pdf/",
+          "locator": "University index no. 017, Kandina Jathakaya",
+          "license": "Link-only: modern Sinhala edition and scan redistribution rights unverified.",
+          "sha256": "80ba5efa866797c7b73a35ff07e3c2c187b3b5d66fadea9ffb4d55489514c2cf",
+          "fingerprint": "usj-catalogue-row-v1"
+        }
+      ],
+      "characters": [
+        {
+          "id": "mountain-stag",
+          "name": {
+            "si": "කඳුකර මුවා",
+            "en": "The mountain stag"
+          },
+          "role": {
+            "si": "අනතුරු ගැන අනතුරු ඇඟවීම නොතකා ගමනට එක් වෙයි.",
+            "en": "Joins the journey despite being warned of danger."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 13, bounded commentary paragraph 4.",
+          "evidence": {
+            "paragraph": 4,
+            "sha256": "b94871edc14cecbb177452ecc4e70e37dae561a2fe37b961be3f90fa32324312"
+          }
+        },
+        {
+          "id": "village-doe",
+          "name": {
+            "si": "මුවදෙන",
+            "en": "The doe"
+          },
+          "role": {
+            "si": "ගම් අසල අනතුරු තිබෙන බව මුවාට කියයි.",
+            "en": "Warns the stag about danger near the villages."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 13, bounded commentary paragraph 3.",
+          "evidence": {
+            "paragraph": 3,
+            "sha256": "a3e395386298e71c59ac566e21a8837b77ed4b4f4936a0ca755ad8fcf4cdf975"
+          }
+        },
+        {
+          "id": "grove-deity",
+          "name": {
+            "si": "වන දෙවියා",
+            "en": "The grove deity"
+          },
+          "role": {
+            "si": "සිදු වූ දේ දැක ආශාවෙන් ඇති වන දුක ගැන කතා කරයි.",
+            "en": "Witnesses what happens and speaks about the suffering that can follow passion."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 13, bounded commentary paragraph 6.",
+          "evidence": {
+            "paragraph": 6,
+            "sha256": "a12cfa8cfe428283a3a415a990180a54c315eba1a5502f60f777d11c3741d3ad"
+          }
+        },
+        {
+          "id": "hunter-ja13",
+          "name": {
+            "si": "දඩයක්කාරයා",
+            "en": "The hunter"
+          },
+          "role": {
+            "si": "කථාවේ කඳුකර මුවා මරා දමයි.",
+            "en": "Kills the mountain stag in the commentary."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 13, bounded commentary paragraph 5.",
+          "evidence": {
+            "paragraph": 5,
+            "sha256": "7258e701b50cdb3db744d86c8d400a5a8b429ecb1ad819b4d5a847987cad7b00"
+          }
+        },
+        {
+          "id": "monk-ja13",
+          "name": {
+            "si": "ජේතවන භික්ෂුව",
+            "en": "The monk at Jetavana"
+          },
+          "role": {
+            "si": "අටුවාවේ ආරම්භක දේශනාවට සවන් දෙයි.",
+            "en": "Hears the opening teaching in the commentary’s frame."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 13, bounded commentary paragraph 1.",
+          "evidence": {
+            "paragraph": 1,
+            "sha256": "fec046c3d97809cb4e001f7ed4b8848394150ac92740792fd49b2769a52c498f"
+          }
+        }
+      ],
+      "verse": {
+        "text": "“Dhiratthu kaṇḍinaṁ sallaṁ,\npurisaṁ gāḷhavedhinaṁ;\nDhiratthu taṁ janapadaṁ,\nyatthitthī pariṇāyikā;\nTe cāpi dhikkitā sattā,\nye itthīnaṁ vasaṅgatā”ti.",
+        "ref": "ja13:1.1",
+        "segments": [
+          {
+            "ref": "ja13:1.1",
+            "text": "“Dhiratthu kaṇḍinaṁ sallaṁ, "
+          },
+          {
+            "ref": "ja13:1.2",
+            "text": "purisaṁ gāḷhavedhinaṁ; "
+          },
+          {
+            "ref": "ja13:1.3",
+            "text": "Dhiratthu taṁ janapadaṁ, "
+          },
+          {
+            "ref": "ja13:1.4",
+            "text": "yatthitthī pariṇāyikā; "
+          },
+          {
+            "ref": "ja13:1.5",
+            "text": "Te cāpi dhikkitā sattā, "
+          },
+          {
+            "ref": "ja13:1.6",
+            "text": "ye itthīnaṁ vasaṅgatā”ti. "
+          }
+        ],
+        "scope": "selected_complete_stanza"
+      }
+    },
+    {
       "id": "ja316",
       "sinhalaNumber": 308,
       "title": {

@@ -4,7 +4,7 @@ import {readFile} from 'node:fs/promises';
 import {findStories,simplify,shapeGraph,readLocator,validateCorpus} from '../web/model.mjs';
 const corpus=validateCorpus(JSON.parse(await readFile(new URL('../web/stories.json',import.meta.url),'utf8')));
 test('the twelve reviewed stories retain distinct edition numbers',()=>{
- assert.deepEqual(corpus.stories.map(s=>[s.id,s.sinhalaNumber]),[['ja1',1],['ja3',3],['ja4',4],['ja5',5],['ja6',6],['ja7',7],['ja8',8],['ja9',9],['ja10',10],['ja11',11],['ja12',16],['ja316',308],['ja407',396],['ja547',541]]);
+ assert.deepEqual(corpus.stories.map(s=>[s.id,s.sinhalaNumber]),[['ja1',1],['ja3',3],['ja4',4],['ja5',5],['ja6',6],['ja7',7],['ja8',8],['ja9',9],['ja10',10],['ja11',11],['ja12',16],['ja13',17],['ja316',308],['ja407',396],['ja547',541]]);
  assert.equal(readLocator('JA12',corpus.stories).sinhalaNumber,16);
  assert.equal(readLocator('ja16',corpus.stories),null);
  assert.equal(readLocator('JA407',corpus.stories).sinhalaNumber,396);
@@ -137,4 +137,15 @@ test('Lakkhaṇa keeps six canonical lines and separates the deer tale, family o
  assert.ok(s.characters.every(a=>a.source==='commentary'));
  assert.match(s.contentNote.en,/hunted/);
  assert.doesNotMatch(s.familyExcerpt.en,/kill|hunt/i);
+});
+
+test('Kaṇḍina preserves edition numbers and keeps family disclosure separate',()=>{
+ const s=readLocator('ja13',corpus.stories);
+ assert.equal(findStories(corpus.stories,'#017')[0].id,'ja13');
+ assert.equal(findStories(corpus.stories,'#016')[0].id,'ja12');
+ assert.equal(s.title.pi,'Kaṇḍijātaka');
+ assert.deepEqual(s.verse.segments.map(v=>v.ref),Array.from({length:6},(_,i)=>'ja13:1.'+(i+1)));
+ assert.match(s.contentNote.en,/generalisations about women/);
+ assert.doesNotMatch(s.familyExcerpt.en,/hunter|dies|kills|women/i);
+ assert.equal(s.characters.filter(a=>a.source==='commentary'&&a.evidence?.paragraph).length,5);
 });

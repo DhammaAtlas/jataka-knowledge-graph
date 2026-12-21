@@ -125,6 +125,16 @@
       "source_receipts": 3,
       "paragraph_pinned_appearances": 5,
       "review_note": "Native Ja 11 has a six-line stanza. USJ literal Sinhala 011 is separate from Nigrodhamiga (Ja 12/Sinhala 016); the short family reading avoids descriptions of hunting."
+    },
+    {
+      "id": "ja13",
+      "status": "source_verified",
+      "title": "Kaṇḍijātaka",
+      "sinhala_catalog_no": 17,
+      "exact_pali_segments": 6,
+      "source_receipts": 3,
+      "paragraph_pinned_appearances": 5,
+      "review_note": "MS Ja 13 is Kaṇḍijātaka; Chalmers uses Kaṇḍina. Literal Sinhala catalogue row 017. Original family excerpt addresses listening to warnings; the verse and commentary are separate, with a content note."
     }
   ]
 }

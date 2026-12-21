@@ -206,4 +206,18 @@ await wait("document.querySelector('#family-story-text').dataset.reading==='full
 assert.ok(await evalJS("document.querySelector('#family-story-text').textContent.includes('Hunters kill')"));
 assert.ok(await evalJS("document.querySelector('#family-content-note').textContent.includes('hunted')"));
 console.log('Ja11 bilingual reader, family note, catalogue and graph checked on mobile');
+await command('Page.navigate',{url:new URL('?story=ja13&lang=si',origin).href});
+await wait("document.querySelector('#reader blockquote small')?.textContent==='ja13:1.1'");
+assert.ok(await evalJS("document.querySelector('#reader .catalog-code').textContent.includes('017')"));
+assert.equal(await evalJS("document.querySelector('#family-story-text').dataset.reading"),'excerpt');
+assert.ok(await evalJS("document.querySelector('#family-content-note').textContent.includes('ස්ත්‍රීන්')"));
+assert.ok(await evalJS('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));
+await evalJS("document.querySelector('#lang').click()");
+assert.equal(await evalJS("document.documentElement.lang"),'en');
+assert.ok(await evalJS("document.querySelector('#family-content-note').textContent.includes('generalisations about women')"));
+assert.ok(!await evalJS("document.querySelector('#family-story-text').textContent.includes('hunter')"));
+await evalJS("document.querySelector('[aria-controls=family-story-text]').click()");
+await wait("document.querySelector('#family-story-text').dataset.reading==='full'");
+assert.ok(await evalJS("document.querySelector('#family-story-text').textContent.includes('A hunter kills the stag')"));
+console.log('Ja13: Sinhala 017, native verse, bilingual framing note and family disclosure passed on mobile');
 socket.close();

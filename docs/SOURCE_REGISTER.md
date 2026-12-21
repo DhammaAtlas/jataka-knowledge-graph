@@ -104,3 +104,9 @@ For Ja 547, the online gate now checks the publisher’s [same-edition PDF](http
 - [MS/Bilara Pāli](https://suttacentral.net/ja11/pli/ms): the native title is *Lakkhaṇamigajātaka*. The complete stanza has six lines, `ja11:1.1–1.6`, independently located in the pinned Sujato English file. `ja11:2.1` is a closing marker, not a seventh line.
 - [Chalmers I, story 11](https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80057.html) has 15 normalized paragraphs and bounded mirror markers 35–36, with Fausbøll markers [143]–[145]. Paragraphs 8, 10 and 11 support deer-story appearances; 3 and 2 support separate framing-story appearances. The identifications in paragraph 14 are traditional, not historical events.
 - The [USJ catalogue 011](https://dr.lib.sjp.ac.lk/handle/123456789/2161) literally labels this story “011 Lakkana miga Jathakaya”. It is not Nigrodhamiga (Ja 12 / Sinhala 016). The modern Sinhala scan is linked only; the bilingual family excerpt is original.
+
+### Ja 13 / Sinhala 017 · Kaṇḍina
+
+- [Native MS Pāli](https://suttacentral.net/ja13/pli/ms) titles the story *Kaṇḍijātaka*. Bilara Pāli and Sujato English agree on the six IDs `ja13:1.1–1.6`; `ja13:2.1` is a closing marker.
+- [Chalmers I](https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80059.html) calls it *Kaṇḍina-jātaka*, pp. 42–43 with mirror waypoint 43. It has 12 bounded paragraphs. The five graph appearances use paragraphs 1, 3, 4, 5 and 6. Paragraph 11's traditional identifications are not historical claims.
+- [USJ 017](https://dr.lib.sjp.ac.lk/handle/123456789/2167) is literally “017 Kandina Jathakaya”. The Sinhala scan is linked only. The original bilingual family reader avoids graphic detail and distinguishes an age-appropriate discussion from the stanza’s historical views about women.

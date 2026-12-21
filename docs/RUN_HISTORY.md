@@ -17,3 +17,5 @@
 - 2026-12-21: Verified Ja 10 / Sinhala 010 with four exact canonical lines, three source receipts and four paragraph-pinned appearances. Kept the commentary frame and past-life plot separate from the canonical stanza.
 
 - 2026-12-21: Verified Ja 11 / Sinhala 011 with six exact verse lines, three source receipts and five paragraph-pinned character appearances. The default family excerpt omits descriptions of hunting; the fuller reader carries a bilingual content note.
+
+- 2026-12-21: Verified Ja 13 / Sinhala 017 with six exact Pāli segments, three source citations and five paragraph-pinned commentary appearances. Added an original bilingual family excerpt about listening to warnings, with a content note separating the historical stanza's gender prejudice from the reader's teaching prompt.
