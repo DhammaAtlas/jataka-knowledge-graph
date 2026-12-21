@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "policy": "Confirm paper and electronic edition crosswalks, rights and exact evidence before moving entries into the eligible queue. Local review does not imply live deployment.",
+  "units": [
+    {"id":"ja1","sinhala_catalog_no":1,"status":"verified_pilot"},
+    {"id":"ja3","sinhala_catalog_no":3,"status":"verified_pilot"},
+    {"id":"ja12","sinhala_catalog_no":16,"status":"verified_pilot"},
+    {"id":"ja316","status":"source_review","title":"Sasapaṇḍita Jātaka"},
+    {"id":"ja407","status":"source_review","title":"Mahākapi Jātaka (verify intended edition)"},
+    {"id":"ja547","status":"source_review","title":"Vessantara Jātaka"}
+  ]
+}

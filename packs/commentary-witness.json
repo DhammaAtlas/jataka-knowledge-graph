@@ -1,0 +1,18 @@
+{
+  "id": "rhys-davids-1880-gutenberg-51880",
+  "layer": "commentary_translation",
+  "title": "Buddhist Birth Stories; or, Jātaka Tales, Vol. I",
+  "translator": "T. W. Rhys Davids",
+  "publication": "London: Trübner & Co., 1880",
+  "language": "en",
+  "edition": "Project Gutenberg 51880 HTML transcription",
+  "url": "https://www.gutenberg.org/cache/epub/51880/pg51880-images.html",
+  "sha256": "4c83f3115cf761fa63ddd78d22e25025ed5a62d893e1ddfdd8c86f18cfb70d46",
+  "bytes": 1048173,
+  "rightsNote": "Original 1880 translation public domain; link the Gutenberg transcription and use original editorial retellings in pilot. Do not include borrowed illustration or Project Gutenberg brand/boilerplate.",
+  "story_ranges": {
+    "ja1": { "start": "No_1_Holding_to_the_Truth", "end_exclusive": "No_2", "printed_pages": "134–146" },
+    "ja3": { "start": "No_3", "end_exclusive": "No_4", "printed_pages": "153–157" },
+    "ja12": { "start": "No_12", "end_exclusive": "No_13", "printed_pages": "199–210" }
+  }
+}
