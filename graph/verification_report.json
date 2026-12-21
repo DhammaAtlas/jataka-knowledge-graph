@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "audit": "passed",
+  "verified_stories": 3,
+  "exact_pali_segments": 12,
+  "source_receipts": 9,
+  "commentary_appearances": 11,
+  "cross_story_historical_identifications": 0,
+  "scope": "Verified exact pinned canonical bytes, bounded Chalmers story fingerprints, and exact Sinhala catalogue records. Editorial summaries and commentary appearance labels are human-reviewed source locators, not verbatim prose or historicity claims.",
+  "stories": [
+    {
+      "id": "ja1",
+      "sinhala_catalog_no": 1,
+      "pali_segments": 4,
+      "source_receipts": 3,
+      "commentary_appearances": 3
+    },
+    {
+      "id": "ja3",
+      "sinhala_catalog_no": 3,
+      "pali_segments": 4,
+      "source_receipts": 3,
+      "commentary_appearances": 4
+    },
+    {
+      "id": "ja12",
+      "sinhala_catalog_no": 16,
+      "pali_segments": 4,
+      "source_receipts": 3,
+      "commentary_appearances": 4
+    }
+  ]
+}

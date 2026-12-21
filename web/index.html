@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="si">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14192c">
+  <meta name="description" content="ජාතක කතා, චරිත හා ගුණධර්ම මූලාශ්‍ර සමඟ ගවේෂණය කරන්න. Explore source-documented Jātaka stories and their characters.">
+  <title>Jātaka Cosmos · පන්සිය පනස් ජාතක කතා</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#content" data-text="skip">ප්‍රධාන අන්තර්ගතයට</a>
+  <header class="mast">
+    <a class="brand" href="./" aria-label="Jātaka Cosmos"><span class="seal" aria-hidden="true">❖</span><span>Jātaka Cosmos <small>පන්සිය පනස් ජාතක කතා</small></span></a>
+    <div class="options"><button id="lang" type="button" lang="en">English</button><button id="mode" type="button">◐</button></div>
+  </header>
+  <main id="content">
+    <section class="hero">
+      <svg class="orbit" viewBox="0 0 680 630" aria-hidden="true"><defs><radialGradient id="glow"><stop stop-color="#d9ab61" stop-opacity=".16"/><stop offset="1" stop-color="#d9ab61" stop-opacity="0"/></radialGradient><pattern id="dots" width="53" height="59" patternUnits="userSpaceOnUse"><circle cx="12" cy="15" r="1" fill="#e7bd79" opacity=".42"/><circle cx="33" cy="41" r=".65" fill="#e7bd79" opacity=".38"/></pattern></defs><circle cx="400" cy="300" r="275" fill="url(#glow)"/><circle cx="400" cy="300" r="243" fill="url(#dots)" stroke="#d9ab61" stroke-opacity=".25"/><g fill="none" stroke="#d9ab61" stroke-opacity=".28"><circle cx="400" cy="300" r="190"/><circle cx="400" cy="300" r="130"/><circle cx="400" cy="300" r="63"/><path d="M400 57v486M157 300h486M227 127l346 346m0-346L227 473"/></g><g fill="#e7c28b"><circle cx="400" cy="110" r="4.5"/><circle cx="589" cy="302" r="4.5"/><circle cx="270" cy="300" r="4"/><circle cx="400" cy="431" r="4"/><circle cx="535" cy="434" r="3.5"/><path d="M400 282l21 18-21 18-21-18z"/></g></svg>
+      <div class="hero-content"><p class="eyebrow" data-text="kicker">කතා · චරිත · මූලාශ්‍ර</p><h1 data-text="hero">ජාතක කතා<br>නව ඇසකින්</h1><p class="intro" data-text="intro">කතා කියවන්න. ඒවායේ චරිත හා තීරණ අනුගමනය කරන්න. පාලි ගාථා සහ පසුකාලීන කතා විස්තර වෙන වෙනම බලන්න.</p>
+        <a class="primary" href="#library" data-text="browse">කතා ගවේෂණය කරන්න ↓</a>
+      </div>
+    </section>
+    <div id="status" class="readiness" aria-live="polite"></div>
+    <section id="library" class="content-section">
+      <div class="section-title"><div><p class="eyebrow">01 / JĀTAKA</p><h2 data-text="library">කතා එකතුව</h2></div><div class="search"><label for="query" data-text="search">කතාවක් හෝ චරිතයක් සොයන්න</label><input id="query" type="search" autocomplete="off" aria-controls="cards"></div></div>
+      <div id="themes" class="chips"></div><p id="search-status" class="quiet" role="status"></p>
+      <div id="cards" class="cards"></div>
+    </section>
+    <section id="reader" class="content-section reader" hidden tabindex="-1"></section>
+    <section id="connections" class="content-section">
+      <div class="section-title"><div><p class="eyebrow">02 / ATLAS</p><h2 data-text="connections">චරිත සිතියම</h2></div></div>
+      <p class="quiet" data-text="graphNote">කතාවක් තෝරා එහි චරිත බලන්න. ඉරි දක්වන්නේ කතාවක චරිතයක් පෙනී සිටීමයි.</p>
+      <div class="atlas"><div id="graph"></div><div id="graph-list"></div></div>
+    </section>
+  </main>
+  <footer><span>Jātaka Cosmos</span><p data-text="footer">ආගමික සම්ප්‍රදාය, පාඨ සාක්ෂි හා නූතන සාරාංශ වෙන වෙනම දක්වා ඇත.</p></footer>
+  <noscript>කතා එකතුව ගවේෂණය කිරීමට JavaScript සක්‍රිය කරන්න. Enable JavaScript to browse the story library.</noscript>
+</body>
+</html>

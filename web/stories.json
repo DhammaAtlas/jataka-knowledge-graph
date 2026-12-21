@@ -1,0 +1,425 @@
+{
+  "schema_version": 1,
+  "stories": [
+    {
+      "id": "ja1",
+      "sinhalaNumber": 1,
+      "title": {
+        "si": "අපණ්ණක ජාතකය",
+        "pi": "Apaṇṇakajātaka",
+        "en": "The Two Caravan Leaders"
+      },
+      "themes": [
+        {
+          "id": "judgment",
+          "si": "විමසිලිමත් බව",
+          "en": "Careful judgment"
+        },
+        {
+          "id": "preparation",
+          "si": "පෙර සූදානම",
+          "en": "Preparation"
+        }
+      ],
+      "summaries": {
+        "si": "කාන්තාරයක් හරහා වෙළෙඳ කණ්ඩායම් දෙකක් ගමන් කළහ. මඟදී හමු වූ අය ඉදිරියෙන් දිය ඇති බවට පළමු නායකයාට කීහ. ඔහු එය පරීක්ෂා නොකර තමන් ගෙන ආ දිය ඉවත දැමීය. දෙවැනි නායකයා වැසි වැටුණු බවට ලකුණු සෙවීය. එවැනි ලකුණු නොදුටු නිසා ඔහු දිය ආරක්ෂා කරගෙන තම කණ්ඩායම සමඟ කාන්තාරය හරහා ආරක්ෂිතව ගියේය.",
+        "en": "Two trading caravans cross a desert. Strangers persuade the first leader that there is water ahead, so he throws away his own supply. The second leader looks for signs of rain before trusting the report. Finding none, he keeps his water and leads his caravan safely across."
+      },
+      "question": {
+        "si": "අපට ඇසෙන පණිවිඩයක් විශ්වාස කිරීමට කලින් එය පරීක්ෂා කරන්නේ කොහොමද?",
+        "en": "What could you check before trusting surprising information?"
+      },
+      "caveats": {
+        "si": "මෙම චරිත සම්බන්ධතා අටුවා කතාවට පමණක් අදාළය. ඒවා ස්වාධීනව තහවුරු කළ ඉතිහාස කරුණු නොවේ.",
+        "en": "The character appearances belong to the commentary narrative. They are not independently established historical identifications."
+      },
+      "sources": [
+        {
+          "kind": "pali",
+          "title": "SuttaCentral · Mahāsaṅgīti edition (Bilara)",
+          "url": "https://suttacentral.net/ja1/pli/ms",
+          "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja1_root-pli-ms.json",
+          "locator": "ja1:2.1, ja1:2.2, ja1:2.3, ja1:2.4",
+          "license": "CC0-1.0",
+          "sha256": "82b19d970967a0769751e277909d273a9ff18bcd677159e88c05a46124721eb1"
+        },
+        {
+          "kind": "commentary",
+          "title": "Robert Chalmers (trans.), E. B. Cowell (ed.), The Jātaka, vol. I (Cambridge, 1895)",
+          "url": "https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80047.html",
+          "pin_url": "https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80047.html",
+          "locator": "Chalmers I, pp. 1–8; episode at Fausbøll I [98–104].",
+          "license": "1895 edition: public domain. Mirror used only as a linked source; no prose republished.",
+          "sha256": "7cd13c87748232ec56fd4154d3c1228da1108003acc0090d6c09634fd4a753bd",
+          "fingerprint": "wisdomlib-story-content-v1",
+          "mirror_page_markers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "kind": "sinhala_catalog",
+          "title": "University of Sri Jayewardenepura · Pansiyapanas Jātaka index",
+          "url": "https://dr.lib.sjp.ac.lk/handle/123456789/2151",
+          "pin_url": "https://www.sjp.ac.lk/buddhism/download-buddhist-555-jathaka-katha-free-pdf/",
+          "locator": "University index no. 001",
+          "license": "Link-only: modern Sinhala edition and scan redistribution rights unverified.",
+          "sha256": "675c8643d63d75c69d6a9888f4aac322ab21a21871938f68a315847c307a4eb9",
+          "fingerprint": "usj-catalogue-row-v1"
+        }
+      ],
+      "characters": [
+        {
+          "id": "first-merchant",
+          "name": {
+            "si": "පළමු වෙළෙන්දා",
+            "en": "First merchant"
+          },
+          "role": {
+            "si": "ඉදිරියෙන් දිය ඇතැයි අසා තම දිය තොගය ඉවත දැමූ කණ්ඩායම් නායකයා.",
+            "en": "The caravan leader who discards his water after accepting the report."
+          },
+          "source": "commentary"
+        },
+        {
+          "id": "second-merchant",
+          "name": {
+            "si": "දෙවැනි වෙළෙන්දා",
+            "en": "Second merchant"
+          },
+          "role": {
+            "si": "වැසි ලකුණු සොයා දිය තොගය රැකගත් කණ්ඩායම් නායකයා.",
+            "en": "The leader who checks for signs of rain and keeps his water."
+          },
+          "source": "commentary"
+        },
+        {
+          "id": "deceivers",
+          "name": {
+            "si": "වංචා කළ පිරිස",
+            "en": "The deceivers"
+          },
+          "role": {
+            "si": "ඉදිරියෙන් දිය ඇතැයි වෙළෙඳ කණ්ඩායම් නොමඟ යැවීමට උත්සාහ කළ පිරිස.",
+            "en": "The beings who try to mislead the caravans about the availability of water."
+          },
+          "source": "commentary"
+        }
+      ],
+      "verse": {
+        "text": "“Apaṇṇakaṁ ṭhānameke,\nDutiyaṁ āhu takkikā;\nEtadaññāya medhāvī,\nTaṁ gaṇhe yadapaṇṇakan”ti.",
+        "ref": "ja1:2.1",
+        "segments": [
+          {
+            "ref": "ja1:2.1",
+            "text": "“Apaṇṇakaṁ ṭhānameke, "
+          },
+          {
+            "ref": "ja1:2.2",
+            "text": "Dutiyaṁ āhu takkikā; "
+          },
+          {
+            "ref": "ja1:2.3",
+            "text": "Etadaññāya medhāvī, "
+          },
+          {
+            "ref": "ja1:2.4",
+            "text": "Taṁ gaṇhe yadapaṇṇakan”ti. "
+          }
+        ]
+      }
+    },
+    {
+      "id": "ja3",
+      "sinhalaNumber": 3,
+      "title": {
+        "si": "සේරිවාණිජ ජාතකය",
+        "pi": "Serivavāṇijajātaka",
+        "en": "The Golden Bowl"
+      },
+      "themes": [
+        {
+          "id": "honesty",
+          "si": "අවංකකම",
+          "en": "Honesty"
+        },
+        {
+          "id": "judgment",
+          "si": "විමසිලිමත් බව",
+          "en": "Careful judgment"
+        }
+      ],
+      "summaries": {
+        "si": "මහලු කාන්තාවක් හා ඇගේ මිණිබිරිය ළඟ පැරණි බඳුනක් තිබිණි. පළමු වෙළෙන්දා එය රන් බව දැනගත්තත් වටිනාකම සඟවා ගියේ පසුව අඩු මිලකට ගන්නටය. දෙවැනි වෙළෙන්දා එය රන් බඳුනක් බව පැවසීය. ඔහු සතු මුදල් හා බඩු බොහොමයක් ලබාදී, ගමනට අවශ්‍ය දේ පමණක් තබාගෙන, ඔවුන්ගේ කැමැත්තෙන් බඳුන හුවමාරු කරගත්තේය.",
+        "en": "An elderly woman and her granddaughter have an old bowl. A trader recognises it as gold but conceals its value, hoping to get it cheaply later. A second trader tells them what it is and, with their agreement, exchanges nearly all his cash and goods for the bowl."
+      },
+      "question": {
+        "si": "වටිනාකම නොදන්නා කෙනෙකු සමඟ ගනුදෙනුවක් කරන විට සාධාරණ වන්නේ කෙසේද?",
+        "en": "How can you trade fairly with someone who does not know an object’s value?"
+      },
+      "caveats": {
+        "si": "මෙම චරිත සම්බන්ධතා අටුවා කතාවට පමණක් අදාළය. ඒවා ස්වාධීනව තහවුරු කළ ඉතිහාස කරුණු නොවේ.",
+        "en": "The character appearances belong to the commentary narrative. They are not independently established historical identifications."
+      },
+      "sources": [
+        {
+          "kind": "pali",
+          "title": "SuttaCentral · Mahāsaṅgīti edition (Bilara)",
+          "url": "https://suttacentral.net/ja3/pli/ms",
+          "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja3_root-pli-ms.json",
+          "locator": "ja3:1.1, ja3:1.2, ja3:1.3, ja3:1.4",
+          "license": "CC0-1.0",
+          "sha256": "01bff71ace82cf3feb8326f8fdb502653369cc1f9d0e255e93280f75ca826990"
+        },
+        {
+          "kind": "commentary",
+          "title": "Robert Chalmers (trans.), E. B. Cowell (ed.), The Jātaka, vol. I (Cambridge, 1895)",
+          "url": "https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80049.html",
+          "pin_url": "https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80049.html",
+          "locator": "Chalmers I, pp. 12–14; episode at Fausbøll I [111–113].",
+          "license": "1895 edition: public domain. Mirror used only as a linked source; no prose republished.",
+          "sha256": "bf43170924604f32289e20834b0b0a31fa777797af41e7aa20e1362f0854e9b8",
+          "fingerprint": "wisdomlib-story-content-v1",
+          "mirror_page_markers": [
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "kind": "sinhala_catalog",
+          "title": "University of Sri Jayewardenepura · Pansiyapanas Jātaka index",
+          "url": "https://dr.lib.sjp.ac.lk/handle/123456789/2153",
+          "pin_url": "https://www.sjp.ac.lk/buddhism/download-buddhist-555-jathaka-katha-free-pdf/",
+          "locator": "University index no. 003",
+          "license": "Link-only: modern Sinhala edition and scan redistribution rights unverified.",
+          "sha256": "90a676627a1336b08454ef58f5d3851c278822868de8217bf0f8cb03c3ed423f",
+          "fingerprint": "usj-catalogue-row-v1"
+        }
+      ],
+      "characters": [
+        {
+          "id": "first-hawker",
+          "name": {
+            "si": "පළමු වෙළෙන්දා",
+            "en": "First hawker"
+          },
+          "role": {
+            "si": "බඳුනේ රන් වටිනාකම දැන සිටියත් එය සඟවයි.",
+            "en": "He recognises the gold but hides the bowl’s value."
+          },
+          "source": "commentary"
+        },
+        {
+          "id": "second-hawker",
+          "name": {
+            "si": "දෙවැනි වෙළෙන්දා",
+            "en": "Second hawker"
+          },
+          "role": {
+            "si": "බඳුන රන් බව හෙළි කර එකඟතාවෙන් හුවමාරු කරගනී.",
+            "en": "He discloses what it is and exchanges for the bowl by agreement."
+          },
+          "source": "commentary"
+        },
+        {
+          "id": "grandmother",
+          "name": {
+            "si": "මිත්තණිය",
+            "en": "Grandmother"
+          },
+          "role": {
+            "si": "මිණිබිරිය සමඟ බඳුන රැකගෙන සිටි මහලු කාන්තාවයි.",
+            "en": "The elderly woman who keeps the household bowl with her granddaughter."
+          },
+          "source": "commentary"
+        },
+        {
+          "id": "granddaughter",
+          "name": {
+            "si": "මිණිබිරිය",
+            "en": "Granddaughter"
+          },
+          "role": {
+            "si": "බඳුන වෙනුවට යමක් ලබා ගත හැකිදැයි කතා කළ දැරියයි.",
+            "en": "The girl who raises exchanging the bowl for something she wants."
+          },
+          "source": "commentary"
+        }
+      ],
+      "verse": {
+        "text": "“Idha ce naṁ virādhesi,\nsaddhammassa niyāmataṁ;\nCiraṁ tvaṁ anutappesi,\nserivāyaṁva vāṇijo”ti.",
+        "ref": "ja3:1.1",
+        "segments": [
+          {
+            "ref": "ja3:1.1",
+            "text": "“Idha ce naṁ virādhesi, "
+          },
+          {
+            "ref": "ja3:1.2",
+            "text": "saddhammassa niyāmataṁ; "
+          },
+          {
+            "ref": "ja3:1.3",
+            "text": "Ciraṁ tvaṁ anutappesi, "
+          },
+          {
+            "ref": "ja3:1.4",
+            "text": "serivāyaṁva vāṇijo”ti. "
+          }
+        ]
+      }
+    },
+    {
+      "id": "ja12",
+      "sinhalaNumber": 16,
+      "title": {
+        "si": "නිග්‍රෝධමිග ජාතකය",
+        "pi": "Nigrodhamigajātaka",
+        "en": "The Banyan Deer"
+      },
+      "themes": [
+        {
+          "id": "compassion",
+          "si": "කරුණාව",
+          "en": "Compassion"
+        },
+        {
+          "id": "protection",
+          "si": "ආරක්ෂාව",
+          "en": "Protection"
+        }
+      ],
+      "summaries": {
+        "si": "නිග්‍රෝධ හා සාඛ වෙන වෙනම මුව රංචු දෙකකට නායකත්වය දුන්හ. ගැබිනි මුව දෙනකට අනතුරක් ළඟා වූ විට සාඛ ඇයට සහනයක් නොදුන්නේය. නිග්‍රෝධ ඇය වෙනුවට තමා ඉදිරිපත් කළේය. ඔහුගේ ක්‍රියාව දුටු රජු මුව දෙන ආරක්ෂා කළ අතර, නිග්‍රෝධගේ ඉල්ලීම්වලින් පසු තවත් සතුන්ට ද ඒ ආරක්ෂාව ලබා දුන්නේය.",
+        "en": "Banyan and Branch lead separate deer herds. When a pregnant doe faces danger, Branch refuses her request for relief. Banyan offers to take her place. The king spares the doe, then extends protection to other animals after Banyan’s further requests."
+      },
+      "question": {
+        "si": "එක් අයෙකුට උපකාර කිරීමෙන් තවත් අයටත් ආරක්ෂාව ලැබිය හැක්කේ කොහොමද?",
+        "en": "How can helping one vulnerable being lead to protection for others?"
+      },
+      "caveats": {
+        "si": "මෙම චරිත සම්බන්ධතා අටුවා කතාවට පමණක් අදාළය. ඒවා ස්වාධීනව තහවුරු කළ ඉතිහාස කරුණු නොවේ.",
+        "en": "The character appearances belong to the commentary narrative. They are not independently established historical identifications."
+      },
+      "sources": [
+        {
+          "kind": "pali",
+          "title": "SuttaCentral · Mahāsaṅgīti edition (Bilara)",
+          "url": "https://suttacentral.net/ja12/pli/ms",
+          "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja12_root-pli-ms.json",
+          "locator": "ja12:1.1, ja12:1.2, ja12:1.3, ja12:1.4",
+          "license": "CC0-1.0",
+          "sha256": "3d390bd7b707014ef77113bed2a6c6b1278f0b18560427a41b2d2b62e1af3f27"
+        },
+        {
+          "kind": "commentary",
+          "title": "Robert Chalmers (trans.), E. B. Cowell (ed.), The Jātaka, vol. I (Cambridge, 1895)",
+          "url": "https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80058.html",
+          "pin_url": "https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80058.html",
+          "locator": "Chalmers I, pp. 36–42; episode at Fausbøll I [149–153].",
+          "license": "1895 edition: public domain. Mirror used only as a linked source; no prose republished.",
+          "sha256": "c32b4f9a6f19102fc632a1bbb5457bef053bcceb6658598e49202fbe315fbab6",
+          "fingerprint": "wisdomlib-story-content-v1",
+          "mirror_page_markers": [
+            37,
+            38,
+            39,
+            40,
+            41,
+            42
+          ]
+        },
+        {
+          "kind": "sinhala_catalog",
+          "title": "University of Sri Jayewardenepura · Pansiyapanas Jātaka index",
+          "url": "https://dr.lib.sjp.ac.lk/handle/123456789/2166",
+          "pin_url": "https://www.sjp.ac.lk/buddhism/download-buddhist-555-jathaka-katha-free-pdf/",
+          "locator": "University index no. 016",
+          "license": "Link-only: modern Sinhala edition and scan redistribution rights unverified.",
+          "sha256": "abd8bd32f77c1da3b16af6af19921e0dc4620a209fabbe7d71421dbe01693c03",
+          "fingerprint": "usj-catalogue-row-v1"
+        }
+      ],
+      "characters": [
+        {
+          "id": "banyan-deer",
+          "name": {
+            "si": "නිග්‍රෝධ මුවා",
+            "en": "Banyan Deer"
+          },
+          "role": {
+            "si": "මුව දෙන වෙනුවට තමා ඉදිරිපත් කළ එක් මුව රංචුවක නායකයා.",
+            "en": "The herd leader who offers to take the doe’s place."
+          },
+          "source": "commentary"
+        },
+        {
+          "id": "branch-deer",
+          "name": {
+            "si": "සාඛ මුවා",
+            "en": "Branch Deer"
+          },
+          "role": {
+            "si": "ගැබිනි මුව දෙනගේ ඉල්ලීම ප්‍රතික්ෂේප කළ අනෙක් රංචුවේ නායකයා.",
+            "en": "The other herd leader, who refuses the pregnant doe’s request."
+          },
+          "source": "commentary"
+        },
+        {
+          "id": "pregnant-doe",
+          "name": {
+            "si": "ගැබිනි මුව දෙන",
+            "en": "Pregnant doe"
+          },
+          "role": {
+            "si": "අනතුරට ලක් වීමට පෙර සහනයක් ඉල්ලා සිටි මුව දෙන.",
+            "en": "The doe who asks for relief when her turn comes."
+          },
+          "source": "commentary"
+        },
+        {
+          "id": "brahmadatta",
+          "name": {
+            "si": "බ්‍රහ්මදත්ත රජු",
+            "en": "King Brahmadatta"
+          },
+          "role": {
+            "si": "නිග්‍රෝධගේ ක්‍රියාව දුටු පසු ක්‍රමයෙන් ආරක්ෂාව පුළුල් කළ රජු.",
+            "en": "The king who broadens protection after witnessing Banyan’s action."
+          },
+          "source": "commentary"
+        }
+      ],
+      "verse": {
+        "text": "“Nigrodhameva seveyya,\nna sākhamupasaṁvase;\nNigrodhasmiṁ mataṁ seyyo,\nyañce sākhasmi jīvitan”ti.",
+        "ref": "ja12:1.1",
+        "segments": [
+          {
+            "ref": "ja12:1.1",
+            "text": "“Nigrodhameva seveyya, "
+          },
+          {
+            "ref": "ja12:1.2",
+            "text": "na sākhamupasaṁvase; "
+          },
+          {
+            "ref": "ja12:1.3",
+            "text": "Nigrodhasmiṁ mataṁ seyyo, "
+          },
+          {
+            "ref": "ja12:1.4",
+            "text": "yañce sākhasmi jīvitan”ti. "
+          }
+        ]
+      }
+    }
+  ]
+}
