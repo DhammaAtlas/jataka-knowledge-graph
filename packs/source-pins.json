@@ -118,5 +118,65 @@
         "bytes": 354
       }
     ]
+  },
+  {
+    "id": "ja316",
+    "paliName": "Sasapaṇḍitajātaka",
+    "number_by_edition": {
+      "suttacentral": 316,
+      "fausboll": 316,
+      "usj_sinhala_index": 308,
+      "cowell_francis_neil": 316
+    },
+    "usj_catalog": "https://dr.lib.sjp.ac.lk/handle/123456789/2468",
+    "usj_republication": "unverified-link-only",
+    "verse_segment_ids": [
+      "ja316:3.1",
+      "ja316:3.2",
+      "ja316:3.3",
+      "ja316:3.4"
+    ],
+    "sources": [
+      {
+        "layer": "canonical_verse",
+        "language": "pli",
+        "edition": "ms",
+        "license": "Public domain; SuttaCentral curation CC0-1.0",
+        "sourceRevision": "8105c9fa86e604e7aa7399fc3b2453faceac9686",
+        "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja316_root-pli-ms.json",
+        "sha256": "43550ae0eecc0fc839bfdffc27015bc56e417679cfc958ac221dd0ed24373c0d",
+        "bytes": 1055
+      }
+    ]
+  },
+  {
+    "id": "ja407",
+    "paliName": "Mahākapijātaka",
+    "number_by_edition": {
+      "suttacentral": 407,
+      "fausboll": 407,
+      "usj_sinhala_index": 396,
+      "cowell_francis_neil": 407
+    },
+    "usj_catalog": "https://dr.lib.sjp.ac.lk/handle/123456789/2560",
+    "usj_republication": "unverified-link-only",
+    "verse_segment_ids": [
+      "ja407:1.1",
+      "ja407:1.2",
+      "ja407:1.3",
+      "ja407:1.4"
+    ],
+    "sources": [
+      {
+        "layer": "canonical_verse",
+        "language": "pli",
+        "edition": "ms",
+        "license": "Public domain; SuttaCentral curation CC0-1.0",
+        "sourceRevision": "8105c9fa86e604e7aa7399fc3b2453faceac9686",
+        "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja407_root-pli-ms.json",
+        "sha256": "ffa4b584bb8a4c0010af8b7fc64ecd920ebe4dafa9e11c5003bdf1a5e3698206",
+        "bytes": 1599
+      }
+    ]
   }
 ]

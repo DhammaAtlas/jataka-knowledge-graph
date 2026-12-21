@@ -1,33 +1,53 @@
 {
   "schema_version": 1,
   "audit": "passed",
-  "verified_stories": 3,
-  "exact_pali_segments": 12,
-  "source_receipts": 9,
-  "commentary_appearances": 11,
+  "verified_stories": 5,
+  "exact_pali_segments": 20,
+  "source_receipts": 15,
+  "commentary_appearances": 19,
+  "paragraph_pinned_appearances": 8,
   "cross_story_historical_identifications": 0,
-  "scope": "Verified exact pinned canonical bytes, bounded Chalmers story fingerprints, and exact Sinhala catalogue records. Editorial summaries and commentary appearance labels are human-reviewed source locators, not verbatim prose or historicity claims.",
+  "scope": "Exact pinned Pāli stanzas, bounded English commentary edition fingerprints, and exact Sinhala catalogue records. Paragraph pins identify the evidence for specific commentary appearances; legacy story-level locators are counted separately. Neither editorial summaries nor appearances are historical identifications.",
   "stories": [
     {
       "id": "ja1",
       "sinhala_catalog_no": 1,
       "pali_segments": 4,
       "source_receipts": 3,
-      "commentary_appearances": 3
+      "commentary_appearances": 3,
+      "paragraph_pinned_appearances": 0
     },
     {
       "id": "ja3",
       "sinhala_catalog_no": 3,
       "pali_segments": 4,
       "source_receipts": 3,
-      "commentary_appearances": 4
+      "commentary_appearances": 4,
+      "paragraph_pinned_appearances": 0
     },
     {
       "id": "ja12",
       "sinhala_catalog_no": 16,
       "pali_segments": 4,
       "source_receipts": 3,
-      "commentary_appearances": 4
+      "commentary_appearances": 4,
+      "paragraph_pinned_appearances": 0
+    },
+    {
+      "id": "ja316",
+      "sinhala_catalog_no": 308,
+      "pali_segments": 4,
+      "source_receipts": 3,
+      "commentary_appearances": 5,
+      "paragraph_pinned_appearances": 5
+    },
+    {
+      "id": "ja407",
+      "sinhala_catalog_no": 396,
+      "pali_segments": 4,
+      "source_receipts": 3,
+      "commentary_appearances": 3,
+      "paragraph_pinned_appearances": 3
     }
   ]
 }

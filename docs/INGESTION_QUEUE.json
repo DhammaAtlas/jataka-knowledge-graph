@@ -2,11 +2,45 @@
   "schema_version": 1,
   "policy": "Confirm paper and electronic edition crosswalks, rights and exact evidence before moving entries into the eligible queue. Local review does not imply live deployment.",
   "units": [
-    {"id":"ja1","sinhala_catalog_no":1,"status":"verified_pilot"},
-    {"id":"ja3","sinhala_catalog_no":3,"status":"verified_pilot"},
-    {"id":"ja12","sinhala_catalog_no":16,"status":"verified_pilot"},
-    {"id":"ja316","status":"source_review","title":"Sasapaṇḍita Jātaka"},
-    {"id":"ja407","status":"source_review","title":"Mahākapi Jātaka (verify intended edition)"},
-    {"id":"ja547","status":"source_review","title":"Vessantara Jātaka"}
+    {
+      "id": "ja1",
+      "sinhala_catalog_no": 1,
+      "status": "verified_pilot"
+    },
+    {
+      "id": "ja3",
+      "sinhala_catalog_no": 3,
+      "status": "verified_pilot"
+    },
+    {
+      "id": "ja12",
+      "sinhala_catalog_no": 16,
+      "status": "verified_pilot"
+    },
+    {
+      "id": "ja316",
+      "status": "source_verified",
+      "title": "Sasapaṇḍita Jātaka",
+      "sinhala_catalog_no": 308,
+      "exact_pali_segments": 4,
+      "source_receipts": 3,
+      "paragraph_pinned_appearances": 5
+    },
+    {
+      "id": "ja407",
+      "status": "source_verified",
+      "title": "Mahākapi Jātaka (verify intended edition)",
+      "sinhala_catalog_no": 396,
+      "exact_pali_segments": 4,
+      "source_receipts": 3,
+      "paragraph_pinned_appearances": 3
+    },
+    {
+      "id": "ja547",
+      "status": "source_review",
+      "title": "Vessantara Jātaka",
+      "sinhala_catalog_no": 541,
+      "review_note": "Verified catalogue crosswalk; the printed prefix uses 541-. Review native numbering and family content note for child separation and coercion before publishing."
+    }
   ]
 }

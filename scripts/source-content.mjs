@@ -18,7 +18,7 @@ const exact=(rows,name)=>{
  return rows[0];
 };
 
-/** Fingerprint only Chalmers' narrative and waypoint identity, not site furniture. */
+/** Fingerprint only the edition's narrative and waypoint identity, not site furniture. */
 export function commentaryContent(html,{canonical,mirrorPageMarkers}){
  const title=visible(exact([...html.matchAll(/<h1\b[^>]*\bid=["']title["'][^>]*>([\s\S]*?)<\/h1>/gi)],'story title')[1]);
  if(!title.startsWith('Jataka '+canonical+': '))throw Error('Wrong commentary story title: '+title);
@@ -46,3 +46,50 @@ export function catalogueContent(html,{expectedUrl,sinhalaNumber}){
  return {number,label,host:target.host,path:target.pathname};
 }
 export function attest(content){return sha256(JSON.stringify(content));}
+
+/** Exact complete numbered stanza, with no verse, title or other-book substitution. */
+export function verifyCanonicalStanza(story, canon) {
+ const segments=story.verse?.segments;
+ const ref=story.verse?.ref;
+ const key=typeof ref==='string'&&ref.match(/^(ja[1-9]\d*):(\d+)\.1$/);
+ if(!key||key[1]!==story.id||!Array.isArray(segments)||segments.length<2||segments.length>32)
+  throw Error('Invalid canonical stanza reference: '+story.id);
+ const prefix=story.id+':'+key[2]+'.';
+ const expected=Object.keys(canon).filter(k=>k.startsWith(prefix)&&/^\d+$/.test(k.slice(prefix.length)))
+  .sort((a,b)=>Number(a.slice(prefix.length))-Number(b.slice(prefix.length)));
+ if(segments.length!==expected.length||segments.some((v,i)=>v?.ref!==prefix+(i+1)||v.ref!==expected[i]||
+    typeof v.text!=='string'||!v.text.trim()||v.text!==canon[v.ref])||
+    story.verse.text!==segments.map(v=>v.text.trimEnd()).join('\n'))
+  throw Error('Canonical stanza mismatch: '+story.id);
+ return segments.length;
+}
+
+/** Paths are derived from editorially scoped source URLs, never arbitrary fixture inputs. */
+export function fixtureName(storyId,receipt){
+ const url=new URL(receipt.pin_url);
+ if(url.protocol!=='https:'||url.username||url.password||url.port||url.search||url.hash)
+  throw Error('Unsafe source pin');
+ if(receipt.kind==='pali'&&/^ja[1-9]\d*$/.test(storyId)&&url.hostname==='raw.githubusercontent.com'&&
+    new RegExp('^/suttacentral/bilara-data/[a-f0-9]{40}/root/pli/ms/sutta/kn/ja/'+storyId+'_root-pli-ms\\.json$').test(url.pathname))
+  return storyId+'.json';
+ if(receipt.kind==='commentary'&&url.hostname==='www.wisdomlib.org'){
+  const slug=url.pathname.match(/^\/buddhism\/book\/jataka-tales-english\/d\/doc([0-9]+)\.html$/);
+  if(slug)return slug[1]+'.html';
+ }
+ if(receipt.kind==='sinhala_catalog'&&url.hostname==='www.sjp.ac.lk'&&url.pathname==='/buddhism/download-buddhist-555-jathaka-katha-free-pdf/')
+  return 'usj.html';
+ throw Error('Unexpected source edition or location: '+receipt.kind);
+}
+
+export function verifyAppearanceEvidence(story, commentary){
+ let checked=0;
+ for(const actor of story.characters){
+  if(actor.evidence===undefined)continue;
+  const {paragraph,sha256:digest}=actor.evidence??{};
+  const source=Number.isSafeInteger(paragraph)&&paragraph>=1&&commentary.paragraphs[paragraph-1];
+  if(!source||!/^[a-f0-9]{64}$/.test(digest)||sha256(source)!==digest)
+    throw Error('Commentary appearance receipt mismatch: '+story.id+'/'+actor.id);
+  checked++;
+ }
+ return checked;
+}

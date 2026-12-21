@@ -420,6 +420,332 @@
           }
         ]
       }
+    },
+    {
+      "id": "ja316",
+      "sinhalaNumber": 308,
+      "title": {
+        "si": "සස ජාතකය",
+        "pi": "Sasapaṇḍitajātaka",
+        "en": "The Wise Hare and the Moon"
+      },
+      "themes": [
+        {
+          "id": "generosity",
+          "si": "ත්‍යාගශීලී බව",
+          "en": "Generosity"
+        },
+        {
+          "id": "hospitality",
+          "si": "ආගන්තුක සත්කාරය",
+          "en": "Hospitality"
+        }
+      ],
+      "summaries": {
+        "si": "හාවෙක්, දියබල්ලෙක්, හිවලෙක් සහ වඳුරෙක් වනයේ යහළුවන් ලෙස ජීවත් වූහ. හාවා ඔවුන්ට ආගන්තුකයකු ආ විට තමන්ට හැකි අයුරින් සලකන්නට යෝජනා කළේය. සක් දෙවිඳු මගියකුගේ වෙස් ගෙන ඔවුන් වෙත ගියේ ඒ අදහස පරීක්ෂා කිරීමටයි. වඳුරා අඹ, සිසිල් දිය සහ සෙවණ දුන්නේය. හාවාගේ ත්‍යාගශීලී සිත සිහි වීමට සක් දෙවිඳු සඳ මත හාවකුගේ සලකුණක් තැබූ බව අටුවා කතාව කියයි.",
+        "en": "A hare, an otter, a jackal and a monkey live together in the forest. The hare encourages his friends to share with visitors. Sakka comes disguised as a traveller to test them. The monkey offers mangoes, cool water and shade. In the commentary story, Sakka places a hare’s likeness on the moon to remember the hare’s generosity."
+      },
+      "question": {
+        "si": "ඔබේ නිවසට ආගන්තුකයකු පැමිණි විට ආරක්ෂිතව බෙදා දිය හැකි දේ මොනවාද?",
+        "en": "What are some safe things you can share with a visitor?"
+      },
+      "caveats": {
+        "si": "සඳ මත හාවාගේ සලකුණ පිළිබඳව මෙහි කියැවෙන්නේ සාහිත්‍යමය කතාවකි. මුල් අටුවාවේ ගින්නක් හා පරිත්‍යාගයක් ගැන අසීරු කොටසක් ද ඇත. කිසිවකු අනතුරට පත් කරගැනීම මෙහි ආදර්ශයක් නොවේ.",
+        "en": "The hare on the moon is a traditional literary image. The full commentary includes a difficult scene involving fire and self-sacrifice; the family summary deliberately does not reenact it or offer it as a model for behaviour."
+      },
+      "sources": [
+        {
+          "kind": "pali",
+          "title": "SuttaCentral · Mahāsaṅgīti edition (Bilara)",
+          "url": "https://suttacentral.net/ja316/pli/ms",
+          "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja316_root-pli-ms.json",
+          "locator": "Selected whole stanza: ja316:3.1, ja316:3.2, ja316:3.3, ja316:3.4",
+          "license": "CC0-1.0",
+          "sha256": "43550ae0eecc0fc839bfdffc27015bc56e417679cfc958ac221dd0ed24373c0d"
+        },
+        {
+          "kind": "commentary",
+          "title": "H.T. Francis and R.A. Neil (trans.), E.B. Cowell (ed.), The Jātaka, vol. III (Cambridge, 1897)",
+          "url": "https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80486.html",
+          "pin_url": "https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80486.html",
+          "locator": "Francis and Neil III, pp. 34–37; Fausbøll III [51–56].",
+          "license": "1897 English translation: public domain. The modern mirror is linked, not reproduced.",
+          "sha256": "5e80551b8d683fc7c7c57a12ba3c35a9c0597065ee57c27173ec1d5f5e7b78f1",
+          "fingerprint": "wisdomlib-story-content-v1",
+          "mirror_page_markers": [
+            35,
+            36,
+            37
+          ],
+          "fixture": "80486.html"
+        },
+        {
+          "kind": "sinhala_catalog",
+          "title": "University of Sri Jayewardenepura · Pansiyapanas Jātaka index",
+          "url": "https://dr.lib.sjp.ac.lk/handle/123456789/2468",
+          "pin_url": "https://www.sjp.ac.lk/buddhism/download-buddhist-555-jathaka-katha-free-pdf/",
+          "locator": "University index no. 308",
+          "license": "Link-only: modern Sinhala edition and scan redistribution rights unverified.",
+          "sha256": "d77ecac7f2f14f4a069f35a08b8b34badf18316b35e44aa4fbc1d3345afc3225",
+          "fingerprint": "usj-catalogue-row-v1"
+        }
+      ],
+      "characters": [
+        {
+          "id": "hare",
+          "name": {
+            "si": "හාවා",
+            "en": "Wise hare"
+          },
+          "role": {
+            "si": "යහළුවන්ට ආගන්තුකයන්ට සලකන්නට යෝජනා කළේය.",
+            "en": "Encourages the friends to practise generosity."
+          },
+          "source": "commentary",
+          "locator": "Fausbøll III [51–52]; 1897 bounded commentary paragraphs 2–3.",
+          "evidence": {
+            "paragraph": 3,
+            "sha256": "f1fa3377968356d18095f06164acaf7d35c1a6710bb179fbd1ad3c3b90e0b9a3"
+          }
+        },
+        {
+          "id": "monkey",
+          "name": {
+            "si": "වඳුරා",
+            "en": "Monkey"
+          },
+          "role": {
+            "si": "ආගන්තුකයාට අඹ, සිසිල් දිය සහ සෙවණ ලබා දුන්නේය.",
+            "en": "Offers the visitor mangoes, cool water and shade."
+          },
+          "source": "commentary",
+          "locator": "Fausbøll III [53–54]; bounded paragraphs 5, 9–10.",
+          "evidence": {
+            "paragraph": 10,
+            "sha256": "882d723f873b3092f137e9d9b0cfc76309cba4f459b876d09a9f9d3e1f5e12c7"
+          }
+        },
+        {
+          "id": "otter",
+          "name": {
+            "si": "දියබල්ලා",
+            "en": "Otter"
+          },
+          "role": {
+            "si": "වනයේ ජීවත් වූ යහළුවන් හතර දෙනාගෙන් කෙනෙකි.",
+            "en": "One of the four companions who offers food to the visitor."
+          },
+          "source": "commentary",
+          "locator": "Fausbøll III [51–53]; bounded paragraphs 2, 4, 6.",
+          "evidence": {
+            "paragraph": 5,
+            "sha256": "668894ae14573c909be2b8d7c43d87dc7e8d175a825eb18a853126f63c65fc5b"
+          }
+        },
+        {
+          "id": "jackal",
+          "name": {
+            "si": "හිවලා",
+            "en": "Jackal"
+          },
+          "role": {
+            "si": "වනයේ ජීවත් වූ යහළුවන් හතර දෙනාගෙන් කෙනෙකි.",
+            "en": "One of the four companions who offers food to the visitor."
+          },
+          "source": "commentary",
+          "locator": "Fausbøll III [51–54]; bounded paragraphs 2, 4, 7–8.",
+          "evidence": {
+            "paragraph": 7,
+            "sha256": "d42e7dff0f6f329f8efaf8cd7a398e4ac9b2e2790cb3b96ee14a614b21d9da60"
+          }
+        },
+        {
+          "id": "sakka",
+          "name": {
+            "si": "සක් දෙවිඳු",
+            "en": "Sakka"
+          },
+          "role": {
+            "si": "මගියකු වෙස් ගෙන යහළුවන්ගේ ත්‍යාගශීලී බව පරීක්ෂා කළ චරිතයයි.",
+            "en": "Visits the companions in disguise and marks the moon in the story."
+          },
+          "source": "commentary",
+          "locator": "Fausbøll III [53–56]; bounded paragraphs 5, 13.",
+          "evidence": {
+            "paragraph": 13,
+            "sha256": "789219a51ae819e14a6775de6a3c26de673e7c053a2f3ab9f41fd3933060f88f"
+          }
+        }
+      ],
+      "verse": {
+        "text": "“Ambapakkaṁ dakaṁ sītaṁ,\nSītacchāyā manoramā;\nIdaṁ brāhmaṇa me atthi,\nEtaṁ bhutvā vane vasa”.",
+        "ref": "ja316:3.1",
+        "segments": [
+          {
+            "ref": "ja316:3.1",
+            "text": "“Ambapakkaṁ dakaṁ sītaṁ, "
+          },
+          {
+            "ref": "ja316:3.2",
+            "text": "Sītacchāyā manoramā; "
+          },
+          {
+            "ref": "ja316:3.3",
+            "text": "Idaṁ brāhmaṇa me atthi, "
+          },
+          {
+            "ref": "ja316:3.4",
+            "text": "Etaṁ bhutvā vane vasa”. "
+          }
+        ],
+        "scope": "selected_complete_stanza"
+      }
+    },
+    {
+      "id": "ja407",
+      "sinhalaNumber": 396,
+      "title": {
+        "si": "මහා කපි ජාතකය",
+        "pi": "Mahākapijātaka",
+        "en": "The Monkey King’s Bridge"
+      },
+      "themes": [
+        {
+          "id": "responsibility",
+          "si": "වගකීම",
+          "en": "Responsibility"
+        },
+        {
+          "id": "compassion",
+          "si": "කරුණාව",
+          "en": "Compassion"
+        }
+      ],
+      "summaries": {
+        "si": "ගඟක් අසල ගසක වඳුරු රංචුවක් ජීවත් විය. මිනිස් රජුගේ පිරිස ළඟා වූ විට වඳුරු නායකයා තම රංචුව ආරක්ෂිත තැනකට ගෙන යන්නට මඟක් සොයා ගත්තේය. වැලක් හා ගස් අත්තක් අල්ලාගෙන, අනෙක් වඳුරන්ට තම පිට මතින් පැන යන්නට ඔහු ඉඩ දුන්නේය. නායකයකු තම පිරිස ගැන සැලකිලිමත් විය යුතු බව ඔහු රජුට පැහැදිලි කළේය.",
+        "en": "A troop of monkeys lives in a tree beside a river. When a human king’s party approaches, the monkey king finds a way for his troop to escape. Holding a vine and a branch, he becomes a bridge and the monkeys cross over his back. He tells the human king that leaders should care about the people who depend on them."
+      },
+      "question": {
+        "si": "ඔබේ කණ්ඩායමේ අයට අනතුරක් නැතිව උදව් කළ හැකි ක්‍රමයක් ගැන සිතන්න.",
+        "en": "What is a safe way to help someone who depends on you?"
+      },
+      "caveats": {
+        "si": "මෙය ගඟ අසල වඳුරු නායකයා පිළිබඳ කතාවයි. ළිඳක වැටුණු මිනිසකු ගැන කියන වෙනත් මහා කපි කතාවෙන් මෙය වෙනස්ය. සම්පූර්ණ අටුවාවේ තුවාල හා මරණය ගැන සඳහන් වේ.",
+        "en": "This is the river-and-bridge story, not the different Mahākapi story about helping a man from a well. The full commentary includes injury and death."
+      },
+      "sources": [
+        {
+          "kind": "pali",
+          "title": "SuttaCentral · Mahāsaṅgīti edition (Bilara)",
+          "url": "https://suttacentral.net/ja407/pli/ms",
+          "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja407_root-pli-ms.json",
+          "locator": "Selected whole stanza: ja407:1.1, ja407:1.2, ja407:1.3, ja407:1.4",
+          "license": "CC0-1.0",
+          "sha256": "ffa4b584bb8a4c0010af8b7fc64ecd920ebe4dafa9e11c5003bdf1a5e3698206"
+        },
+        {
+          "kind": "commentary",
+          "title": "H.T. Francis and R.A. Neil (trans.), E.B. Cowell (ed.), The Jātaka, vol. III (Cambridge, 1897)",
+          "url": "https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80577.html",
+          "pin_url": "https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80577.html",
+          "locator": "Francis and Neil III, pp. 225–227; Fausbøll III [369–375].",
+          "license": "1897 English translation: public domain. The modern mirror is linked, not reproduced.",
+          "sha256": "d60712fa15d7058b336841f45c2e77616ef00a1d174e59a27971788b112eb425",
+          "fingerprint": "wisdomlib-story-content-v1",
+          "mirror_page_markers": [
+            225,
+            226,
+            227
+          ],
+          "fixture": "80577.html"
+        },
+        {
+          "kind": "sinhala_catalog",
+          "title": "University of Sri Jayewardenepura · Pansiyapanas Jātaka index",
+          "url": "https://dr.lib.sjp.ac.lk/handle/123456789/2560",
+          "pin_url": "https://www.sjp.ac.lk/buddhism/download-buddhist-555-jathaka-katha-free-pdf/",
+          "locator": "University index no. 396",
+          "license": "Link-only: modern Sinhala edition and scan redistribution rights unverified.",
+          "sha256": "b62b465f0057a178d297e9c5100ab2f258018e1ab17fd9d5ab8cc011adda0c09",
+          "fingerprint": "usj-catalogue-row-v1"
+        }
+      ],
+      "characters": [
+        {
+          "id": "monkey-king",
+          "name": {
+            "si": "වඳුරු නායකයා",
+            "en": "Monkey king"
+          },
+          "role": {
+            "si": "රංචුවට ආරක්ෂිතව යන්නට මඟ සැලසූ නායකයායි.",
+            "en": "Makes a crossing for his troop and advises the human king."
+          },
+          "source": "commentary",
+          "locator": "Fausbøll III [370–374]; bounded commentary paragraphs 2–10.",
+          "evidence": {
+            "paragraph": 2,
+            "sha256": "0b9ffdabe0af924efefa9a8d199cd9a9117383469452372fc068b7dd5e5e50c4"
+          }
+        },
+        {
+          "id": "human-king",
+          "name": {
+            "si": "බ්‍රහ්මදත්ත රජු",
+            "en": "King Brahmadatta"
+          },
+          "role": {
+            "si": "වඳුරු නායකයාගේ ක්‍රියාව දැක ඔහුගෙන් ඒ ගැන ඇසීය.",
+            "en": "Observes the crossing and asks the monkey king about the troop."
+          },
+          "source": "commentary",
+          "locator": "Fausbøll III [370–373]; bounded paragraphs 2–3.",
+          "evidence": {
+            "paragraph": 3,
+            "sha256": "2ca53c77661fc9af2f3225378c557700bbe3eaa6f05e0d6b0c59f6fdc95a981a"
+          }
+        },
+        {
+          "id": "troop",
+          "name": {
+            "si": "වඳුරු රංචුව",
+            "en": "Monkey troop"
+          },
+          "role": {
+            "si": "වඳුරු නායකයාගේ පිට මතින් ආරක්ෂිත තැනට ගිය පිරිසයි.",
+            "en": "The monkeys who use the crossing their leader makes."
+          },
+          "source": "commentary",
+          "locator": "Fausbøll III [372–373]; bounded paragraphs 2, 8.",
+          "evidence": {
+            "paragraph": 8,
+            "sha256": "48ceec1ae3a519b5fdc43b5ff4869ff4bcdd99158623c15cb2c7dac1ee6dd1a3"
+          }
+        }
+      ],
+      "verse": {
+        "text": "“Attānaṁ saṅkamaṁ katvā,\nYo sotthiṁ samatārayi;\nKiṁ tvaṁ tesaṁ kime tuyhaṁ,\nHonti ete mahākapi”.",
+        "ref": "ja407:1.1",
+        "segments": [
+          {
+            "ref": "ja407:1.1",
+            "text": "“Attānaṁ saṅkamaṁ katvā, "
+          },
+          {
+            "ref": "ja407:1.2",
+            "text": "Yo sotthiṁ samatārayi; "
+          },
+          {
+            "ref": "ja407:1.3",
+            "text": "Kiṁ tvaṁ tesaṁ kime tuyhaṁ, "
+          },
+          {
+            "ref": "ja407:1.4",
+            "text": "Honti ete mahākapi”. "
+          }
+        ],
+        "scope": "selected_complete_stanza"
+      }
     }
   ]
 }

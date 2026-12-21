@@ -3,10 +3,12 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {findStories,simplify,shapeGraph,readLocator,validateCorpus} from '../web/model.mjs';
 const corpus=validateCorpus(JSON.parse(await readFile(new URL('../web/stories.json',import.meta.url),'utf8')));
-test('three unique source-documented pilots retain distinct catalog numbers',()=>{
- assert.deepEqual(corpus.stories.map(s=>[s.id,s.sinhalaNumber]),[['ja1',1],['ja3',3],['ja12',16]]);
+test('the five reviewed stories retain distinct edition numbers',()=>{
+ assert.deepEqual(corpus.stories.map(s=>[s.id,s.sinhalaNumber]),[['ja1',1],['ja3',3],['ja12',16],['ja316',308],['ja407',396]]);
  assert.equal(readLocator('JA12',corpus.stories).sinhalaNumber,16);
  assert.equal(readLocator('ja16',corpus.stories),null);
+ assert.equal(readLocator('JA407',corpus.stories).sinhalaNumber,396);
+ assert.equal(readLocator('ja516',corpus.stories),null);
 });
 test('Sinhala text survives accent-folding; canonical Pāli remains searchable',()=>{
  assert.equal(simplify('නිග්‍රෝධමිග'),simplify('නිග්රෝධමිග'));
@@ -29,4 +31,18 @@ test('corrupt provenance and misclassified evidence fail closed',()=>{
  assert.throws(()=>validateCorpus(mismatch),/canonical excerpt/);
  const uncited=structuredClone(corpus);uncited.stories[0].characters[0].source='pali';
  assert.throws(()=>validateCorpus(uncited),/Uncited/);
+});
+
+test('source registry remains synchronized with published edition IDs and verse pins',async()=>{
+ const pins=JSON.parse(await readFile(new URL('../packs/source-pins.json',import.meta.url),'utf8'));
+ assert.deepEqual(pins.map(p=>p.id),corpus.stories.map(s=>s.id));
+ for(const story of corpus.stories){
+  const pin=pins.find(p=>p.id===story.id),pali=story.sources.find(s=>s.kind==='pali');
+  assert.equal(pin.number_by_edition.usj_sinhala_index,story.sinhalaNumber);
+  assert.deepEqual(pin.verse_segment_ids,story.verse.segments.map(s=>s.ref));
+  assert.ok(pin.sources.some(s=>s.layer==='canonical_verse'&&s.sha256===pali.sha256&&s.url===pali.pin_url));
+  assert.equal(pin.usj_catalog,story.sources.find(s=>s.kind==='sinhala_catalog').url);
+ }
+ const broken=structuredClone(corpus);broken.stories.at(-1).characters[0].evidence.paragraph=0;
+ assert.throws(()=>validateCorpus(broken),/paragraph receipt/);
 });

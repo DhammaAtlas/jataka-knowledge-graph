@@ -38,6 +38,7 @@ export function validateCorpus(corpus) {
     ensure(typeof s.verse?.text==='string'&&s.verse.text.trim()&&s.verse?.ref?.startsWith(s.id+':')&&refs.get('pali').license==='CC0-1.0'&&refs.get('pali').locator.includes(s.verse.ref),'Invalid reusable canonical excerpt');
     ensure(Array.isArray(s.characters)&&s.characters.length>0&&new Set(s.characters.map(x=>x.id)).size===s.characters.length,'Missing or duplicate character appearances');
     for(const c of s.characters)ensure(/^[a-z][a-z0-9-]+$/.test(c.id)&&localized(c.name)&&localized(c.role)&&c.source==='commentary'&&refs.has(c.source),'Uncited character appearance');
+    for(const c of s.characters)if(c.evidence!==undefined)ensure(Number.isSafeInteger(c.evidence?.paragraph)&&c.evidence.paragraph>=1&&/^[a-f0-9]{64}$/.test(c.evidence.sha256),'Invalid commentary paragraph receipt');
     ensure(localized(s.question)&&localized(s.caveats),'Missing educational caveat');
   }
   return corpus;

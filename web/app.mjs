@@ -1,3 +1,4 @@
+import {orbitStep,projectAtlas,themesInOtherStories} from './atlas-perspective.mjs';
 import {findStories,readLocator,shapeGraph,validateCorpus} from './model.mjs';
 const $=q=>document.querySelector(q);
 const strings={
@@ -11,7 +12,12 @@ let lang=initial==='si'||initial==='en'?initial:(safeGet('language')==='en'?'en'
 let dark=safeGet('color','dark')!=='light', font=Number(safeGet('font','1.05'));
 if(!Number.isFinite(font)||font<.9||font>1.6)font=1.05;
 let corpus, selected=null, character=null, theme='';
-const t=k=>strings[lang][k]??k;
+const atlasStrings={
+ si:{depth:'ත්‍රිමාණ දසුන',orbitControls:'සිතියමේ දසුන',left:'වමට හරවන්න',right:'දකුණට හරවන්න',reset:'මුල් දසුන',sharedThemes:'එකම තේමාව ඇති වෙනත් කතා',themeNote:'මේ තේමා සංස්කාරකයන් යෝජනා කළ කියවීම් මාර්ග වේ.',pinnedParagraph:'පිරික්සූ අටුවා ඡේද අංකය',excerptNote:'මෙය තෝරාගත් එක් ගාථාවකි; සම්පූර්ණ ජාතක පාඨය නොවේ.'},
+ en:{depth:'3D perspective',orbitControls:'Atlas view options',left:'Turn left',right:'Turn right',reset:'Reset view',sharedThemes:'Other stories with this theme',themeNote:'Themes are editorial reading suggestions, not links between character identities.',pinnedParagraph:'Checked commentary paragraph',excerptNote:'This is one selected stanza, not the complete Jātaka text.'},
+};
+let perspective=false,turn=0;
+const t=k=>strings[lang][k]??atlasStrings[lang][k]??k;
 const s=obj=>obj?.[lang]??obj?.si??'';
 const E=(tag,txt,attrs={})=>{const el=document.createElement(tag);if(txt!=null)el.textContent=txt;for(const[k,v]of Object.entries(attrs))el.setAttribute(k,v);return el;};
 const N=(tag,attrs={},label)=>{const el=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const[k,v]of Object.entries(attrs))el.setAttribute(k,v);if(label)el.textContent=label;return el;};
@@ -84,28 +90,60 @@ function reader(){
  heading.append(names,controls);controls.append(toggle);
  const section=E('div',null,{class:'reading'});
  const cite=E('blockquote',story.verse.text,{lang:'pi-Latn'});cite.append(E('br'),E('small',story.verse.ref));
- section.append(E('h3',t('pilotSummary')),E('p',s(story.summaries)),E('p',t('summaryNote'),{class:'quiet'}),E('h3',t('verse')),cite,E('h3',t('question')),E('p',s(story.question)),E('p',s(story.caveats),{class:'quiet'}),E('h3',t('sources')),...story.sources.map(sourceCard));
+ section.append(E('h3',t('pilotSummary')),E('p',s(story.summaries)),E('p',t('summaryNote'),{class:'quiet'}),E('h3',t('verse')),cite,E('p',t('excerptNote'),{class:'quiet'}),E('h3',t('question')),E('p',s(story.question)),E('p',s(story.caveats),{class:'quiet'}),E('h3',t('sources')),...story.sources.map(sourceCard));
  panel.replaceChildren(heading,section);
 }
 function atlas(){
  const choice=readLocator(selected,corpus.stories)??corpus.stories[0],m=shapeGraph(choice),list=$('#graph-list');
- const graph=N('svg',{viewBox:'0 0 600 370',role:'img','aria-label':t('graphTitle')});
- for(const p of m.characters)graph.append(N('line',{x1:m.origin.x,y1:m.origin.y,x2:p.x,y2:p.y,class:'graph-line'}));
- graph.append(N('circle',{cx:m.origin.x,cy:m.origin.y,r:29,class:'graph-node selected'}),N('text',{x:m.origin.x,y:m.origin.y+5,class:'node-label',style:'fill:var(--deep)'},m.origin.id.toUpperCase()));
- for(const p of m.characters){
-  const el=N('circle',{cx:p.x,cy:p.y,r:16,class:'graph-node',style:'cursor:pointer'});el.onclick=()=>choose(p.id);
-  graph.append(el,N('text',{x:p.x,y:p.y+39,class:'node-label'},s(p.name)));
+ const target=$('#graph'),stage=E('div',null,{class:'atlas-stage'});
+ const toolbar=E('div',null,{class:'buttons atlas-toolbar',role:'group','aria-label':t('orbitControls')});
+ const rotation=E('div',null,{class:'buttons'});
+ const toggle=click(t('depth'),()=>{perspective=!perspective;paint();},{'aria-pressed':String(perspective)});
+ for(const [label,key,delta] of [['←','left',-1],['○','reset',0],['→','right',1]]){
+  rotation.append(click(label,()=>{turn=delta?orbitStep(turn,delta):0;paint();},{'aria-label':t(key),title:t(key)}));
+ }
+ toolbar.append(toggle,rotation);
+ function paint(){
+  const display=perspective?projectAtlas(m,turn):m;
+  const graph=N('svg',{viewBox:'0 0 600 370',role:'img','aria-label':t('graphTitle'),'data-atlas-view':perspective?'perspective':'flat','data-angle':String(turn)});
+  if(perspective)graph.append(N('ellipse',{cx:m.origin.x,cy:m.origin.y,rx:167,ry:95,class:'atlas-orbit-ring'}));
+  for(const p of display.characters)graph.append(N('line',{x1:m.origin.x,y1:m.origin.y,x2:p.x,y2:p.y,class:'graph-line'}));
+  const core=()=>graph.append(N('circle',{cx:m.origin.x,cy:m.origin.y,r:29,class:'graph-node selected'}),N('text',{x:m.origin.x,y:m.origin.y+5,class:'node-label',style:'fill:var(--deep)'},m.origin.id.toUpperCase()));
+  function sceneNode(p){
+   const r=Math.round(16*(p.scale??1)),focused=p.id===character;
+   const el=N('circle',{cx:p.x,cy:p.y,r,class:'graph-node'+(focused?' selected':''),style:'cursor:pointer'});
+   el.onclick=()=>choose(p.id);
+   el.append(N('title',{},s(p.name)));
+   graph.append(el,N('text',{x:p.x,y:p.y+r+20,class:'node-label'},s(p.name)));
+  }
+  if(perspective)for(const p of display.characters.filter(p=>p.depth<0))sceneNode(p);
+  core();
+  for(const p of display.characters.filter(p=>!perspective||p.depth>=0))sceneNode(p);
+  stage.replaceChildren(graph);rotation.hidden=!perspective;
+  toggle.setAttribute('aria-pressed',String(perspective));
  }
  function choose(id){
   character=id;const c=m.characters.find(x=>x.id===id);
   for(const b of list.querySelectorAll('[data-character]'))b.setAttribute('aria-pressed',String(b.dataset.character===id));
   description.replaceChildren(E('strong',s(c.name)),E('p',s(c.role),{class:'quiet'}));
-  description.append(E('a',t('commentary')+' ↗',{href:choice.sources.find(x=>x.kind===c.source).url,target:'_blank',rel:'noopener noreferrer'}));
+  if(c.evidence)description.append(E('p',t('pinnedParagraph')+': '+c.evidence.paragraph,{class:'quiet','data-evidence-paragraph':c.evidence.paragraph}));
+  description.append(E('a',t('commentary')+' ↗',{href:choice.sources.find(x=>x.kind===c.source).url,target:'_blank',rel:'noopener noreferrer'}));paint();
  }
  const controls=E('div',null,{class:'buttons'});for(const p of m.characters)controls.append(click(s(p.name),()=>choose(p.id),{'aria-pressed':'false','data-character':p.id}));
  const description=E('div',null,{'aria-live':'polite',class:'read-section'});
  list.replaceChildren(E('div',code(choice),{class:'catalog-code'}),E('h3',s(choice.title)),E('p',t('role'),{class:'quiet'}),controls,description);
- $('#graph').replaceChildren(graph);if(character&&m.characters.some(x=>x.id===character))choose(character);
+ const guided=themesInOtherStories(corpus.stories,choice);
+ if(guided.length){
+  const themes=E('aside',null,{class:'atlas-themes'});
+  themes.append(E('h3',t('sharedThemes')),E('p',t('themeNote'),{class:'quiet'}));
+  for(const {theme,matches} of guided){
+   const item=E('p');item.append(E('strong',s(theme)+': '));
+   for(const other of matches)item.append(linkFor(other,s(other.title)),document.createTextNode(' '));
+   themes.append(item);
+  }
+  list.append(themes);
+ }
+ target.replaceChildren(toolbar,stage);paint();if(character&&m.characters.some(x=>x.id===character))choose(character);
 }
 function draw(){decorate();catalogue();reader();atlas();}
 $('#mode').onclick=()=>{dark=!dark;safeSet('color',dark?'dark':'light');decorate();};
