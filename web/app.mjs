@@ -1,5 +1,5 @@
 import {orbitStep,projectAtlas,themesInOtherStories} from './atlas-perspective.mjs';
-import {findStories,readLocator,shapeGraph,validateCorpus} from './model.mjs';
+import {findStories,hasFamilyReader,readLocator,shapeGraph,validateCorpus} from './model.mjs';
 const $=q=>document.querySelector(q);
 const strings={
  si:{skip:'ප්‍රධාන අන්තර්ගතයට',kicker:'කතා · චරිත · මූලාශ්‍ර',hero:'ජාතක කතා\nනව ඇසකින්',intro:'කතා කියවන්න. ඒවායේ චරිත හා තීරණ අනුගමනය කරන්න. පාලි ගාථා සහ පසුකාලීන කතා විස්තර වෙන වෙනම බලන්න.',browse:'කතා ගවේෂණය කරන්න ↓',library:'කතා එකතුව',search:'කතාවක්, චරිතයක් හෝ අංකයක් සොයන්න',connections:'චරිත සිතියම',graphNote:'කතාවක් තෝරා එහි චරිත බලන්න. ඉරි දක්වන්නේ කතාවක චරිතයක් පෙනී සිටීමයි.',footer:'ආගමික සම්ප්‍රදාය, පාඨ සාක්ෂි හා නූතන සාරාංශ වෙන වෙනම දක්වා ඇත.',verified:'මූලාශ්‍ර පරීක්ෂා කළ කතා',initial:'නියමු එකතුව',all:'සියලු තේමා',none:'ගැළපෙන කතා නැත.',read:'කියවන්න →',numbers:'සිංහල නාමාවලි අංකය',resume:'නැවත කියවන්න',featured:'අද විශේෂ කතාව',pilotSummary:'නූතන කියවීම් සාරාංශය',summaryNote:'අටුවා කතා විස්තරය ඇසුරින් අලුතින් ලියූ සාරාංශයකි. මුල් පාඨයේ පරිවර්තනයක් නොවේ.',verse:'කැනොනික පාලි ගාථාව',commentary:'කතා විස්තරයේ මූලාශ්‍රය (ඉංග්‍රීසි)',pali:'පාලි පාඨ මූලාශ්‍රය',sinhala_catalog:'සිංහල නාමාවලිය',sources:'සාක්ෂි හා මූලාශ්‍ර',open:'මූලාශ්‍රය විවෘත කරන්න ↗',role:'අටුවා කතාවේ චරිතය',question:'එකට කතා කරමු',bookmark:'පොත් සලකුණ තබන්න',bookmarked:'සලකුණ ඉවත් කරන්න',fontDown:'අකුරු කුඩා කරන්න',fontUp:'අකුරු විශාල කරන්න',light:'පැහැදිලි පසුබිම',dark:'අඳුරු පසුබිම',error:'කතා දත්ත ලබාගත නොහැක.',graphTitle:'කතාව හා එහි චරිත සම්බන්ධතා'},
@@ -11,7 +11,11 @@ const initial=new URL(location.href).searchParams.get('lang');
 let lang=initial==='si'||initial==='en'?initial:(safeGet('language')==='en'?'en':'si');
 let dark=safeGet('color','dark')!=='light', font=Number(safeGet('font','1.05'));
 if(!Number.isFinite(font)||font<.9||font>1.6)font=1.05;
-let corpus, selected=null, character=null, theme='';
+let corpus, selected=null, character=null, theme='', fullReading=null;
+const familyWords={
+ si:{note:'කියවීමට පෙර',partial:'පවුලේ අය සමඟ කියවීමට කෙටි කොටස',help:'මෙය කතාවේ කොටසක් පමණි. සම්පූර්ණ සාරාංශය නොවේ.',show:'සම්පූර්ණ සාරාංශය පෙන්වන්න',hide:'කෙටි කොටසට ආපසු යන්න',full:'සම්පූර්ණ සංස්කාරක සාරාංශය'},
+ en:{note:'Before reading',partial:'Short excerpt for families',help:'This is only part of the story, not the complete summary.',show:'Show the full summary',hide:'Return to the short excerpt',full:'Full editorial summary'},
+};
 const atlasStrings={
  si:{depth:'ත්‍රිමාණ දසුන',orbitControls:'සිතියමේ දසුන',left:'වමට හරවන්න',right:'දකුණට හරවන්න',reset:'මුල් දසුන',sharedThemes:'එකම තේමාව ඇති වෙනත් කතා',themeNote:'මේ තේමා සංස්කාරකයන් යෝජනා කළ කියවීම් මාර්ග වේ.',pinnedParagraph:'පිරික්සූ අටුවා ඡේද අංකය',excerptNote:'මෙය තෝරාගත් එක් ගාථාවකි; සම්පූර්ණ ජාතක පාඨය නොවේ.'},
  en:{depth:'3D perspective',orbitControls:'Atlas view options',left:'Turn left',right:'Turn right',reset:'Reset view',sharedThemes:'Other stories with this theme',themeNote:'Themes are editorial reading suggestions, not links between character identities.',pinnedParagraph:'Checked commentary paragraph',excerptNote:'This is one selected stanza, not the complete Jātaka text.'},
@@ -31,12 +35,14 @@ function decorate(){
  $('#mode').setAttribute('aria-label',t(dark?'light':'dark'));
 }
 function applyUrl(){
+ fullReading=null;
  const url=new URL(location.href);
  if(readLocator(url.searchParams.get('story'),corpus.stories)){
   selected=url.searchParams.get('story');character=null;
  }else {selected=null;character=null;}
 }
 function select(id,focus=true){
+ fullReading=null;
  if(readLocator(id,corpus.stories)===null)return;
  selected=id;character=null;
  const url=new URL(location.href);url.searchParams.set('story',id);url.hash='reader';history.pushState({},'',url);
@@ -90,7 +96,25 @@ function reader(){
  heading.append(names,controls);controls.append(toggle);
  const section=E('div',null,{class:'reading'});
  const cite=E('blockquote',story.verse.text,{lang:'pi-Latn'});cite.append(E('br'),E('small',story.verse.ref));
- section.append(E('h3',t('pilotSummary')),E('p',s(story.summaries)),E('p',t('summaryNote'),{class:'quiet'}),E('h3',t('verse')),cite,E('p',t('excerptNote'),{class:'quiet'}),E('h3',t('question')),E('p',s(story.question)),E('p',s(story.caveats),{class:'quiet'}),E('h3',t('sources')),...story.sources.map(sourceCard));
+ if(hasFamilyReader(story)){
+  const words=familyWords[lang], family=E('div',null,{class:'family-reader'});
+  const note=E('p',s(story.contentNote),{id:'family-content-note',class:'quiet family-note'});
+  const content=E('div',null,{id:'family-story-text'});
+  const disclosure=click(words.show,()=>{
+   fullReading=fullReading===story.id?null:story.id;renderFamily();
+  },{'aria-controls':'family-story-text','aria-describedby':'family-content-note'});
+  function renderFamily(){
+   const full=fullReading===story.id;
+   disclosure.textContent=full?words.hide:words.show;
+   disclosure.setAttribute('aria-expanded',String(full));
+   content.dataset.reading=full?'full':'excerpt';
+   content.replaceChildren(E('h3',full?words.full:words.partial),E('p',s(full?story.summaries:story.familyExcerpt)));
+   if(!full)content.append(E('p',words.help,{class:'quiet'}));
+  }
+  family.append(E('h3',words.note),note,disclosure,content);
+  renderFamily();section.append(family);
+ }else section.append(E('h3',t('pilotSummary')),E('p',s(story.summaries)));
+ section.append(E('p',t('summaryNote'),{class:'quiet'}),E('h3',t('verse')),cite,E('p',t('excerptNote'),{class:'quiet'}),E('h3',t('question')),E('p',s(story.question)),E('p',s(story.caveats),{class:'quiet'}),E('h3',t('sources')),...story.sources.map(sourceCard));
  panel.replaceChildren(heading,section);
 }
 function atlas(){

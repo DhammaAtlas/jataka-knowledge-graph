@@ -63,7 +63,42 @@ assert.equal(await evalJS('document.querySelectorAll("#graph-list button").lengt
 await evalJS("document.querySelector('.atlas-toolbar > button').click()");
 assert.equal(await evalJS("document.querySelector('#graph svg').dataset.atlasView"),'perspective');
 assert.ok(await evalJS('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));
-console.log(JSON.stringify({desktop:1440,mobile:390,sinhalaDefault:true,localizedReader:true,search:true,deepLink:true,distinctCatalogueIds:true,evidenceLayers:3,keyboardGraphButtons:true,noHorizontalOverflow:true,keyboardPerspective:true,turnProjection:true,editorialThemeLinks:true}));
+const familyId=process.env.JATAKA_FAMILY_ID;
+if(familyId){
+ const catalogue=await(await fetch(new URL('stories.json',origin))).json();
+ const item=catalogue.stories.find(s=>s.id===familyId);
+ assert.ok(item?.contentNote&&item?.familyExcerpt,'family smoke story must have configured evidence');
+ await command('Page.navigate',{url:new URL('?story='+encodeURIComponent(familyId)+'&lang=si',origin).href});
+ await wait("document.querySelector('#family-story-text')?.dataset.reading==='excerpt'");
+ const text=async id=>evalJS('document.getElementById('+JSON.stringify(id)+')?.textContent');
+ const toggle='[aria-controls="family-story-text"]';
+ assert.ok((await text('family-story-text')).includes(item.familyExcerpt.si));
+ assert.ok(!(await text('family-story-text')).includes(item.summaries.si));
+ assert.equal(await text('family-content-note'),item.contentNote.si);
+ assert.ok(await evalJS('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));
+ await evalJS('document.querySelector('+JSON.stringify(toggle)+').focus()');
+ const press=async()=>{
+  await command('Input.dispatchKeyEvent',{type:'keyDown',key:' ',code:'Space',windowsVirtualKeyCode:32,nativeVirtualKeyCode:32});
+  await command('Input.dispatchKeyEvent',{type:'keyUp',key:' ',code:'Space',windowsVirtualKeyCode:32,nativeVirtualKeyCode:32});
+ };
+ await press();
+ await wait("document.querySelector('#family-story-text')?.dataset.reading==='full'");
+ assert.ok((await text('family-story-text')).includes(item.summaries.si));
+ assert.equal(await text('family-content-note'),item.contentNote.si);
+ await press();
+ await wait("document.querySelector('#family-story-text')?.dataset.reading==='excerpt'");
+ await evalJS("document.querySelector('#lang').click()");
+ assert.equal(await text('family-content-note'),item.contentNote.en);
+ assert.ok((await text('family-story-text')).includes(item.familyExcerpt.en));
+ await command('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
+ await evalJS('document.querySelector('+JSON.stringify(toggle)+').click()');
+ await wait("document.querySelector('#family-story-text')?.dataset.reading==='full'");
+ assert.ok((await text('family-story-text')).includes(item.summaries.en));
+ await command('Page.reload',{});
+ await wait("document.querySelector('#family-story-text')?.dataset.reading==='excerpt'");
+ assert.equal(await text('family-content-note'),item.contentNote.en);
+}
+console.log(JSON.stringify({desktop:1440,mobile:390,sinhalaDefault:true,localizedReader:true,search:true,deepLink:true,distinctCatalogueIds:true,evidenceLayers:3,keyboardGraphButtons:true,noHorizontalOverflow:true,keyboardPerspective:true,turnProjection:true,editorialThemeLinks:true,familyReading:familyId?true:undefined}));
 await command('Page.navigate',{url:new URL('?story=ja407&lang=en',origin).href});
 await wait("document.querySelector('#reader blockquote small')?.textContent==='ja407:1.1'");
 assert.ok(await evalJS("document.querySelector('#reader .catalog-code').textContent.includes('396')"));

@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {commentaryContent,catalogueContent,attest,fixtureName,verifyCanonicalStanza,verifyAppearanceEvidence,sha256} from '../scripts/source-content.mjs';
+import {commentaryContent,catalogueContent,attest,fixtureName,verifyCanonicalStanza,verifyAppearanceEvidence,sha256,extractEnglishWitnessStanza,verifyEditionAlignment} from '../scripts/source-content.mjs';
 const p='<p>The merchant found the bowl.</p><p>The house was small.</p><p>The girl asked a question.</p><p>The second merchant made an offer.</p><p>The owner agreed.</p><p>The story ends here.</p>';
 const fixture='<header>changed advertising</header><h1 id="title">Jataka 3: Example</h1><div id="scontent"><a name="page-12"></a>'+p+'<a name="page-13"></a><section class="footnotes">outside the story</section>';
 const args={canonical:3,mirrorPageMarkers:[12,13]};
@@ -47,4 +47,30 @@ test('appearance evidence binds a specific normalized commentary paragraph',()=>
  const witness={paragraphs:['Opening','The hare makes a promise.']};
  assert.equal(verifyAppearanceEvidence(story,witness),1);
  assert.throws(()=>verifyAppearanceEvidence(story,{paragraphs:['The hare makes a promise.','Opening']}),/receipt mismatch/);
+});
+
+test('the Vessantara catalogue separator is an explicit, exact variant',()=>{
+ const u='https://dr.lib.sjp.ac.lk/handle/123456789/2739';
+ const html='<a href="'+u+'">541- wessanthara Jathakaya</a>';
+ const opts={expectedUrl:u,sinhalaNumber:541};
+ assert.equal(catalogueContent(html,{...opts,numberSeparator:'hyphen'}).number,'541');
+ assert.throws(()=>catalogueContent(html,opts),/Incorrect Sinhala/);
+ assert.throws(()=>catalogueContent(html.replace('541-','547-'),{...opts,numberSeparator:'hyphen'}),/Incorrect Sinhala/);
+ assert.throws(()=>catalogueContent(html.replace('2739','2151'),{...opts,numberSeparator:'hyphen'}),/catalogue row/);
+});
+
+test('a verified edition alignment rejects the plausible same-number substitution',()=>{
+ const html='<p class="Heading4">Entering the Forest</p><p>224. Maddī marvels at the trees.</p><p>226. The family reaches Ceta.</p><p class="Heading4">Another episode</p><p>226. Unrelated.</p>';
+ const story={id:'ja547',verse:{ref:'ja547:224.1'}};
+ const pali={'ja547:222.1':'trees A','ja547:222.2':'trees B'};
+ const section='Entering the Forest';
+ const a={story:story.id,canonicalRef:story.verse.ref,canonicalContrastRef:'ja547:222.1',
+  englishStanza:226,englishContrastStanza:224,section,
+  canonicalContrastSha256:sha256(JSON.stringify(Object.entries(pali))),
+  englishSha256:sha256(extractEnglishWitnessStanza(html,section,226)),
+  englishContrastSha256:sha256(extractEnglishWitnessStanza(html,section,224))};
+ assert.equal(verifyEditionAlignment(story,pali,html,a).english_stanza,226);
+ assert.throws(()=>verifyEditionAlignment(story,pali,html,{...a,englishStanza:224}),/same-number/);
+ assert.throws(()=>verifyEditionAlignment(story,pali,html.replace('reaches Ceta','sees Vaṅka'),a),/numbered contrast changed/);
+ assert.throws(()=>verifyEditionAlignment(story,{'ja547:222.1':'wrong passage'},html,a),/numbered contrast changed/);
 });

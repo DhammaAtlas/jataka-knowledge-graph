@@ -1,10 +1,11 @@
 {
   "schema_version": 1,
-  "source_verified_pilot_stories": 5,
-  "exact_canonical_pali_segments": 20,
-  "pinned_source_receipts": 15,
-  "commentary_scoped_character_appearances": 19,
+  "source_verified_pilot_stories": 6,
+  "exact_canonical_pali_segments": 24,
+  "pinned_source_receipts": 18,
+  "commentary_scoped_character_appearances": 25,
   "claimed_historical_identifications": 0,
   "release_notes": "See current verification_report.json. Source and browser checks do not establish historical identity.",
-  "paragraph_pinned_appearances": 8
+  "paragraph_pinned_appearances": 14,
+  "reviewed_edition_alignments": 1
 }

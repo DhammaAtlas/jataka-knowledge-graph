@@ -178,5 +178,35 @@
         "bytes": 1599
       }
     ]
+  },
+  {
+    "id": "ja547",
+    "paliName": "Vessantarajātaka",
+    "number_by_edition": {
+      "suttacentral": 547,
+      "fausboll": 547,
+      "usj_sinhala_index": 541,
+      "cowell_rouse": 547
+    },
+    "usj_catalog": "https://dr.lib.sjp.ac.lk/handle/123456789/2739",
+    "usj_republication": "unverified-link-only",
+    "verse_segment_ids": [
+      "ja547:224.1",
+      "ja547:224.2",
+      "ja547:224.3",
+      "ja547:224.4"
+    ],
+    "sources": [
+      {
+        "layer": "canonical_verse",
+        "language": "pli",
+        "edition": "ms",
+        "license": "Public domain; SuttaCentral curation CC0-1.0",
+        "sourceRevision": "8105c9fa86e604e7aa7399fc3b2453faceac9686",
+        "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja547_root-pli-ms.json",
+        "sha256": "eb31bc079631f9718e81811a26be3c5458958ad02816ecc3097d0bf6e63713cf",
+        "bytes": 160428
+      }
+    ]
   }
 ]

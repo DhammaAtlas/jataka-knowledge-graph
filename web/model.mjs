@@ -18,6 +18,7 @@ export function shapeGraph(story) {
 }
 function ensure(value,message){if(!value)throw Error(message);}
 const localized=x=>typeof x?.si==='string'&&!!x.si.trim()&&typeof x?.en==='string'&&!!x.en.trim();
+export function hasFamilyReader(story){return localized(story?.contentNote)&&localized(story?.familyExcerpt);}
 export function validateCorpus(corpus) {
   ensure(corpus?.schema_version===1&&Array.isArray(corpus.stories)&&corpus.stories.length>0,'Missing verified corpus');
   const ids=new Set(),siIds=new Set();
@@ -27,6 +28,7 @@ export function validateCorpus(corpus) {
     ensure(Number.isSafeInteger(s.sinhalaNumber)&&s.sinhalaNumber>0&&!siIds.has(s.sinhalaNumber),'Invalid or duplicate Sinhala crosswalk');
     siIds.add(s.sinhalaNumber);
     ensure(localized(s.title)&&s.title.pi&&localized(s.summaries),'Missing Sinhala/English reader');
+    if(s.contentNote!==undefined||s.familyExcerpt!==undefined)ensure(hasFamilyReader(s),'Family reading requires bilingual content note and excerpt');
     ensure(Array.isArray(s.themes)&&s.themes.every(t=>/^[a-z-]+$/.test(t.id)&&localized(t)),'Invalid theme');
     ensure(s.sources.length===3&&new Set(s.sources.map(x=>x.kind)).size===3,'Each source layer is required exactly once');
     const refs=new Map();

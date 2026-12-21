@@ -746,6 +746,273 @@
         ],
         "scope": "selected_complete_stanza"
       }
+    },
+    {
+      "id": "ja547",
+      "sinhalaNumber": 541,
+      "title": {
+        "si": "වෙස්සන්තර ජාතකය",
+        "pi": "Vessantarajātaka",
+        "en": "The Story of Vessantara"
+      },
+      "themes": [
+        {
+          "id": "generosity",
+          "si": "දානය",
+          "en": "Generosity"
+        },
+        {
+          "id": "compassion",
+          "si": "කරුණාව",
+          "en": "Compassion"
+        },
+        {
+          "id": "responsibility",
+          "si": "වගකීම",
+          "en": "Responsibility"
+        }
+      ],
+      "familyExcerpt": {
+        "si": "වෙස්සන්තර කුමරුත් මද්දී දේවියත් දරුවන් දෙදෙනා සමඟ දිගු ගමනකට පිටත් වූහ. ගමන දරුවන්ට වෙහෙසකර බව දුටු යක්ෂයෝ ඔවුන් ගැන අනුකම්පා කොට මඟ කෙටි කළ බව කතාව කියයි. ඒ නිසා එදිනම පවුලට චේත රටට ළඟා වීමට හැකි විය.",
+        "en": "Prince Vessantara and Queen Maddī set out on a long journey with their two children. In the tale, supernatural beings called yakkhas feel for the children and shorten the road. The family reaches the land of Ceta that same day."
+      },
+      "summaries": {
+        "si": "වෙස්සන්තර කුමරු දානයට කැප වූ අයෙකු ලෙස මේ කතාවේ හඳුන්වා දෙයි. ඔහු රටින් පිටුවහල් කළ පසු මද්දී දේවියත් ජාලිය හා කණ්හාජිනා යන දරුවෝත් ඔහු සමඟ වනයට යති. මද්දී ආහාර සොයා ගිය අතරතුර ජූජක දරුවන් ඉල්ලයි. කුමරු ඔවුන් ජූජකට භාර දෙයි. දරුවන් බියෙන් හා දුකෙන් පීඩා විඳින අතර මද්දී ඔවුන් සොයා රාත්‍රිය පුරා ඇවිදියි. අවසානයේ දරුවෝ සිය පවුල සමඟ යළි එක් වෙති. අටුවාව කුමරුගේ දානය උසස් කොට දක්වන අතර, එම තීරණයෙන් දරුවන්ටත් මද්දීටත් ඇති වූ වේදනාව ද කතාව තුළම පෙන්වයි.",
+        "en": "The tradition portrays Vessantara as a prince devoted to giving. When he is banished, Maddī and their children, Jāli and Kaṇhājinā, go with him into the forest. While Maddī is gathering food, Jūjaka asks for the children, and Vessantara hands them over. The children are frightened and hurt, and Maddī spends the night searching for them. The family eventually reunites. The commentary celebrates Vessantara’s generosity, but the story also records the distress his decision causes the children and Maddī."
+      },
+      "question": {
+        "si": "වෙනත් කෙනෙකුට උපකාර කරන විට, ඒ උදව්ව නිසා බලපෑමට ලක්වන හැමෝගේම ආරක්ෂාව ගැන සැලකිලිමත් වන්නේ කොහොමද?",
+        "en": "When you help someone, how can you look after everyone affected by that choice?"
+      },
+      "contentNote": {
+        "si": "සම්පූර්ණ කතාවේ දරුවන් පවුලෙන් වෙන් කිරීම, බලහත්කාරය සහ ඔවුන්ට හිංසා කිරීම ගැන සඳහන් වේ. පවුලේ කියවීමට තෝරාගත් කොටස ගමන ගැන පමණි. දරුවන්ට සිදුවන හානි අනුකරණය කළ යුතු ආදර්ශයක් නොවේ.",
+        "en": "The full story includes child separation, coercion and mistreatment. The family excerpt covers only the journey. Harm to children is not presented here as something to imitate."
+      },
+      "caveats": {
+        "si": "මෙය අටුවාව ඇසුරින් ලියූ මුල් සාරාංශයකි; නූතන සිංහල සංස්කරණයෙන් උපුටා ගත් පරිවර්තනයක් නොවේ. පෙන්වන්නේ පාලි ගාථා අතරින් ගමන ගැන කියන එක් සම්පූර්ණ ගාථාවක් පමණි. අටුවාවේ චරිත හඳුන්වාදීම් සම්ප්‍රදායික විස්තර මිස තහවුරු වූ ඉතිහාසය නොවේ.",
+        "en": "The summaries are original retellings from the commentary, not quotations or translations from the modern Sinhala edition. Only one complete Pāli stanza about the journey is displayed. The commentary’s identifications are traditional attributions, not verified historical identities."
+      },
+      "sources": [
+        {
+          "kind": "pali",
+          "title": "SuttaCentral · Mahāsaṅgīti edition (Bilara)",
+          "url": "https://suttacentral.net/ja547/pli/ms",
+          "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja547_root-pli-ms.json",
+          "locator": "Selected whole stanza: ja547:224.1–224.4. Compare Cowell and Rouse English stanza 226, not 224.",
+          "license": "CC0-1.0",
+          "sha256": "eb31bc079631f9718e81811a26be3c5458958ad02816ecc3097d0bf6e63713cf"
+        },
+        {
+          "kind": "commentary",
+          "title": "E.B. Cowell and W.H.D. Rouse (trans.), The Jātaka, vol. VI (Cambridge, 1907)",
+          "url": "https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80728.html",
+          "pin_url": "https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80728.html",
+          "locator": "Cowell and Rouse VI, pp. 246–305; Fausbøll VI [479–593].",
+          "license": "1907 English translation: public domain. The modern mirror is linked, not reproduced.",
+          "sha256": "7783415a1aa1a9b2bf7de6214f803eb2fefd70ab1d82487f2db0bdda0f94d7f8",
+          "fingerprint": "wisdomlib-story-content-v1",
+          "mirror_page_markers": [
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            264,
+            265,
+            266,
+            267,
+            268,
+            269,
+            270,
+            271,
+            272,
+            273,
+            274,
+            275,
+            276,
+            277,
+            278,
+            279,
+            280,
+            281,
+            282,
+            283,
+            284,
+            285,
+            286,
+            287,
+            288,
+            289,
+            290,
+            291,
+            292,
+            293,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302,
+            303,
+            304,
+            305
+          ],
+          "fixture": "80728.html"
+        },
+        {
+          "kind": "sinhala_catalog",
+          "title": "University of Sri Jayewardenepura · Pansiyapanas Jātaka index",
+          "url": "https://dr.lib.sjp.ac.lk/handle/123456789/2739",
+          "pin_url": "https://www.sjp.ac.lk/buddhism/download-buddhist-555-jathaka-katha-free-pdf/",
+          "locator": "University index no. 541; catalogue entry “541- wessanthara Jathakaya”",
+          "license": "Link-only: modern Sinhala edition and scan redistribution rights unverified.",
+          "sha256": "745edccdfa065c9db577af556badf24865df0a8a12c614fd78f3cfa803e9b09b",
+          "fingerprint": "usj-catalogue-row-v1",
+          "number_separator": "hyphen"
+        }
+      ],
+      "characters": [
+        {
+          "id": "vessantara",
+          "name": {
+            "si": "වෙස්සන්තර කුමරු",
+            "en": "Prince Vessantara"
+          },
+          "role": {
+            "si": "ජූජක ඉල්ලූ විට දරුවන් දෙදෙනා ඔහුට භාර දෙන පියායි.",
+            "en": "The father who hands over his two children at Jūjaka’s request."
+          },
+          "source": "commentary",
+          "locator": "Fausbøll VI [556]; commentary paragraph 640.",
+          "evidence": {
+            "paragraph": 640,
+            "sha256": "cfb08c7eac236fe6a1b6090d3389e5acaec30fee7401a3ae37ebe3f8eb8a2d87"
+          }
+        },
+        {
+          "id": "maddi",
+          "name": {
+            "si": "මද්දී දේවිය",
+            "en": "Queen Maddī"
+          },
+          "role": {
+            "si": "දරුවන් සොයා රාත්‍රිය පුරා ඇවිදින මවයි.",
+            "en": "The mother who searches through the night for her children."
+          },
+          "source": "commentary",
+          "locator": "Fausbøll VI [565–566]; commentary paragraph 713.",
+          "evidence": {
+            "paragraph": 713,
+            "sha256": "efde46346cd68024e5cddaca4f2bae422cd994a62172df8b7c03a6613e0d21d6"
+          }
+        },
+        {
+          "id": "jali",
+          "name": {
+            "si": "ජාලිය",
+            "en": "Jāli"
+          },
+          "role": {
+            "si": "ජූජකගේ හඬ ඇසුණු විට බියට පත් වන දරුවන් දෙදෙනාගෙන් එක් අයෙකි.",
+            "en": "One of the two children frightened by the approaching Jūjaka."
+          },
+          "source": "commentary",
+          "locator": "Fausbøll VI [545–546]; commentary paragraph 560.",
+          "evidence": {
+            "paragraph": 560,
+            "sha256": "a6cf8de20bc51a0f8dce77770877e658b5ab9b21258aeea971a0da51cf47c70a"
+          }
+        },
+        {
+          "id": "kanhajina",
+          "name": {
+            "si": "කණ්හාජිනා",
+            "en": "Kaṇhājinā"
+          },
+          "role": {
+            "si": "ජාලිය සමඟ බියෙන් සැඟවීමට දිව යන දැරියයි.",
+            "en": "The girl who runs to hide with Jāli."
+          },
+          "source": "commentary",
+          "locator": "Fausbøll VI [545–546]; commentary paragraph 560.",
+          "evidence": {
+            "paragraph": 560,
+            "sha256": "a6cf8de20bc51a0f8dce77770877e658b5ab9b21258aeea971a0da51cf47c70a"
+          }
+        },
+        {
+          "id": "jujaka",
+          "name": {
+            "si": "ජූජක",
+            "en": "Jūjaka"
+          },
+          "role": {
+            "si": "මද්දී නැති අතරතුර දරුවන් ඉල්ලීමට සැලසුම් කරයි.",
+            "en": "Plans to ask for the children while Maddī is away."
+          },
+          "source": "commentary",
+          "locator": "Fausbøll VI [539–540]; commentary paragraph 520.",
+          "evidence": {
+            "paragraph": 520,
+            "sha256": "98f57d6d01beceb24bc1177c0673ed67a1b8582ec117bef226ad4cecc1041474"
+          }
+        },
+        {
+          "id": "yakkhas",
+          "name": {
+            "si": "යක්ෂයෝ",
+            "en": "Yakkhas"
+          },
+          "role": {
+            "si": "දරුවන් ගැන අනුකම්පා කොට පවුලේ ගමන කෙටි කරන අමනුෂ්‍යයෝය.",
+            "en": "Supernatural beings who shorten the journey out of concern for the children."
+          },
+          "source": "commentary",
+          "locator": "Fausbøll VI [514]; English stanza 226, commentary paragraph 302.",
+          "evidence": {
+            "paragraph": 302,
+            "sha256": "266c5100e4a985657b2cf28d149049ce5abe7aaa496716a046fbee56dac2191b"
+          }
+        }
+      ],
+      "verse": {
+        "ref": "ja547:224.1",
+        "segments": [
+          {
+            "ref": "ja547:224.1",
+            "text": "Saṅkhipiṁsu pathaṁ yakkhā, "
+          },
+          {
+            "ref": "ja547:224.2",
+            "text": "anukampāya dārake; "
+          },
+          {
+            "ref": "ja547:224.3",
+            "text": "Nikkhantadivaseneva, "
+          },
+          {
+            "ref": "ja547:224.4",
+            "text": "cetaraṭṭhaṁ upāgamuṁ. "
+          }
+        ],
+        "text": "Saṅkhipiṁsu pathaṁ yakkhā,\nanukampāya dārake;\nNikkhantadivaseneva,\ncetaraṭṭhaṁ upāgamuṁ.",
+        "scope": "selected_complete_stanza"
+      }
     }
   ]
 }

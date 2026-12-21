@@ -35,14 +35,16 @@ export function commentaryContent(html,{canonical,mirrorPageMarkers}){
 }
 
 /** Exact catalogue row edition number, label and stable host/path; HTML chrome is out of scope. */
-export function catalogueContent(html,{expectedUrl,sinhalaNumber}){
+export function catalogueContent(html,{expectedUrl,sinhalaNumber,numberSeparator='space'}){
  const target=new URL(expectedUrl);
  const candidates=[...html.matchAll(/<a\b[^>]*href=["'](https?:\/\/[^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)].flatMap(m=>{
   try{const u=new URL(m[1].trim());return u.host===target.host&&u.pathname===target.pathname?[visible(m[2])]:[];}catch{return [];}
  });
  const label=exact(candidates,'Sinhala catalogue row');
  const number=String(sinhalaNumber).padStart(3,'0');
- if(!label.startsWith(number+' '))throw Error('Incorrect Sinhala catalogue number or label');
+ if(numberSeparator!=='space'&&numberSeparator!=='hyphen')throw Error('Unknown Sinhala catalogue number separator');
+ const separator=numberSeparator==='hyphen'?'- ':' ';
+ if(!label.startsWith(number+separator)||!label.slice(number.length+separator.length).trim())throw Error('Incorrect Sinhala catalogue number or label');
  return {number,label,host:target.host,path:target.pathname};
 }
 export function attest(content){return sha256(JSON.stringify(content));}
@@ -92,4 +94,36 @@ export function verifyAppearanceEvidence(story, commentary){
   checked++;
  }
  return checked;
+}
+
+/** A manually aligned numbered stanza. Scope the extraction to its edition's named section. */
+export function extractEnglishWitnessStanza(html,section,number){
+ if(!Number.isSafeInteger(number)||number<1||typeof section!=='string'||!section.trim())
+  throw Error('Invalid English stanza locator');
+ const headings=[...html.matchAll(/<p\b[^>]*class=["'][^"']*\bHeading[0-9]+\b[^"']*["'][^>]*>([\s\S]*?)<\/p>/gi)];
+ const start=exact(headings.filter(h=>visible(h[1])===section),'English witness section');
+ const end=headings.find(h=>h.index>start.index);
+ const scope=html.slice(start.index+start[0].length,end?.index);
+ const verses=[...scope.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)].map(m=>visible(m[1]));
+ return exact(verses.filter(v=>v.startsWith(number+'. ')),'English witness stanza '+number);
+}
+
+export function verifyEditionAlignment(story,canonical,english,alignment){
+ const {canonicalRef,canonicalContrastRef,englishStanza,englishContrastStanza,section,englishSha256,englishContrastSha256,canonicalContrastSha256}=alignment;
+ if(story.id!==alignment.story||story.verse.ref!==canonicalRef||englishStanza===englishContrastStanza||
+    englishContrastStanza!==Number(canonicalRef?.match(/:(\d+)\.1$/)?.[1])||
+    canonicalContrastRef===canonicalRef||!canonicalContrastRef?.startsWith(story.id+':'))
+  throw Error('Inconsistent edition alignment or same-number control');
+ const nominated=extractEnglishWitnessStanza(english,section,englishStanza);
+ const contrast=extractEnglishWitnessStanza(english,section,englishContrastStanza);
+ const contrastPrefix=canonicalContrastRef.replace(/\.1$/,'.');
+ const contrastKeys=Object.keys(canonical).filter(k=>k.startsWith(contrastPrefix)&&/^\d+$/.test(k.slice(contrastPrefix.length)))
+  .sort((a,b)=>Number(a.slice(contrastPrefix.length))-Number(b.slice(contrastPrefix.length)));
+ if(!contrastKeys.length||contrastKeys[0]!==canonicalContrastRef||
+    sha256(JSON.stringify(contrastKeys.map(k=>[k,canonical[k]])))!==canonicalContrastSha256||
+    sha256(nominated)!==englishSha256||sha256(contrast)!==englishContrastSha256||
+    englishSha256===englishContrastSha256)
+  throw Error('Reviewed edition match or numbered contrast changed: '+story.id);
+ return {status:'checked',canonical_ref:canonicalRef,english_stanza:englishStanza,
+  rejected_equal_number:englishContrastStanza,contrast_canonical_ref:canonicalContrastRef};
 }

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "alignments": [{
+    "story": "ja547",
+    "canonicalRef": "ja547:224.1",
+    "canonicalContrastRef": "ja547:222.1",
+    "canonicalContrastSha256": "dc856a508c8903145cb6b6c2ecb5dca85c63a0598359e26275ecb6c87b0398f6",
+    "englishWitness": "Cowell and Rouse, The Jātaka VI (1907), Ancient Buddhist Texts transcription",
+    "englishUrl": "https://ancient-buddhist-texts.net/English-Texts/Jataka/547.htm",
+    "section": "Entering the Forest",
+    "englishStanza": 226,
+    "englishSha256": "fb9e2359039dd6c43d04db86e731a2a47176c41031c22e4a5fab197289355073",
+    "englishContrastStanza": 224,
+    "englishContrastSha256": "d7cc8acc2a914298dc36187892253b81445e436edb724866f103fb336ca746a9",
+    "scope": "Human-reviewed alignment for the forest journey. Do not infer a uniform edition offset. The machine check binds this selected witness passage and one known same-number mismatch, not an automatic translation proof."
+  }]
+}

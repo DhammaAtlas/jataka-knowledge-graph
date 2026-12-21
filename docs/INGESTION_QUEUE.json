@@ -37,10 +37,14 @@
     },
     {
       "id": "ja547",
-      "status": "source_review",
+      "status": "source_verified",
       "title": "Vessantara Jātaka",
       "sinhala_catalog_no": 541,
-      "review_note": "Verified catalogue crosswalk; the printed prefix uses 541-. Review native numbering and family content note for child separation and coercion before publishing."
+      "review_note": "USJ 541- literal row, MS 224 and Cowell/Rouse 226 crosswalk with same-number negative test, bilingual family excerpt and disclosure.",
+      "exact_pali_segments": 4,
+      "source_receipts": 3,
+      "paragraph_pinned_appearances": 6,
+      "reviewed_edition_alignments": 1
     }
   ]
 }
