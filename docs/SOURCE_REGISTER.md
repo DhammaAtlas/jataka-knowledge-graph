@@ -98,3 +98,9 @@ For Ja 547, the online gate now checks the publisher’s [same-edition PDF](http
 - [Native MS Ja 10](https://suttacentral.net/ja10/pli/ms): exact complete stanza `ja10:1.1–1.4`. The chapter colophon and mnemonic that follow it are not part of this stanza. Sujato's pinned translation independently confirms the same segment boundaries.
 - [USJ catalogue 010](https://dr.lib.sjp.ac.lk/handle/123456789/2160): literal index entry “010 Suka vihari Jathakaya”; modern Sinhala scan remains link-only.
 - [Chalmers I story 10](https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80056.html): bounded mirror pages 33–34 and Fausbøll markers [140]–[142]. Paragraphs 2, 8, 10 and 11 support the four story-scoped roles. Paragraph 14 gives the traditional past-life identifications; these are not imported as historical facts.
+
+### Ja 11 / Sinhala catalogue 011 · Lakkhaṇa
+
+- [MS/Bilara Pāli](https://suttacentral.net/ja11/pli/ms): the native title is *Lakkhaṇamigajātaka*. The complete stanza has six lines, `ja11:1.1–1.6`, independently located in the pinned Sujato English file. `ja11:2.1` is a closing marker, not a seventh line.
+- [Chalmers I, story 11](https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80057.html) has 15 normalized paragraphs and bounded mirror markers 35–36, with Fausbøll markers [143]–[145]. Paragraphs 8, 10 and 11 support deer-story appearances; 3 and 2 support separate framing-story appearances. The identifications in paragraph 14 are traditional, not historical events.
+- The [USJ catalogue 011](https://dr.lib.sjp.ac.lk/handle/123456789/2161) literally labels this story “011 Lakkana miga Jathakaya”. It is not Nigrodhamiga (Ja 12 / Sinhala 016). The modern Sinhala scan is linked only; the bilingual family excerpt is original.

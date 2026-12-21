@@ -1367,6 +1367,201 @@
       }
     },
     {
+      "id": "ja11",
+      "sinhalaNumber": 11,
+      "title": {
+        "si": "ලක්ඛණ මිග ජාතකය",
+        "pi": "Lakkhaṇamigajātaka",
+        "en": "Lakkhaṇa and the Deer Herds"
+      },
+      "themes": [
+        {
+          "id": "responsibility",
+          "si": "වගකීම",
+          "en": "Responsibility"
+        },
+        {
+          "id": "discernment",
+          "si": "විචාර බුද්ධිය",
+          "en": "Discernment"
+        }
+      ],
+      "familyExcerpt": {
+        "si": "මහලු මුව නායකයෙක් තම පුතුන් දෙදෙනාට මුව රංචු දෙකක් භාර දුන්නේය. අස්වනු නෙළන කාලයේ කඳුකර වනයේ රැඳී සිටීම ආරක්ෂිත බව ඔහු පුතුන්ට කියා දුන්නේය. ලක්ඛණ තම රංචුව ගැන සැලකිලිමත් වෙමින්, ආපසු සිය නිවහනට ඔවුන් සියලු දෙනාම කැඳවාගෙන ආවේය.",
+        "en": "An older deer entrusted two herds to his sons. He advised them to stay in the forested hills through harvest time, where the herds would be safer. Lakkhaṇa took care of his herd and brought every deer safely home."
+      },
+      "summaries": {
+        "si": "අටුවාවේ මහලු මුව නායකයා අස්වනු සමයේ මුව රංචු කඳුකර වනයට ගෙන යන්නැයි පුතුන් දෙදෙනාට උපදෙස් දෙයි. ලක්ඛණ ගම්මාන මඟහැර තම රංචුව පරිස්සමින් ගෙන යයි. කාළ ආරක්ෂිත ගමන් වේලාවන් නොසලකා ගම් අසලින් යයි. දඩයම්කරුවන් නිසා මුවන් අහිමි වී කාළ තනිව ආපසු එයි. ලක්ඛණ සිය රංචුව සමඟ නැවත පැමිණෙයි. අටුවාවේ ආරම්භයේ සාරිපුත්ත තෙරුන් සහ දේවදත්ත ගැන වෙනම සිද්ධියක් දක්වා, අවසානයේ එය මුව කතාවට සම්බන්ධ කරයි.",
+        "en": "In the commentary an older deer advises his two sons to lead their herds into the forested hills during harvest. Lakkhaṇa keeps his herd away from the villages and travels carefully. Kāḷa misjudges when and where it is safe to travel. Hunters kill members of his herd; Kāḷa eventually returns alone, while Lakkhaṇa returns with his whole herd. A separate frame involving Sāriputta and Devadatta opens the commentary, and the ending links that frame to the deer tale."
+      },
+      "question": {
+        "si": "කණ්ඩායමක් ඔබ භාරයේ සිටින විට, ගමනක් පටන්ගන්නට පෙර හැමෝගේම ආරක්ෂාව ගැන ඔබ සිතා බලන්නේ කොහොමද?",
+        "en": "When a group is in your care, how can you plan ahead so everyone gets home safely?"
+      },
+      "contentNote": {
+        "si": "සම්පූර්ණ කතාවේ මුවන් දඩයම් කිරීම සහ මිය යාම සඳහන් වේ. පවුලේ කියවීමට තෝරාගත් කොටස ආරක්ෂිතව ගමන් කිරීම ගැනයි.",
+        "en": "The full story mentions deer being hunted and killed. The family excerpt focuses on keeping the herd safe."
+      },
+      "caveats": {
+        "si": "පාලි ගාථාවේ ලක්ඛණ නෑයන් සමඟත් කාළ නෑයන් නැතිවත් පැමිණෙන බව සැසඳේ. ගමනේ විස්තර සහ සාරිපුත්ත–දේවදත්ත සම්බන්ධය අටුවාවෙන් ලැබේ. ඒවා තහවුරු කළ ඉතිහාස කරුණු නොවේ. මෙය නිග්‍රෝධමිග ජාතකය (පාලි 12, සිංහල 016) නොවේ.",
+        "en": "The Pāli stanza contrasts Lakkhaṇa returning with kin and Kāḷa returning without kin. The journey and the Sāriputta–Devadatta identifications come from the commentary and are not verified historical claims. This is not Nigrodhamiga (Pāli 12; Sinhala 016)."
+      },
+      "sources": [
+        {
+          "kind": "pali",
+          "title": "SuttaCentral · Mahāsaṅgīti edition (Bilara)",
+          "url": "https://suttacentral.net/ja11/pli/ms",
+          "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja11_root-pli-ms.json",
+          "locator": "Complete six-line stanza ja11:1.1–1.6; the closing line ja11:2.1 is excluded.",
+          "license": "CC0-1.0",
+          "sha256": "f4b0f804e39e4a8e0d900b538f2c400198bbb7fa4668162145ad392b4edf5397"
+        },
+        {
+          "kind": "commentary",
+          "title": "Robert Chalmers (trans.), E.B. Cowell (ed.), The Jātaka, vol. I (Cambridge, 1895)",
+          "url": "https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80057.html",
+          "pin_url": "https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80057.html",
+          "locator": "Chalmers I, story 11, bounded mirror markers 35–36; embedded Fausbøll markers [143]–[145].",
+          "license": "1895 English translation: public domain. Modern mirror linked, not reproduced.",
+          "sha256": "7651e224c1df1c7b224db2a5eb18c722fdc8eb5878218fdc9e30327dc2947583",
+          "fingerprint": "wisdomlib-story-content-v1",
+          "mirror_page_markers": [
+            35,
+            36
+          ],
+          "fixture": "80057.html"
+        },
+        {
+          "kind": "sinhala_catalog",
+          "title": "University of Sri Jayewardenepura · Pansiyapanas Jātaka index",
+          "url": "https://dr.lib.sjp.ac.lk/handle/123456789/2161",
+          "pin_url": "https://www.sjp.ac.lk/buddhism/download-buddhist-555-jathaka-katha-free-pdf/",
+          "locator": "University index no. 011, Lakkana miga Jathakaya",
+          "license": "Link-only: modern Sinhala edition and scan redistribution rights unverified.",
+          "sha256": "68b09eb12bac81346ef9262c71c76b49779944ee94b245d5c42c89364275eaca",
+          "fingerprint": "usj-catalogue-row-v1"
+        }
+      ],
+      "characters": [
+        {
+          "id": "elder-stag",
+          "name": {
+            "si": "මහලු මුව නායකයා",
+            "en": "The older stag"
+          },
+          "role": {
+            "si": "අස්වනු සමයේ කඳුකරයට යන්නැයි පුතුන්ට උපදෙස් දෙයි.",
+            "en": "Advises his sons to take the herds into the hills during the harvest."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 11, bounded commentary paragraph 8.",
+          "evidence": {
+            "paragraph": 8,
+            "sha256": "1864a4b6836420b40bbf4bc71b6f7cff3de246a922511a805e2ef7553fd248ac"
+          }
+        },
+        {
+          "id": "lakkhana-deer",
+          "name": {
+            "si": "ලක්ඛණ මුවා",
+            "en": "Lakkhaṇa (“Luckie” in Chalmers)"
+          },
+          "role": {
+            "si": "ගම්මාන මඟහැර රංචුව ආරක්ෂිතව වනයට ගෙන යයි.",
+            "en": "Keeps clear of villages and leads his herd safely to the forest."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 11, bounded commentary paragraph 10.",
+          "evidence": {
+            "paragraph": 10,
+            "sha256": "c11bee1bf1fa8edb27f20d933cfaaa70ff04f49bd6e4909a9793a76f20e0a336"
+          }
+        },
+        {
+          "id": "kala-deer",
+          "name": {
+            "si": "කාළ මුවා",
+            "en": "Kāḷa (“Blackie” in Chalmers)"
+          },
+          "role": {
+            "si": "ආපසු එන විට රංචුව අහිමි වී තනිව එයි.",
+            "en": "Loses his herd and returns alone."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 11, bounded commentary paragraph 11.",
+          "evidence": {
+            "paragraph": 11,
+            "sha256": "f7a8ad9d43361968c8c7956abea53ed7ced62ef7e67e74876adbbd6671daaf00"
+          }
+        },
+        {
+          "id": "sariputta",
+          "name": {
+            "si": "සාරිපුත්ත තෙරුන්",
+            "en": "Elder Sāriputta"
+          },
+          "role": {
+            "si": "ආරම්භක කතාවේ භික්ෂූන් පිරිස සමඟ ආපසු එයි.",
+            "en": "Returns with the monks in the framing story."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 11, bounded commentary paragraph 3.",
+          "evidence": {
+            "paragraph": 3,
+            "sha256": "23eccaef25e265b0f233f7780902211fad2b5156802f44c720bae0ee352c6fe0"
+          }
+        },
+        {
+          "id": "devadatta",
+          "name": {
+            "si": "දේවදත්ත",
+            "en": "Devadatta"
+          },
+          "role": {
+            "si": "ආරම්භක කතාවේ භික්ෂූන් පිරිසක් සමඟ ගයාසීසයට පිටත් වෙයි.",
+            "en": "Leaves for Gayāsīsa with a group of monks in the framing story."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 11, bounded commentary paragraph 2.",
+          "evidence": {
+            "paragraph": 2,
+            "sha256": "d18422792ff12ca4be48118f0958cb582355834acf5e45a715abc5eb068642b9"
+          }
+        }
+      ],
+      "verse": {
+        "text": "“Hoti sīlavataṁ attho,\npaṭisanthāravuttinaṁ;\nLakkhaṇaṁ passa āyantaṁ,\nñātisaṅghapurakkhataṁ;\nAtha passasimaṁ kāḷaṁ,\nsuvihīnaṁva ñātibhī”ti.",
+        "ref": "ja11:1.1",
+        "segments": [
+          {
+            "ref": "ja11:1.1",
+            "text": "“Hoti sīlavataṁ attho, "
+          },
+          {
+            "ref": "ja11:1.2",
+            "text": "paṭisanthāravuttinaṁ; "
+          },
+          {
+            "ref": "ja11:1.3",
+            "text": "Lakkhaṇaṁ passa āyantaṁ, "
+          },
+          {
+            "ref": "ja11:1.4",
+            "text": "ñātisaṅghapurakkhataṁ; "
+          },
+          {
+            "ref": "ja11:1.5",
+            "text": "Atha passasimaṁ kāḷaṁ, "
+          },
+          {
+            "ref": "ja11:1.6",
+            "text": "suvihīnaṁva ñātibhī”ti. "
+          }
+        ],
+        "scope": "selected_complete_stanza"
+      }
+    },
+    {
       "id": "ja12",
       "sinhalaNumber": 16,
       "title": {

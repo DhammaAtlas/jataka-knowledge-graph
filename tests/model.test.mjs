@@ -4,7 +4,7 @@ import {readFile} from 'node:fs/promises';
 import {findStories,simplify,shapeGraph,readLocator,validateCorpus} from '../web/model.mjs';
 const corpus=validateCorpus(JSON.parse(await readFile(new URL('../web/stories.json',import.meta.url),'utf8')));
 test('the twelve reviewed stories retain distinct edition numbers',()=>{
- assert.deepEqual(corpus.stories.map(s=>[s.id,s.sinhalaNumber]),[['ja1',1],['ja3',3],['ja4',4],['ja5',5],['ja6',6],['ja7',7],['ja8',8],['ja9',9],['ja10',10],['ja12',16],['ja316',308],['ja407',396],['ja547',541]]);
+ assert.deepEqual(corpus.stories.map(s=>[s.id,s.sinhalaNumber]),[['ja1',1],['ja3',3],['ja4',4],['ja5',5],['ja6',6],['ja7',7],['ja8',8],['ja9',9],['ja10',10],['ja11',11],['ja12',16],['ja316',308],['ja407',396],['ja547',541]]);
  assert.equal(readLocator('JA12',corpus.stories).sinhalaNumber,16);
  assert.equal(readLocator('ja16',corpus.stories),null);
  assert.equal(readLocator('JA407',corpus.stories).sinhalaNumber,396);
@@ -125,4 +125,16 @@ test('Living at Ease distinguishes frame and past-life characters from the four 
  assert.deepEqual(s.verse.segments.map(x=>x.ref),['ja10:1.1','ja10:1.2','ja10:1.3','ja10:1.4']);
  assert.deepEqual(s.characters.map(x=>x.evidence.paragraph),[2,11,8,10]);
  assert.ok(s.characters.every(x=>x.source==='commentary'));
+});
+
+test('Lakkhaṇa keeps six canonical lines and separates the deer tale, family option and catalogue',()=>{
+ const s=readLocator('ja11',corpus.stories);
+ assert.equal(findStories(corpus.stories,'#011')[0].id,'ja11');
+ assert.equal(findStories(corpus.stories,'Lakkhanamiga')[0].id,'ja11');
+ assert.equal(readLocator('ja12',corpus.stories).sinhalaNumber,16);
+ assert.deepEqual(s.verse.segments.map(v=>v.ref),Array.from({length:6},(_,i)=>'ja11:1.'+(i+1)));
+ assert.deepEqual(s.characters.map(a=>a.evidence.paragraph),[8,10,11,3,2]);
+ assert.ok(s.characters.every(a=>a.source==='commentary'));
+ assert.match(s.contentNote.en,/hunted/);
+ assert.doesNotMatch(s.familyExcerpt.en,/kill|hunt/i);
 });

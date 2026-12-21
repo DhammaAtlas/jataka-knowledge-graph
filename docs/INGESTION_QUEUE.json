@@ -115,6 +115,16 @@
       "source_receipts": 3,
       "paragraph_pinned_appearances": 4,
       "review_note": "Native Ja 10 and literal USJ 010 verified independently. The stanza is separate from the commentary frame and past-life characters."
+    },
+    {
+      "id": "ja11",
+      "status": "source_verified",
+      "title": "Lakkhaṇamigajātaka",
+      "sinhala_catalog_no": 11,
+      "exact_pali_segments": 6,
+      "source_receipts": 3,
+      "paragraph_pinned_appearances": 5,
+      "review_note": "Native Ja 11 has a six-line stanza. USJ literal Sinhala 011 is separate from Nigrodhamiga (Ja 12/Sinhala 016); the short family reading avoids descriptions of hunting."
     }
   ]
 }
