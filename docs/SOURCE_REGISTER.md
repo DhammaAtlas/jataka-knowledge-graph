@@ -62,3 +62,7 @@ Both new stories use the same three layers as the pilot. Only one complete four-
 - [SuttaCentral MS](https://suttacentral.net/ja5/pli/ms) gives the heading Taṇḍulanāḷi and the complete stanza `ja5:1.1–1.4`. The stanza asks the king about the value of a measure of rice against horses and Bārāṇasī with its surroundings. The number **500**, the change of appraiser and the bribe are represented in Chalmers prose, not as words in the pinned Pāli stanza.
 - The [USJ item](https://dr.lib.sjp.ac.lk/handle/123456789/2155) is independently indexed as **005 Thandula naali Jathakaya**. The modern Sinhala scan is linked only.
 - [Chalmers, vol. I, story 5](https://www.wisdomlib.org/buddhism/book/jataka-tales-english/d/doc80051.html), mirror markers 21–23 and Fausbøll references [123–126]. Paragraphs 8–11 pin the former appraiser, king, replacement appraiser and dealer separately. Paragraph 18 traditionally identifies the earlier appraisers with the Buddha and Udāyi. No cross-story historical identity is asserted.
+
+### Temporary witness outages
+
+Online checks make at most three bounded attempts to fetch and verify the **same** pinned witness. A timeout, unexpected HTML or changed fingerprint cannot pass. Local fixtures are attempted once. The university catalogue is read once per attempt, and all published rows must pass checks against the same copy. This changes retrieval only, not any edition, hash, paragraph, or required source proof.
