@@ -60,6 +60,7 @@ await auditModes(1440);
 assert.equal(await evalJS("getComputedStyle(document.querySelector('.hero .manuscript')).backgroundColor"),'rgb(255, 253, 248)');
 assert.ok(await evalJS("!document.querySelector('.cosmos-footer').open"));
 async function auditProjectedLabels(lang,width){
+ await evalJS('document.fonts.ready.then(()=>true)');
  await wait("Number(document.querySelector('.cosmos-host')?.dataset.visibleLabels)>=5");
  const result=await evalJS(`(async()=>{const storyData=(await(await fetch('./stories.json')).json()).stories;
  const host=document.querySelector('.cosmos-host'),bounds=host.getBoundingClientRect(), featured=document.querySelector('.hero-book-cover').dataset.featuredStory,lang=${JSON.stringify(lang)};

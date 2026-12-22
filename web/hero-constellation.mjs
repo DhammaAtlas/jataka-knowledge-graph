@@ -115,11 +115,21 @@ export async function mountCosmos(host,{stories,featured,lang,onOpen,onHover,onF
    const width=overlay.clientWidth,height=overlay.clientHeight;if(!width||!height)return;
    const reserve=Math.max(44,host.querySelector('.cosmos-hover')?.offsetHeight+22||44);
    group.updateMatrixWorld(true);camera.updateMatrixWorld(true);
-   const candidates=labelEntries.map(q=>{q.object.getWorldPosition(world);projected.copy(world).project(camera);return {...q,x:(projected.x+1)*width/2,y:(1-projected.y)*height/2,depth:world.z,width:q.el.offsetWidth,height:q.el.offsetHeight};});
+   const candidates=labelEntries.map(q=>{q.object.getWorldPosition(world);projected.copy(world).project(camera);const measured=q.el.getBoundingClientRect();return {...q,x:(projected.x+1)*width/2,y:(1-projected.y)*height/2,depth:world.z,width:Math.ceil(measured.width),height:Math.ceil(measured.height)};});
    const placed=layoutLabels(candidates,width,height,{limit:zoom>1?10:8,padding:6,reserve}),byId=new Map(placed.map(p=>[p.id,p]));
    for(const q of labelEntries){const p=byId.get(q.id);q.el.style.visibility=p?'visible':'hidden';q.el.tabIndex=p&&q.kind==='story'?0:-1;if(p){q.el.style.left=p.x+'px';q.el.style.top=p.y+'px';q.el.style.opacity=String(q.active?1:Math.max(.78,Math.min(1,.84+p.depth*.065)));}}
-   host.dataset.visibleLabels=String(placed.length);
+   // Browsers may wrap a fallback font differently while webfonts load. Read
+   // the actual post-placement DOM boxes in priority order, and fail closed
+   // for any unexpected overlap until the next projection pass.
+   const occupied=[];const bounds=overlay.getBoundingClientRect();
+   for(const p of placed){
+    const r=p.el.getBoundingClientRect();
+    if(!p.active&&(r.left<bounds.left||r.right>bounds.right||r.top<bounds.top||r.bottom>bounds.bottom-reserve||occupied.some(b=>r.left<b.right+3&&r.right+3>b.left&&r.top<b.bottom+3&&r.bottom+3>b.top))){p.el.style.visibility='hidden';p.el.tabIndex=-1;}
+    else occupied.push(r);
+   }
+   host.dataset.visibleLabels=String(occupied.length);
   }
+  document.fonts?.ready.then(()=>{if(!destroyed)updateLabels(true);});
   resize=new ResizeObserver(()=>{const {width,height}=host.getBoundingClientRect();if(width&&height){camera.aspect=width/height;camera.position.z=(camera.aspect<1?11.5:9.5)/zoom;camera.updateProjectionMatrix();renderer.setSize(width,height,false);renderer.render(scene,camera);updateLabels(true);}});resize.observe(host);
   visibility=new IntersectionObserver(entries=>{visible=entries[0]?.isIntersecting??true;});visibility.observe(host);
   function frame(){if(destroyed)return;if(!host.isConnected){shutdown();return;}if(!visible){animation=requestAnimationFrame(frame);return;}if(!down&&!mq.matches){group.rotation.y+=.0022;group.rotation.x+=(mouseY*.35+.18-group.rotation.x)*.025;group.rotation.z+=(mouseX*.10-.04-group.rotation.z)*.03;}renderer.render(scene,camera);updateLabels();animation=requestAnimationFrame(frame);}
