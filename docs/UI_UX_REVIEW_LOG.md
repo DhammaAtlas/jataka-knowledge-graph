@@ -1,0 +1,65 @@
+# Jātaka Cosmos — full UI/UX engineering log
+22 December 2026 | Released on main and both public websites
+
+## Project and scope
+An interactive, Sinhala-first heritage library and citation-linked knowledge graph for the Jātaka tales. The goal is a warm, scholarly and family-friendly Sri Lankan storybook, not a generic AI dashboard.
+
+- Repository: https://github.com/DhammaAtlas/jataka-knowledge-graph
+- Live ChatGPT Site: https://jataka-cosmos.laceypigeon64.chatgpt.site/
+- GitHub Pages: https://dhammaatlas.github.io/jataka-knowledge-graph/
+- Full-text provisional reader (Sinhala): https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja28&lang=si#reader
+- Full-text provisional reader (English): https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja28&lang=en#reader
+- Summary-only example: https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja3&lang=si#reader
+- Report: https://github.com/DhammaAtlas/jataka-knowledge-graph/blob/main/graph/verification_report.json
+
+## Released UI/UX changes
+| Previous problem | Implemented | Validation |
+|---|---|---|
+| Reader misaligned to right, empty left | Centered responsive physical book stage, balanced margins, desktop spreads and mobile single pages | Native desktop/mobile viewport checks |
+| Cramped internal scrolling | Measured auto-pagination preserving text, splitting at whitespace or complete Unicode graphemes | All paginated leaves fit at 1280,1920,390px |
+| Static scene swap | StPageFlip 2.0.7 MIT, real corner-drag curl, paper/spine shading, covers, keyboard and touch controls | Native Chrome CDP actual corner drag and keyboard turn passed |
+| Navigation trap | Back to Library, Prev/Next Book, language switch, deep link and reading-position continuity | Reader navigation, family and source regression tests |
+| Dark brown stripes | Warm ivory/sand #FAF6EE/#F3ECE0, cream pages, terracotta, ochre, rich espresso text; optional candlelit night mode | Default day, saved theme, responsive layout |
+| Flat hero | Interactive illustrated cover and featured-book carousel; true Three.js WebGL story sphere, gold nodes and theme orbits | Actual WebGL star clicked in headless Chromium; 2D and keyboard fallback verified |
+| Intrusive provenance notes | Compact unresolved-reading badge and expandable Source & Evidence area; separate canonical Pāli, commentary and catalogue lanes | All source evidence and four JA28 review flags preserved |
+| 550 titles difficult to navigate | Searchable source-backed catalogue; 30 indexed identities, 520 explicitly queued | No unverified story opens as invented narrative |
+
+## Architecture
+- Browser-native HTML/CSS/JavaScript ES modules, free static hosting; no paid inference runtime.
+- web/app.mjs: language/selection state, homepage, shelf, reading and evidence controls.
+- web/physical-book.mjs: StPageFlip, measured pagination, reduced-motion fallback, resize, keyboard.
+- web/puskola-book.mjs: source-bounded full reader, scenes, facsimiles, line-review records and uncertainty details.
+- web/reader.css: centered spreads, page sizing, typography and navigation.
+- web/hero-constellation.mjs: Three.js scene, verified story/theme membership, raycasting, fallback.
+- web/hero.css: heritage palette, raised illustrated cover, hero composition.
+- web/heritage-model.mjs: catalogue, search, adjacent indexed stories.
+- web/stories.json, packs/catalogue/catalogue.json, graph/verification_report.json: explicit coverage/evidence status.
+- Vendored MIT StPageFlip 2.0.7 and Three.js 0.180.0, licences included.
+- scripts/browser-smoke.mjs and scripts/hero-smoke.mjs: actual Chromium regression tests. npm test and npm run build.
+
+## Release verification
+- Main commit: 9303e86e5fb503e26178e8ab2f4f8c1c0941c6be
+- Merged PR: https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/2
+- Feature CI https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51144383173 — passed.
+- PR CI https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51144399695 — passed.
+- Main CI https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51144733760 — passed.
+- Pages deploy https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51144733796 — passed.
+- 75 automated unit tests, source audit, build and native browser smoke at 1440/390 desktop/mobile passed; extra reader checks at 1280/1920.
+- 35/35 GitHub Pages URLs matched tested files exactly. ChatGPT Site: 33 exact responses plus 2 HTML responses exact after accounting for Cloudflare hosting-script injection.
+- Live JA28 Sinhala desktop reader advanced from page 8 to 10 of 22. Cloud preview used 2D fallback; actual WebGL/raycasting verified in real native Chromium.
+
+## Source scope and unfinished work
+- 550 numbered catalogue slots; 30 source-linked story identities; 520 queued. 126 canonical lines, 90 source references, 131 paragraph-linked commentary appearances.
+- JA28 Nandivisāla full-text provisional reader: 75 original Sinhala lines visually reviewed, four uncertain readings remain. Not a fully certified Sinhala edition.
+- 29 existing summary-only stories need upgrades. JA1 and JA3 source preparation: 52 English paragraphs, 8 canonical Pāli lines, 407 raw Sinhala OCR rows requiring proofreading. Do not present those public summaries as complete books.
+- New story bulk ingestion paused until the source quality gate. Illustrations are editorial AI story images, not historical evidence.
+
+## External AI review prompt
+Act as a world-class senior product designer, interaction designer, accessibility specialist and frontend architect. Review the actual Jātaka Cosmos live website, both desktop and mobile, and the repository against this release log. Aim for a bespoke, warm, accessible Sri Lankan illustrated heritage library. Avoid generic AI dashboards or proposals that change the source data.
+
+Inspect: (1) hero hierarchy, tactile cover and carousel, WebGL visual quality and accessible 2D fallback; (2) centered book and spread layout, natural pagination, Sinhala typography, text line lengths, page lighting, navigation, gestures and zoom; (3) shelf search, indexed/queued status and 550-title discovery; (4) warm palette, illustrations, mobile responsiveness and visual coherence; (5) source panel, historical vs editorial evidence and OCR uncertainty; (6) keyboard/focus, contrast, reduced motion, touch performance, language and reading-position continuity.
+
+Return a 1–10 score for design, readability, navigation, mobile, accessibility and performance; top 5–10 prioritized improvements with site observations/screenshots if available; proposed layout/interactions, technical approach, affected files, measurable acceptance criteria for each; actionable staged roadmap. Clearly distinguish defects from aesthetic preferences. Do not invent text, hide uncertainty, or modify live repositories. Provide a review I can give to Baba to implement next.
+
+## 7. Ongoing release-log policy
+Append a dated entry after each verified release with changed features/data, exact commit and PR, test results, deployment status for both live sites, current coverage and any remaining review limitations. Refresh the external-review brief when the UI changes. Keep old entries as history; do not label a candidate as live until verified. This file complements the machine-readable verification report and existing run history.
