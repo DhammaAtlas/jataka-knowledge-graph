@@ -4,9 +4,9 @@ import {readFile} from 'node:fs/promises';
 import {findStories,simplify,shapeGraph,readLocator,validateCorpus} from '../web/model.mjs';
 const corpus=validateCorpus(JSON.parse(await readFile(new URL('../web/stories.json',import.meta.url),'utf8')));
 test('the reviewed stories retain distinct edition numbers',()=>{
- assert.deepEqual(corpus.stories.map(s=>[s.id,s.sinhalaNumber]),[['ja1',1],['ja3',3],['ja4',4],['ja5',5],['ja6',6],['ja7',7],['ja8',8],['ja9',9],['ja10',10],['ja11',11],['ja12',16],['ja13',17],['ja14',18],['ja15',19],['ja16',20],['ja17',12],['ja18',21],['ja19',13],['ja20',22],['ja21',14],['ja22',23],['ja23',24],['ja24',15],['ja25',25],['ja316',308],['ja407',396],['ja547',541]]);
+ assert.deepEqual(corpus.stories.map(s=>[s.id,s.sinhalaNumber]),[['ja1',1],['ja3',3],['ja4',4],['ja5',5],['ja6',6],['ja7',7],['ja8',8],['ja9',9],['ja10',10],['ja11',11],['ja12',16],['ja13',17],['ja14',18],['ja15',19],['ja16',20],['ja17',12],['ja18',21],['ja19',13],['ja20',22],['ja21',14],['ja22',23],['ja23',24],['ja24',15],['ja25',25],['ja26',26],['ja316',308],['ja407',396],['ja547',541]]);
  assert.equal(readLocator('JA12',corpus.stories).sinhalaNumber,16);
- assert.equal(readLocator('ja26',corpus.stories),null);
+ assert.equal(readLocator('ja27',corpus.stories),null);
  assert.equal(readLocator('JA407',corpus.stories).sinhalaNumber,396);
  assert.equal(readLocator('ja516',corpus.stories),null);
  assert.equal(readLocator('JA547',corpus.stories).sinhalaNumber,541);
@@ -289,5 +289,18 @@ test('Tittha separates the canonical ford stanza from the commentary frame',()=>
  assert.deepEqual(s.characters.map(c=>c.evidence.paragraph),[18,17,18,17,2,2,4]);
  assert.doesNotMatch(s.familyExcerpt.en,/miracl|arahant|attainment/i);
  assert.match(s.contentNote.en,/not individual meditation advice/);
+ assert.match(s.caveats.en,/belong to the commentary/);
+});
+
+
+test('Mahiḷāmukha keeps canonical speech stanza distinct from its traditional story',()=>{
+ const s=readLocator('ja26',corpus.stories);
+ assert.equal(findStories(corpus.stories,'#026')[0].id,'ja26');
+ assert.equal(findStories(corpus.stories,'Mahilamukha')[0].id,'ja26');
+ assert.equal(findStories(corpus.stories,'මහිලාමුඛ')[0].id,'ja26');
+ assert.deepEqual(s.verse.segments.map(v=>v.ref),['ja26:1.1','ja26:1.2','ja26:1.3','ja26:1.4']);
+ assert.deepEqual(s.characters.map(c=>c.evidence.paragraph),[8,5,7,8,6,3,2,4,1]);
+ assert.doesNotMatch(s.familyExcerpt.en,/death|kill|attack|injur/i);
+ assert.match(s.contentNote.en,/not advice for handling a real animal/);
  assert.match(s.caveats.en,/belong to the commentary/);
 });

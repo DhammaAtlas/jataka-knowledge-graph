@@ -4255,6 +4255,272 @@
       }
     },
     {
+      "id": "ja26",
+      "sinhalaNumber": 26,
+      "title": {
+        "si": "මහිලාමුඛ ජාතකය",
+        "pi": "Mahiḷāmukhajātaka",
+        "en": "The Elephant Named Mahiḷāmukha"
+      },
+      "themes": [
+        {
+          "id": "wisdom",
+          "si": "ප්‍රඥාව",
+          "en": "Wisdom"
+        },
+        {
+          "id": "compassion",
+          "si": "කරුණාව",
+          "en": "Compassion"
+        },
+        {
+          "id": "patience",
+          "si": "ඉවසීම",
+          "en": "Patience"
+        }
+      ],
+      "familyExcerpt": {
+        "si": "මහිලාමුඛ ඇතා කලක් ඉතා මෘදු ගති ඇති සතෙකි. අවට අයගේ අයහපත් කතා ඇසීමෙන් ඌගේ හැසිරීම වෙනස් විය. නුවණැති ඇමැතිවරයා හේතුව විමසා, යහපත් අය ඇතා අසල කරුණාව හා ඉවසීම ගැන කතා කරන්නට සැලැස්වීය. කතාව අනුව ඇතා නැවත සන්සුන් විය. අප ඇසුරු කරන අයත් අප කතා කරන වචනත් අපගේ හැසිරීමට බලපායි.",
+        "en": "Mahiḷāmukha was a gentle elephant. In this traditional story, hearing unkind talk changed his behaviour. A wise minister investigated and invited kind people to speak nearby about compassion and patience. The elephant became gentle again. Our words and the company we keep can influence how we behave."
+      },
+      "summaries": {
+        "si": "අටුවාවේ වර්තමාන කතාවේ දේවදත්ත වෙත ගිය මිතුරකුගේ ආරාධනාවෙන් එක් භික්ෂුවක් එහි ආහාර ගැනීමට පුරුදු විය. බුදුන් වහන්සේ එම භික්ෂුවට අයහපත් බලපෑමට ලක්වීම ගැන පෙන්වා දුන් බව කතාව කියයි. අතීත කතාවේ බ්‍රහ්මදත්ත රජුගේ මහිලාමුඛ නම් මෘදු ගති ඇති ඇතා රාත්‍රියේ අයහපත් පිරිසකගේ කතා අසා දරුණු ගති ඇති වී මිනිසුන්ට හානි කළේය. ඇමැතිවරයා හේතුව විමසා යහපත් අය ඇතා අසල ඉවසීම හා කරුණාව ගැන කතා කිරීමට සැලැස්වීය. ඇතා නැවත මෘදු ගති ඇති වූ බව අටුවාව විස්තර කරයි. අවසානයේ ඇතා එම භික්ෂුව ලෙසත්, රජු ආනන්ද තෙරුන් ලෙසත්, ඇමැතිවරයා බෝසතාණන් ලෙසත් සම්ප්‍රදායිකව හඳුන්වයි.",
+        "en": "The commentary’s present-life frame describes a monk influenced by a friend to eat at Devadatta’s monastery. The Buddha is said to explain that the monk has often been influenced by companions. In the past-life account, King Brahmadatta’s gentle elephant Mahiḷāmukha overhears harmful talk, becomes aggressive and causes deaths. A wise minister investigates the change and invites good people to speak about restraint, patience and compassion nearby. The traditional narrative says the elephant becomes gentle again. The closing commentary identifies the elephant with the monk, the king with Ānanda and the minister with the Bodhisatta."
+      },
+      "question": {
+        "si": "යහළුවකු අයහපත් වචන කී විට අපට කරුණාවෙන් සහ ඉවසීමෙන් වෙනත් ආකාරයකින් හැසිරීමට හැක්කේ කෙසේද?",
+        "en": "When a friend speaks unkindly, how can we choose a kinder response and be a good influence?"
+      },
+      "contentNote": {
+        "si": "සම්පූර්ණ අටුවා කතාවෙහි සතකුගේ දරුණු හැසිරීම හා මිනිසුන්ගේ මරණ සඳහන් වේ. පවුලේ කියවීම ඒ විස්තර නොගෙන යහපත් ඇසුර හා කරුණාවට අවධානය දෙයි. මෙය සැබෑ සතුන් හැසිරවීමේ උපදෙසක් නොවේ.",
+        "en": "The fuller commentary mentions animal aggression and human deaths. The family excerpt omits these details and focuses on good company and compassion. This is not advice for handling a real animal."
+      },
+      "caveats": {
+        "si": "පාලි ගාථාවේ අයහපත් හා යහපත් වචන ඇසීමෙන් ඇතාගේ හැසිරීම වෙනස් වූ අයුරු සඳහන් වේ. රජු, ඇමැතිවරයා, භික්ෂුව හා සම්ප්‍රදායික අනන්‍යතා අටුවාවට අයත් වේ. මෙය අලුතින් ලියූ අධ්‍යාපනික සාරාංශයකි; සත්ත්ව හැසිරීම පිළිබඳ විද්‍යාත්මක තහවුරු කිරීමක් හෝ ඉතිහාසික අනන්‍යතා තහවුරු කිරීමක් නොවේ.",
+        "en": "The canonical stanza contrasts the elephant’s behaviour after hearing harmful and restrained speech. The named people, plot details and traditional identifications belong to the commentary. These original educational summaries establish neither a scientific account of animal behaviour nor historical identities."
+      },
+      "sources": [
+        {
+          "kind": "pali",
+          "title": "SuttaCentral · Mahāsaṅgīti edition (Bilara)",
+          "url": "https://suttacentral.net/ja26/pli/ms",
+          "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja26_root-pli-ms.json",
+          "locator": "Complete four-line stanza ja26:1.1–1.4; excludes closing formula.",
+          "license": "CC0-1.0",
+          "sha256": "49099679122f9bf03a130e146bab5a3aa047be25efc02afa78ec8fd8f26ccf7f"
+        },
+        {
+          "kind": "commentary",
+          "title": "Robert Chalmers (trans.), The Jātaka I (1895), SuttaCentral 2016 archive",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja26.html",
+          "pin_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja26.html",
+          "locator": "Chalmers I, story 26; archive Pāli markers 186–188, English 68–69; present-life frame ¶1–4, past narrative ¶5–12, traditional identifications ¶13.",
+          "license": "1895 English translation: public domain. Archived witness linked, not reproduced.",
+          "fingerprint": "sc2016-story-content-v1",
+          "archive_title": "26. Mahilamukha Jātaka",
+          "archive_pali_markers": [
+            186,
+            187,
+            188
+          ],
+          "archive_english_markers": [
+            68,
+            69
+          ],
+          "archive_paragraph_count": 13,
+          "sha256": "7d864b96289c75dac92dec458fe0e206177bab1854a096e6ee71f8bc631e1514"
+        },
+        {
+          "kind": "sinhala_catalog",
+          "title": "University of Sri Jayewardenepura · Pansiyapanas Jātaka index",
+          "url": "https://dr.lib.sjp.ac.lk/handle/123456789/2176",
+          "pin_url": "https://www.sjp.ac.lk/buddhism/download-buddhist-555-jathaka-katha-free-pdf/",
+          "locator": "University index no. 026, Mahila muka.pdf Jathakaya",
+          "license": "Link-only: modern Sinhala edition and scan redistribution rights unverified.",
+          "sha256": "e3c5a2719814caa5be311db61a570f7aa2a4d88470b144c58ead6334c21069c1",
+          "fingerprint": "usj-catalogue-row-v1"
+        }
+      ],
+      "characters": [
+        {
+          "id": "minister-ja26",
+          "name": {
+            "si": "නුවණැති ඇමැතිවරයා",
+            "en": "Wise minister"
+          },
+          "role": {
+            "si": "ඇතාගේ හැසිරීම වෙනස් වූ හේතුව විමසා යහපත් ඇසුරක් යෝජනා කරයි.",
+            "en": "Investigates the change in the elephant and recommends good company."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 26, archived commentary paragraph 8.",
+          "evidence": {
+            "paragraph": 8,
+            "sha256": "5c9ed359cdcced30680aa37076734cdbbfd1f57760dc3c4f432e364b010ab670"
+          }
+        },
+        {
+          "id": "elephant-ja26",
+          "name": {
+            "si": "මහිලාමුඛ ඇතා",
+            "en": "Mahiḷāmukha elephant"
+          },
+          "role": {
+            "si": "මුලින් කිසිවකුට හිංසා නොකරන ඇතා ලෙස හඳුන්වයි.",
+            "en": "Introduced as a gentle royal elephant."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 26, archived commentary paragraph 5.",
+          "evidence": {
+            "paragraph": 5,
+            "sha256": "78a638ff5ac4f4cd44aab79db3c85cb316496fab8e16f598c249d3871d989b28"
+          }
+        },
+        {
+          "id": "king-ja26",
+          "name": {
+            "si": "බ්‍රහ්මදත්ත රජු",
+            "en": "King Brahmadatta"
+          },
+          "role": {
+            "si": "ඇතාගේ හැසිරීම විමසන්නැයි ඇමැතිවරයාට පවරයි.",
+            "en": "Asks the minister to investigate the elephant’s changed behaviour."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 26, archived commentary paragraph 7.",
+          "evidence": {
+            "paragraph": 7,
+            "sha256": "083daffeedea883e60f390c75e9ec3bb537112ea02c71d9bb2dec1b46db2dc81"
+          }
+        },
+        {
+          "id": "wise-visitors-ja26",
+          "name": {
+            "si": "යහපත් අමුත්තෝ",
+            "en": "Wise visitors"
+          },
+          "role": {
+            "si": "ඉවසීම, මෛත්‍රිය හා කරුණාව ගැන කතා කරති.",
+            "en": "Speak of patience, kindness and mercy."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 26, archived commentary paragraph 8.",
+          "evidence": {
+            "paragraph": 8,
+            "sha256": "5c9ed359cdcced30680aa37076734cdbbfd1f57760dc3c4f432e364b010ab670"
+          }
+        },
+        {
+          "id": "bad-company-ja26",
+          "name": {
+            "si": "නරක ඇසුර",
+            "en": "Harmful companions"
+          },
+          "role": {
+            "si": "ඇතා අසල කතා කළ පිරිසේ අයහපත් වචන ඌට බලපෑ බව කතාව දක්වයි.",
+            "en": "Their harmful talk influences the elephant in the traditional story."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 26, archived commentary paragraph 6.",
+          "evidence": {
+            "paragraph": 6,
+            "sha256": "2923b4feda1b62eae23316f4bbcf21f6215d5723377cf469afc68db9f77ab6c7"
+          }
+        },
+        {
+          "id": "monk-ja26",
+          "name": {
+            "si": "භික්ෂුව",
+            "en": "Monk"
+          },
+          "role": {
+            "si": "මිතුරාගේ නැවත නැවත කළ ආරාධනාව පිළිගනී.",
+            "en": "Accepts his friend’s repeated invitation."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 26, archived commentary paragraph 3.",
+          "evidence": {
+            "paragraph": 3,
+            "sha256": "433f2ff3a2466ccc5e45b2c5b9f050dacd66315c765f1eac475841c065222c8f"
+          }
+        },
+        {
+          "id": "friend-ja26",
+          "name": {
+            "si": "මිතුරු භික්ෂුව",
+            "en": "Monk’s friend"
+          },
+          "role": {
+            "si": "අනෙක් භික්ෂුව තම ස්ථානයට ආරාධනා කරයි.",
+            "en": "Invites the other monk to his monastery."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 26, archived commentary paragraph 2.",
+          "evidence": {
+            "paragraph": 2,
+            "sha256": "3b33ca1eed9b3acd9212c0a1679917781d26260b1aae0f365765fce4550e8536"
+          }
+        },
+        {
+          "id": "buddha-ja26",
+          "name": {
+            "si": "බුදුන් වහන්සේ",
+            "en": "Buddha"
+          },
+          "role": {
+            "si": "භික්ෂුවට ඇසුරෙන් ඇතිවන බලපෑම පෙන්වා අතීත කතාව කියයි.",
+            "en": "Explains the influence of company through the past-life account."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 26, archived commentary paragraph 4.",
+          "evidence": {
+            "paragraph": 4,
+            "sha256": "ae1132bfd7c754b17d09e206e84fde5da3194478f22ffcd2a78a58b38d5a589c"
+          }
+        },
+        {
+          "id": "devadatta-ja26",
+          "name": {
+            "si": "දේවදත්ත",
+            "en": "Devadatta"
+          },
+          "role": {
+            "si": "වර්තමාන කතාවේ ලාභ හා ගෞරව ලැබූ භික්ෂුව ලෙස සඳහන් වේ.",
+            "en": "Described as receiving gain and honour in the present-life frame."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 26, archived commentary paragraph 1.",
+          "evidence": {
+            "paragraph": 1,
+            "sha256": "39f0ab6284556c95a276e0859bbf8d383ab6fd73303ee49b1db07e76e680f8ae"
+          }
+        }
+      ],
+      "verse": {
+        "ref": "ja26:1.1",
+        "segments": [
+          {
+            "ref": "ja26:1.1",
+            "text": "“Purāṇacorāna vaco nisamma, "
+          },
+          {
+            "ref": "ja26:1.2",
+            "text": "Mahiḷāmukho pothayamanvacārī; "
+          },
+          {
+            "ref": "ja26:1.3",
+            "text": "Susaññatānañhi vaco nisamma, "
+          },
+          {
+            "ref": "ja26:1.4",
+            "text": "Gajuttamo sabbaguṇesu aṭṭhā”ti. "
+          }
+        ],
+        "text": "“Purāṇacorāna vaco nisamma,\nMahiḷāmukho pothayamanvacārī;\nSusaññatānañhi vaco nisamma,\nGajuttamo sabbaguṇesu aṭṭhā”ti.",
+        "scope": "selected_complete_stanza"
+      }
+    },
+    {
       "id": "ja316",
       "sinhalaNumber": 308,
       "title": {

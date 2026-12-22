@@ -184,3 +184,8 @@ The Ja 547 English alignment checks the named Ancient Buddhist Texts HTML releas
 - [Mahāsaṅgīti Pāli](https://suttacentral.net/ja25/pli/ms) and [Sujato translation](https://suttacentral.net/ja25/en/sujato): complete four-line stanza 1.1–1.4 concerning changing fords and the milk-rice comparison; title and closing formula excluded.
 - [Chalmers I, story 25](https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja25.html): archive Pāli markers 183–185, English 65–66; 21 paragraphs. Present-life meditation frame ¶1–15, past horse narrative ¶16–20, traditional identities ¶21. Actor pins 18,17,18,17,2,2,4. Neither the narrative’s miracle nor attainment is independently historically asserted.
 - [USJ item 2175](https://dr.lib.sjp.ac.lk/handle/123456789/2175) is literally indexed as 025 Thirtha Jathakaya; modern Sinhala scan link-only.
+
+### Mahiḷāmukha Jātaka (Ja 26 / Sinhala 026)
+- [Mahāsaṅgīti Pāli](https://suttacentral.net/ja26/pli/ms) and [Sujato translation](https://suttacentral.net/ja26/en/sujato): complete four-line stanza 1.1–1.4, about the influence of harmful and restrained speech. Closing formula excluded.
+- [Chalmers I, story 26](https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja26.html): archive Pāli markers 186–188, English 68–69, 13 paragraphs. Present frame ¶1–4, past narrative ¶5–12, traditional identifications ¶13. Actor pins 8,5,7,8,6,3,2,4,1. No historical identity or animal-behaviour claim.
+- [USJ item 2176](https://dr.lib.sjp.ac.lk/handle/123456789/2176): literal catalogue row 026 Mahila muka.pdf Jathakaya; modern Sinhala scan link-only.

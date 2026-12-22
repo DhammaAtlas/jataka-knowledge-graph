@@ -39,3 +39,5 @@
 - 2026-12-22: Ājañña (Ja 24 / Sinhala 015) adds four exact Pāli lines, three pinned sources and five paragraph-scoped appearances. Commentary explicitly refers to Ja23, not a duplicate identity; family excerpt focuses on cooperation and proper governance.
 
 - 2026-12-22: Tittha (Ja 25 / Sinhala 025) adds four complete canonical Pāli lines, three source receipts and seven paragraph-pinned character appearances. Family clip focuses on patient investigation and adapting an approach; the commentary’s meditation and attainment narrative remains a separate traditional layer.
+
+- 2026-12-22: Mahiḷāmukha (Ja 26 / Sinhala 026) adds four exact Pāli lines, three source receipts and nine paragraph-scoped appearances. The original family excerpt emphasizes kind speech, good company and patient inquiry; the optional fuller summary mentions harm non-graphically.

@@ -255,6 +255,16 @@
       "source_receipts": 3,
       "paragraph_pinned_appearances": 7,
       "review_note": "Literal USJ 025 Thirtha; canonical Ja25. Separate the ford stanza from commentary present-life meditation narrative and traditional identities. Family excerpt addresses flexible teaching, not personal meditation advice."
+    },
+    {
+      "id": "ja26",
+      "status": "source_verified",
+      "title": "Mahiḷāmukhajātaka",
+      "sinhala_catalog_no": 26,
+      "exact_pali_segments": 4,
+      "source_receipts": 3,
+      "paragraph_pinned_appearances": 9,
+      "review_note": "Literal USJ 026 Mahila muka.pdf Jathakaya; canonical Ja26. Canonical speech-and-behaviour stanza distinguished from traditional narrative. Family excerpt omits harm and is not animal handling advice."
     }
   ]
 }
