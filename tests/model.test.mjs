@@ -4,9 +4,9 @@ import {readFile} from 'node:fs/promises';
 import {findStories,simplify,shapeGraph,readLocator,validateCorpus} from '../web/model.mjs';
 const corpus=validateCorpus(JSON.parse(await readFile(new URL('../web/stories.json',import.meta.url),'utf8')));
 test('the reviewed stories retain distinct edition numbers',()=>{
- assert.deepEqual(corpus.stories.map(s=>[s.id,s.sinhalaNumber]),[['ja1',1],['ja3',3],['ja4',4],['ja5',5],['ja6',6],['ja7',7],['ja8',8],['ja9',9],['ja10',10],['ja11',11],['ja12',16],['ja13',17],['ja14',18],['ja15',19],['ja16',20],['ja17',12],['ja18',21],['ja19',13],['ja20',22],['ja316',308],['ja407',396],['ja547',541]]);
+ assert.deepEqual(corpus.stories.map(s=>[s.id,s.sinhalaNumber]),[['ja1',1],['ja3',3],['ja4',4],['ja5',5],['ja6',6],['ja7',7],['ja8',8],['ja9',9],['ja10',10],['ja11',11],['ja12',16],['ja13',17],['ja14',18],['ja15',19],['ja16',20],['ja17',12],['ja18',21],['ja19',13],['ja20',22],['ja21',14],['ja316',308],['ja407',396],['ja547',541]]);
  assert.equal(readLocator('JA12',corpus.stories).sinhalaNumber,16);
- assert.equal(readLocator('ja21',corpus.stories),null);
+ assert.equal(readLocator('ja22',corpus.stories),null);
  assert.equal(readLocator('JA407',corpus.stories).sinhalaNumber,396);
  assert.equal(readLocator('ja516',corpus.stories),null);
  assert.equal(readLocator('JA547',corpus.stories).sinhalaNumber,541);
@@ -228,5 +228,17 @@ test('Naḷapāna preserves Sinhala 022, native stanza and separate commentary m
  assert.deepEqual(s.characters.map(c=>c.evidence.paragraph),[1,1,7,4,8]);
  assert.doesNotMatch(s.familyExcerpt.en,/ogre|miraculously/);
  assert.match(s.contentNote.en,/imaginary water-ogre/);
+ assert.match(s.caveats.en,/belong to the commentary/);
+});
+
+test('Kuruṅgamiga preserves Sinhala 014, exact stanza and scoped commentary',()=>{
+ const s=readLocator('ja21',corpus.stories);
+ assert.equal(findStories(corpus.stories,'#014')[0].id,'ja21');
+ assert.equal(findStories(corpus.stories,'Kurungamiga')[0].id,'ja21');
+ assert.equal(findStories(corpus.stories,'කුරංගමිග')[0].id,'ja21');
+ assert.deepEqual(s.verse.segments.map(v=>v.ref),['ja21:1.1','ja21:1.2','ja21:1.3','ja21:1.4']);
+ assert.deepEqual(s.characters.map(c=>c.evidence.paragraph),[1,1,2,3,3]);
+ assert.doesNotMatch(s.familyExcerpt.en,/hunter|hunting/);
+ assert.match(s.contentNote.en,/hunting/);
  assert.match(s.caveats.en,/belong to the commentary/);
 });

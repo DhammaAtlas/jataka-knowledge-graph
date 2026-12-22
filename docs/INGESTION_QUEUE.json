@@ -205,6 +205,16 @@
       "source_receipts": 3,
       "paragraph_pinned_appearances": 5,
       "review_note": "USJ literal 022, canonical Ja 20. Footprint and reed stanza separated from the commentary’s animal characters and miracle. Family excerpt omits the threat."
+    },
+    {
+      "id": "ja21",
+      "status": "source_verified",
+      "title": "Kuruṅgamigajātaka",
+      "sinhala_catalog_no": 14,
+      "exact_pali_segments": 4,
+      "source_receipts": 3,
+      "paragraph_pinned_appearances": 5,
+      "review_note": "Literal USJ 014, canonical Ja 21; distinguish similarly named USJ 199. Exact stanza separated from the hunter narrative and traditional identities; family excerpt omits hunting."
     }
   ]
 }

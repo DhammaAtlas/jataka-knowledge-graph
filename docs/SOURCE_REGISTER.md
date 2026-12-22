@@ -158,3 +158,9 @@ The Ja 547 English alignment checks the named Ancient Buddhist Texts HTML releas
 - [Mahāsaṅgīti Pāli Ja 20](https://suttacentral.net/ja20/pli/ms) and [Sujato translation](https://suttacentral.net/ja20/en/sujato): exact stanza 1.1–1.4, excluding closing lines and the Sīlavagga summary. Tracks entering water and drinking through a reed are canonical; the animal plot is not.
 - [Chalmers I, story 20](https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja20.html): archived English markers 55–56, Pāli 170–172, thirteen paragraphs; five appearances pinned at 1, 1, 7, 4, 8. Paragraph 13 contains traditional identifications; the reed miracle is commentary, not observed history.
 - [USJ record](https://dr.lib.sjp.ac.lk/handle/123456789/2172): literal **022 Nalapana Jathakaya**. Catalogue only; modern Sinhala scan remains link-only. Original bilingual educational retellings.
+
+### Kuruṅgamiga (Ja 21 / Sinhala 014)
+
+- [Mahāsaṅgīti Pāli Ja 21](https://suttacentral.net/ja21/pli/ms) and [Sujato translation](https://suttacentral.net/ja21/en/sujato): complete stanza 1.1–1.4; not its closing formula.
+- [Chalmers I, story 21](https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja21.html): Pāli waypoints 173–174, English 58, six paragraphs; five appearances scoped to paragraphs 1, 1, 2, 3, 3. Paragraph 6 records traditional identities, not historicity.
+- [USJ catalogue record](https://dr.lib.sjp.ac.lk/handle/123456789/2164): literal **014 Kurunga miga Jathakaya** (not similarly titled 199); modern Sinhala edition remains link-only. Original bilingual retellings.

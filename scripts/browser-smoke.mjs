@@ -306,4 +306,16 @@ assert.ok(await evalJS("document.querySelector('#family-story-text').textContent
 await evalJS("document.querySelector('[aria-controls=family-story-text]').click()");
 assert.equal(await evalJS("document.querySelector('#family-story-text').dataset.reading"),'full');
 console.log('Ja20: Sinhala 022, exact stanza and commentary evidence, family reader checked');
+await command('Page.navigate',{url:new URL('?story=ja21&lang=si',origin).href});
+await wait("document.querySelector('#reader blockquote small')?.textContent==='ja21:1.1'");
+assert.ok(await evalJS("document.querySelector('#reader .catalog-code').textContent.includes('014')"));
+assert.equal(await evalJS("document.querySelector('#family-story-text').dataset.reading"),'excerpt');
+assert.ok(await evalJS('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));
+await evalJS("document.querySelector('[data-character]').click()");
+assert.equal(await evalJS("document.querySelector('[data-evidence-paragraph]')?.dataset.evidenceParagraph"),'1');
+await evalJS("document.querySelector('#lang').click()");
+assert.ok(await evalJS("document.querySelector('#family-story-text').textContent.includes('unusual way')"));
+await evalJS("document.querySelector('[aria-controls=family-story-text]').click()");
+assert.equal(await evalJS("document.querySelector('#family-story-text').dataset.reading"),'full');
+console.log('Ja21: Sinhala 014, native stanza and scoped commentary checked');
 socket.close();

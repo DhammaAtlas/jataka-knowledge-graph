@@ -28,3 +28,5 @@
 - 2026-12-22: Matakabhatta (Ja 18 / Sinhala 021) adds four exact native Pāli lines, three source receipts and four paragraph-pinned appearances. A gentle family excerpt and bilingual note separate the omitted animal harm from the optional fuller reading.
 - 2026-12-22: Āyācitabhatta (Ja 19 / Sinhala 013) adds four exact Pāli lines, three source receipts and four commentary appearance pins. The original family excerpt introduces the monks’ question without describing animal harm.
 - 2026-12-22: Naḷapāna (Ja 20 / Sinhala 022) adds four exact canonical lines, three source receipts and five paragraph-pinned appearances. The commentary miracle and water-ogre stay separate from the canonical stanza; the family excerpt omits the threat.
+
+- 2026-12-22: Kuruṅgamiga (Ja 21 / Sinhala 014) adds four exact Pāli lines, three source receipts and five paragraph-pinned appearances. The family excerpt focuses on noticing unusual fruit and choosing another tree; the hunter narrative and traditional identities remain commentary.

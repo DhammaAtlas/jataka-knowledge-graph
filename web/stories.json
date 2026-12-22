@@ -3239,6 +3239,197 @@
       }
     },
     {
+      "id": "ja21",
+      "sinhalaNumber": 14,
+      "title": {
+        "si": "කුරංගමිග ජාතකය",
+        "pi": "Kuruṅgamigajātaka",
+        "en": "The Watchful Antelope"
+      },
+      "themes": [
+        {
+          "id": "wisdom",
+          "si": "ප්‍රඥාව",
+          "en": "Wisdom"
+        },
+        {
+          "id": "mindfulness",
+          "si": "සිහිය",
+          "en": "Mindfulness"
+        }
+      ],
+      "familyExcerpt": {
+        "si": "වනයේ පලතුරු සොයා යන මුවෙක් ගසක් අසලට පැමිණියේය. වෙනදා මෙන් නොව පලතුරු අමුතු විදිහකට වැටෙන බව ඔහු දුටුවේය. වහාම ළඟට නොගොස් හොඳින් නිරීක්ෂණය කළ ඔහු වෙනත් ගසක් වෙත යෑමට තීරණය කළේය.",
+        "en": "An antelope came to a tree to look for fruit. He noticed that the fruit was falling in an unusual way. Instead of rushing forward, he looked carefully and decided to find another tree."
+      },
+      "summaries": {
+        "si": "අටුවාව අනුව බ්‍රහ්මදත්ත රජුගේ සමයේ බෝසතාණෝ මුවකු ලෙස වනයේ වාසය කළහ. දඩයක්කාරයෙක් ගසක සැඟවී මුවා ළඟට කැඳවීමට පලතුරු පහළට දැමීය. මුවා අසාමාන්‍ය සිදුවීම නිරීක්ෂණය කර සැඟවී සිටි මිනිසා දැක ගත්තේය. වෙනත් ගසකට යන බව ගාථාවකින් කියා ඔහු ආරක්ෂිතව පිටව ගියේය. අටුවාවේ අවසානයේ දඩයක්කාරයා දේවදත්ත ලෙසත් මුවා බෝසතාණන් ලෙසත් සම්ප්‍රදායිකව හඳුන්වා දෙයි.",
+        "en": "In the commentary, the Bodhisatta lives as an antelope during Brahmadatta’s reign. A hunter hides in a tree and drops fruit to lure him closer. The antelope notices the unusual falling fruit, spots the hidden man, and chooses another tree. He escapes. The concluding commentary traditionally identifies the hunter with Devadatta and the antelope with the Bodhisatta."
+      },
+      "question": {
+        "si": "හුරුපුරුදු තැනක වුවත් අමුතු දෙයක් දුටුවොත්, එය ආරක්ෂිතදැයි විමසීමට ඔබ කළ හැක්කේ කුමක්ද?",
+        "en": "If something unusual happens even in a familiar place, how can you pause and check whether it is safe?"
+      },
+      "contentNote": {
+        "si": "සම්පූර්ණ කතාවේ දඩයම් කිරීම හා මුවාට සිදුවිය හැකි හානිය ගැන සඳහන් වේ. පවුලේ කියවීමේ කොටස ඒ විස්තර නොදක්වයි.",
+        "en": "The fuller story includes hunting and a threat to the antelope. The family excerpt leaves those details out."
+      },
+      "caveats": {
+        "si": "මෙය අටුවාව ඇසුරින් අලුතින් ලියූ සාරාංශයකි. පාලි ගාථාවේ මුවා අසාමාන්‍ය පලතුරු පිළිබඳව කියා වෙනත් ගසකට යන බව දක්වයි. දඩයක්කාරයා, බ්‍රහ්මදත්ත රජු හා චරිත හඳුන්වාදීම් අටුවාවේ සම්ප්‍රදායික විස්තර මිස තහවුරු කළ ඉතිහාසය නොවේ.",
+        "en": "These are original retellings of the commentary. The canonical stanza describes the antelope rejecting the unusual fruit and choosing another tree; the hunter, Brahmadatta and traditional identifications belong to the commentary, not established historical identities."
+      },
+      "sources": [
+        {
+          "kind": "pali",
+          "title": "SuttaCentral · Mahāsaṅgīti edition (Bilara)",
+          "url": "https://suttacentral.net/ja21/pli/ms",
+          "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja21_root-pli-ms.json",
+          "locator": "Complete four-line stanza ja21:1.1–1.4; excludes the closing formula.",
+          "license": "CC0-1.0",
+          "sha256": "9d11511a69682bcad0dd8dbccce8d64a6a25d9595779accdba223686834d6925"
+        },
+        {
+          "kind": "commentary",
+          "title": "Robert Chalmers (trans.), The Jātaka I (1895), SuttaCentral 2016 archive",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja21.html",
+          "pin_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja21.html",
+          "locator": "Chalmers I, story 21; archived English waypoint 58 and Pāli waypoints 173–174.",
+          "license": "1895 English translation: public domain. Archived witness linked, not reproduced.",
+          "fingerprint": "sc2016-story-content-v1",
+          "archive_title": "21. Kurunga Jātaka",
+          "archive_pali_markers": [
+            173,
+            174
+          ],
+          "archive_english_markers": [
+            58
+          ],
+          "archive_paragraph_count": 6,
+          "sha256": "352fbcf02a3c6624bcc3d7aa37a588c88c12ac7aa8f5f04c171d47521924a45f"
+        },
+        {
+          "kind": "sinhala_catalog",
+          "title": "University of Sri Jayewardenepura · Pansiyapanas Jātaka index",
+          "url": "https://dr.lib.sjp.ac.lk/handle/123456789/2164",
+          "pin_url": "https://www.sjp.ac.lk/buddhism/download-buddhist-555-jathaka-katha-free-pdf/",
+          "locator": "University index no. 014, Kurunga miga Jathakaya",
+          "license": "Link-only: modern Sinhala edition and scan redistribution rights unverified.",
+          "sha256": "9d825e0380dea075b554f312c17bfc63626460ec312a22bfead59b160d41d234",
+          "fingerprint": "usj-catalogue-row-v1"
+        }
+      ],
+      "characters": [
+        {
+          "id": "monks-ja21",
+          "name": {
+            "si": "භික්ෂූහු",
+            "en": "The monks"
+          },
+          "role": {
+            "si": "දේවදත්තගේ හැසිරීම ගැන සාකච්ඡා කරති.",
+            "en": "Discuss Devadatta’s conduct."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 21, archived commentary paragraph 1.",
+          "evidence": {
+            "paragraph": 1,
+            "sha256": "684573e06a1c9999ef36b92c231965234a57ca18ba6ef4faf2134e2ee3234207"
+          }
+        },
+        {
+          "id": "devadatta-ja21",
+          "name": {
+            "si": "දේවදත්ත",
+            "en": "Devadatta"
+          },
+          "role": {
+            "si": "අටුවාවේ වර්තමාන කතා රාමුවේ කතාබහට ලක් වෙයි.",
+            "en": "Is the subject of discussion in the commentary’s framing story."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 21, archived commentary paragraph 1.",
+          "evidence": {
+            "paragraph": 1,
+            "sha256": "684573e06a1c9999ef36b92c231965234a57ca18ba6ef4faf2134e2ee3234207"
+          }
+        },
+        {
+          "id": "brahmadatta-ja21",
+          "name": {
+            "si": "බ්‍රහ්මදත්ත රජු",
+            "en": "King Brahmadatta"
+          },
+          "role": {
+            "si": "අටුවාවේ පැරණි කතාව ඔහුගේ රාජ්‍ය සමයේ සිදු වන බව දක්වයි.",
+            "en": "The traditional setting places the tale during his reign."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 21, archived commentary paragraph 2.",
+          "evidence": {
+            "paragraph": 2,
+            "sha256": "5a9b756722a119f739fab79185a3a3b628cac40682632a8e026055aaef215aa8"
+          }
+        },
+        {
+          "id": "antelope-ja21",
+          "name": {
+            "si": "මුවා",
+            "en": "The antelope"
+          },
+          "role": {
+            "si": "අමුතු ලෙස වැටෙන පලතුරු දැක වෙනත් ගසකට යෑමට තීරණය කරයි.",
+            "en": "Notices the unusual falling fruit and chooses another tree."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 21, archived commentary paragraph 3.",
+          "evidence": {
+            "paragraph": 3,
+            "sha256": "b325e808eec289bc5aa3aeb586f6b20bbd784f97b25f487b874ba777987db8ce"
+          }
+        },
+        {
+          "id": "hunter-ja21",
+          "name": {
+            "si": "දඩයක්කාරයා",
+            "en": "The hunter"
+          },
+          "role": {
+            "si": "මුවා ළඟට කැඳවීමට ගසෙන් පලතුරු පහළට දමයි.",
+            "en": "Drops fruit from the tree to lure the antelope closer."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 21, archived commentary paragraph 3.",
+          "evidence": {
+            "paragraph": 3,
+            "sha256": "b325e808eec289bc5aa3aeb586f6b20bbd784f97b25f487b874ba777987db8ce"
+          }
+        }
+      ],
+      "verse": {
+        "ref": "ja21:1.1",
+        "segments": [
+          {
+            "ref": "ja21:1.1",
+            "text": "“Ñātametaṁ kuruṅgassa, "
+          },
+          {
+            "ref": "ja21:1.2",
+            "text": "yaṁ tvaṁ sepaṇṇi siyyasi; "
+          },
+          {
+            "ref": "ja21:1.3",
+            "text": "Aññaṁ sepaṇṇi gacchāmi, "
+          },
+          {
+            "ref": "ja21:1.4",
+            "text": "na me te ruccate phalan”ti. "
+          }
+        ],
+        "text": "“Ñātametaṁ kuruṅgassa,\nyaṁ tvaṁ sepaṇṇi siyyasi;\nAññaṁ sepaṇṇi gacchāmi,\nna me te ruccate phalan”ti.",
+        "scope": "selected_complete_stanza"
+      }
+    },
+    {
       "id": "ja316",
       "sinhalaNumber": 308,
       "title": {
