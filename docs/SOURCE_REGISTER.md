@@ -139,3 +139,8 @@ The historical WisdomLib URLs, normalized fingerprints and paragraph pins remain
 - [Mahāsaṅgīti Pāli Ja 17](https://suttacentral.net/ja17/pli/ms), complete stanza 1.1–1.4; headings and colophon excluded.
 - [Chalmers I, story 17](https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja17.html), eight normalized archive paragraphs, English waypoint 51 and Pāli waypoints 165–166. Paragraphs 1, 5 and 7 pin the five appearances. Paragraph 8 contains the traditional identifications; no shared historical identity is asserted.
 - [USJ Sinhala catalogue row 012](https://dr.lib.sjp.ac.lk/handle/123456789/2162), literal “012 Malutha Jathakaya”; scan linked only. USJ 021 is a different story, and canonical Ja 12 is USJ 016.
+
+### Matakabhatta (Ja 18 / Sinhala 021)
+- [Mahāsaṅgīti Pāli Ja 18](https://suttacentral.net/ja18/pli/ms), exact complete stanza 1.1–1.4. The fourth line ascribes grief to the one who kills; the canonical stanza does not narrate the goat’s past lives.
+- [Chalmers I, story 18](https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja18.html), English waypoints 52–53, Pāli 167–168, eleven normalized paragraphs. Paragraphs 4, 7 and 8 ground the four appearances; paragraph 11 contains a traditional identification only.
+- [USJ catalogue entry](https://dr.lib.sjp.ac.lk/handle/123456789/2171), literal `021 Mathaka Baktha Jathakaya`. The catalogue is a crosswalk, not authority to reproduce the modern Sinhala scan. The independent reading summaries are original.

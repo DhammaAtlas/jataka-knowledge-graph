@@ -2698,6 +2698,181 @@
       }
     },
     {
+      "id": "ja18",
+      "sinhalaNumber": 21,
+      "title": {
+        "si": "මතකභත්ත ජාතකය",
+        "pi": "Matakabhattajātaka",
+        "en": "The Feast for the Dead"
+      },
+      "themes": [
+        {
+          "id": "compassion",
+          "si": "කරුණාව",
+          "en": "Compassion"
+        },
+        {
+          "id": "non-harming",
+          "si": "අහිංසාව",
+          "en": "Non-harming"
+        }
+      ],
+      "familyExcerpt": {
+        "si": "ගඟ අසල සිටි එළුවෙක් මුලින් සිනාසී, පසුව හඬන්නට විය. ඒ දුටු සිසුහු හේතුව ඇසූහ. එළුවා කීවේ තම ගුරුවරයා ඉදිරියේ ඒ ගැන අසන්න කියාය. සිසුහු එළුවා සමඟ ගුරුවරයා වෙත ගියහ.",
+        "en": "By the river, a goat laughed and then began to cry. The students watching asked why. The goat asked them to bring the question to their teacher, so they went back together."
+      },
+      "summaries": {
+        "si": "මියගිය ඥාතීන් සිහි කිරීමට පූජාවක් සූදානම් කළ බමුණෙක් ඒ සඳහා එළුවකු තෝරා ගනී. එළුවා කතාවේදී මතක් කරන්නේ තමන් ද පෙර බවයක එවැනි ක්‍රියාවක් කළ බවයි. බමුණාත් ඒ වරදම කරගනු ඇතැයි සිතා එළුවා කරුණාවෙන් හඬයි. බමුණා එළුවා නිදහස් කළත්, පර්වතයක් අසල සිදුවන අනතුරකින් එළුවා මිය යයි. අටුවාවේ බෝසතාණන් වහන්සේ වෘක්ෂ දෙවියෙකු ලෙස පෙනී සිට ජීවිත හානියෙන් වැළකෙන්නැයි දේශනා කරති.",
+        "en": "A brahmin preparing a memorial offering chooses a goat for the rite. In the story, the goat recalls having done the same thing in a former life and cries out of compassion for the brahmin, who is about to repeat his mistake. The brahmin sets the goat free, but it dies in an accident near a rock. In the commentary, the Bodhisatta appears as a tree spirit and teaches the crowd not to take life."
+      },
+      "question": {
+        "si": "කාටවත් හානියක් නොකර, අපට ආදරය කළ කෙනෙකු සිහි කරන්න පුළුවන් විදි මොනවාද?",
+        "en": "How could we remember someone we love without harming anyone?"
+      },
+      "contentNote": {
+        "si": "සම්පූර්ණ කතාවේ සතුන් බිලි දීම සහ සතෙකු මිය යාම සඳහන් වේ. පවුලේ කියවීමට තෝරාගත් කොටස එම සිදුවීම් විස්තර නොකරයි.",
+        "en": "The fuller reading mentions animal sacrifice and an animal’s death. The family excerpt leaves out those events."
+      },
+      "caveats": {
+        "si": "මේ සාරාංශය අටුවාව ඇසුරින් අලුතින් ලියූවකි. පාලි ගාථාව ජීවිත හානියෙන් වැළකීම ගැනයි. පෙර භව හා වෘක්ෂ දෙවියා පිළිබඳ විස්තර අටුවා කතාවට අයත්ය; ඒවා තහවුරු කළ ඉතිහාස කරුණු නොවේ.",
+        "en": "These are original retellings from the commentary. The Pāli stanza discourages taking life. The past-life plot and the tree spirit belong to the commentary, not the canonical stanza or a verified historical record."
+      },
+      "sources": [
+        {
+          "kind": "pali",
+          "title": "SuttaCentral · Mahāsaṅgīti edition (Bilara)",
+          "url": "https://suttacentral.net/ja18/pli/ms",
+          "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja18_root-pli-ms.json",
+          "locator": "Complete four-line stanza ja18:1.1–1.4, excluding closing line ja18:2.1.",
+          "license": "CC0-1.0",
+          "sha256": "9b73e0106f1f5c4129a9362854797a7129eb674f6ffcca77806b29457be573a9"
+        },
+        {
+          "kind": "commentary",
+          "title": "Robert Chalmers (trans.), The Jātaka I (1895), SuttaCentral 2016 archive",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja18.html",
+          "pin_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja18.html",
+          "locator": "Chalmers I, story 18; archive English waypoints 52–53 and Pāli waypoints 167–168.",
+          "license": "1895 English translation: public domain. Archived witness linked, not reproduced.",
+          "fingerprint": "sc2016-story-content-v1",
+          "archive_title": "18. Matakabhatta Jātaka",
+          "archive_pali_markers": [
+            167,
+            168
+          ],
+          "archive_english_markers": [
+            52,
+            53
+          ],
+          "archive_paragraph_count": 11,
+          "sha256": "af4e75073b16b1a216427cac7636c4e184f2fd8fec0ab71bef9df84b739807f4"
+        },
+        {
+          "kind": "sinhala_catalog",
+          "title": "University of Sri Jayewardenepura · Pansiyapanas Jātaka index",
+          "url": "https://dr.lib.sjp.ac.lk/handle/123456789/2171",
+          "pin_url": "https://www.sjp.ac.lk/buddhism/download-buddhist-555-jathaka-katha-free-pdf/",
+          "locator": "University index no. 021, Mathaka Baktha Jathakaya",
+          "license": "Link-only: modern Sinhala edition and scan redistribution rights unverified.",
+          "sha256": "48c9d37334a5f55a58ffeee43895e15d02d92c0d6206b16f3547ccecb71adabb",
+          "fingerprint": "usj-catalogue-row-v1"
+        }
+      ],
+      "characters": [
+        {
+          "id": "goat-ja18",
+          "name": {
+            "si": "එළුවා",
+            "en": "The goat"
+          },
+          "role": {
+            "si": "සිනාසී පසුව හඬන එළුවාය.",
+            "en": "Laughs and then cries in front of the students."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 18, archived commentary paragraph 4.",
+          "evidence": {
+            "paragraph": 4,
+            "sha256": "5e0c44f14540c6a80c0740ecbf1f725d5beff6995f742074bb5022c034b0537c"
+          }
+        },
+        {
+          "id": "students-ja18",
+          "name": {
+            "si": "සිසුහු",
+            "en": "The students"
+          },
+          "role": {
+            "si": "එළුවා සිනාසුණේත් හැඬුවේත් ඇයිදැයි අසති.",
+            "en": "Ask why the goat laughed and cried."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 18, archived commentary paragraph 4.",
+          "evidence": {
+            "paragraph": 4,
+            "sha256": "5e0c44f14540c6a80c0740ecbf1f725d5beff6995f742074bb5022c034b0537c"
+          }
+        },
+        {
+          "id": "brahmin-ja18",
+          "name": {
+            "si": "බමුණා",
+            "en": "The brahmin"
+          },
+          "role": {
+            "si": "එළුවා නිදහස් කරයි.",
+            "en": "Sets the goat free."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 18, archived commentary paragraph 7.",
+          "evidence": {
+            "paragraph": 7,
+            "sha256": "31e0e63c4903e550185bc5b5d1763d617537685f241d27b4eb5a28942312c02e"
+          }
+        },
+        {
+          "id": "tree-spirit-ja18",
+          "name": {
+            "si": "වෘක්ෂ දෙවියා",
+            "en": "The tree spirit"
+          },
+          "role": {
+            "si": "ජීවිත හානියෙන් වැළකීම ගැන රැස්වූවන්ට දේශනා කරයි.",
+            "en": "Teaches the gathered people not to take life."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 18, archived commentary paragraph 8.",
+          "evidence": {
+            "paragraph": 8,
+            "sha256": "fafd2c67f018e4bd848c8c213233fdfc6108d884a42c41bf89b03f1d9d0433a1"
+          }
+        }
+      ],
+      "verse": {
+        "ref": "ja18:1.1",
+        "segments": [
+          {
+            "ref": "ja18:1.1",
+            "text": "“Evañce sattā jāneyyuṁ, "
+          },
+          {
+            "ref": "ja18:1.2",
+            "text": "dukkhāyaṁ jātisambhavo; "
+          },
+          {
+            "ref": "ja18:1.3",
+            "text": "Na pāṇo pāṇinaṁ haññe, "
+          },
+          {
+            "ref": "ja18:1.4",
+            "text": "pāṇaghātī hi socatī”ti. "
+          }
+        ],
+        "text": "“Evañce sattā jāneyyuṁ,\ndukkhāyaṁ jātisambhavo;\nNa pāṇo pāṇinaṁ haññe,\npāṇaghātī hi socatī”ti.",
+        "scope": "selected_complete_stanza"
+      }
+    },
+    {
       "id": "ja316",
       "sinhalaNumber": 308,
       "title": {

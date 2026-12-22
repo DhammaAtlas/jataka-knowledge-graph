@@ -4,9 +4,9 @@ import {readFile} from 'node:fs/promises';
 import {findStories,simplify,shapeGraph,readLocator,validateCorpus} from '../web/model.mjs';
 const corpus=validateCorpus(JSON.parse(await readFile(new URL('../web/stories.json',import.meta.url),'utf8')));
 test('the reviewed stories retain distinct edition numbers',()=>{
- assert.deepEqual(corpus.stories.map(s=>[s.id,s.sinhalaNumber]),[['ja1',1],['ja3',3],['ja4',4],['ja5',5],['ja6',6],['ja7',7],['ja8',8],['ja9',9],['ja10',10],['ja11',11],['ja12',16],['ja13',17],['ja14',18],['ja15',19],['ja16',20],['ja17',12],['ja316',308],['ja407',396],['ja547',541]]);
+ assert.deepEqual(corpus.stories.map(s=>[s.id,s.sinhalaNumber]),[['ja1',1],['ja3',3],['ja4',4],['ja5',5],['ja6',6],['ja7',7],['ja8',8],['ja9',9],['ja10',10],['ja11',11],['ja12',16],['ja13',17],['ja14',18],['ja15',19],['ja16',20],['ja17',12],['ja18',21],['ja316',308],['ja407',396],['ja547',541]]);
  assert.equal(readLocator('JA12',corpus.stories).sinhalaNumber,16);
- assert.equal(readLocator('ja18',corpus.stories),null);
+ assert.equal(readLocator('ja19',corpus.stories),null);
  assert.equal(readLocator('JA407',corpus.stories).sinhalaNumber,396);
  assert.equal(readLocator('ja516',corpus.stories),null);
  assert.equal(readLocator('JA547',corpus.stories).sinhalaNumber,541);
@@ -196,4 +196,14 @@ test('Māluta: Sinhala #012 and canonical Ja 12 do not collide',()=>{
  assert.deepEqual(s.verse.segments.map(v=>v.ref),['ja17:1.1','ja17:1.2','ja17:1.3','ja17:1.4']);
  assert.deepEqual(s.characters.map(c=>c.evidence.paragraph),[5,5,7,1,1]);
  assert.match(s.caveats.en,/not a general law of weather/);
+});
+
+test('Matakabhatta preserves Sinhala 021 and scoped non-harming evidence',()=>{
+ const s=readLocator('ja18',corpus.stories);
+ assert.equal(findStories(corpus.stories,'#021')[0].id,'ja18');
+ assert.deepEqual(s.verse.segments.map(v=>v.ref),['ja18:1.1','ja18:1.2','ja18:1.3','ja18:1.4']);
+ assert.deepEqual(s.characters.map(c=>c.evidence.paragraph),[4,4,7,8]);
+ assert.doesNotMatch(s.familyExcerpt.en,/sacrifice|\bdies\b|\bkills?\b/);
+ assert.match(s.contentNote.en,/animal sacrifice/);
+ assert.match(s.caveats.en,/belong to the commentary/);
 });
