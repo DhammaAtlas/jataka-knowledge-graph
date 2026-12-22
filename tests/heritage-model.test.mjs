@@ -1,7 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
-import {catalogueSlots,adjacentBooks,swipeDirection} from '../web/heritage-model.mjs';
+import {coverIdentity,catalogueSlots,adjacentBooks,swipeDirection} from '../web/heritage-model.mjs';
 const {stories}=JSON.parse(await readFile(new URL('../web/stories.json',import.meta.url),'utf8'));
 test('550 slots retain only existing verified Sinhala catalogue numbers and never infer an identity',()=>{
  const slots=catalogueSlots(stories);
@@ -45,4 +45,12 @@ test('search supports number and independent exact catalogue title without manuf
  assert.ok(searchCatalogueSlots(slots,'දුම්මේධ').some(s=>s.number===47));
  const queued=slots.find(x=>!x.story);
  assert.ok(searchCatalogueSlots(slots,queued.metadata.usj.label).includes(queued));
+});
+
+test('verified covers display Sinhala catalogue identity and never invent queued canonical IDs',()=>{
+ const known={id:'ja11',sinhalaNumber:16,title:{si:'කතාව',en:'Story',pi:'Jātaka'}};
+ assert.deepEqual(coverIdentity(known,'si'),{heading:'පන්සිය පනස් ජාතක පොත',number:'අංක 016',title:'කතාව'});
+ assert.equal(coverIdentity(known,'en').number,'JA11');
+ const pending={number:550,story:null,metadata:{sinhala_index:{title:'නාමාවලි මාතෘකාව'},usj:{label:'Catalogue witness'}}};
+ assert.equal(coverIdentity(pending,'si').number,'අංක 550');assert.equal(coverIdentity(pending,'en').number,'Catalogue 550');assert.equal(coverIdentity(pending,'si').title,'නාමාවලි මාතෘකාව');
 });

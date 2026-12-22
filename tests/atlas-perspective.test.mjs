@@ -1,7 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
-import {orbitStep,projectAtlas,themesInOtherStories} from '../web/atlas-perspective.mjs';
+import {orbitStep,projectAtlas,themesInOtherStories,commentaryLocator,characterSourceLinks} from '../web/atlas-perspective.mjs';
 import {shapeGraph,validateCorpus} from '../web/model.mjs';
 const {stories}=validateCorpus(JSON.parse(await readFile(new URL('../web/stories.json',import.meta.url),'utf8')));
 test('camera rotates story-scoped appearances without changing edges or citations',()=>{
@@ -23,4 +23,12 @@ test('theme navigation recommends real matching stories and never self-links',()
   assert.ok(matches.every(s=>s.id!==story.id&&s.themes.some(t=>t.id===theme.id)));
  }
  assert.ok(themesInOtherStories(stories,stories[0]).flatMap(x=>x.matches).some(s=>s.id==='ja3'));
+});
+
+test('localized atlas locator preserves exact pinned paragraph and distinct catalogue URL',()=>{
+ const story=stories.find(s=>s.id==='ja26'),c=story.characters.find(c=>c.id==='minister-ja26');
+ assert.equal(commentaryLocator(c,'si'),'චාමර්ස් I සංස්කරණය · කතාව 26 · පිරික්සූ අටුවා ඡේදය 8');assert.equal(commentaryLocator(c,'en'),c.locator);
+ assert.equal(commentaryLocator({...c,evidence:{paragraph:9}},'si'),c.locator);
+ assert.deepEqual(characterSourceLinks(story,c).map(s=>s.url),story.sources.filter(s=>['commentary','sinhala_catalog'].includes(s.kind)).map(s=>s.url));
+ assert.equal(characterSourceLinks({...story,sources:story.sources.filter(s=>s.kind!=='sinhala_catalog')},c).length,1);
 });

@@ -54,3 +54,18 @@ body{background-image:none;background:var(--deep)}.mast{border-bottom:1px solid 
 .hero .sky-evidence a{color:var(--btn-outline-text)}
 .cosmos-hover{background:#241912;color:#F5ECD8}
 @media(max-width:730px){.cosmos-toolbar button{padding:.35rem .48rem}.hero-preview-nav button{font-size:.76rem}.hero .manuscript{padding:.75rem}.cosmos-view-controls button{font-size:.72rem}}
+
+/* HTML labels are projected from actual WebGL stars, rather than painted into the canvas. */
+.cosmos-label-layer{position:absolute;inset:0;pointer-events:none;z-index:1;overflow:hidden}
+.cosmos-map-label{position:absolute;box-sizing:border-box;display:block;max-width:min(42%,185px);padding:2px 5px;border:1px solid #99734b;border-radius:4px;background:#241912;color:#fff1d7;font-weight:600;font-family:inherit;font-size:.68rem;line-height:1.42;text-align:left;overflow-wrap:anywhere;transition:opacity .15s;box-shadow:0 1px 4px #160d08}
+.cosmos-map-label.story{pointer-events:auto;cursor:pointer;min-height:20px}
+.cosmos-map-label.active{background:#2e241c;color:#ffe1a0;border:1px solid #e5b567;font-weight:700;z-index:2}
+.cosmos-map-label.virtue{background:#1e2c27;color:#dbf9e8;border-color:#7fb8a5}
+.cosmos-map-label.story:hover,.cosmos-map-label.story:focus-visible{outline:2px solid #ffe1a0;outline-offset:1px;opacity:1!important}
+.cosmos-hover{z-index:3}
+@media(max-width:730px){.cosmos-map-label{font-size:.62rem;max-width:min(43%,145px);padding:1px 4px}}
+@media(prefers-reduced-motion:reduce){.cosmos-map-label{transition:none}}
+.shelf-cover-identity{display:flex;flex-direction:column;gap:.25rem;min-width:0;overflow-wrap:anywhere}
+.shelf-cover-identity [data-cover-heading],.card [data-cover-heading]{font-size:.66rem;letter-spacing:normal;color:var(--text-secondary)}
+.shelf-cover-identity [data-cover-number]{font-weight:700;color:var(--text-primary)}
+.book-cover-front [data-cover-heading]{letter-spacing:0;overflow-wrap:anywhere}

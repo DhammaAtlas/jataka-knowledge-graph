@@ -79,7 +79,7 @@ export function renderBook(book,story,{lang,font,get,set,onScene}){
   if(scene.id==='teaching'){const related=e('details');related.append(e('summary',lang==='si'?'සංස්කාරක තේමා සබැඳි · ත්‍රිපිටකය':'Editorial thematic links · Tipiṭaka'));for(const rel of book.related){related.append(e('p',rel.ref+' · '+rel.label[lang]),link('Pāli ↗',rel.source_pali),document.createTextNode(' · '),link('සිංහල ↗',rel.source_sinhala));}margin.append(related);}
 
  }
- bookView=physicalBook({title:story.title[lang],subtitle:book.verse.ref,lang,chapters,coverImage:'./'+book.scenes[0].image,start:{scene:active,part:Number(get(partKey,'-1'))},onChange:meta=>{
+ bookView=physicalBook({story,title:story.title[lang],subtitle:book.verse.ref,lang,chapters,coverImage:'./'+book.scenes[0].image,start:{scene:active,part:Number(get(partKey,'-1'))},onChange:meta=>{
    active=meta.scene;set(key,String(active));set(partKey,String(meta.part));root.dataset.scene=active<0?'cover':book.scenes[active].id;
    if(active>=0)toc.value=String(active);counter.textContent=(si?'පිටුව ':'Page ')+(meta.index+1)+' / '+meta.count;progress.max=meta.count;progress.value=meta.index+1;
    previous.disabled=meta.index===0;next.disabled=meta.index===meta.count-1;paintMark();paintEvidence(book.scenes[active]);onScene?.(active);

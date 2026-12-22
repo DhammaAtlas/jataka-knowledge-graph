@@ -1,3 +1,4 @@
+import {coverIdentity} from './heritage-model.mjs';
 import {PageFlip} from './vendor/page-flip/page-flip.module.js';
 const e=(tag,txt,attrs={})=>{const n=document.createElement(tag);if(txt!=null)n.textContent=txt;for(const[k,v]of Object.entries(attrs))n.setAttribute(k,v);return n;};
 // Split at whitespace offsets, and only then at whole grapheme boundaries for an oversized token.
@@ -17,7 +18,7 @@ export function splitMeasuredText(text,fits,locale='en'){
  }
  if(current)out.push(current);return out;
 }
-export function physicalBook({title,subtitle,lang,chapters,coverImage=null,start={scene:-1,part:0},onChange=()=>{}}){
+export function physicalBook({title,subtitle,lang,chapters,story=null,coverImage=null,start={scene:-1,part:0},onChange=()=>{}}){
  const host=e('div',null,{class:'physical-book-host',tabindex:'0','aria-label':lang==='si'?'පිටු පෙරළන පොත':'Page-turning book'});
  let disposed=false,engine=null,leafs=[],pageMap=[],current=0,stage=null,ro=null,frame=0,lastWidth=0,lastHeight=0,lastFont='',fallback=false;
  const motion=matchMedia('(prefers-reduced-motion: reduce)');
@@ -32,7 +33,10 @@ export function physicalBook({title,subtitle,lang,chapters,coverImage=null,start
  }
  function cover(ending=false){
   const p=makeLeaf('physical-cover',{scene:ending?chapters.length-1:-1,part:ending?999:0,cover:true});
-  p.dataset.density='hard';p.append(e('div',null,{class:'cover-decoration','aria-hidden':'true'}),e('small',ending?(lang==='si'?'නිමි':'End of edition'):'JĀTAKA · ජාතක'),e('h3',title),e('p',subtitle));
+  p.dataset.density='hard';p.append(e('div',null,{class:'cover-decoration','aria-hidden':'true'}));
+  if(ending)p.append(e('small',lang==='si'?'නිමි':'End of edition'),e('h3',title),e('p',subtitle));
+  else if(story){const identity=coverIdentity(story,lang);p.append(e('small',identity.heading,{'data-cover-heading':''}),e('small',identity.number,{'data-cover-number':''}),e('h3',identity.title,{'data-cover-title':''}));}
+  else p.append(e('small',lang==='si'?'පන්සිය පනස් ජාතක පොත':'THE JĀTAKA TALES'),e('h3',title),e('p',subtitle));
   if(coverImage&&!ending)p.append(e('img',null,{src:coverImage,alt:'',class:'cover-art'}));
   p.append(e('div','◆ ─ ❖ ─ ◆',{class:'cover-mark','aria-hidden':'true'}));return p;
  }

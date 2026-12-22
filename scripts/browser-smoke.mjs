@@ -496,4 +496,42 @@ await evalJS("document.querySelector('[data-reader-lang]').click()");
 await wait("document.documentElement.lang==='si'");
 await evalJS("document.querySelector('[data-reader-back]').click()");
 assert.ok(await evalJS("!location.search.includes('story=')&&document.querySelector('#reader').hidden"));
+// JA26 source labels distinguish the actual commentary paragraph from the
+// existing Sinhala story-level catalogue receipt, without inventing a PDF.
+await command('Page.navigate',{url:new URL('?story=ja26&lang=si&view=cosmos',origin).href});
+await wait("document.querySelector('[data-atlas-character=minister-ja26]')");
+await evalJS("document.querySelector('[data-atlas-character=minister-ja26]').dispatchEvent(new MouseEvent('click',{bubbles:true}))");
+const ja26=JSON.parse(await (await fetch(new URL('stories.json',origin))).text()).stories.find(s=>s.id==='ja26');
+for(const kind of ['commentary','sinhala_catalog']){
+ assert.equal(await evalJS(`document.querySelector('[data-atlas-source=${kind}]').href`),ja26.sources.find(s=>s.kind===kind).url);
+}
+assert.ok(await evalJS("document.querySelector('[data-atlas-source=sinhala_catalog]').textContent.includes('සිංහල')"));
+assert.equal(await evalJS("document.querySelector('[data-commentary-locator]').textContent"),'චාමර්ස් I සංස්කරණය · කතාව 26 · පිරික්සූ අටුවා ඡේදය 8');
+await evalJS("document.querySelector('#lang').click();document.querySelector('[data-atlas-character=minister-ja26]').dispatchEvent(new MouseEvent('click',{bubbles:true}))");
+assert.equal(await evalJS("document.querySelector('[data-commentary-locator]').textContent"),ja26.characters.find(c=>c.id==='minister-ja26').locator);
+// Every cover surface uses the same verified edition identity. Queued slots
+// never receive a fabricated JA number.
+await command('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});
+await evalJS("localStorage.setItem('jc:ja1:summary-scene','-1');localStorage.setItem('jc:ja1:summary-part','0');localStorage.setItem('jc:ja28:page','-1');localStorage.setItem('jc:ja28:leaf','0')");
+for(const ref of ['ja1','ja28']){
+ await command('Page.navigate',{url:new URL('?story='+ref+'&lang=si',origin).href});
+ await wait("document.querySelector('.physical-cover [data-cover-number]')");
+ const row=(await(await fetch(new URL('stories.json',origin))).json()).stories.find(s=>s.id===ref);
+ assert.equal(await evalJS("document.querySelector('.physical-cover [data-cover-heading]').textContent"),'පන්සිය පනස් ජාතක පොත');
+ assert.equal(await evalJS("document.querySelector('.physical-cover [data-cover-number]').textContent"),'අංක '+String(row.sinhalaNumber).padStart(3,'0'));
+ assert.equal(await evalJS("document.querySelector('.physical-cover [data-cover-title]').textContent"),row.title.si);
+ assert.ok(await evalJS("!/(JA[0-9]+|PANSIYA PANAS|JĀTAKA ·)/.test(document.querySelector('.physical-cover').textContent)"));
+ await evalJS("document.querySelector('#lang').click()");
+ await wait("document.querySelector('.physical-cover [data-cover-heading]')?.textContent==='THE JĀTAKA TALES'");
+ assert.equal(await evalJS("document.querySelector('.physical-cover [data-cover-number]').textContent"),ref.toUpperCase());
+}
+await command('Page.navigate',{url:new URL('?lang=si&cosmos=2d',origin).href});
+await wait("document.querySelector('.shelf-toggle')");
+await evalJS("document.querySelector('#query').value='550';document.querySelector('#query').dispatchEvent(new Event('input'))");
+await wait("document.querySelector('.shelf-pending[data-catalogue-number=\"550\"] [data-cover-number]')");
+assert.equal(await evalJS("document.querySelector('.shelf-pending [data-cover-number]').textContent"),'අංක 550');
+assert.equal(await evalJS("document.querySelector('.shelf-pending [data-cover-heading]').textContent"),'පන්සිය පනස් ජාතක පොත');
+await evalJS("document.querySelector('#lang').click()");
+assert.equal(await evalJS("document.querySelector('.shelf-pending [data-cover-number]').textContent"),'Catalogue 550');
+assert.equal(await evalJS("document.querySelector('.shelf-pending [data-cover-heading]').textContent"),'THE JĀTAKA TALES');
 socket.close();

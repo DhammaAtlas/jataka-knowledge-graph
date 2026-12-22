@@ -13,6 +13,27 @@ export function navigateFeatured(stories,id,delta){
  const idx=sorted.findIndex(s=>s.id===id);
  return sorted[((idx<0?0:idx)+delta+sorted.length)%sorted.length]??null;
 }
+// Place measured label rectangles in CSS pixels; active story wins every collision.
+export function layoutLabels(items,width,height,{limit=8,padding=6,reserve=52}={}){
+ const boxes=[],placed=[];
+ const sorted=[...items].sort((a,b)=>Number(b.active)-Number(a.active)||b.depth-a.depth||a.id.localeCompare(b.id));
+ for(const item of sorted){
+  if(!item.active&&(item.depth<0||placed.filter(x=>x.kind===item.kind).length>=(item.kind==='virtue'?3:limit)))continue;
+  const w=Math.min(item.width,width-padding*2),h=item.height,gap=7;
+  if(!item.active&&(item.x<0||item.x>width||item.y<0||item.y>height-reserve))continue;
+  const offsets=[[gap,-h/2],[-w-gap,-h/2],[-w/2,gap],[-w/2,-h-gap],[gap,-h-gap],[-w-gap,gap]];
+  for(const [dx,dy] of offsets){
+   const x=Math.max(padding,Math.min(width-w-padding,item.x+dx)),y=Math.max(padding,Math.min(height-reserve-h,item.y+dy));
+   const box={x,y,w,h};
+   if(y<padding||x+w>width-padding||y+h>height-reserve)continue;
+   if(!item.active&&items.some(other=>other.id!==item.id&&other.kind==='story'&&other.depth>=0&&other.x>=x-6&&other.x<=x+w+6&&other.y>=y-6&&other.y<=y+h+6))continue;
+   if(boxes.some(b=>x<b.x+b.w+4&&x+w+4>b.x&&y<b.y+b.h+4&&y+h+4>b.y))continue;
+   boxes.push(box);placed.push({...item,...box});break;
+  }
+ }
+ return placed;
+}
+export function localizedStoryLabel(story,lang){return story.id.toUpperCase()+' · '+(story.title[lang]??story.title.en);}
 export async function mountCosmos(host,{stories,featured,lang,onOpen,onHover,onFailure,showStories=true,showVirtues=true,zoom=1}){
  const destroyers=[];let destroyed=false,renderer,group,animation,resize,visibility,THREE,visible=true;
  const shutdown=()=>{if(destroyed)return;destroyed=true;cancelAnimationFrame(animation);resize?.disconnect();visibility?.disconnect();for(const f of destroyers)f();if(group)group.traverse(o=>{o.geometry?.dispose();if(o.material){for(const m of [].concat(o.material)){m.map?.dispose();m.dispose();}}});renderer?.dispose();renderer?.forceContextLoss();};
@@ -28,7 +49,13 @@ export async function mountCosmos(host,{stories,featured,lang,onOpen,onHover,onF
   group=new THREE.Group();scene.add(group);group.rotation.set(.22,-.25,-.04);
   scene.add(new THREE.AmbientLight(0xffeed2,1.6));
   const sun=new THREE.DirectionalLight(0xffdaa0,2.5);sun.position.set(-4,5,7);scene.add(sun);
-  const storyMesh=[],positions=storyPositions(stories);
+  const storyMesh=[],positions=storyPositions(stories),labelEntries=[];
+  const overlay=document.createElement('div');overlay.className='cosmos-label-layer';overlay.setAttribute('aria-label',lang==='si'?'කතා සහ ගුණාංග නම්':'Story and virtue labels');host.append(overlay);destroyers.push(()=>overlay.remove());
+  function addLabel(object,id,text,kind,active=false,story=null){
+   const el=document.createElement(story?'button':'span');if(story)el.type='button';el.className='cosmos-map-label '+kind+(active?' active':'');el.dataset.labelId=id;el.dataset.labelKind=kind;el.textContent=text;el.title=text;el.style.visibility='hidden';
+   if(story){el.addEventListener('click',()=>onOpen(story.id));el.addEventListener('pointerenter',()=>onHover?.(story));el.addEventListener('pointerleave',()=>onHover?.(null));el.addEventListener('focus',()=>onHover?.(story));el.addEventListener('blur',()=>onHover?.(null));}
+   overlay.append(el);labelEntries.push({object,id,kind,active,el});
+  }
   const geometry=new THREE.SphereGeometry(.057,20,20),featuredGeometry=new THREE.SphereGeometry(.11,28,24);
   // A radial light sprite conveys a halo, not an extra graph node.
   const textureCanvas=document.createElement('canvas');textureCanvas.width=textureCanvas.height=64;
@@ -42,12 +69,12 @@ export async function mountCosmos(host,{stories,featured,lang,onOpen,onHover,onF
    const mesh=new THREE.Mesh(active?featuredGeometry:geometry,new THREE.MeshStandardMaterial({color:active?0xfff1be:0xe4ac40,emissive:active?0xffc65e:0xe0932c,emissiveIntensity:active?2:1.1,roughness:.34,metalness:.08}));
    mesh.position.set(item.x,item.y,item.z);mesh.userData.story=item.story;
    const halo=new THREE.Sprite(haloMaterial);halo.scale.setScalar(active?.65:.35);mesh.add(halo);
-   group.add(mesh);storyMesh.push(mesh);
+   group.add(mesh);storyMesh.push(mesh);addLabel(mesh,item.story.id,localizedStoryLabel(item.story,lang),'story',active,item.story);
   }
   if(showVirtues){
    const sets=[...themes.values()];for(let i=0;i<sets.length;i++){
     const a=2*Math.PI*i/sets.length, radius=1.55, centre=new THREE.Vector3(Math.cos(a)*radius,Math.sin(a)*radius*.62,Math.cos(a*1.7)*.72);
-    const vertex=new THREE.Mesh(new THREE.SphereGeometry(.044,12,12),new THREE.MeshBasicMaterial({color:0x7fb8a5}));vertex.position.copy(centre);group.add(vertex);
+    const vertex=new THREE.Mesh(new THREE.SphereGeometry(.044,12,12),new THREE.MeshBasicMaterial({color:0x7fb8a5}));vertex.position.copy(centre);group.add(vertex);addLabel(vertex,sets[i].theme.id,sets[i].theme[lang]??sets[i].theme.en,'virtue');
     // Only show actual story/theme membership arcs, derived from the data.
     for(const item of sets[i].members){if(!showStories&&item.story.id!==featured.id)continue;
      const endpoint=new THREE.Vector3(item.x,item.y,item.z),mid=centre.clone().add(endpoint).multiplyScalar(.54);
@@ -82,9 +109,20 @@ export async function mountCosmos(host,{stories,featured,lang,onOpen,onHover,onF
   function lost(e){e.preventDefault();fail();}
   canvas.addEventListener('pointermove',move);canvas.addEventListener('pointerdown',press);canvas.addEventListener('pointerup',up);canvas.addEventListener('pointercancel',leave);canvas.addEventListener('pointerleave',leave);canvas.addEventListener('webglcontextlost',lost,{once:true});
   destroyers.push(()=>{canvas.removeEventListener('webglcontextlost',lost);canvas.remove();});
-  resize=new ResizeObserver(()=>{const {width,height}=host.getBoundingClientRect();if(width&&height){camera.aspect=width/height;camera.position.z=(camera.aspect<1?11.5:9.5)/zoom;camera.updateProjectionMatrix();renderer.setSize(width,height,false);renderer.render(scene,camera);}});resize.observe(host);
+  const world=new THREE.Vector3(),projected=new THREE.Vector3();let lastLabels=0;
+  function updateLabels(force=false){
+   const now=performance.now();if(!force&&now-lastLabels<90)return;lastLabels=now;
+   const width=overlay.clientWidth,height=overlay.clientHeight;if(!width||!height)return;
+   const reserve=Math.max(44,host.querySelector('.cosmos-hover')?.offsetHeight+22||44);
+   group.updateMatrixWorld(true);camera.updateMatrixWorld(true);
+   const candidates=labelEntries.map(q=>{q.object.getWorldPosition(world);projected.copy(world).project(camera);return {...q,x:(projected.x+1)*width/2,y:(1-projected.y)*height/2,depth:world.z,width:q.el.offsetWidth,height:q.el.offsetHeight};});
+   const placed=layoutLabels(candidates,width,height,{limit:zoom>1?10:8,padding:6,reserve}),byId=new Map(placed.map(p=>[p.id,p]));
+   for(const q of labelEntries){const p=byId.get(q.id);q.el.style.visibility=p?'visible':'hidden';q.el.tabIndex=p&&q.kind==='story'?0:-1;if(p){q.el.style.left=p.x+'px';q.el.style.top=p.y+'px';q.el.style.opacity=String(q.active?1:Math.max(.78,Math.min(1,.84+p.depth*.065)));}}
+   host.dataset.visibleLabels=String(placed.length);
+  }
+  resize=new ResizeObserver(()=>{const {width,height}=host.getBoundingClientRect();if(width&&height){camera.aspect=width/height;camera.position.z=(camera.aspect<1?11.5:9.5)/zoom;camera.updateProjectionMatrix();renderer.setSize(width,height,false);renderer.render(scene,camera);updateLabels(true);}});resize.observe(host);
   visibility=new IntersectionObserver(entries=>{visible=entries[0]?.isIntersecting??true;});visibility.observe(host);
-  function frame(){if(destroyed)return;if(!host.isConnected){shutdown();return;}if(!visible){animation=requestAnimationFrame(frame);return;}if(!down&&!mq.matches){group.rotation.y+=.0022;group.rotation.x+=(mouseY*.35+.18-group.rotation.x)*.025;group.rotation.z+=(mouseX*.10-.04-group.rotation.z)*.03;}renderer.render(scene,camera);animation=requestAnimationFrame(frame);}
+  function frame(){if(destroyed)return;if(!host.isConnected){shutdown();return;}if(!visible){animation=requestAnimationFrame(frame);return;}if(!down&&!mq.matches){group.rotation.y+=.0022;group.rotation.x+=(mouseY*.35+.18-group.rotation.x)*.025;group.rotation.z+=(mouseX*.10-.04-group.rotation.z)*.03;}renderer.render(scene,camera);updateLabels();animation=requestAnimationFrame(frame);}
   host.dataset.engine='webgl';host.dataset.starCount=String(storyMesh.length);frame();return shutdown;
  }catch(e){fail();return shutdown;}
 }

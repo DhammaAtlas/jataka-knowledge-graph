@@ -21,3 +21,16 @@ export function themesInOtherStories(stories,current){
   return matches.length?[{theme,matches}]:[];
  });
 }
+
+// Source-localized display only; preserve the exact pinned locator in English
+// and never claim a catalogue-level Sinhala witness is paragraph evidence.
+export function commentaryLocator(character,lang){
+ const locator=character.locator;
+ if(lang!=='si')return locator;
+ const matched=/^Chalmers ([IVXLCDM]+), story (\d+), archived commentary paragraph (\d+)\.$/.exec(locator);
+ if(!matched||Number(matched[3])!==character.evidence?.paragraph)return locator;
+ return 'චාමර්ස් '+matched[1]+' සංස්කරණය · කතාව '+matched[2]+' · පිරික්සූ අටුවා ඡේදය '+matched[3];
+}
+export function characterSourceLinks(story,character){
+ return [story.sources.find(source=>source.kind===character.source),...story.sources.filter(source=>source.kind==='sinhala_catalog'&&source.kind!==character.source)].filter(Boolean);
+}

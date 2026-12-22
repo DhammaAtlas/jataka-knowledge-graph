@@ -21,3 +21,12 @@ export function searchCatalogueSlots(slots,query){
  const terms=q.split(' ');
  return slots.filter(x=>{const m=x.metadata;const haystack=simplify([m?.usj?.label,m?.sinhala_index?.title,m?.scan_title?.title,...Object.values(x.story?.title??{})].filter(Boolean).join(' '));return terms.every(t=>haystack.includes(t));});
 }
+
+// Covers share one identity formatter. Queued catalogue slots are not Pāli IDs.
+export function coverIdentity(item,lang){
+ const story=item.story??(item.id?item:null), number=story?.sinhalaNumber??item.number, metadata=item.metadata;
+ if(!Number.isInteger(number)||number<1||number>550)throw Error('Cover requires a verified catalogue number');
+ const catalogueNumber=String(number).padStart(3,'0');
+ if(lang==='si')return {heading:'පන්සිය පනස් ජාතක පොත',number:'අංක '+catalogueNumber,title:story?.title.si??metadata?.sinhala_index?.title??metadata?.scan_title?.title??'මාතෘකාව සඳහන් නැත'};
+ return {heading:'THE JĀTAKA TALES',number:story?.id?.match(/^ja\d+$/)?story.id.toUpperCase():'Catalogue '+catalogueNumber,title:story?.title.en??story?.title.pi??metadata?.usj?.label??'No title recorded'};
+}

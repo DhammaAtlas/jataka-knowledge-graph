@@ -1,7 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
-import {storyPositions,navigateFeatured} from '../web/hero-constellation.mjs';
+import {storyPositions,navigateFeatured,layoutLabels,localizedStoryLabel} from '../web/hero-constellation.mjs';
 const corpus=JSON.parse(await readFile(new URL('../web/stories.json',import.meta.url),'utf8'));
 test('spherical constellation has one unique finite location per verified story, not catalogue placeholders',()=>{
  const result=storyPositions(corpus.stories);
@@ -17,4 +17,14 @@ test('hero navigation follows actual Sinhala catalogue order and wraps only inde
  const sorted=[...corpus.stories].sort((a,b)=>a.sinhalaNumber-b.sinhalaNumber);
  assert.equal(navigateFeatured(corpus.stories,sorted[0].id,-1).id,sorted.at(-1).id);
  assert.equal(navigateFeatured(corpus.stories,sorted.at(-1).id,1).id,sorted[0].id);
+});
+
+test('HTML label layout prioritizes active, skips rear stars and avoids collision and tooltip reserve',()=>{
+ const items=Array.from({length:15},(_,i)=>({id:'ja'+i,kind:'story',active:i===0,depth:i===0?-1:i===14?-2:1+i/10,x:35+(i%4)*78,y:22+Math.floor(i/4)*47,width:68,height:24}));
+ const placed=layoutLabels(items,340,270);assert.equal(placed[0].id,'ja0');assert.ok(placed.length>=5);assert.ok(placed.length<=8);assert.ok(!placed.some(p=>p.id==='ja14'));
+ for(const a of placed){assert.ok(a.x>=6&&a.y>=6&&a.x+a.w<=334&&a.y+a.h<=218);for(const b of placed.filter(b=>b!==a))assert.ok(a.x+a.w<=b.x||b.x+b.w<=a.x||a.y+a.h<=b.y||b.y+b.h<=a.y);}
+ assert.ok(layoutLabels([{...items[0],x:900,y:-100}],340,270)[0].active);
+});
+test('projected titles use exact catalogue JA identifier and selected language',()=>{
+ const story=corpus.stories[0];assert.equal(localizedStoryLabel(story,'si'),story.id.toUpperCase()+' · '+story.title.si);assert.equal(localizedStoryLabel(story,'en'),story.id.toUpperCase()+' · '+story.title.en);
 });
