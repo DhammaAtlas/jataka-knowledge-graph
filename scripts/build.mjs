@@ -1,3 +1,4 @@
+import {validateThreads} from '../web/samsara-thread.mjs';
 import {publicCatalogue} from './export-catalogue.mjs';
 import {auditReferenceBook} from './puskola-audit.mjs';
 import {cp,readFile,rm,mkdir,writeFile} from 'node:fs/promises';
@@ -5,6 +6,9 @@ import {validateCorpus} from '../web/model.mjs';
 import {bindVerification} from '../web/museum-model.mjs';
 const root=new URL('../',import.meta.url);
 const corpus=validateCorpus(JSON.parse(await readFile(new URL('web/stories.json',root),'utf8')));
+const threads=validateThreads(JSON.parse(await readFile(new URL('web/samsara-threads.json',root),'utf8')),corpus.stories);
+const referenceBook=JSON.parse(await readFile(new URL('web/books/ja28.json',root),'utf8'));
+for(const t of threads)for(const r of t.stops.filter(x=>x.reader_scene)){if(!referenceBook.scenes.some(x=>x.id===r.reader_scene&&x.english_paragraphs.includes(r.paragraph)))throw Error('Thread reader scene mismatch');}
 const out=new URL('dist/',root);
 await rm(out,{recursive:true,force:true});await mkdir(out);
 await cp(new URL('web/',root),out,{recursive:true});

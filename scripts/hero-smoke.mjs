@@ -141,6 +141,34 @@ await auditModes(390);
 await evalJS("document.querySelector('.cosmos-footer').open=true;document.querySelector('[data-cosmos-picker]').value='ja1';document.querySelector('[data-cosmos-open]').click()");
 await wait("location.search.includes('story=ja1')");
 assert.ok(await evalJS("document.documentElement.scrollWidth<=document.documentElement.clientWidth+1"));
+// Traditional thread selection works in native WebGL and the same accessible 2D timeline.
+await command('Page.navigate',{url:new URL('?lang=si',origin).href});
+await wait("document.querySelector('[data-thread-select]')");
+if(required)await wait("document.querySelector('.cosmos-host')?.dataset.engine==='webgl'");
+await evalJS("document.querySelector('[data-thread-panel]').open=true;const e=document.querySelector('[data-thread-select]');e.value='ananda';e.dispatchEvent(new Event('change'))");
+await wait("document.querySelector('[data-thread-panel]').dataset.threadActive==='ja6'");
+if(required){
+ await wait("document.querySelector('.cosmos-host')?.dataset.threadActive==='ja6'");
+ assert.equal(await evalJS("Number(document.querySelector('.cosmos-host').dataset.threadLinks)"),10);
+}
+assert.equal(await evalJS("document.querySelector('[data-thread-paragraph]').dataset.threadParagraph"),'23');
+assert.ok(await evalJS("document.querySelector('[data-thread-evidence]').textContent.includes('සාම්ප්‍රදායික අටුවා සමෝධානය')"));
+await evalJS("document.querySelector('[data-thread-next]').click()");
+assert.equal(await evalJS("document.querySelector('[data-thread-panel]').dataset.threadActive"),'ja9');
+await evalJS("document.querySelector('#lang').click()");
+assert.equal(await evalJS("document.querySelector('[data-thread-panel]').dataset.threadActive"),'ja9');
+assert.ok(await evalJS("document.querySelector('[data-thread-evidence]').textContent.includes('Traditional Commentary Appearance')"));
+await evalJS("document.querySelector('[data-cosmos-mode=\'2d\']').click()");
+await wait("document.querySelector('.sky-wheel')&&!document.querySelector('.sky-wheel').hasAttribute('hidden')");
+await evalJS("document.querySelector('[data-thread-next]').click()");
+assert.equal(await evalJS("document.querySelector('[data-thread-panel]').dataset.threadActive"),'ja12');
+assert.equal(await evalJS("document.querySelector('[data-thread-reader]').dataset.threadReader"),'summary');
+await evalJS("document.querySelector('[data-thread-step=\'8\']').click()");
+assert.equal(await evalJS("document.querySelector('[data-thread-panel]').dataset.threadActive"),'ja28');
+assert.equal(await evalJS("document.querySelector('[data-thread-reader]').dataset.threadReader"),'scene');
+await evalJS("document.querySelector('[data-thread-reader]').click()");
+await wait("document.querySelector('#puskola-book')?.dataset.scene==='identification'");
+console.log('Traditional thread: scoped exact stops, native 3D golden thread, bilingual state, 2D timeline and exact JA28 identification scene');
 const injection=await command('Page.addScriptToEvaluateOnNewDocument',{source:"(()=>{globalThis.__heroSmokeWebGLDisabled=true;const c=HTMLCanvasElement.prototype.getContext;HTMLCanvasElement.prototype.getContext=function(n,...a){if(n==='webgl'||n==='webgl2'||n==='experimental-webgl')return null;return c.call(this,n,...a);};})();"});
 await command('Page.navigate',{url:new URL('?test=fallback',origin).href});await wait("globalThis.__heroSmokeWebGLDisabled===true");await wait("document.querySelector('.sky-wheel')&&!document.querySelector('.sky-wheel').hasAttribute('hidden')");
 assert.ok(await evalJS("document.querySelector('[data-cosmos-mode=\\'2d\\']').getAttribute('aria-pressed')==='true'"));

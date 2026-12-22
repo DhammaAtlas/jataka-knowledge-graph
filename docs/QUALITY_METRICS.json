@@ -420,5 +420,24 @@
       "pinned_facsimile_and_exact_issue_metadata": true,
       "issue_submitted": false
     }
+  },
+  "stage_2_candidate": {
+    "status": "local_candidate_pending_exact_ci_and_live_verification",
+    "traditional_threads": 4,
+    "traditional_identification_stops": 48,
+    "distinct_stories": 28,
+    "thread_counts": {
+      "bodhisatta": 27,
+      "ananda": 11,
+      "devadatta": 6,
+      "sariputta": 4
+    },
+    "historical_identity_claims": 0,
+    "canonical_chronology_claims": 0,
+    "registry": "web/samsara-threads.json",
+    "existing_source_report_unchanged": true,
+    "stage_1_unchanged": true,
+    "new_story_ingestion_paused": true,
+    "full_reader_direct_scene_count": 1
   }
 }

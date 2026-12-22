@@ -34,7 +34,7 @@ export function layoutLabels(items,width,height,{limit=8,padding=6,reserve=52}={
  return placed;
 }
 export function localizedStoryLabel(story,lang){return story.id.toUpperCase()+' · '+(story.title[lang]??story.title.en);}
-export async function mountCosmos(host,{stories,featured,lang,onOpen,onHover,onFailure,showStories=true,showVirtues=true,zoom=1}){
+export async function mountCosmos(host,{stories,featured,lang,onOpen,onHover,onFailure,showStories=true,showVirtues=true,zoom=1,thread=null}){
  const destroyers=[];let destroyed=false,renderer,group,animation,resize,visibility,THREE,visible=true;
  const shutdown=()=>{if(destroyed)return;destroyed=true;cancelAnimationFrame(animation);resize?.disconnect();visibility?.disconnect();for(const f of destroyers)f();if(group)group.traverse(o=>{o.geometry?.dispose();if(o.material){for(const m of [].concat(o.material)){m.map?.dispose();m.dispose();}}});renderer?.dispose();renderer?.forceContextLoss();};
  const fail=()=>{shutdown();if(host.isConnected)onFailure?.();};
@@ -49,7 +49,7 @@ export async function mountCosmos(host,{stories,featured,lang,onOpen,onHover,onF
   group=new THREE.Group();scene.add(group);group.rotation.set(.22,-.25,-.04);
   scene.add(new THREE.AmbientLight(0xffeed2,1.6));
   const sun=new THREE.DirectionalLight(0xffdaa0,2.5);sun.position.set(-4,5,7);scene.add(sun);
-  const storyMesh=[],positions=storyPositions(stories),labelEntries=[];
+  const storyMesh=[],positions=storyPositions(stories),labelEntries=[];let activeThread=null,threadLinks=null,flightTarget=null,lookTarget=new THREE.Vector3(),nextLook=new THREE.Vector3();
   const overlay=document.createElement('div');overlay.className='cosmos-label-layer';overlay.setAttribute('aria-label',lang==='si'?'කතා සහ ගුණාංග නම්':'Story and virtue labels');host.append(overlay);destroyers.push(()=>overlay.remove());
   function addLabel(object,id,text,kind,active=false,story=null){
    const el=document.createElement(story?'button':'span');if(story)el.type='button';el.className='cosmos-map-label '+kind+(active?' active':'');el.dataset.labelId=id;el.dataset.labelKind=kind;el.textContent=text;el.title=text;el.style.visibility='hidden';
@@ -93,14 +93,28 @@ export async function mountCosmos(host,{stories,featured,lang,onOpen,onHover,onF
   const particles=new THREE.BufferGeometry();particles.setAttribute('position',new THREE.Float32BufferAttribute(background,3));
   const stars=new THREE.Points(particles,new THREE.PointsMaterial({color:0xe3c492,size:.022,transparent:true,opacity:.73}));scene.add(stars);
   destroyers.push(()=>{particles.dispose();stars.material.dispose();geometry.dispose();featuredGeometry.dispose();haloTex.dispose();haloMaterial.dispose();});
-  const mq=matchMedia('(prefers-reduced-motion: reduce)');let mouseX=0,mouseY=0,down=null,dragged=false;
+  const mq=matchMedia('(prefers-reduced-motion: reduce)');
+  function setThread(state){
+   activeThread=state;
+   if(threadLinks){group.remove(threadLinks);threadLinks.geometry.dispose();threadLinks.material.dispose();threadLinks=null;}
+   for(const label of labelEntries)if(label.kind==='story'){label.active=label.id===(state?.active??featured.id);label.el.classList.toggle('active',label.active);label.object.material.emissiveIntensity=label.active?2.8:1.1;}
+   if(!state){flightTarget=new THREE.Vector3(0,0,(camera.aspect<1?11.5:9.5)/zoom);nextLook.set(0,0,0);delete host.dataset.threadActive;delete host.dataset.threadLinks;return;}
+   const points=state.ids.map(id=>positions.find(p=>p.story.id===id)).filter(Boolean).map(p=>new THREE.Vector3(p.x,p.y,p.z));
+   if(points.length>1){threadLinks=new THREE.Line(new THREE.BufferGeometry().setFromPoints(points),new THREE.LineBasicMaterial({color:0xffd274,transparent:true,opacity:.95,depthTest:false}));group.add(threadLinks);}
+   const active=positions.find(p=>p.story.id===state.active);
+   if(active){group.updateMatrixWorld(true);const world=new THREE.Vector3(active.x,active.y,active.z).applyMatrix4(group.matrixWorld);flightTarget=world.clone().normalize().multiplyScalar((camera.aspect<1?11.5:9.5)/zoom);nextLook.copy(world).multiplyScalar(.28);}
+   host.dataset.threadActive=state.active;host.dataset.threadLinks=String(Math.max(0,points.length-1));
+  }
+  shutdown.setThread=setThread;
+  if(thread)setThread(thread);
+  let mouseX=0,mouseY=0,down=null,dragged=false;
   const ray=new THREE.Raycaster(),pointer=new THREE.Vector2();
   // Invisible enlarged hit spheres remain limited to actual story positions.
   const hitGeometry=new THREE.SphereGeometry(.15,10,10),hitMaterial=new THREE.MeshBasicMaterial({visible:false});
   const hits=storyMesh.map(mesh=>{const hit=new THREE.Mesh(hitGeometry,hitMaterial);hit.position.copy(mesh.position);hit.userData.story=mesh.userData.story;group.add(hit);return hit;});
   const hit=(ev)=>{const rect=canvas.getBoundingClientRect();pointer.set((ev.clientX-rect.left)/rect.width*2-1,-(ev.clientY-rect.top)/rect.height*2+1);ray.setFromCamera(pointer,camera);return ray.intersectObjects(hits,false)[0]?.object.userData.story;};
   function move(e){const rect=canvas.getBoundingClientRect();mouseX=(e.clientX-rect.left)/rect.width-.5;mouseY=(e.clientY-rect.top)/rect.height-.5;
-   if(down&&Math.hypot(e.clientX-down.x,e.clientY-down.y)>8){dragged=true;group.rotation.y+=(e.clientX-down.lastX)*.007;group.rotation.x+=(e.clientY-down.lastY)*.007;down.lastX=e.clientX;down.lastY=e.clientY;}
+   if(down&&Math.hypot(e.clientX-down.x,e.clientY-down.y)>8){dragged=true;if(!activeThread){group.rotation.y+=(e.clientX-down.lastX)*.007;group.rotation.x+=(e.clientY-down.lastY)*.007;}down.lastX=e.clientX;down.lastY=e.clientY;}
    const story=hit(e);canvas.style.cursor=story?'pointer':down?'grabbing':'grab';onHover?.(story??null);
   }
   function press(e){down={x:e.clientX,y:e.clientY,lastX:e.clientX,lastY:e.clientY};dragged=false;canvas.setPointerCapture?.(e.pointerId);}
@@ -115,7 +129,7 @@ export async function mountCosmos(host,{stories,featured,lang,onOpen,onHover,onF
    const width=overlay.clientWidth,height=overlay.clientHeight;if(!width||!height)return;
    const reserve=Math.max(44,host.querySelector('.cosmos-hover')?.offsetHeight+22||44);
    group.updateMatrixWorld(true);camera.updateMatrixWorld(true);
-   const candidates=labelEntries.map(q=>{q.object.getWorldPosition(world);projected.copy(world).project(camera);const measured=q.el.getBoundingClientRect();return {...q,x:(projected.x+1)*width/2,y:(1-projected.y)*height/2,depth:world.z,width:Math.ceil(measured.width),height:Math.ceil(measured.height)};});
+   const candidates=labelEntries.map(q=>{q.object.getWorldPosition(world);projected.copy(world).project(camera);const measured=q.el.getBoundingClientRect();return {...q,x:(projected.x+1)*width/2,y:(1-projected.y)*height/2,depth:activeThread?world.dot(camera.position.clone().normalize()):world.z,width:Math.ceil(measured.width),height:Math.ceil(measured.height)};});
    const placed=layoutLabels(candidates,width,height,{limit:zoom>1?10:8,padding:6,reserve}),byId=new Map(placed.map(p=>[p.id,p]));
    for(const q of labelEntries){const p=byId.get(q.id);q.el.style.visibility=p?'visible':'hidden';q.el.tabIndex=p&&q.kind==='story'?0:-1;if(p){q.el.style.left=p.x+'px';q.el.style.top=p.y+'px';q.el.style.opacity=String(q.active?1:Math.max(.78,Math.min(1,.84+p.depth*.065)));}}
    // Browsers may wrap a fallback font differently while webfonts load. Read
@@ -130,9 +144,9 @@ export async function mountCosmos(host,{stories,featured,lang,onOpen,onHover,onF
    host.dataset.visibleLabels=String(occupied.length);
   }
   document.fonts?.ready.then(()=>{if(!destroyed)updateLabels(true);});
-  resize=new ResizeObserver(()=>{const {width,height}=host.getBoundingClientRect();if(width&&height){camera.aspect=width/height;camera.position.z=(camera.aspect<1?11.5:9.5)/zoom;camera.updateProjectionMatrix();renderer.setSize(width,height,false);renderer.render(scene,camera);updateLabels(true);}});resize.observe(host);
+  resize=new ResizeObserver(()=>{const {width,height}=host.getBoundingClientRect();if(width&&height){camera.aspect=width/height;if(activeThread)setThread(activeThread);else camera.position.set(0,0,(camera.aspect<1?11.5:9.5)/zoom);camera.updateProjectionMatrix();renderer.setSize(width,height,false);renderer.render(scene,camera);updateLabels(true);}});resize.observe(host);
   visibility=new IntersectionObserver(entries=>{visible=entries[0]?.isIntersecting??true;});visibility.observe(host);
-  function frame(){if(destroyed)return;if(!host.isConnected){shutdown();return;}if(!visible){animation=requestAnimationFrame(frame);return;}if(!down&&!mq.matches){group.rotation.y+=.0022;group.rotation.x+=(mouseY*.35+.18-group.rotation.x)*.025;group.rotation.z+=(mouseX*.10-.04-group.rotation.z)*.03;}renderer.render(scene,camera);updateLabels();animation=requestAnimationFrame(frame);}
+  function frame(){if(destroyed)return;if(!host.isConnected){shutdown();return;}if(!visible){animation=requestAnimationFrame(frame);return;}if(flightTarget){const alpha=mq.matches?1:.10;const dir=camera.position.clone().normalize(),targetDir=flightTarget.clone().normalize();const rot=new THREE.Quaternion().setFromUnitVectors(dir,targetDir),partial=new THREE.Quaternion().slerp(rot,alpha);const radius=THREE.MathUtils.lerp(camera.position.length(),flightTarget.length(),alpha);camera.position.copy(dir.applyQuaternion(partial).multiplyScalar(radius));lookTarget.lerp(nextLook,alpha);camera.lookAt(lookTarget);if(camera.position.distanceTo(flightTarget)<.01){camera.position.copy(flightTarget);flightTarget=null;}}if(!activeThread&&!down&&!mq.matches){group.rotation.y+=.0022;group.rotation.x+=(mouseY*.35+.18-group.rotation.x)*.025;group.rotation.z+=(mouseX*.10-.04-group.rotation.z)*.03;}renderer.render(scene,camera);updateLabels();animation=requestAnimationFrame(frame);}
   host.dataset.engine='webgl';host.dataset.starCount=String(storyMesh.length);frame();return shutdown;
  }catch(e){fail();return shutdown;}
 }

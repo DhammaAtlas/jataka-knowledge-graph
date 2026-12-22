@@ -1,0 +1,380 @@
+{
+  "schema_version": 1,
+  "scope": "traditional_commentary_nonchronological",
+  "threads": [
+    {
+      "id": "bodhisatta",
+      "name": {
+        "si": "බෝසතාණන් වහන්සේ",
+        "en": "Bodhisatta"
+      },
+      "stops": [
+        {
+          "story_id": "ja1",
+          "actor_id": "second-merchant",
+          "paragraph": 37,
+          "sha256": "bf2ce974b62e37635a482427d900cc7e78215e5ca6e07b4d1cdfab3576485274",
+          "anchor": "wise merchant, who was myself"
+        },
+        {
+          "story_id": "ja3",
+          "actor_id": "second-hawker",
+          "paragraph": 15,
+          "sha256": "4e1616a4d1f32ec5a474f9c41b3eb15d5567e8df197c00ad2e206dee174ff8bd",
+          "anchor": "I myself was the wise and good hawker"
+        },
+        {
+          "story_id": "ja4",
+          "actor_id": "treasurer",
+          "paragraph": 47,
+          "sha256": "f809f511111723050fd1cc1a9d34eb106233a5c7f072aeb542e32948d6da8837",
+          "anchor": "I myself Lord High Treasurer Little"
+        },
+        {
+          "story_id": "ja5",
+          "actor_id": "former-appraiser",
+          "paragraph": 17,
+          "sha256": "5898507d838a48d63767c4c420ec224bd5d71f81fd5c1447888ecea55636d9fb",
+          "anchor": "I myself the wise valuer"
+        },
+        {
+          "story_id": "ja6",
+          "actor_id": "mahisasa",
+          "paragraph": 23,
+          "sha256": "a42ba020a2f2dd7a848a41ecdeced11e5b81d779db223a58304b73033c9e4a6f",
+          "anchor": "I myself the eldest brother, Prince Mahimsasa"
+        },
+        {
+          "story_id": "ja7",
+          "actor_id": "katthavahana",
+          "paragraph": 14,
+          "sha256": "02f0b8ea23e1b6329b97d222a442fa542e4523c5e13fc0720cc0bdf576f6223e",
+          "anchor": "I myself King Katthavahana"
+        },
+        {
+          "story_id": "ja9",
+          "actor_id": "king-makhadeva",
+          "paragraph": 11,
+          "sha256": "55588c1f83981867702c5ddeca3c2df9210a0763a694686ce352159e2d2b091f",
+          "anchor": "I myself King Makhadeva"
+        },
+        {
+          "story_id": "ja10",
+          "actor_id": "ascetic-teacher",
+          "paragraph": 14,
+          "sha256": "1f15a9f2772c6acd45b4a2f0ac3d6cbfd723e221518f83c26d42ca8fb92e2bad",
+          "anchor": "I myself the master of the company of ascetics"
+        },
+        {
+          "story_id": "ja11",
+          "actor_id": "elder-stag",
+          "paragraph": 14,
+          "sha256": "0ecfdab393be8b598c98b44d3c9b2fbd18531f38aaf31f0d3c49d0d6f2bcf761",
+          "anchor": "I myself was the father"
+        },
+        {
+          "story_id": "ja12",
+          "actor_id": "banyan-deer",
+          "paragraph": 34,
+          "sha256": "e6865cf2c8688e202ff7e4c248b0f90366e955849ac913cc12b7ee5f253d5c48",
+          "anchor": "I myself was King Banyan Deer"
+        },
+        {
+          "story_id": "ja13",
+          "actor_id": "grove-deity",
+          "paragraph": 11,
+          "sha256": "b4d87aa7134aeb7ba362679d092aa977be1bb5376aa8981ba17325c9650453a5",
+          "anchor": "I was myself the fairy"
+        },
+        {
+          "story_id": "ja14",
+          "actor_id": "brahmadatta-ja14",
+          "paragraph": 16,
+          "sha256": "bb79ff7818fce5fb4f104c7d2f39de7b2fb5526b8000664d338be465c2228ccf",
+          "anchor": "I myself was the King of Benares"
+        },
+        {
+          "story_id": "ja15",
+          "actor_id": "teacher-deer-ja15",
+          "paragraph": 8,
+          "sha256": "a225f93fb57073f3e1c8812bf22853331e99741e0d580112fc87eb505f2e4e60",
+          "anchor": "I myself the deer who gave the admonition"
+        },
+        {
+          "story_id": "ja16",
+          "actor_id": "teacher-deer-ja16",
+          "paragraph": 16,
+          "sha256": "456786b46cbc57d985c5d68843fee033d58c0ed52bcefae913e986a50ac4b11f",
+          "anchor": "I the stag his uncle"
+        },
+        {
+          "story_id": "ja17",
+          "actor_id": "hermit-ja17",
+          "paragraph": 8,
+          "sha256": "7f1d04c54c0d5e7eb22c3428ef574b1d6b40306339f71c2ae3dd35b6fdfbd2c8",
+          "anchor": "I myself the ascetic who answered the question"
+        },
+        {
+          "story_id": "ja18",
+          "actor_id": "tree-spirit-ja18",
+          "paragraph": 11,
+          "sha256": "e97cda7dc7946bff431339e4d8a5951714ac76a5cd78ea753920aa87c4493a88",
+          "anchor": "I was the Tree-fairy"
+        },
+        {
+          "story_id": "ja19",
+          "actor_id": "tree-spirit-ja19",
+          "paragraph": 7,
+          "sha256": "0b5a29c1150a286e832e56b055fe306ba9dd7bbd139ddca307afe8f4aed3ad81",
+          "anchor": "I was the Tree-fairy"
+        },
+        {
+          "story_id": "ja20",
+          "actor_id": "monkey-king-ja20",
+          "paragraph": 13,
+          "sha256": "c9de0b645df005578d9ebef6e0d31ab6b7680c538e7693f39638ff03e9d90c98",
+          "anchor": "I was the monkey-king"
+        },
+        {
+          "story_id": "ja21",
+          "actor_id": "antelope-ja21",
+          "paragraph": 6,
+          "sha256": "94318c578ba9bf1b68108d2c7a8956b2d0dbcee3556871899db77ab168813587",
+          "anchor": "I myself the antelope"
+        },
+        {
+          "story_id": "ja22",
+          "actor_id": "dog-leader-ja22",
+          "paragraph": 15,
+          "sha256": "8055da6ee7e901c3b0e63662df6333123ebe2f14cdf0647a93bff81890659475",
+          "anchor": "I myself was the dog"
+        },
+        {
+          "story_id": "ja23",
+          "actor_id": "horse-ja23",
+          "paragraph": 8,
+          "sha256": "d69d05ad7e6eb30db4d252d99d66030be458a2adf882a7ac9fa572c3f659c858",
+          "anchor": "I myself the thorough-bred Sindh horse"
+        },
+        {
+          "story_id": "ja25",
+          "actor_id": "minister-ja25",
+          "paragraph": 21,
+          "sha256": "5301c1ab4624f8ba812bda5cbb5c79266fd4c07223171aca4d110c827668e08d",
+          "anchor": "I myself the wise minister"
+        },
+        {
+          "story_id": "ja26",
+          "actor_id": "minister-ja26",
+          "paragraph": 13,
+          "sha256": "ae7d99c847a21a4b6ca47fd670f0992dbaefaebd956eb09a06f68027c7704e18",
+          "anchor": "I myself the minister"
+        },
+        {
+          "story_id": "ja27",
+          "actor_id": "minister-ja27",
+          "paragraph": 10,
+          "sha256": "b0b75fd989761564399b0d31612225c2841024666f7bdf9472c37a8f4a15eeab",
+          "anchor": "I myself the wise minister"
+        },
+        {
+          "story_id": "ja28",
+          "actor_id": "ox-ja28",
+          "paragraph": 8,
+          "sha256": "cbc0d458b3cd62a9bce61c2c761490028d59096f63651adbd425d56b4a2c8fb2",
+          "anchor": "I myself Nandi-Visala",
+          "reader_scene": "identification"
+        },
+        {
+          "story_id": "ja316",
+          "actor_id": "hare",
+          "paragraph": 14,
+          "sha256": "d0824f33af6127d89752fe95d051e6808b98a492819985d3b00c61a0fe7bfc2d",
+          "anchor": "I myself was the wise hare"
+        },
+        {
+          "story_id": "ja407",
+          "actor_id": "monkey-king",
+          "paragraph": 12,
+          "sha256": "7b914780fcf587a0564fa06f9acf8ac89a992ac47fefaedc3f6b83d384b47826",
+          "anchor": "the monkey-king myself"
+        }
+      ]
+    },
+    {
+      "id": "ananda",
+      "name": {
+        "si": "ආනන්ද හිමි",
+        "en": "Ānanda"
+      },
+      "stops": [
+        {
+          "story_id": "ja6",
+          "actor_id": "prince-sun",
+          "paragraph": 23,
+          "sha256": "a42ba020a2f2dd7a848a41ecdeced11e5b81d779db223a58304b73033c9e4a6f",
+          "anchor": "Ananda was Prince Sun"
+        },
+        {
+          "story_id": "ja9",
+          "actor_id": "royal-barber",
+          "paragraph": 11,
+          "sha256": "55588c1f83981867702c5ddeca3c2df9210a0763a694686ce352159e2d2b091f",
+          "anchor": "Ananda was the barber"
+        },
+        {
+          "story_id": "ja12",
+          "actor_id": "brahmadatta",
+          "paragraph": 34,
+          "sha256": "e6865cf2c8688e202ff7e4c248b0f90366e955849ac913cc12b7ee5f253d5c48",
+          "anchor": "Ananda was the king"
+        },
+        {
+          "story_id": "ja22",
+          "actor_id": "brahmadatta-ja22",
+          "paragraph": 15,
+          "sha256": "8055da6ee7e901c3b0e63662df6333123ebe2f14cdf0647a93bff81890659475",
+          "anchor": "Ananda was the king"
+        },
+        {
+          "story_id": "ja23",
+          "actor_id": "king-ja23",
+          "paragraph": 8,
+          "sha256": "d69d05ad7e6eb30db4d252d99d66030be458a2adf882a7ac9fa572c3f659c858",
+          "anchor": "Ananda was the king"
+        },
+        {
+          "story_id": "ja24",
+          "actor_id": "king-ja24",
+          "paragraph": 6,
+          "sha256": "03eb8e9c3c060d9fca9ea6e38667e30bdd8d2d5303ef11a7b3bb4e32b8a66b39",
+          "anchor": "The Elder Ananda was the king"
+        },
+        {
+          "story_id": "ja25",
+          "actor_id": "king-ja25",
+          "paragraph": 21,
+          "sha256": "5301c1ab4624f8ba812bda5cbb5c79266fd4c07223171aca4d110c827668e08d",
+          "anchor": "Ananda was the king"
+        },
+        {
+          "story_id": "ja26",
+          "actor_id": "king-ja26",
+          "paragraph": 13,
+          "sha256": "ae7d99c847a21a4b6ca47fd670f0992dbaefaebd956eb09a06f68027c7704e18",
+          "anchor": "Ananda the king"
+        },
+        {
+          "story_id": "ja28",
+          "actor_id": "brahmin-ja28",
+          "paragraph": 8,
+          "sha256": "cbc0d458b3cd62a9bce61c2c761490028d59096f63651adbd425d56b4a2c8fb2",
+          "anchor": "Ananda was the brahmin",
+          "reader_scene": "identification"
+        },
+        {
+          "story_id": "ja316",
+          "actor_id": "otter",
+          "paragraph": 14,
+          "sha256": "d0824f33af6127d89752fe95d051e6808b98a492819985d3b00c61a0fe7bfc2d",
+          "anchor": "Ananda was the otter"
+        },
+        {
+          "story_id": "ja407",
+          "actor_id": "human-king",
+          "paragraph": 12,
+          "sha256": "7b914780fcf587a0564fa06f9acf8ac89a992ac47fefaedc3f6b83d384b47826",
+          "anchor": "the king was Ananda"
+        }
+      ]
+    },
+    {
+      "id": "devadatta",
+      "name": {
+        "si": "දේවදත්ත හිමි",
+        "en": "Devadatta"
+      },
+      "stops": [
+        {
+          "story_id": "ja1",
+          "actor_id": "first-merchant",
+          "paragraph": 37,
+          "sha256": "bf2ce974b62e37635a482427d900cc7e78215e5ca6e07b4d1cdfab3576485274",
+          "anchor": "Devadatta was the foolish young merchant"
+        },
+        {
+          "story_id": "ja3",
+          "actor_id": "first-hawker",
+          "paragraph": 15,
+          "sha256": "4e1616a4d1f32ec5a474f9c41b3eb15d5567e8df197c00ad2e206dee174ff8bd",
+          "anchor": "Devadatta was the foolish hawker"
+        },
+        {
+          "story_id": "ja11",
+          "actor_id": "kala-deer",
+          "paragraph": 14,
+          "sha256": "0ecfdab393be8b598c98b44d3c9b2fbd18531f38aaf31f0d3c49d0d6f2bcf761",
+          "anchor": "Devadatta was the Blackie"
+        },
+        {
+          "story_id": "ja12",
+          "actor_id": "branch-deer",
+          "paragraph": 34,
+          "sha256": "e6865cf2c8688e202ff7e4c248b0f90366e955849ac913cc12b7ee5f253d5c48",
+          "anchor": "Devadatta was the Branch Deer"
+        },
+        {
+          "story_id": "ja20",
+          "actor_id": "water-ogre-ja20",
+          "paragraph": 13,
+          "sha256": "c9de0b645df005578d9ebef6e0d31ab6b7680c538e7693f39638ff03e9d90c98",
+          "anchor": "Devadatta was the water-ogre"
+        },
+        {
+          "story_id": "ja21",
+          "actor_id": "hunter-ja21",
+          "paragraph": 6,
+          "sha256": "94318c578ba9bf1b68108d2c7a8956b2d0dbcee3556871899db77ab168813587",
+          "anchor": "Devadatta was the platform-hunter"
+        }
+      ]
+    },
+    {
+      "id": "sariputta",
+      "name": {
+        "si": "සාරිපුත්ත හිමි",
+        "en": "Sāriputta"
+      },
+      "stops": [
+        {
+          "story_id": "ja6",
+          "actor_id": "prince-moon",
+          "paragraph": 23,
+          "sha256": "a42ba020a2f2dd7a848a41ecdeced11e5b81d779db223a58304b73033c9e4a6f",
+          "anchor": "Sariputta Prince Moon"
+        },
+        {
+          "story_id": "ja11",
+          "actor_id": "lakkhana-deer",
+          "paragraph": 14,
+          "sha256": "0ecfdab393be8b598c98b44d3c9b2fbd18531f38aaf31f0d3c49d0d6f2bcf761",
+          "anchor": "Sariputta was the Luckie"
+        },
+        {
+          "story_id": "ja23",
+          "actor_id": "knight-ja23",
+          "paragraph": 8,
+          "sha256": "d69d05ad7e6eb30db4d252d99d66030be458a2adf882a7ac9fa572c3f659c858",
+          "anchor": "Sariputta the knight"
+        },
+        {
+          "story_id": "ja316",
+          "actor_id": "monkey",
+          "paragraph": 14,
+          "sha256": "d0824f33af6127d89752fe95d051e6808b98a492819985d3b00c61a0fe7bfc2d",
+          "anchor": "Sariputta the monkey"
+        }
+      ]
+    }
+  ]
+}

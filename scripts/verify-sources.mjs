@@ -1,4 +1,5 @@
 import {auditReferenceBook} from './puskola-audit.mjs';
+import {validateThreads} from '../web/samsara-thread.mjs';
 import {sha256,commentaryContent,archivedCommentaryContent,archivedJa14Content,catalogueContent,attest,verifyCanonicalStanza,fixtureName,verifyAppearanceEvidence,verifyEditionAlignment,extractEnglishPdfStanza,verifyEnglishPublisherIdentity} from './source-content.mjs';
 import {retrieveChecked,mapBounded} from './source-retrieval.mjs';
 import {readFile,writeFile,mkdtemp,rm} from 'node:fs/promises';
@@ -9,6 +10,7 @@ import {join} from 'node:path';
 import {validateCorpus,shapeGraph} from '../web/model.mjs';
 const source=new URL('../web/stories.json',import.meta.url);
 const corpus=validateCorpus(JSON.parse(await readFile(source,'utf8')));
+const threads=validateThreads(JSON.parse(await readFile(new URL('../web/samsara-threads.json',import.meta.url),'utf8')),corpus.stories);
 const snapshotsDir=process.env.JATAKA_SOURCE_FIXTURES;
 const alignmentRegistry=JSON.parse(await readFile(new URL('../packs/verse-alignments.json',import.meta.url),'utf8'));
 if(alignmentRegistry.schema_version!==1||!Array.isArray(alignmentRegistry.alignments)||
@@ -115,6 +117,10 @@ const output=await mapBounded(corpus.stories,6,async story=>{
     if(!archived&&!archive&&receipt.fingerprint!=='wisdomlib-story-content-v1')throw Error('Unknown commentary fingerprint');
     const core=archived?archivedJa14Content(bytes.toString('utf8')):archive?archivedCommentaryContent(bytes.toString('utf8'),story.id,receipt):commentaryContent(bytes.toString('utf8'),{canonical:Number(story.id.slice(2)),mirrorPageMarkers:receipt.mirror_page_markers});
     if(attest(core)!==receipt.sha256)throw Error('Unpinned commentary text: '+story.id);
+    for(const t of threads)for(const stop of t.stops.filter(x=>x.story_id===story.id)){
+     const paragraph=core.paragraphs[stop.paragraph-1];
+     if(stop.paragraph!==core.paragraphs.length||!paragraph||sha256(paragraph)!==stop.sha256||!paragraph.includes(stop.anchor))throw Error('Traditional identification paragraph mismatch: '+story.id+'/'+t.id);
+    }
     if(story.id==='ja28')awaitBookAudit = core;
     return verifyAppearanceEvidence(story,core);
    }
