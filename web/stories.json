@@ -2320,6 +2320,201 @@
       }
     },
     {
+      "id": "ja16",
+      "sinhalaNumber": 20,
+      "title": {
+        "si": "තිපල්ලත්ථ මිග ජාතකය",
+        "pi": "Tipallatthamigajātaka",
+        "en": "The Deer Who Learned His Lesson"
+      },
+      "themes": [
+        {
+          "id": "preparation",
+          "si": "පෙර සූදානම",
+          "en": "Preparation"
+        },
+        {
+          "id": "responsibility",
+          "si": "වගකීම",
+          "en": "Responsibility"
+        }
+      ],
+      "familyExcerpt": {
+        "si": "මුව මවක් තම පැටවාට වනයේ ආරක්ෂිතව සිටීමට උගන්වන්නැයි ඇගේ සොහොයුරාගෙන් ඉල්ලුවාය. පැටවා නියමිත වේලාවට පැමිණ පාඩම ඉගෙන ගත්තේය. පසුව ඌ අමාරුවකට පත් වූ විට, ඉගෙනගත් දේ ප්‍රයෝජනයට ගෙන නැවත මව වෙත පැන ආවේය.",
+        "en": "A mother deer asked her brother to teach her youngster how to stay safe in the forest. The youngster arrived on time and learned his lesson. Later, when he got into trouble, he used what he had learned and made it safely back to his mother."
+      },
+      "summaries": {
+        "si": "රාමු කතාවේ රාහුල හිමියන්ට නවාතැන් නොලැබුණු විට, අලුතින් පැවිදි වූවන්ගේ නවාතැන් ගැන සැලකිලිමත් වන්නැයි බුදුන් වහන්සේ කියති. අටුවාවේ මුව කතාව තුළ පැටවා නියමිත වේලාවට මාමාගෙන් පාඩම ඉගෙන ගනියි. පසුව උගුලකට හසු වූ ඌ මිය ගියා සේ සිටියි. දඩයක්කාරයා උගුල ලිහා ඉවතට ගිය විට පැටවා මව වෙත පැන යයි.",
+        "en": "In the commentary’s frame, Rāhula has no place to sleep and the Buddha asks that novices’ lodgings be looked after. In the deer story, the young deer arrives on time to learn from his uncle. Later he is caught in a snare and pretends to be dead. When the hunter loosens the snare and steps away, the deer escapes back to his mother."
+      },
+      "question": {
+        "si": "අමාරු අවස්ථාවකට කලින් පුහුණු විය හැකි වැදගත් දෙයක් මොකක්ද? ඒ සඳහා ඔබට උපකාර කරන්නේ කවුද?",
+        "en": "What is one useful thing you could practise before you need it, and who could help you learn it?"
+      },
+      "contentNote": {
+        "si": "සම්පූර්ණ අටුවාවේ මුවෙකු උගුලකට හසුවන අතර දඩයක්කාරයෙක් ඌ මැරී ඇතැයි සිතයි. මුව පැටවා ජීවිතය බේරා ගනියි. කෙටි කියවීම දඩයම් විස්තර මඟ හරියි.",
+        "en": "The full commentary includes a snared deer and a hunter who thinks it is dead. The young deer survives. The short reading leaves out the hunting details."
+      },
+      "caveats": {
+        "si": "පාලි ගාථාවේ මුව පැටවාගේ ඉගෙනගත් උපාය හඳුන්වයි. රාහුල හිමියන්ගේ නවාතැන්, පැටවාගේ පාඩම සහ බේරී යාම අටුවාවේ විස්තර වේ. අටුවාවේ චරිත හඳුන්වාදීම් ඉතිහාස සාක්ෂි නොවේ. සිංහල අංකය 020 යි; පාලි අංකය Ja 16 යි.",
+        "en": "The canonical stanza describes the nephew’s learned ruses. Rāhula’s lodging, the lesson, and the escape are commentary narrative, not part of the canonical stanza. Traditional identifications are not historical evidence. Sinhala catalogue 020 and canonical Ja 16 are distinct."
+      },
+      "sources": [
+        {
+          "kind": "pali",
+          "title": "SuttaCentral · Mahāsaṅgīti edition (Bilara)",
+          "url": "https://suttacentral.net/ja16/pli/ms",
+          "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja16_root-pli-ms.json",
+          "locator": "Complete four-line stanza ja16:1.1–1.4, excluding the closing marker ja16:2.1.",
+          "license": "CC0-1.0",
+          "sha256": "6f62285d37c99f61c89fcb4c86814f87700c815994e9346b6933862856e874cb"
+        },
+        {
+          "kind": "commentary",
+          "title": "Robert Chalmers (trans.), The Jātaka I (1895), SuttaCentral 2016 archive",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja16.html",
+          "pin_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja16.html",
+          "locator": "Chalmers I, story 16; archived English waypoints 48–50 and Pāli waypoints 161–164.",
+          "license": "1895 English translation: public domain. Archived witness linked, not reproduced.",
+          "fingerprint": "sc2016-story-content-v1",
+          "archive_title": "16. Tipallattha-Miga Jātaka",
+          "archive_pali_markers": [
+            161,
+            162,
+            163,
+            164
+          ],
+          "archive_english_markers": [
+            48,
+            49,
+            50
+          ],
+          "archive_paragraph_count": 16,
+          "sha256": "0e194269525117bf79cce4b0e82d373e28c0436ec70ab2a1d9fb783448e8eabd"
+        },
+        {
+          "kind": "sinhala_catalog",
+          "title": "University of Sri Jayewardenepura · Pansiyapanas Jātaka index",
+          "url": "https://dr.lib.sjp.ac.lk/handle/123456789/2170",
+          "pin_url": "https://www.sjp.ac.lk/buddhism/download-buddhist-555-jathaka-katha-free-pdf/",
+          "locator": "University index no. 020, Thipallaththa miga Jathakaya",
+          "license": "Link-only: modern Sinhala edition and scan redistribution rights unverified.",
+          "sha256": "7a2688abe04998741266ff65abdfe7085ae55f54aa33c87825631c9b402d9c8b",
+          "fingerprint": "usj-catalogue-row-v1"
+        }
+      ],
+      "characters": [
+        {
+          "id": "young-deer-ja16",
+          "name": {
+            "si": "මුව පැටවා",
+            "en": "The young deer"
+          },
+          "role": {
+            "si": "උගුලෙන් මිදී මව වෙත නැවත යයි.",
+            "en": "Escapes after the hunter releases the snare and returns to his mother."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 16, archived commentary paragraph 15.",
+          "evidence": {
+            "paragraph": 15,
+            "sha256": "262b44ff51c434f0efe4b97c378a1728b99a5ad88a32947bdf3a5c71d6284dbd"
+          }
+        },
+        {
+          "id": "teacher-deer-ja16",
+          "name": {
+            "si": "ගුරු මුවා",
+            "en": "The deer teacher"
+          },
+          "role": {
+            "si": "තම බෑනාට නියමිත වේලාවකට පැමිණ පාඩම ඉගෙන ගන්නට කියයි.",
+            "en": "Sets a time for his nephew to come and learn."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 16, archived commentary paragraph 11.",
+          "evidence": {
+            "paragraph": 11,
+            "sha256": "98e764af3532ff2736c98d5911f59720067a1dc811a8276831acb36946ef7592"
+          }
+        },
+        {
+          "id": "mother-deer-ja16",
+          "name": {
+            "si": "මුව මව",
+            "en": "The mother deer"
+          },
+          "role": {
+            "si": "පැටවාට උගන්වන්නැයි තම සොහොයුරාගෙන් ඉල්ලයි.",
+            "en": "Asks her brother to teach her youngster."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 16, archived commentary paragraph 11.",
+          "evidence": {
+            "paragraph": 11,
+            "sha256": "98e764af3532ff2736c98d5911f59720067a1dc811a8276831acb36946ef7592"
+          }
+        },
+        {
+          "id": "hunter-ja16",
+          "name": {
+            "si": "දඩයක්කාරයා",
+            "en": "The hunter"
+          },
+          "role": {
+            "si": "මුවා මිය ගියා යැයි සිතා උගුල ලිහයි.",
+            "en": "Loosens the snare believing the deer is dead."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 16, archived commentary paragraph 15.",
+          "evidence": {
+            "paragraph": 15,
+            "sha256": "262b44ff51c434f0efe4b97c378a1728b99a5ad88a32947bdf3a5c71d6284dbd"
+          }
+        },
+        {
+          "id": "rahula-ja16",
+          "name": {
+            "si": "රාහුල හිමියෝ",
+            "en": "Rāhula"
+          },
+          "role": {
+            "si": "රාමු කතාවේ පැවිදි නීති රැකීමට උනන්දු වූ හිමියෝ වෙති.",
+            "en": "Appears in the frame as a monk eager to observe the rules."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 16, archived commentary paragraph 1.",
+          "evidence": {
+            "paragraph": 1,
+            "sha256": "64597046db1c97a985f3127a6b830c81c39bd46e5df00ce250522558f809709e"
+          }
+        }
+      ],
+      "verse": {
+        "ref": "ja16:1.1",
+        "segments": [
+          {
+            "ref": "ja16:1.1",
+            "text": "“Migaṁ tipallatthamanekamāyaṁ, "
+          },
+          {
+            "ref": "ja16:1.2",
+            "text": "Aṭṭhakkhuraṁ aḍḍharattāpapāyiṁ; "
+          },
+          {
+            "ref": "ja16:1.3",
+            "text": "Ekena sotena chamāssasanto, "
+          },
+          {
+            "ref": "ja16:1.4",
+            "text": "Chahi kalāhitibhoti bhāgineyyo”ti. "
+          }
+        ],
+        "text": "“Migaṁ tipallatthamanekamāyaṁ,\nAṭṭhakkhuraṁ aḍḍharattāpapāyiṁ;\nEkena sotena chamāssasanto,\nChahi kalāhitibhoti bhāgineyyo”ti.",
+        "scope": "selected_complete_stanza"
+      }
+    },
+    {
       "id": "ja316",
       "sinhalaNumber": 308,
       "title": {

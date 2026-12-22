@@ -248,4 +248,19 @@ await evalJS("document.querySelector('[aria-controls=family-story-text]').click(
 assert.equal(await evalJS("document.querySelector('#family-story-text').dataset.reading"),'full');
 assert.ok(await evalJS("document.querySelector('#family-story-text').textContent.includes('hunter kills the young deer')"));
 console.log('Ja15: Sinhala edition ID, separate verse, family default, and exact source link passed on mobile');
+
+await command('Page.navigate',{url:new URL('?story=ja16&lang=si',origin).href});
+await wait("document.querySelector('#reader blockquote small')?.textContent==='ja16:1.1'");
+assert.ok(await evalJS("document.querySelector('#reader .catalog-code').textContent.includes('020')"));
+assert.equal(await evalJS("document.querySelector('#family-story-text').dataset.reading"),'excerpt');
+assert.ok(await evalJS('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));
+await evalJS("document.querySelector('#lang').click()");
+assert.ok(await evalJS("document.querySelector('#family-story-text').textContent.includes('safely back')"));
+assert.ok(!await evalJS("document.querySelector('#family-story-text').textContent.includes('hunter')"));
+await evalJS("document.querySelector('[data-character]').click()");
+assert.equal(await evalJS("document.querySelector('[data-evidence-paragraph]')?.dataset.evidenceParagraph"),'15');
+assert.ok(await evalJS("document.querySelector('#graph-list .read-section a')?.href.includes('/sc2016/sc/en/ja16.html')"));
+await evalJS("document.querySelector('[aria-controls=family-story-text]').click()");
+assert.ok(await evalJS("document.querySelector('#family-story-text').textContent.includes('the deer escapes back')"));
+console.log('Ja16: Sinhala 020 and native Pāli, safe escape, exact evidence, and mobile overflow checked');
 socket.close();

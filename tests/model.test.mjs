@@ -4,9 +4,9 @@ import {readFile} from 'node:fs/promises';
 import {findStories,simplify,shapeGraph,readLocator,validateCorpus} from '../web/model.mjs';
 const corpus=validateCorpus(JSON.parse(await readFile(new URL('../web/stories.json',import.meta.url),'utf8')));
 test('the reviewed stories retain distinct edition numbers',()=>{
- assert.deepEqual(corpus.stories.map(s=>[s.id,s.sinhalaNumber]),[['ja1',1],['ja3',3],['ja4',4],['ja5',5],['ja6',6],['ja7',7],['ja8',8],['ja9',9],['ja10',10],['ja11',11],['ja12',16],['ja13',17],['ja14',18],['ja15',19],['ja316',308],['ja407',396],['ja547',541]]);
+ assert.deepEqual(corpus.stories.map(s=>[s.id,s.sinhalaNumber]),[['ja1',1],['ja3',3],['ja4',4],['ja5',5],['ja6',6],['ja7',7],['ja8',8],['ja9',9],['ja10',10],['ja11',11],['ja12',16],['ja13',17],['ja14',18],['ja15',19],['ja16',20],['ja316',308],['ja407',396],['ja547',541]]);
  assert.equal(readLocator('JA12',corpus.stories).sinhalaNumber,16);
- assert.equal(readLocator('ja16',corpus.stories),null);
+ assert.equal(readLocator('ja17',corpus.stories),null);
  assert.equal(readLocator('JA407',corpus.stories).sinhalaNumber,396);
  assert.equal(readLocator('ja516',corpus.stories),null);
  assert.equal(readLocator('JA547',corpus.stories).sinhalaNumber,541);
@@ -173,4 +173,17 @@ test('Kharādiya keeps Sinhala 019, canonical verses, and the commentary ending 
  assert(s.summaries.en.includes('hunter kills the young deer'));
  assert.equal(s.characters.length,4);
  assert.deepEqual(s.characters.map(x=>x.evidence.paragraph),[4,4,4,1]);
+});
+
+test('Ja 16 preserves the safe escape, exact Sinhala crosswalk and separate appearances from Ja 15',()=>{
+ const s=readLocator('ja16',corpus.stories),prior=readLocator('ja15',corpus.stories);
+ assert.equal(findStories(corpus.stories,'#020')[0].id,'ja16');
+ assert.equal(s.sinhalaNumber,20);
+ assert.deepEqual(s.verse.segments.map(v=>v.ref),['ja16:1.1','ja16:1.2','ja16:1.3','ja16:1.4']);
+ assert.deepEqual(s.characters.map(v=>v.evidence.paragraph),[15,11,11,15,1]);
+ assert(s.characters.every(v=>!prior.characters.some(p=>p.id===v.id)));
+ assert.match(s.familyExcerpt.en,/safely back/);
+ assert.doesNotMatch(s.familyExcerpt.en,/hunter|snare/i);
+ assert.match(s.summaries.en,/the deer escapes/);
+ assert.match(prior.summaries.en,/kills the young deer/);
 });
