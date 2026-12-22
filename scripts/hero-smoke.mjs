@@ -142,6 +142,7 @@ await evalJS("document.querySelector('.cosmos-footer').open=true;document.queryS
 await wait("location.search.includes('story=ja1')");
 assert.ok(await evalJS("document.documentElement.scrollWidth<=document.documentElement.clientWidth+1"));
 // Traditional thread selection works in native WebGL and the same accessible 2D timeline.
+await command('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
 await command('Page.navigate',{url:new URL('?lang=si',origin).href});
 await wait("document.querySelector('[data-thread-select]')");
 if(required)await wait("document.querySelector('.cosmos-host')?.dataset.engine==='webgl'");
@@ -158,12 +159,14 @@ assert.equal(await evalJS("document.querySelector('[data-thread-panel]').dataset
 await evalJS("document.querySelector('#lang').click()");
 assert.equal(await evalJS("document.querySelector('[data-thread-panel]').dataset.threadActive"),'ja9');
 assert.ok(await evalJS("document.querySelector('[data-thread-evidence]').textContent.includes('Traditional Commentary Appearance')"));
-await evalJS("document.querySelector('[data-cosmos-mode=\'2d\']').click()");
+await command('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});
+await evalJS(`document.querySelector('[data-cosmos-mode="2d"]').click()`);
 await wait("document.querySelector('.sky-wheel')&&!document.querySelector('.sky-wheel').hasAttribute('hidden')");
 await evalJS("document.querySelector('[data-thread-next]').click()");
 assert.equal(await evalJS("document.querySelector('[data-thread-panel]').dataset.threadActive"),'ja12');
 assert.equal(await evalJS("document.querySelector('[data-thread-reader]').dataset.threadReader"),'summary');
-await evalJS("document.querySelector('[data-thread-step=\'8\']').click()");
+assert.ok(await evalJS("document.documentElement.scrollWidth<=document.documentElement.clientWidth+1"));
+await evalJS(`document.querySelector('[data-thread-step="8"]').click()`);
 assert.equal(await evalJS("document.querySelector('[data-thread-panel]').dataset.threadActive"),'ja28');
 assert.equal(await evalJS("document.querySelector('[data-thread-reader]').dataset.threadReader"),'scene');
 await evalJS("document.querySelector('[data-thread-reader]').click()");
