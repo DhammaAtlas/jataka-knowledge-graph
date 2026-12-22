@@ -12,7 +12,7 @@ A Sinhala-first explorer for discovering Jātaka stories, exploring story charac
 | Verified story identities | 30 (5.45%) |
 | Queued catalogue slots | 520 |
 | Exact Pāli segments / pinned source receipts | 126 / 90 |
-| Story-scoped commentary appearances / paragraph pinned | 142 / 131 |
+| Story-scoped commentary appearances / paragraph pinned | 142 / 134 (source-review candidate; live 131) |
 | Fully verified complete books | 0 |
 | Source-complete provisional reader / summary-only | 1 / 29 |
 
@@ -42,6 +42,8 @@ Pinned source verification: `node scripts/verify-sources.mjs` (network and Poppl
 [JA28 source-complete pilot](https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja28&lang=si) offers six illustrated reading scenes, the entire eight-paragraph public-domain Chalmers translation, exact six-line Pāli stanza, a complete 1928 Sinhala-print facsimile, and a **provisional** Unicode Sinhala transcription. This is not yet a fully proofread Sinhala edition; the reader shows this status explicitly. The other existing stories remain labelled summary-only. See [gold-standard quality gate](docs/PUSKOLA_GOLD_STANDARD.md) and full_book_audit in the verification report.
 
 Update: every one of the 75 Sinhala source lines has been compared against the pinned scan at 280 DPI. Four uncertain readings remain explicitly flagged; the high-resolution facsimiles and line-by-line review are accessible in the receipt panel. The reader has complete coverage but is not a fully verified transcription.
+
+The separate [JA3 visual source audit](docs/JA3_VISUAL_AUDIT.md) reproduces its pinned preparation and independently checks all 15 English archive paragraphs and four Pāli verse + five nonverse keys. All 97 OCR rows were inspected at 280 DPI: 25 provisionally supported, 70 uncertain, two nontext artefacts and zero certified transcription rows. JA3 remains summary-only pending specialist confirmation. [JA1 source audit](docs/JA1_SOURCE_REVIEW.md) covers eight pages and all 310 OCR rows, including all seven low-confidence rows (89 provisional, 210 uncertain, 9 nontext, 2 edition boundaries), with zero certified transcription and three new exact paragraph pins for existing actors. Both prepared records were independently rerun byte-for-byte. No new story or full reader is claimed.
 
 ## UI/UX and release review log
 

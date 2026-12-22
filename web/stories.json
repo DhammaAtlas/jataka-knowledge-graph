@@ -101,7 +101,12 @@
             "si": "ඉදිරියෙන් දිය ඇතැයි අසා තම දිය තොගය ඉවත දැමූ කණ්ඩායම් නායකයා.",
             "en": "The caravan leader who discards his water after accepting the report."
           },
-          "source": "commentary"
+          "source": "commentary",
+          "locator": "Chalmers I, story 1, archived commentary paragraph 29.",
+          "evidence": {
+            "paragraph": 29,
+            "sha256": "59953841224a2d71b8349fea8aa8bb1419c761bf363df22fbb4393d428b68f42"
+          }
         },
         {
           "id": "second-merchant",
@@ -113,7 +118,12 @@
             "si": "වැසි ලකුණු සොයා දිය තොගය රැකගත් කණ්ඩායම් නායකයා.",
             "en": "The leader who checks for signs of rain and keeps his water."
           },
-          "source": "commentary"
+          "source": "commentary",
+          "locator": "Chalmers I, story 1, archived commentary paragraph 32.",
+          "evidence": {
+            "paragraph": 32,
+            "sha256": "5e84f6394e181e0b59c49e3f865a807a39ad4a217c1b9644e0fa0f2f8198905d"
+          }
         },
         {
           "id": "deceivers",
@@ -125,7 +135,12 @@
             "si": "ඉදිරියෙන් දිය ඇතැයි වෙළෙඳ කණ්ඩායම් නොමඟ යැවීමට උත්සාහ කළ පිරිස.",
             "en": "The beings who try to mislead the caravans about the availability of water."
           },
-          "source": "commentary"
+          "source": "commentary",
+          "locator": "Chalmers I, story 1, archived commentary paragraph 31.",
+          "evidence": {
+            "paragraph": 31,
+            "sha256": "840939541cc6f04f51c751f12422a0f855af8e053ade0873b0e7f28791a7aaaf"
+          }
         }
       ],
       "verse": {

@@ -66,9 +66,9 @@ An interactive, Sinhala-first heritage library and citation-linked knowledge gra
 - Live JA28 Sinhala desktop reader advanced from page 8 to 10 of 22. Cloud preview used 2D fallback; actual WebGL/raycasting verified in real native Chromium.
 
 ## Source scope and unfinished work
-- 550 numbered catalogue slots; 30 source-linked story identities; 520 queued. 126 canonical lines, 90 source references, 131 paragraph-linked commentary appearances.
+- 550 numbered catalogue slots; 30 source-linked story identities; 520 queued. 126 canonical lines, 90 source references, 131 paragraph-linked commentary appearances in the current live UI release; separate source-review candidate has 134 after three exact JA1 actor paragraph pins.
 - JA28 Nandivisāla full-text provisional reader: 75 original Sinhala lines visually reviewed, four uncertain readings remain. Not a fully certified Sinhala edition.
-- 29 existing summary-only stories need upgrades. JA1 and JA3 source preparation: 52 English paragraphs, 8 canonical Pāli lines, 407 raw Sinhala OCR rows requiring proofreading. Do not present those public summaries as complete books.
+- 29 existing summary-only stories need upgrades. JA1 and JA3 source preparation: 52 English paragraphs, 8 canonical Pāli lines, 407 raw Sinhala OCR rows requiring specialist proofreading. [JA3 visual audit](JA3_VISUAL_AUDIT.md) covers all 97 prepared rows at 280 DPI: 25 provisionally supported, 70 uncertain, 2 nontext; zero certified. The prepared record was exactly reproduced, with 15 English paragraphs and four verse + five nonverse Pāli source keys independently verified. [JA1 source audit](JA1_SOURCE_REVIEW.md) covers all eight page images and subsequently all 310 OCR rows (89 provisional, 210 uncertain, 9 nontext and 2 edition boundaries), including all seven low-confidence rows, with no certified transcription. Both preparations replayed byte-for-byte using the exact original PDF/OCR witnesses. Do not present either public summary as a complete book.
 - New story bulk ingestion paused until the source quality gate. Illustrations are editorial AI story images, not historical evidence.
 
 ## External AI review prompt

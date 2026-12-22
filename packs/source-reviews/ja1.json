@@ -1,0 +1,500 @@
+{
+  "schema_version": 1,
+  "story_id": "ja1",
+  "base_commit": "53864dd42f335d73b1758a9bba4a90fc7b6e5f25",
+  "review_date": "2026-12-22",
+  "status": "source_scope_reviewed_manual_transcription_still_required",
+  "ready_for_full_reader": false,
+  "source_pali": {
+    "url": "https://suttacentral.net/ja1/pli/ms",
+    "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja1_root-pli-ms.json",
+    "sha256": "82b19d970967a0769751e277909d273a9ff18bcd677159e88c05a46124721eb1",
+    "verified_refs": [
+      "ja1:2.1",
+      "ja1:2.2",
+      "ja1:2.3",
+      "ja1:2.4"
+    ],
+    "explicit_nonverse_refs": [
+      "ja1:0.1",
+      "ja1:0.2",
+      "ja1:0.3",
+      "ja1:0.4",
+      "ja1:1.1",
+      "ja1:3.1"
+    ],
+    "exact_source_bytes_refetched": true
+  },
+  "source_en": {
+    "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja1.html",
+    "sha256": "f61cc9543b86e1f284618060f205c8c374941c3cd6b570e5124520f353f8b936",
+    "fingerprint": "sc2016-story-content-v1",
+    "exact_archive_verified": true,
+    "paragraph_count": 37,
+    "pali_markers": [
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "english_markers": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "rights": "1895 public-domain work; archive linkage retained. No additional prose redistributed by this review."
+  },
+  "source_sinhala_catalogue": {
+    "url": "https://dr.lib.sjp.ac.lk/handle/123456789/2151",
+    "sha256": "675c8643d63d75c69d6a9888f4aac322ab21a21871938f68a315847c307a4eb9",
+    "catalogue_number": "001",
+    "exact_row_refetched": true,
+    "rights": "Link-only; modern edition permissions unverified."
+  },
+  "source_sinhala_1928": {
+    "url": "https://tipitaka.lk/library/1878",
+    "pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+    "pdf_pages": 914,
+    "exact_pdf_refetched": true,
+    "ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+    "ocr_rows_sha256": "27af95d732bf50c8b57535c39b624ca91cbc5771ff18c73f2d8164988c3491e8",
+    "stored_preparation_rows_hash_verified": true,
+    "ocr_object_refetched": true,
+    "ocr_retrieval_note": "The first review worker observed HTTP 403; independent second worker retrieved the same exact public OCR object while reviewing JA3. Verified full object SHA-256, all 914 page indices and byte-identical JA1 preparation replay; no alternate OCR substituted.",
+    "rights_note": "Underlying anonymous premodern text in a dated 1928 print; independently downloaded scan PDF metadata contains a modern author/scanner field. No new facsimile, OCR prose, transcription or scan is redistributed. Confirm licence and scope of each reusable artifact before full-reader promotion.",
+    "pages": [
+      {
+        "pdf_page": 67,
+        "printed_page": null,
+        "source_bounds": [
+          6,
+          34
+        ],
+        "retained_ocr_rows": 29,
+        "render_dpi": 280,
+        "local_render_sha256": "5406ded646db11993fd94e0b9a71d3ec3aa437eab250beda6976a52eabe5391c",
+        "status": "page_visually_reviewed_not_full_line_proofread"
+      },
+      {
+        "pdf_page": 68,
+        "printed_page": 2,
+        "source_bounds": [
+          0,
+          47
+        ],
+        "retained_ocr_rows": 48,
+        "render_dpi": 280,
+        "local_render_sha256": "2fef30e133f1b7d705045da980c0187e7a1b48a7e15896457e5352688921a537",
+        "status": "page_visually_reviewed_not_full_line_proofread"
+      },
+      {
+        "pdf_page": 69,
+        "printed_page": 3,
+        "source_bounds": [
+          0,
+          42
+        ],
+        "retained_ocr_rows": 43,
+        "render_dpi": 280,
+        "local_render_sha256": "452f3a5c43e221b43d7406125a70da7239e2f6b0073c4e3e4b8506f72b2dfbbc",
+        "status": "page_visually_reviewed_not_full_line_proofread"
+      },
+      {
+        "pdf_page": 70,
+        "printed_page": 4,
+        "source_bounds": [
+          0,
+          43
+        ],
+        "retained_ocr_rows": 44,
+        "render_dpi": 280,
+        "local_render_sha256": "ae187fba0fe1acbd64b0ebef20ff72e83e12c5f4e0bb3fcaa5411844bdaaf07b",
+        "status": "page_visually_reviewed_not_full_line_proofread"
+      },
+      {
+        "pdf_page": 71,
+        "printed_page": 5,
+        "source_bounds": [
+          0,
+          43
+        ],
+        "retained_ocr_rows": 44,
+        "render_dpi": 280,
+        "local_render_sha256": "815b85bc3873abe1d7e82139402d11a59a6eb7b24435782414e61da38e7a19ba",
+        "status": "page_visually_reviewed_not_full_line_proofread"
+      },
+      {
+        "pdf_page": 72,
+        "printed_page": 6,
+        "source_bounds": [
+          0,
+          42
+        ],
+        "retained_ocr_rows": 43,
+        "render_dpi": 280,
+        "local_render_sha256": "14df474e5544e116319483368fba514261719bb3c19e89070e33bb923a2695eb",
+        "status": "page_visually_reviewed_not_full_line_proofread"
+      },
+      {
+        "pdf_page": 73,
+        "printed_page": 7,
+        "source_bounds": [
+          0,
+          44
+        ],
+        "retained_ocr_rows": 45,
+        "render_dpi": 280,
+        "local_render_sha256": "cc73d9bda980d90512587ecc28d00c5ec299f0cee78f8c5cd84798805844dca8",
+        "status": "page_visually_reviewed_not_full_line_proofread"
+      },
+      {
+        "pdf_page": 74,
+        "printed_page": 8,
+        "source_bounds": [
+          0,
+          13
+        ],
+        "retained_ocr_rows": 14,
+        "render_dpi": 280,
+        "local_render_sha256": "19b778f3593d0b73bc22f24e4090c36fadd453b4c45dba5d768fd7c65f813c23",
+        "status": "page_visually_reviewed_not_full_line_proofread"
+      }
+    ],
+    "explicit_scope_notes": [
+      {
+        "from": "67:6",
+        "to": "67:7",
+        "kind": "decorated_story_heading_and_ornament"
+      },
+      {
+        "from": "67:8",
+        "to": "68:27",
+        "kind": "expanded_Sinhala_collection_prologue",
+        "note": "Sinhala biography and compilation framing precede the Chalmers story witness; preserve separately rather than forcing a 1:1 paragraph alignment."
+      },
+      {
+        "from": "68:28",
+        "to": "74:13",
+        "kind": "bounded_story_narrative_and_commentarial_exposition",
+        "note": "Printed running headers and scan marks are retained in machine OCR but separated in future reading."
+      },
+      {
+        "from": "73:26",
+        "to": "73:27",
+        "kind": "printed_two_line_Pali_stanza",
+        "note": "Not a one-to-one match for four MS numbered segments; OCR uncertain."
+      },
+      {
+        "from": "74:14",
+        "to": "74:14",
+        "kind": "exclusive_next_title",
+        "note": "Next decorated heading; never import into JA1. Header at top of PDF 74 already names next story, while JA1 closing identification continues above its decorated title."
+      }
+    ],
+    "prepared_record_sha256": "361fd86ca0281cf36aa3e3573f33b336ba5000d0446435ed05f75343cd707f43",
+    "preparation_replayed_byte_for_byte": true
+  },
+  "row_reviews": [
+    {
+      "pdf_page": 67,
+      "ocr_line": 6,
+      "raw_row_sha256": "a92ced78ce98070809fc1587713ee65562e7c28627a3d40c22076a2aab2ae84a",
+      "bbox": [
+        589,
+        1008,
+        1192,
+        1094
+      ],
+      "ocr_confidence": 0.97,
+      "classification": "title_boundary",
+      "note": "Decorated story heading confirms start. OCR omits visible punctuation; title identifier only."
+    },
+    {
+      "pdf_page": 67,
+      "ocr_line": 7,
+      "raw_row_sha256": "0dea5343cb5b70cdd5769227aaba361e0bf5c0e582a36bae8225484f8cc07ed1",
+      "bbox": [
+        469,
+        1097,
+        1355,
+        1224
+      ],
+      "ocr_confidence": 0.801,
+      "classification": "non_narrative_ornament",
+      "note": "Decorative frame below story title, not text."
+    },
+    {
+      "pdf_page": 67,
+      "ocr_line": 8,
+      "raw_row_sha256": "90aacf3aec15c0568f8e23c762b7e468b32c048b79b4a917e20f0d34a2077ae2",
+      "bbox": [
+        244,
+        1261,
+        1649,
+        1325
+      ],
+      "ocr_confidence": 0.997,
+      "classification": "sample_requires_character_review",
+      "note": "Opening prose row, high-confidence OCR; lexical sense visible, not an exact character-by-character adjudication."
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 0,
+      "raw_row_sha256": "e17b2b9f92628106f70711f0575af5514ee915924ca7d29b90955bbba4ce2b2b",
+      "bbox": [
+        30,
+        188,
+        1553,
+        250
+      ],
+      "ocr_confidence": 0.64,
+      "classification": "non_narrative_header",
+      "note": "Printed page number and running header region; OCR fragments not narrative."
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 1,
+      "raw_row_sha256": "097acfe422a27301f2343ffe70e10717657345e342812267565ef314ec5ccdec",
+      "bbox": [
+        573,
+        190,
+        1039,
+        249
+      ],
+      "ocr_confidence": 0.953,
+      "classification": "non_narrative_header",
+      "note": "Running story header repeated on print page 2."
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 2,
+      "raw_row_sha256": "4d22d90329a5ec9169490b251d0a6c0726396df266bc3fdb5757b227a973d268",
+      "bbox": [
+        555,
+        243,
+        1541,
+        292
+      ],
+      "ocr_confidence": 0.718,
+      "classification": "non_narrative_scan_artifact",
+      "note": "Speckling/bleed in header region; not a complete printed narrative line."
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 39,
+      "raw_row_sha256": "e5495e4cf19b33e9a4715272aaa9a9f1c400aa3aafb0bd8782cb490d9d52d37f",
+      "bbox": [
+        89,
+        2465,
+        1709,
+        2604
+      ],
+      "ocr_confidence": 0.818,
+      "classification": "unresolved_ocr_resegmentation",
+      "note": "Handwritten marginal annotations and ink damage; OCR omits or misrecognizes multiple words. Re-segment against image; no guessed replacement."
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 0,
+      "raw_row_sha256": "76e31b27155c591e1b8ca232f97dd9dc4964b3afaa6295046c53e3646ae7ee23",
+      "bbox": [
+        640,
+        215,
+        1038,
+        270
+      ],
+      "ocr_confidence": 0.999,
+      "classification": "non_narrative_header",
+      "note": "Running heading, despite near-perfect confidence."
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 43,
+      "raw_row_sha256": "59888eb3362d760fd79a80c57008ab68d0394982ea51803e62d5ada6277f20ae",
+      "bbox": [
+        670,
+        2679,
+        713,
+        2732
+      ],
+      "ocr_confidence": 0.919,
+      "classification": "non_narrative_scan_artifact",
+      "note": "Isolated punctuation/noise below narrative rather than separate body line."
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 1,
+      "raw_row_sha256": "d4d6d0245b50a139fd4a11c2b0d9cbfb2ae3b43edc9d11fc9b2dd0d1c7e83ea6",
+      "bbox": [
+        1257,
+        316,
+        1514,
+        398
+      ],
+      "ocr_confidence": 0.993,
+      "classification": "unresolved_ocr_resegmentation",
+      "note": "Tiny high-confidence fragment boxed over existing adjacent text; overlapping OCR segmentation, cannot treat as independent row."
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 13,
+      "raw_row_sha256": "b98ecf0eca71814d718daa079e2bba3b5689ca272723b1df5a25626e744d2d8c",
+      "bbox": [
+        -5,
+        942,
+        33,
+        991
+      ],
+      "ocr_confidence": 0.808,
+      "classification": "non_narrative_scan_artifact",
+      "note": "Left margin scan mark; not a body line."
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 0,
+      "raw_row_sha256": "79eb2e4f792b6d9dae50904f4e50e6f89130cf044ab3f8526e642abb9e562dac",
+      "bbox": [
+        634,
+        233,
+        1068,
+        296
+      ],
+      "ocr_confidence": 0.934,
+      "classification": "non_narrative_header",
+      "note": "Running book title, degraded print."
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 1,
+      "raw_row_sha256": "0181ed674f08546104776523f076e12269c098369291df14a2a37fe29645f262",
+      "bbox": [
+        132,
+        302,
+        1560,
+        362
+      ],
+      "ocr_confidence": 0.567,
+      "classification": "unresolved_ocr_resegmentation",
+      "note": "Degraded upper margin and overlapping first body line; do not discard until re-segmented."
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 14,
+      "raw_row_sha256": "0da967fe2e283c50c2b25e3bc352c47e8a3d88367a2869c709b43b50feec9e81",
+      "bbox": [
+        25,
+        1050,
+        1564,
+        1113
+      ],
+      "ocr_confidence": 0.957,
+      "classification": "unresolved_marginal_intrusion",
+      "note": "Latin OCR token corresponds to handwritten side marking, not Sinhala prose. Main line also needs manual character review."
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 26,
+      "raw_row_sha256": "2c3b510eefe0bf38e98d4778164f8eac991aa55492bb4e7a2547538d784e0623",
+      "bbox": [
+        336,
+        1745,
+        1300,
+        1803
+      ],
+      "ocr_confidence": 0.978,
+      "classification": "unresolved_stanza_ocr",
+      "note": "First of two printed Sinhala-script Pāli lines; OCR has corrupted characters. Keep four independently pinned MS verse IDs separate."
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 27,
+      "raw_row_sha256": "02c3412410fbe9cbf3e905fa8111ae48a375fbd70a6992813939eed80d0ed131",
+      "bbox": [
+        341,
+        1808,
+        1319,
+        1861
+      ],
+      "ocr_confidence": 0.913,
+      "classification": "unresolved_stanza_ocr",
+      "note": "Second printed Pāli line damaged; OCR cannot authenticate the vernacular-script line, and no silent canonical substitution is allowed."
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 44,
+      "raw_row_sha256": "5efdb0a89c854d7f49efb44cd6cb23bac4a6c04e4d44f44e325c63429708e695",
+      "bbox": [
+        866,
+        2840,
+        910,
+        2890
+      ],
+      "ocr_confidence": 0.405,
+      "classification": "non_narrative_scan_artifact",
+      "note": "Small isolated mark below last body row; OCR token not an independent narrative line."
+    },
+    {
+      "pdf_page": 74,
+      "ocr_line": 13,
+      "raw_row_sha256": "dee8d0f27340dd4eb243eec90f047e305f97b600d99b0104af5d97c350dfa54c",
+      "bbox": [
+        119,
+        994,
+        593,
+        1054
+      ],
+      "ocr_confidence": 0.98,
+      "classification": "closing_boundary",
+      "note": "Final printed identification line above next decorated story title; exact story boundary, punctuation not adjudicated."
+    }
+  ],
+  "quality": {
+    "retained_ocr_rows": 310,
+    "low_confidence_rows": 7,
+    "selected_rows_checked_for_layout_or_OCR": 18,
+    "low_confidence_rows_triaged": 7,
+    "whole_pages_visually_reviewed": 8,
+    "fully_proofread_rows": 0,
+    "still_needs_full_line_review": 310,
+    "unresolved_reading_or_segmentation_rows_sampled": 6,
+    "other_rows_not_proven_accurate": true,
+    "full_verified": false
+  },
+  "candidate_character_receipts": [
+    {
+      "character_id": "first-merchant",
+      "source_layer": "commentary",
+      "locator": "Chalmers I, story 1, archived commentary paragraph 29.",
+      "paragraph": 29,
+      "sha256": "59953841224a2d71b8349fea8aa8bb1419c761bf363df22fbb4393d428b68f42"
+    },
+    {
+      "character_id": "second-merchant",
+      "source_layer": "commentary",
+      "locator": "Chalmers I, story 1, archived commentary paragraph 32.",
+      "paragraph": 32,
+      "sha256": "5e84f6394e181e0b59c49e3f865a807a39ad4a217c1b9644e0fa0f2f8198905d"
+    },
+    {
+      "character_id": "deceivers",
+      "source_layer": "commentary",
+      "locator": "Chalmers I, story 1, archived commentary paragraph 31.",
+      "paragraph": 31,
+      "sha256": "840939541cc6f04f51c751f12422a0f855af8e053ade0873b0e7f28791a7aaaf"
+    }
+  ],
+  "non_historical_scope": "These are exact paragraph-level appearance citations in one historical commentary translation; no verified historical identifications or canonical prose claims."
+}

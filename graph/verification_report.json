@@ -5,7 +5,7 @@
   "exact_pali_segments": 126,
   "source_receipts": 90,
   "commentary_appearances": 142,
-  "paragraph_pinned_appearances": 131,
+  "paragraph_pinned_appearances": 134,
   "cross_story_historical_identifications": 0,
   "reviewed_edition_alignments": 1,
   "scope": "Exact pinned Pāli stanzas, bounded English commentary edition fingerprints, and exact Sinhala catalogue records. Paragraph pins identify the evidence for specific commentary appearances; legacy story-level locators are counted separately. Neither editorial summaries nor appearances are historical identifications.",
@@ -16,7 +16,7 @@
       "pali_segments": 4,
       "source_receipts": 3,
       "commentary_appearances": 3,
-      "paragraph_pinned_appearances": 0
+      "paragraph_pinned_appearances": 3
     },
     {
       "id": "ja3",

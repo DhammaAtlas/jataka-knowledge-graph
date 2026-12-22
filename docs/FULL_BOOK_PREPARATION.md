@@ -33,3 +33,11 @@ The opening and closing boundaries were visually checked from the four original 
 ## Promotion gate
 
 A prepared record remains outside `web/` and cannot alter published verified-story counts. Review all scan pages at reading resolution, correct the text with explicit line evidence, and mark unresolvable characters and omitted OCR content. Then establish exact English/Sinhala scene ranges independently, with no invented alignment; any illustration is labelled editorial and not historical evidence. Validate every directed relationship against an exact source paragraph and use editorial metadata for interpretation. Add a reader manifest entry **only** after explicit audit and release tests; never reuse JA28's hard-coded image/scene assumptions for other stories. Maintain raw vs reviewed text separately; don't present standard modern Sinhala paraphrases as the 1928 original.
+
+## JA3 visual-review milestone (research metadata only)
+
+See [JA3 visual audit](JA3_VISUAL_AUDIT.md) and its [row-by-row register](../packs/full-book-preparation/ja3-visual-audit.json). The original prepared file was regenerated exactly; all 97 rows were visually inspected at 280 DPI. 25 rows are provisionally supported, 70 uncertain, and two nontext; no row certified, no full-reader promotion. The original prepared record, including its initial machine-review flags and quality counters, is preserved as the immutable baseline.
+
+## JA1 complete visual-row-triage milestone (research metadata only)
+
+See [JA1 source audit](JA1_SOURCE_REVIEW.md). All eight original page images inspected at 280 DPI; the subsequent [complete visual ledger](../packs/source-reviews/ja1-row-ledger.json) accounts for all 310 rows (89 provisional, 210 uncertain, 9 nontext, 2 edition boundaries). All seven low-confidence rows were checked. No full row certified. A second exact source retrieval also reproduced its complete preparation byte-for-byte. JA1 remains summary-only. Three existing commentary appearances gain exact paragraph receipts, leaving story and actor counts unchanged.

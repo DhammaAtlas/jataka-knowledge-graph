@@ -1,0 +1,4363 @@
+{
+  "scope": "All 310 previously pinned OCR rows individually compared with visual source page and relevant crops at 280 DPI. Provisional means broad lexical sequence supported, not corrected or independently proofread exact text. Source rights/checks remain separate. No row text or newly inferred readings reproduced.",
+  "source_pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+  "source_ocr_rows_sha256": "27af95d732bf50c8b57535c39b624ca91cbc5771ff18c73f2d8164988c3491e8",
+  "rows": [
+    {
+      "pdf_page": 67,
+      "ocr_line": 6,
+      "bbox": [
+        589,
+        1008,
+        1192,
+        1094
+      ],
+      "ocr_confidence": 0.97,
+      "classification": "title_boundary",
+      "note": "Decorated story heading confirms start. OCR omits visible punctuation; title identifier only.",
+      "raw_ocr_row_sha256": "a92ced78ce98070809fc1587713ee65562e7c28627a3d40c22076a2aab2ae84a"
+    },
+    {
+      "pdf_page": 67,
+      "ocr_line": 7,
+      "bbox": [
+        469,
+        1097,
+        1355,
+        1224
+      ],
+      "ocr_confidence": 0.801,
+      "classification": "non_narrative_ornament",
+      "note": "Decorative frame below story title, not text.",
+      "raw_ocr_row_sha256": "0dea5343cb5b70cdd5769227aaba361e0bf5c0e582a36bae8225484f8cc07ed1"
+    },
+    {
+      "pdf_page": 67,
+      "ocr_line": 8,
+      "bbox": [
+        244,
+        1261,
+        1649,
+        1325
+      ],
+      "ocr_confidence": 0.997,
+      "classification": "sample_requires_character_review",
+      "note": "Opening prose row, high-confidence OCR; lexical sense visible, not an exact character-by-character adjudication.",
+      "raw_ocr_row_sha256": "90aacf3aec15c0568f8e23c762b7e468b32c048b79b4a917e20f0d34a2077ae2"
+    },
+    {
+      "pdf_page": 67,
+      "ocr_line": 9,
+      "raw_ocr_row_sha256": "90cfb99dc02496652da4c1fa2980c86a65691bc9ba44274aad2000b3f856bc47",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        132,
+        1330,
+        1644,
+        1390
+      ],
+      "ocr_confidence": 0.969
+    },
+    {
+      "pdf_page": 67,
+      "ocr_line": 10,
+      "raw_ocr_row_sha256": "f870e5963dc3639feda2cf9bdda52ce18f813f8c0dcd284f17ef0e079d77db66",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        133,
+        1392,
+        1648,
+        1449
+      ],
+      "ocr_confidence": 0.99
+    },
+    {
+      "pdf_page": 67,
+      "ocr_line": 11,
+      "raw_ocr_row_sha256": "7d41c6ea956db48ae429198d3e044e840bab4424eecfed8bc7a12942632b8f04",
+      "classification": "uncertain_glyphs",
+      "note": "Punctuation and names in closely set old print; check exact conjuncts.",
+      "bbox": [
+        138,
+        1453,
+        1648,
+        1509
+      ],
+      "ocr_confidence": 0.963
+    },
+    {
+      "pdf_page": 67,
+      "ocr_line": 12,
+      "raw_ocr_row_sha256": "6743b4fa7cac14327068d5555dfa9b700aa5626be1125afa7e089ae96df36ea4",
+      "classification": "uncertain_glyphs",
+      "note": "Old cluster before -කර in the adjective is not independently resolved.",
+      "bbox": [
+        133,
+        1514,
+        1648,
+        1570
+      ],
+      "ocr_confidence": 0.949
+    },
+    {
+      "pdf_page": 67,
+      "ocr_line": 13,
+      "raw_ocr_row_sha256": "6503e5b582311101af682e4d647854f9d8872b74dacb6c2cbc298716a7bdd70c",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        134,
+        1575,
+        1648,
+        1631
+      ],
+      "ocr_confidence": 0.945
+    },
+    {
+      "pdf_page": 67,
+      "ocr_line": 14,
+      "raw_ocr_row_sha256": "2fb734cf1f335f5059f6b8e9c173fc36704c16dddcfa4ccc5cab147eb3753958",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        134,
+        1627,
+        1643,
+        1683
+      ],
+      "ocr_confidence": 0.979
+    },
+    {
+      "pdf_page": 67,
+      "ocr_line": 15,
+      "raw_ocr_row_sha256": "d1171bcf4a8bb3ab56096f200e68b503e2b06e5a5ab933aaa0b7cf44d23e60b2",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        134,
+        1680,
+        1643,
+        1738
+      ],
+      "ocr_confidence": 0.976
+    },
+    {
+      "pdf_page": 67,
+      "ocr_line": 16,
+      "raw_ocr_row_sha256": "ce6f54953ae129e45206712dfbc2d95894581578f660243c77ffb9cb72f3a655",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        138,
+        1739,
+        1647,
+        1795
+      ],
+      "ocr_confidence": 0.975
+    },
+    {
+      "pdf_page": 67,
+      "ocr_line": 17,
+      "raw_ocr_row_sha256": "9e259c54a568c631fedf223d07734b5db814d570f92fdae50dcc7d79f9067ea4",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        133,
+        1794,
+        1648,
+        1852
+      ],
+      "ocr_confidence": 0.953
+    },
+    {
+      "pdf_page": 67,
+      "ocr_line": 18,
+      "raw_ocr_row_sha256": "5bd54d46ee8c5660d469ff991e863a32c22e1113ecbe3d50385b878a44fdec83",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        138,
+        1847,
+        1657,
+        1903
+      ],
+      "ocr_confidence": 0.96
+    },
+    {
+      "pdf_page": 67,
+      "ocr_line": 19,
+      "raw_ocr_row_sha256": "81f8cf684438f22f870e34e691c445bda8ee8c3bdc3ef2485a74afb944af463c",
+      "classification": "uncertain_glyphs",
+      "note": "Ink-damaged portion following the phrase about undertaking the road work.",
+      "bbox": [
+        134,
+        1900,
+        1652,
+        1957
+      ],
+      "ocr_confidence": 0.979
+    },
+    {
+      "pdf_page": 67,
+      "ocr_line": 20,
+      "raw_ocr_row_sha256": "f4f63710484cd311476fb13e376ba1a203ea9389546aab7659e5f8f0af69f248",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        129,
+        1955,
+        1653,
+        2012
+      ],
+      "ocr_confidence": 0.973
+    },
+    {
+      "pdf_page": 67,
+      "ocr_line": 21,
+      "raw_ocr_row_sha256": "4f03d1c5d3acf5525bf1e6be81ab96867136512399784e93379b2440980f1af4",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        138,
+        2008,
+        1666,
+        2064
+      ],
+      "ocr_confidence": 0.97
+    },
+    {
+      "pdf_page": 67,
+      "ocr_line": 22,
+      "raw_ocr_row_sha256": "d136b1b561081131f1790fda3a3ca647b39fbfa8f9edfd7d65113eccecf61ab2",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        138,
+        2060,
+        1657,
+        2118
+      ],
+      "ocr_confidence": 0.953
+    },
+    {
+      "pdf_page": 67,
+      "ocr_line": 23,
+      "raw_ocr_row_sha256": "9760668b743376e2d0cad8904e23c01f4ca4f71be70db46c0c72ff261e967baf",
+      "classification": "uncertain_glyphs",
+      "note": "Printed compound around the animal hide and following verb needs a second glyph-level check.",
+      "bbox": [
+        143,
+        2114,
+        1662,
+        2175
+      ],
+      "ocr_confidence": 0.987
+    },
+    {
+      "pdf_page": 67,
+      "ocr_line": 24,
+      "raw_ocr_row_sha256": "ecfd8f6062990f0acc80d30a6e51521098e0b168278e150adecf322f673c2df2",
+      "classification": "uncertain_glyphs",
+      "note": "Closing particle after prostration differs/ambiguous relative to OCR.",
+      "bbox": [
+        138,
+        2169,
+        1657,
+        2228
+      ],
+      "ocr_confidence": 0.981
+    },
+    {
+      "pdf_page": 67,
+      "ocr_line": 25,
+      "raw_ocr_row_sha256": "90b82b6dc098c9e521c2f891c286a5c29829e5263b93e3ef8e6f210344d85ae9",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        138,
+        2222,
+        1657,
+        2282
+      ],
+      "ocr_confidence": 0.977
+    },
+    {
+      "pdf_page": 67,
+      "ocr_line": 26,
+      "raw_ocr_row_sha256": "25f0d0609b64a3fea8bf5690b1796c5534e36e391b71adce376db302177d0688",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        143,
+        2270,
+        1657,
+        2328
+      ],
+      "ocr_confidence": 0.972
+    },
+    {
+      "pdf_page": 67,
+      "ocr_line": 27,
+      "raw_ocr_row_sha256": "d11a489da6f4722c446646daee011f4990f24441fc49735de8fadc9bfb30c3cd",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        147,
+        2325,
+        1662,
+        2383
+      ],
+      "ocr_confidence": 0.963
+    },
+    {
+      "pdf_page": 67,
+      "ocr_line": 28,
+      "raw_ocr_row_sha256": "754011a8d8942a734db3bcd8d9a0f1a991edd1dd9d8371a548a2dab9c67d2a23",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        142,
+        2384,
+        1663,
+        2446
+      ],
+      "ocr_confidence": 0.963
+    },
+    {
+      "pdf_page": 67,
+      "ocr_line": 29,
+      "raw_ocr_row_sha256": "9b63f5a56d96c73792fad680455993b9ad854ba7f5b0fbf766159381acab859d",
+      "classification": "uncertain_glyphs",
+      "note": "OCR end of compound for supreme perfections appears misrecognized.",
+      "bbox": [
+        44,
+        2441,
+        1663,
+        2507
+      ],
+      "ocr_confidence": 0.969
+    },
+    {
+      "pdf_page": 67,
+      "ocr_line": 30,
+      "raw_ocr_row_sha256": "d601f59b315b13a2fb401def267ac5c8fe524a04b29dfdc07003e6982f46e377",
+      "classification": "uncertain_glyphs",
+      "note": "Complex old conjuncts around enumeration and sacrifice; check verbatim spellings.",
+      "bbox": [
+        147,
+        2504,
+        1658,
+        2565
+      ],
+      "ocr_confidence": 0.972
+    },
+    {
+      "pdf_page": 67,
+      "ocr_line": 31,
+      "raw_ocr_row_sha256": "690ea96ad7b906d4251ea0bf0f1c43c496931f440e8d898fb726d03b2319c53f",
+      "classification": "uncertain_glyphs",
+      "note": "Dense compounds and 24 Buddhas phrase require glyph-level review.",
+      "bbox": [
+        143,
+        2565,
+        1662,
+        2623
+      ],
+      "ocr_confidence": 0.978
+    },
+    {
+      "pdf_page": 67,
+      "ocr_line": 32,
+      "raw_ocr_row_sha256": "b296c6d4a5dbec8cfad33482deac792626c62b8b0f8782782d7c5bcba5d5febb",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        147,
+        2614,
+        1662,
+        2672
+      ],
+      "ocr_confidence": 0.976
+    },
+    {
+      "pdf_page": 67,
+      "ocr_line": 33,
+      "raw_ocr_row_sha256": "2da002562e2ba2024327b349c4040998352191519675edc13fd626afb9d6e171",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        147,
+        2660,
+        1662,
+        2721
+      ],
+      "ocr_confidence": 0.979
+    },
+    {
+      "pdf_page": 67,
+      "ocr_line": 34,
+      "raw_ocr_row_sha256": "25bf63435b30756f84189a5223615bd4efb482ac654cfb573bf0914df2771df4",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        147,
+        2723,
+        1663,
+        2781
+      ],
+      "ocr_confidence": 0.976
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 0,
+      "bbox": [
+        30,
+        188,
+        1553,
+        250
+      ],
+      "ocr_confidence": 0.64,
+      "classification": "non_narrative_header",
+      "note": "Printed page number and running header region; OCR fragments not narrative.",
+      "raw_ocr_row_sha256": "e17b2b9f92628106f70711f0575af5514ee915924ca7d29b90955bbba4ce2b2b"
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 1,
+      "bbox": [
+        573,
+        190,
+        1039,
+        249
+      ],
+      "ocr_confidence": 0.953,
+      "classification": "non_narrative_header",
+      "note": "Running story header repeated on print page 2.",
+      "raw_ocr_row_sha256": "097acfe422a27301f2343ffe70e10717657345e342812267565ef314ec5ccdec"
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 2,
+      "bbox": [
+        555,
+        243,
+        1541,
+        292
+      ],
+      "ocr_confidence": 0.718,
+      "classification": "non_narrative_scan_artifact",
+      "note": "Speckling/bleed in header region; not a complete printed narrative line.",
+      "raw_ocr_row_sha256": "4d22d90329a5ec9169490b251d0a6c0726396df266bc3fdb5757b227a973d268"
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 3,
+      "raw_ocr_row_sha256": "2aeeba45d97eac5d746b32bc729716d70addc0b3b1a1ba425329f7cb8b7e5e11",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        3,
+        291,
+        1591,
+        346
+      ],
+      "ocr_confidence": 0.971
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 4,
+      "raw_ocr_row_sha256": "30f17b167b76be43d1f4a9e735ef3f78ba2ff25aaf3507a4332b6bdb1e262591",
+      "classification": "uncertain_glyphs",
+      "note": "Historic conjuncts at conception and duration phrase; confirm exact print reading.",
+      "bbox": [
+        12,
+        348,
+        1563,
+        402
+      ],
+      "ocr_confidence": 0.959
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 5,
+      "raw_ocr_row_sha256": "451fa028a8702ce092173e68ca6a40a9df07abe507cb7af7d5fc5e1f4ec65c51",
+      "classification": "uncertain_glyphs",
+      "note": "Scan speckling breaks character cluster in first word; cannot certify all glyphs.",
+      "bbox": [
+        7,
+        404,
+        1558,
+        461
+      ],
+      "ocr_confidence": 0.965
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 6,
+      "raw_ocr_row_sha256": "b11442341c4451041fbac6f0d90b30224253d79f05eaa873754588534cc56f28",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        3,
+        465,
+        1554,
+        519
+      ],
+      "ocr_confidence": 0.959
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 7,
+      "raw_ocr_row_sha256": "186f65954829b0582d9b81344d1f28580e8a98186d52eabd5dc8a65e2d307156",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        54,
+        523,
+        1558,
+        580
+      ],
+      "ocr_confidence": 0.978
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 8,
+      "raw_ocr_row_sha256": "4e183304940520c5a9a27d4b4bed9b6c95f3f24f5a99d77557537f0dcb6bb8d2",
+      "classification": "uncertain_glyphs",
+      "note": "Several Sanskrit/Pāli transliteration conjuncts around hair and Brahmā.",
+      "bbox": [
+        63,
+        582,
+        1587,
+        638
+      ],
+      "ocr_confidence": 0.986
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 9,
+      "raw_ocr_row_sha256": "2f631958a7f08f0ec52728eefc30620faa8b639d441ba17d026d733d0d8825f6",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        68,
+        640,
+        1558,
+        697
+      ],
+      "ocr_confidence": 0.966
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 10,
+      "raw_ocr_row_sha256": "bf9e86fae345da866f6ac9e7f9af5e6e564623db8f34980001be4572973bf867",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        78,
+        704,
+        1558,
+        758
+      ],
+      "ocr_confidence": 0.978
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 11,
+      "raw_ocr_row_sha256": "13533ef1ced4e261ede46895b5581c2474f4114f8e41915e8e388de8421e1ca8",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        73,
+        760,
+        1558,
+        815
+      ],
+      "ocr_confidence": 0.965
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 12,
+      "raw_ocr_row_sha256": "2ff402f89d7dc0e0adf834e73b1c5c1249fcd7f1288a702d94225aeecc6d94a8",
+      "classification": "uncertain_glyphs",
+      "note": "Brahmin and grass compounds require exact old print cluster review.",
+      "bbox": [
+        73,
+        820,
+        1558,
+        874
+      ],
+      "ocr_confidence": 0.962
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 13,
+      "raw_ocr_row_sha256": "d9fab3e8a4bec49fe99949d6642c34ac63c97e50f63e8da25144000c7a910473",
+      "classification": "uncertain_glyphs",
+      "note": "OCR vowel/conjunct around vajrāsana differs visually from expected old print shapes; no replacement.",
+      "bbox": [
+        73,
+        879,
+        1563,
+        931
+      ],
+      "ocr_confidence": 0.963
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 14,
+      "raw_ocr_row_sha256": "3d3e0a3261972399ea4f8fdb65a84999a7c1c6b6bfb2dae8a9bf08b9713c79b1",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        73,
+        939,
+        1558,
+        992
+      ],
+      "ocr_confidence": 0.969
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 15,
+      "raw_ocr_row_sha256": "b1f61c6f3c8d2970a1e6bb25cc82205f9564a53f90f7c0947474642876d98c3d",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        73,
+        996,
+        1558,
+        1051
+      ],
+      "ocr_confidence": 0.982
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 16,
+      "raw_ocr_row_sha256": "43c31335d49d9e3c25e47557adb00556c37204360c2acb2955ac4d4323fc4706",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        78,
+        1053,
+        1558,
+        1109
+      ],
+      "ocr_confidence": 0.968
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 17,
+      "raw_ocr_row_sha256": "7c18205700123e23bc36d9830ef0e1a978362cf6e9b224531c78f596c6123cf1",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        78,
+        1112,
+        1558,
+        1165
+      ],
+      "ocr_confidence": 0.962
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 18,
+      "raw_ocr_row_sha256": "45db6e51574526a094c74d0df73c9a8723e3c71825e7761525baecf1677f3e34",
+      "classification": "uncertain_glyphs",
+      "note": "Lexical cluster following niwan is unclear in OCR; reread print rather than modernize.",
+      "bbox": [
+        -16,
+        1170,
+        1558,
+        1222
+      ],
+      "ocr_confidence": 0.981
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 19,
+      "raw_ocr_row_sha256": "93c81bb9e2fd6eaefd3c84e7daee019b4b0b79f454a815dc1d7ef7eb0fbfd6ae",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        31,
+        1222,
+        1562,
+        1276
+      ],
+      "ocr_confidence": 0.969
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 20,
+      "raw_ocr_row_sha256": "cb6a320b8253601e415c0d268bb4bf11784e55afd15a5ff5bf95b28469b3938b",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        78,
+        1274,
+        1563,
+        1330
+      ],
+      "ocr_confidence": 0.951
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 21,
+      "raw_ocr_row_sha256": "463b2b3354c48526edc2e1c542d41ad6236ae12c4a7cf7a308eade3c96b7104e",
+      "classification": "uncertain_glyphs",
+      "note": "Dense compound for circumstances and resolving doubt; blurred glyphs.",
+      "bbox": [
+        31,
+        1327,
+        1562,
+        1381
+      ],
+      "ocr_confidence": 0.975
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 22,
+      "raw_ocr_row_sha256": "4d6a7b229e38b6e5c8bbbdec421e30edd38103931cb89142bf55f6ea64c40539",
+      "classification": "uncertain_glyphs",
+      "note": "Compound identifying Jātaka collection and transcription language needs exact old reading.",
+      "bbox": [
+        73,
+        1380,
+        1563,
+        1432
+      ],
+      "ocr_confidence": 0.966
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 23,
+      "raw_ocr_row_sha256": "384b54b74255cfe9ecf259c28e6ce3795a4b9f873a8035fe472fca2ca20be2c3",
+      "classification": "uncertain_glyphs",
+      "note": "Patron name and honorific compound, do not silently normalize.",
+      "bbox": [
+        83,
+        1431,
+        1563,
+        1484
+      ],
+      "ocr_confidence": 0.985
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 24,
+      "raw_ocr_row_sha256": "7ab0828c379945297609667aaa415c4c881458e64c6f0516275eef9a66f13149",
+      "classification": "uncertain_glyphs",
+      "note": "Second patron name plus title compound, exact reading requires specialist.",
+      "bbox": [
+        83,
+        1476,
+        1562,
+        1533
+      ],
+      "ocr_confidence": 0.968
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 25,
+      "raw_ocr_row_sha256": "178b925905c9a82bc292af857f9a466713a69c80016a09a5c46759399a4c00d5",
+      "classification": "uncertain_glyphs",
+      "note": "Compound near commentary/author and Elu rendering; word boundaries ambiguous.",
+      "bbox": [
+        82,
+        1520,
+        1558,
+        1580
+      ],
+      "ocr_confidence": 0.973
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 26,
+      "raw_ocr_row_sha256": "cb84d35e84431992d8ec1aa86fc9b4993a66c819babdb61d9f9c38d00abd94b6",
+      "classification": "uncertain_glyphs",
+      "note": "Old phrase around listening attentively; punctuation not secured.",
+      "bbox": [
+        82,
+        1568,
+        1099,
+        1627
+      ],
+      "ocr_confidence": 0.945
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 27,
+      "raw_ocr_row_sha256": "afd532bb78c306723302cb996c105fc3bca41785f5fed849e833ef157f0b83a0",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        124,
+        1632,
+        509,
+        1689
+      ],
+      "ocr_confidence": 0.958
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 28,
+      "raw_ocr_row_sha256": "de9944ae9829a47a7520fff8c38d65cbbb3869f031d7858664409e46c2fcf77f",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        176,
+        1708,
+        1563,
+        1764
+      ],
+      "ocr_confidence": 0.958
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 29,
+      "raw_ocr_row_sha256": "ae221567a18619af0718470ca5bc34381f3183a866040a7573ea6948fdb844a0",
+      "classification": "uncertain_glyphs",
+      "note": "Dense technical Sanskrit-derived compound in opening frame.",
+      "bbox": [
+        87,
+        1766,
+        1577,
+        1823
+      ],
+      "ocr_confidence": 0.969
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 30,
+      "raw_ocr_row_sha256": "0d5eed96adbfd4a007d0f388b8c7cdefa3ab100345572099df8fa3e2bc67f43a",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        83,
+        1811,
+        1567,
+        1869
+      ],
+      "ocr_confidence": 0.965
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 31,
+      "raw_ocr_row_sha256": "c3bd4b4f485959528acdf14c863b9453cd22669b12e4f5307c54ad93f6174336",
+      "classification": "uncertain_glyphs",
+      "note": "OCR has apparent isolated extra fragment before title; source title phrasing differs.",
+      "bbox": [
+        88,
+        1858,
+        1572,
+        1916
+      ],
+      "ocr_confidence": 0.934
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 32,
+      "raw_ocr_row_sha256": "0af63fb8d012cd97e41d18bfc5a67d1e697183a58036f8b5828c0434f5f2621a",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        88,
+        1906,
+        1567,
+        1959
+      ],
+      "ocr_confidence": 0.978
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 33,
+      "raw_ocr_row_sha256": "58b50008afd15ca38531f272fb93e7a7f36c772b953b8d74425e8d0b0701b9d8",
+      "classification": "uncertain_glyphs",
+      "note": "Offerings list includes dense joined words; check exact clusters.",
+      "bbox": [
+        88,
+        1952,
+        1562,
+        2005
+      ],
+      "ocr_confidence": 0.949
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 34,
+      "raw_ocr_row_sha256": "763884db4b85773dda116227595391e0b883e10285b97658eaa6009dad3afdd8",
+      "classification": "uncertain_glyphs",
+      "note": "OCR possible extra consonant/syllable around carrying/gathering; scan joined words.",
+      "bbox": [
+        92,
+        1996,
+        1562,
+        2052
+      ],
+      "ocr_confidence": 0.969
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 35,
+      "raw_ocr_row_sha256": "abc820ccaaab3328c7c080fe999de797b313af0cc16a47da5c5c3db5b1935e53",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        92,
+        2040,
+        1563,
+        2098
+      ],
+      "ocr_confidence": 0.97
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 36,
+      "raw_ocr_row_sha256": "9a6982e3825364c2c9b2588022a13d0875efe2e3d4f0773118f2b7ab224767ef",
+      "classification": "uncertain_glyphs",
+      "note": "Quoted Pāli opening and Sinhala prose joining; exact quote spelling not adjudicated.",
+      "bbox": [
+        92,
+        2088,
+        1577,
+        2143
+      ],
+      "ocr_confidence": 0.963
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 37,
+      "raw_ocr_row_sha256": "0fcd6a2004cebfd88b531909df7e7f43064120b470a96a779585fd8c81104b1a",
+      "classification": "uncertain_glyphs",
+      "note": "Pāli phrase closes and six-fold etiquette term has uncertain clusters.",
+      "bbox": [
+        97,
+        2133,
+        1572,
+        2190
+      ],
+      "ocr_confidence": 0.946
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 38,
+      "raw_ocr_row_sha256": "b32a99af7a0acfab276e1ba025acf31b16f89de63d4be196bf8a5a2dbb166104",
+      "classification": "uncertain_glyphs",
+      "note": "OCR repeated word, scan demands line-level adjudication.",
+      "bbox": [
+        92,
+        2190,
+        1568,
+        2247
+      ],
+      "ocr_confidence": 0.968
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 39,
+      "raw_ocr_row_sha256": "de86083c616c652fba24de513c6a6f32efca4c856012a57f0cc5723d4c78a849",
+      "classification": "uncertain_glyphs",
+      "note": "Physical attributes compound and abbreviated clusters need precise check.",
+      "bbox": [
+        77,
+        2235,
+        1568,
+        2296
+      ],
+      "ocr_confidence": 0.963
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 40,
+      "raw_ocr_row_sha256": "bab2cb86feb630e8678c2697cbedca80cabef4bc96b5cb0352df03fee14e746e",
+      "classification": "uncertain_glyphs",
+      "note": "Rare bodily-characteristic compound blurred in print.",
+      "bbox": [
+        97,
+        2282,
+        1567,
+        2339
+      ],
+      "ocr_confidence": 0.974
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 41,
+      "raw_ocr_row_sha256": "fa7c93ae99654d5dcc51f804cf5d628e2d6d4e7d34d99b442a84e2175eb8372f",
+      "classification": "uncertain_glyphs",
+      "note": "Conjoined words for light rays and merchant name, not exact.",
+      "bbox": [
+        96,
+        2325,
+        1662,
+        2388
+      ],
+      "ocr_confidence": 0.959
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 42,
+      "raw_ocr_row_sha256": "f12584f03d8f10c30fd21a872751adacdd1f2316312f888c69e517d7f3f91c7f",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        96,
+        2371,
+        1577,
+        2433
+      ],
+      "ocr_confidence": 0.978
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 43,
+      "raw_ocr_row_sha256": "d53a5b98fde76a5af0c84b7a5703f148da571c4063fde1475e0ef5344014d519",
+      "classification": "uncertain_glyphs",
+      "note": "Old lion/monsoon analogy compounds, punctuation and vowel marks need review.",
+      "bbox": [
+        96,
+        2418,
+        1577,
+        2477
+      ],
+      "ocr_confidence": 0.97
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 44,
+      "raw_ocr_row_sha256": "ba512280e5e218fd7454f0bc7eeac813a8534a2577f63628f3491373e0a2e69f",
+      "classification": "uncertain_glyphs",
+      "note": "Compound for pouring Ganges and garland simile; glyph shape unclear.",
+      "bbox": [
+        96,
+        2462,
+        1577,
+        2522
+      ],
+      "ocr_confidence": 0.969
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 45,
+      "raw_ocr_row_sha256": "8273f1b8759709cba8e4d819e758d8dba760096b5a1d767d9e0f9651c3a756f8",
+      "classification": "uncertain_glyphs",
+      "note": "Dense compounds in simile, Brahma voice; exact spelling not reviewed.",
+      "bbox": [
+        96,
+        2508,
+        1582,
+        2569
+      ],
+      "ocr_confidence": 0.963
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 46,
+      "raw_ocr_row_sha256": "71b4988e0afd74ff59a4f84a42b7ba5ab061252249cb2db0347edc2455260cd2",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        96,
+        2554,
+        1582,
+        2615
+      ],
+      "ocr_confidence": 0.956
+    },
+    {
+      "pdf_page": 68,
+      "ocr_line": 47,
+      "raw_ocr_row_sha256": "145874b0b0c2f12e9f94beb0b55a523e3aa36e4d2b53bfb5d561be7eb1eb3f73",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        95,
+        2611,
+        1579,
+        2677
+      ],
+      "ocr_confidence": 0.97
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 0,
+      "raw_ocr_row_sha256": "3db6fcde25859f0ec8ae176978e4d51c3e66a5089afcebf049aa08226fa7db22",
+      "classification": "uncertain_glyphs",
+      "note": "Page continuation starts with preceding page word fragment; joins not adjudicated.",
+      "bbox": [
+        105,
+        319,
+        1578,
+        383
+      ],
+      "ocr_confidence": 0.983
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 1,
+      "raw_ocr_row_sha256": "11c1d879ffcf65c79e6a6d2620d9b5caf77424fab83a48ef6915752ee5c7cd5e",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        105,
+        379,
+        1582,
+        446
+      ],
+      "ocr_confidence": 0.98
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 2,
+      "raw_ocr_row_sha256": "0a73079fdb68526049bb2629e5e483b974ee7ba94d9c084dc2c5f37a863ef7dd",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        106,
+        435,
+        1596,
+        500
+      ],
+      "ocr_confidence": 0.978
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 3,
+      "raw_ocr_row_sha256": "f8e542a8b911188b2c5e7eec7f5aab833af3b66d94310ffb5200b3f298f9e600",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        111,
+        496,
+        1577,
+        558
+      ],
+      "ocr_confidence": 0.981
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 4,
+      "raw_ocr_row_sha256": "4b0437f15f06e1bce4b2348be833aa03ea8bb3214fc11f7d6cd205f83b2a95b8",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        110,
+        553,
+        1587,
+        617
+      ],
+      "ocr_confidence": 0.963
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 5,
+      "raw_ocr_row_sha256": "6fbf25767852354564cddd49430ac751548326a832ca1e928f2ef737dc7cdb55",
+      "classification": "uncertain_glyphs",
+      "note": "Compound near prior refuge; historic conjunct spacing.",
+      "bbox": [
+        106,
+        610,
+        1577,
+        672
+      ],
+      "ocr_confidence": 0.968
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 6,
+      "raw_ocr_row_sha256": "e645ce30685dd81caccc5fcb4bca29a2f60f5e8dbc3f98d8094dba6b82171da7",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        106,
+        671,
+        1577,
+        730
+      ],
+      "ocr_confidence": 0.981
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 7,
+      "raw_ocr_row_sha256": "11505ba7e7174f60a79f4436bacfce5c5ccd74cb37308eb5d8a44a381d36f3a9",
+      "classification": "uncertain_glyphs",
+      "note": "OCR appears to duplicate syllable around bringing followers; verify print.",
+      "bbox": [
+        101,
+        726,
+        1573,
+        792
+      ],
+      "ocr_confidence": 0.954
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 8,
+      "raw_ocr_row_sha256": "77f4182af97cc3799cc584898651a9dd644623e9db82edfe6bfd4046c0894c77",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        106,
+        788,
+        1577,
+        849
+      ],
+      "ocr_confidence": 0.989
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 9,
+      "raw_ocr_row_sha256": "12d8e3ee51e72ca122cbcbb63d8ecef7b39a11b20f1434135aaad6a128a73089",
+      "classification": "uncertain_glyphs",
+      "note": "Extra glyph at start, likely continuation/marginal interference.",
+      "bbox": [
+        26,
+        844,
+        1568,
+        909
+      ],
+      "ocr_confidence": 0.962
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 10,
+      "raw_ocr_row_sha256": "878575c8a21dbeb3550060d8ef75b8f9aa84db3dfa873139c6edce024ae02a64",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        110,
+        901,
+        1568,
+        968
+      ],
+      "ocr_confidence": 0.976
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 11,
+      "raw_ocr_row_sha256": "7d45d53dfacad86fd3a9da0c346f166e98b30b1536f6da99c0095457170a5e9a",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        111,
+        960,
+        1563,
+        1026
+      ],
+      "ocr_confidence": 0.971
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 12,
+      "raw_ocr_row_sha256": "030beca0a3dbe15d0946bb579caad877292b4e8d143fc14ed34ab51a4c249edd",
+      "classification": "uncertain_glyphs",
+      "note": "Page-line boundary splitting merchant name; archaic compound must be checked.",
+      "bbox": [
+        111,
+        1020,
+        1563,
+        1081
+      ],
+      "ocr_confidence": 0.965
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 13,
+      "raw_ocr_row_sha256": "5964ac4d9140043727ef73507be8414a2f7103d40c6ea7620ea50517c7c378fc",
+      "classification": "uncertain_glyphs",
+      "note": "Technical compound for earlier time/speech, historical consonant joins.",
+      "bbox": [
+        110,
+        1078,
+        1563,
+        1137
+      ],
+      "ocr_confidence": 0.982
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 14,
+      "raw_ocr_row_sha256": "fc995dff80efb05af454b3488ef0304a22ce998f34d1e096bcf34b121554557a",
+      "classification": "uncertain_glyphs",
+      "note": "Jewel-casket simile has faded final cluster.",
+      "bbox": [
+        106,
+        1136,
+        1563,
+        1195
+      ],
+      "ocr_confidence": 0.979
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 15,
+      "raw_ocr_row_sha256": "4e0ec3d45af64474d7d3452594e097fe01268276edf085ecfa267a3d17356cc7",
+      "classification": "uncertain_glyphs",
+      "note": "Quotation punctuation and merged end of prose, not exact.",
+      "bbox": [
+        106,
+        1194,
+        1562,
+        1250
+      ],
+      "ocr_confidence": 0.98
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 16,
+      "raw_ocr_row_sha256": "d1d611433706c08193134ee06950824e9aa1999c487a0a1734ddae86dbf8e966",
+      "classification": "uncertain_glyphs",
+      "note": "Interference from handwritten right marginal annotation; words near end poorly segmented.",
+      "bbox": [
+        106,
+        1251,
+        1690,
+        1310
+      ],
+      "ocr_confidence": 0.974
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 17,
+      "raw_ocr_row_sha256": "39479927c1b69015ade610100da9da21e7356231b6019eaf2b06ba2f68a87444",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        106,
+        1309,
+        1563,
+        1368
+      ],
+      "ocr_confidence": 0.969
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 18,
+      "raw_ocr_row_sha256": "2ed89a19de05e4d17d1536953306e3e7d58510592c16c728d411cd9585441384",
+      "classification": "uncertain_glyphs",
+      "note": "Quotation and compound around address to lay followers; punctuation and glyphs need reread.",
+      "bbox": [
+        31,
+        1367,
+        1568,
+        1427
+      ],
+      "ocr_confidence": 0.977
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 19,
+      "raw_ocr_row_sha256": "3cc24cf1858ae74d7da343571bd0bc2db212f6d276e4eadb71de6454a85253c8",
+      "classification": "uncertain_glyphs",
+      "note": "Buddhist cosmological compound ending highest existence, uncertain conjunct.",
+      "bbox": [
+        50,
+        1425,
+        1567,
+        1484
+      ],
+      "ocr_confidence": 0.987
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 20,
+      "raw_ocr_row_sha256": "0e9a3383888288d4f834c212e498833d697a3f6bece3ecdea94ceb348617b7df",
+      "classification": "uncertain_glyphs",
+      "note": "OCR merged/inexact infinite-world and virtue compounds; do not impose modern spelling.",
+      "bbox": [
+        101,
+        1482,
+        1568,
+        1542
+      ],
+      "ocr_confidence": 0.979
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 21,
+      "raw_ocr_row_sha256": "5dc395e7d5c621f2d7b30822d9b3b12aaf4784fa0bcc97a02fe16922ac98aaa1",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        101,
+        1543,
+        1567,
+        1600
+      ],
+      "ocr_confidence": 0.956
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 22,
+      "raw_ocr_row_sha256": "2703d52b7286f430ac978f67be7e13bbbba7cf38faa837a16b7f4a710134ee0a",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        101,
+        1598,
+        1567,
+        1657
+      ],
+      "ocr_confidence": 0.977
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 23,
+      "raw_ocr_row_sha256": "6a8fc9971253077d57fb0a820a33af9a21ee790542f382ae83e3f1e6246876b1",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        101,
+        1658,
+        1567,
+        1718
+      ],
+      "ocr_confidence": 0.98
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 24,
+      "raw_ocr_row_sha256": "817177c5a397690fe4ba50833ad08f6b144c90832c12ad603407916096b65db2",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        101,
+        1717,
+        1572,
+        1776
+      ],
+      "ocr_confidence": 0.978
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 25,
+      "raw_ocr_row_sha256": "c77cb1c6caa9d55136f5740235d1d9bb5580dac7b32e5f4206d990ce0340b415",
+      "classification": "uncertain_glyphs",
+      "note": "OCR seems to misrecognize refuge term; side annotation intersects line.",
+      "bbox": [
+        7,
+        1775,
+        1620,
+        1838
+      ],
+      "ocr_confidence": 0.962
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 26,
+      "raw_ocr_row_sha256": "be012c6d82259b98f3cabe2e6aef3b068b5ff48727c3e16a4db3c58f29847787",
+      "classification": "uncertain_glyphs",
+      "note": "Possible duplicated phrase in OCR and damaged character at line start.",
+      "bbox": [
+        97,
+        1833,
+        1572,
+        1893
+      ],
+      "ocr_confidence": 0.962
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 27,
+      "raw_ocr_row_sha256": "4158ecb8b0c155379530417ed396ec3075c324e1144f0633122da67b56182f61",
+      "classification": "uncertain_glyphs",
+      "note": "Three recollections and path terminology: precise historical clusters need review.",
+      "bbox": [
+        101,
+        1893,
+        1568,
+        1953
+      ],
+      "ocr_confidence": 0.966
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 28,
+      "raw_ocr_row_sha256": "5e78339063aa517a2db59292d35cfbd36b8af9e0abe624dcabaf3418ba322212",
+      "classification": "uncertain_glyphs",
+      "note": "Path and fruit terminology dense, no exact glyph certification.",
+      "bbox": [
+        97,
+        1948,
+        1567,
+        2010
+      ],
+      "ocr_confidence": 0.963
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 29,
+      "raw_ocr_row_sha256": "bb2065c86b7509723e8e76e05ffca02e467d04348ccfc6b9f997b025dd028a00",
+      "classification": "uncertain_glyphs",
+      "note": "Path-and-fruit names require exact old print review.",
+      "bbox": [
+        96,
+        2006,
+        1568,
+        2067
+      ],
+      "ocr_confidence": 0.959
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 30,
+      "raw_ocr_row_sha256": "613fddac38d1032110c945e0cb90982cacda8de2ef2509aa40e2c4713a2d1e4a",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        96,
+        2064,
+        1568,
+        2126
+      ],
+      "ocr_confidence": 0.973
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 31,
+      "raw_ocr_row_sha256": "ec8965becf3deb085145fcee33eac486a3d5f4cea7e2fef5f0e6fc4b68a91d46",
+      "classification": "uncertain_glyphs",
+      "note": "Joined punctuation and rhetorical clause; exact sentence breaks uncertain.",
+      "bbox": [
+        59,
+        2122,
+        1567,
+        2184
+      ],
+      "ocr_confidence": 0.965
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 32,
+      "raw_ocr_row_sha256": "1a6ed9b3242e61f9b7f3478bea0dad6b174ab20b12994f7d5d7970b45afd6f60",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        97,
+        2168,
+        1567,
+        2230
+      ],
+      "ocr_confidence": 0.963
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 33,
+      "raw_ocr_row_sha256": "9739f01553722f2026aff9369ad2302baf0e10b810761e1d91103ad13ee11919",
+      "classification": "uncertain_glyphs",
+      "note": "OCR final consonant cluster for wrong grasp unclear.",
+      "bbox": [
+        97,
+        2217,
+        1572,
+        2276
+      ],
+      "ocr_confidence": 0.961
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 34,
+      "raw_ocr_row_sha256": "2ce701f6188be1b3cbd50154a7340bfcd9f97fc6dbed3d3fa17c515401981eb9",
+      "classification": "uncertain_glyphs",
+      "note": "Compound around demon-inhabited wilderness; conjuncts unclear.",
+      "bbox": [
+        92,
+        2260,
+        1568,
+        2323
+      ],
+      "ocr_confidence": 0.981
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 35,
+      "raw_ocr_row_sha256": "4132a961261f89013bd76c02779b3e4c5be9f8fcd2be37aba407bb9354006580",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        97,
+        2306,
+        1568,
+        2367
+      ],
+      "ocr_confidence": 0.975
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 36,
+      "raw_ocr_row_sha256": "4270956d3159c2336cb54b0af95f9174972205925d276d4030711528c8d7e71d",
+      "classification": "uncertain_glyphs",
+      "note": "Technical term and last word continuation; exact typography unresolved.",
+      "bbox": [
+        54,
+        2362,
+        1568,
+        2426
+      ],
+      "ocr_confidence": 0.968
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 37,
+      "raw_ocr_row_sha256": "f5fdfd4f8c2be47872e48ca4c6d3517300cd6ba9eec8e345c5da57862193fb05",
+      "classification": "uncertain_glyphs",
+      "note": "OCR starts with extra/missing ending from preceding line; quotation transition.",
+      "bbox": [
+        91,
+        2409,
+        1568,
+        2475
+      ],
+      "ocr_confidence": 0.989
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 38,
+      "raw_ocr_row_sha256": "cc13ad62977c7d32f87a79e9628a5120f8c7ccfc66d92e2f8a71477b4e885539",
+      "classification": "uncertain_glyphs",
+      "note": "Handwriting crosses merchant-name area, missing honorific/word fragments.",
+      "bbox": [
+        91,
+        2453,
+        1719,
+        2522
+      ],
+      "ocr_confidence": 0.952
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 39,
+      "bbox": [
+        89,
+        2465,
+        1709,
+        2604
+      ],
+      "ocr_confidence": 0.818,
+      "classification": "unresolved_ocr_resegmentation",
+      "note": "Handwritten marginal annotations and ink damage; OCR omits or misrecognizes multiple words. Re-segment against image; no guessed replacement.",
+      "raw_ocr_row_sha256": "e5495e4cf19b33e9a4715272aaa9a9f1c400aa3aafb0bd8782cb490d9d52d37f"
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 40,
+      "raw_ocr_row_sha256": "d7c9d5a920c0a7d41d3b026de2384bc86e50e477638929844c013282fd4ff1e1",
+      "classification": "uncertain_glyphs",
+      "note": "Ink/punctuation and marginal annotation around refuge/wrong grasp words.",
+      "bbox": [
+        91,
+        2539,
+        1611,
+        2610
+      ],
+      "ocr_confidence": 0.945
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 41,
+      "raw_ocr_row_sha256": "8f346ad44b8e4aa4a5f78bf1c659fabcfd78e0640b38b3d5355357817c967075",
+      "classification": "uncertain_glyphs",
+      "note": "Handwritten strokes through textual compound; OCR garbles word.",
+      "bbox": [
+        86,
+        2584,
+        1705,
+        2656
+      ],
+      "ocr_confidence": 0.945
+    },
+    {
+      "pdf_page": 69,
+      "ocr_line": 42,
+      "raw_ocr_row_sha256": "743a931b91159999cfa343c38b62579f2789cf036e3489ad339bdb2eaa916118",
+      "classification": "uncertain_glyphs",
+      "note": "Final line leading continuation and handwritten trace; exact glyphs unresolved.",
+      "bbox": [
+        81,
+        2642,
+        1560,
+        2713
+      ],
+      "ocr_confidence": 0.956
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 0,
+      "bbox": [
+        640,
+        215,
+        1038,
+        270
+      ],
+      "ocr_confidence": 0.999,
+      "classification": "non_narrative_header",
+      "note": "Running heading, despite near-perfect confidence.",
+      "raw_ocr_row_sha256": "76e31b27155c591e1b8ca232f97dd9dc4964b3afaa6295046c53e3646ae7ee23"
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 1,
+      "raw_ocr_row_sha256": "a3c1e55cfd3f632913fd9e82f9fe84fcf953e472bed78d6253513a4355ed8372",
+      "classification": "uncertain_glyphs",
+      "note": "Opening continuation with complex request/honorific compound; OCR spacing uncertain.",
+      "bbox": [
+        101,
+        307,
+        1587,
+        366
+      ],
+      "ocr_confidence": 0.965
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 2,
+      "raw_ocr_row_sha256": "9359f555bb71bf7e15b31e9fa3f7ef7a9ebdc02aeb1b9a240f90c9ee1103f165",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        59,
+        365,
+        1582,
+        423
+      ],
+      "ocr_confidence": 0.983
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 3,
+      "raw_ocr_row_sha256": "f2a27090ba2e01ab7c5123c896b740195030af9809a380800bfb1ac5142a728f",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        110,
+        426,
+        1582,
+        482
+      ],
+      "ocr_confidence": 0.981
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 4,
+      "raw_ocr_row_sha256": "8dd8ba567b5aa0d84ba28b873fb92f4503d4789ba576589b7f13b72646163228",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        106,
+        485,
+        1582,
+        541
+      ],
+      "ocr_confidence": 0.979
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 5,
+      "raw_ocr_row_sha256": "800d37b960a4c7282f17a7aa83ceef293131d75adcc1733e1b10ad9d00bfb7ec",
+      "classification": "uncertain_glyphs",
+      "note": "Rare knowledge and oil simile compounds require exact old glyph review.",
+      "bbox": [
+        111,
+        543,
+        1577,
+        599
+      ],
+      "ocr_confidence": 0.957
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 6,
+      "raw_ocr_row_sha256": "f56bf9d881c0f44314225454ca5ea7a1f2236fbb0c9f8c815db49a089bfbcc4f",
+      "classification": "uncertain_glyphs",
+      "note": "OCR string around crafted vessel/merchant address is garbled.",
+      "bbox": [
+        110,
+        602,
+        1586,
+        658
+      ],
+      "ocr_confidence": 0.968
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 7,
+      "raw_ocr_row_sha256": "8b83dd6438323dbc0a0ff0a1f765c20904abb923ba892d696e9260a6759c1467",
+      "classification": "uncertain_glyphs",
+      "note": "Handwritten mark and ink degradation near opening analogy.",
+      "bbox": [
+        87,
+        662,
+        1582,
+        716
+      ],
+      "ocr_confidence": 0.972
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 8,
+      "raw_ocr_row_sha256": "d179fd7b2c4e13991f24ec9b1e5859d88784977fb2f9bb2f981745e0014d27b3",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        111,
+        720,
+        1028,
+        776
+      ],
+      "ocr_confidence": 0.981
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 9,
+      "raw_ocr_row_sha256": "438685393021fd6a15801e3e50aa90f49695e4147863a69a451ad19a83bfa926",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        194,
+        794,
+        1592,
+        853
+      ],
+      "ocr_confidence": 0.963
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 10,
+      "raw_ocr_row_sha256": "f083720fb1b8916023ae7b40ba9af3241ef7aa4d2a12c7c3090985da14d55d9a",
+      "classification": "uncertain_glyphs",
+      "note": "Dense historical conjuncts around four bases of social fellowship; exact glyphs pending.",
+      "bbox": [
+        110,
+        869,
+        1587,
+        928
+      ],
+      "ocr_confidence": 0.977
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 11,
+      "raw_ocr_row_sha256": "060051ec36762f42f86f5a23759c7994d8f0593a281e9658f5a204a75bd71220",
+      "classification": "uncertain_glyphs",
+      "note": "Compounds for Bodhisatta qualifications and family line need original clusters.",
+      "bbox": [
+        111,
+        923,
+        1586,
+        980
+      ],
+      "ocr_confidence": 0.97
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 12,
+      "raw_ocr_row_sha256": "cf748c09a8d69aae908aedd7ae5a2f3e95413061c3c95e06b1ccbcb082ebe9c0",
+      "classification": "uncertain_glyphs",
+      "note": "Joined line break after family birth; exact lexical boundary pending.",
+      "bbox": [
+        106,
+        974,
+        1581,
+        1032
+      ],
+      "ocr_confidence": 0.969
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 13,
+      "raw_ocr_row_sha256": "4fcbd7215693d1214eca495e7c66c80c9589ca60cb3fef64296c7ee246a9a530",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        111,
+        1027,
+        1586,
+        1084
+      ],
+      "ocr_confidence": 0.972
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 14,
+      "raw_ocr_row_sha256": "f8c1df73045ab964d67a75fe91f2bc55687beda1fbc868b02fac00084653653f",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        110,
+        1079,
+        1586,
+        1139
+      ],
+      "ocr_confidence": 0.969
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 15,
+      "raw_ocr_row_sha256": "8231f294855e2a8c88b8dff01a338f416e7f09744c8f798342f606e0533b28c5",
+      "classification": "uncertain_glyphs",
+      "note": "Terms for unskilled merchant are readable broadly but precise conjuncts need review.",
+      "bbox": [
+        73,
+        1131,
+        1587,
+        1191
+      ],
+      "ocr_confidence": 0.976
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 16,
+      "raw_ocr_row_sha256": "a896df642d52f359e63c91a997324955ccefc1c944c6c2325a0c100b47583246",
+      "classification": "uncertain_glyphs",
+      "note": "OCR likely misrecognizes time transition word.",
+      "bbox": [
+        115,
+        1183,
+        1591,
+        1243
+      ],
+      "ocr_confidence": 0.979
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 17,
+      "raw_ocr_row_sha256": "93f7ce4b6ce0607fab9f58c202476708e652f2522f8842242f5f671f4f960ceb",
+      "classification": "uncertain_glyphs",
+      "note": "Crucial OCR ambiguity: merchant wisdom qualifier appears to omit negation in machine text; inspect printed qualifier before character attribution.",
+      "bbox": [
+        115,
+        1235,
+        1592,
+        1297
+      ],
+      "ocr_confidence": 0.981
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 18,
+      "raw_ocr_row_sha256": "0b6d75f47678fa19ab6b10eb9bd186e6c94b2165d6335664a4dee668d905cddf",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        120,
+        1288,
+        1615,
+        1348
+      ],
+      "ocr_confidence": 0.973
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 19,
+      "raw_ocr_row_sha256": "8ba3509107d77f7345bc037c4289c6c64a61e17ca7e1c97a2219688bd77a6c54",
+      "classification": "uncertain_glyphs",
+      "note": "Dense line around unwise caravan leader; preserve negation and word division.",
+      "bbox": [
+        119,
+        1346,
+        1615,
+        1406
+      ],
+      "ocr_confidence": 0.954
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 20,
+      "raw_ocr_row_sha256": "2b3fd26dd6bf923a5b46d30dc93057292439d863d1ba82920e9b92d5e92da3e2",
+      "classification": "uncertain_glyphs",
+      "note": "Handwritten impact on quantity/travel context; no inferred word replacement.",
+      "bbox": [
+        -17,
+        1397,
+        1592,
+        1469
+      ],
+      "ocr_confidence": 0.977
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 21,
+      "raw_ocr_row_sha256": "d8fddc52c9804cf6472d9c7edb2d35ea2cfde7b7cbc119177f0f74d9d8fa1530",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        119,
+        1450,
+        1596,
+        1511
+      ],
+      "ocr_confidence": 0.998
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 22,
+      "raw_ocr_row_sha256": "ad4b3a91dfccc6c2288073851cb0d2181e3bd90440b8b1689a15e8ea2138a3b8",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        110,
+        1504,
+        1596,
+        1564
+      ],
+      "ocr_confidence": 0.966
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 23,
+      "raw_ocr_row_sha256": "50332dc6dab06aec7050a74eff371fceffde3542ae33e9e290f462da52b07195",
+      "classification": "uncertain_glyphs",
+      "note": "Direct speech and punctuation; exact terminal words not adjudicated.",
+      "bbox": [
+        2,
+        1557,
+        1601,
+        1616
+      ],
+      "ocr_confidence": 0.983
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 24,
+      "raw_ocr_row_sha256": "cda020dd9f98fb3e5eb93006e9e0e9b42394a505b7f843eb51fca6fb4c31c708",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        119,
+        1611,
+        1596,
+        1669
+      ],
+      "ocr_confidence": 0.988
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 25,
+      "raw_ocr_row_sha256": "c316cfb4eace2c1b8aabddc169cbf6b02cff3d14ca61377253209154a6d684fb",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        63,
+        1661,
+        1601,
+        1722
+      ],
+      "ocr_confidence": 0.977
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 26,
+      "raw_ocr_row_sha256": "c5f4408f9ef2e51a6f011712bcff667f4f7bfa16d02fc2599a0833487e555fbb",
+      "classification": "uncertain_glyphs",
+      "note": "Ink/print ambiguity in road and cart compound.",
+      "bbox": [
+        124,
+        1713,
+        1601,
+        1773
+      ],
+      "ocr_confidence": 0.989
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 27,
+      "raw_ocr_row_sha256": "aee4f3cc541727a48b8dba3c71bb72438e2baa541dd84adfb499c0fbd2fc1314",
+      "classification": "uncertain_glyphs",
+      "note": "OCR drops consonant cluster in human-related word; print requires reread.",
+      "bbox": [
+        124,
+        1768,
+        1601,
+        1824
+      ],
+      "ocr_confidence": 0.964
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 28,
+      "raw_ocr_row_sha256": "a9d74212f96443da6b02073c8c25dd5a60d73029a64387de548f18505df642ef",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        124,
+        1824,
+        1620,
+        1880
+      ],
+      "ocr_confidence": 0.971
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 29,
+      "raw_ocr_row_sha256": "507d938e159d1c9086e2f2e14e1a229bbbd1324f50b4ced45062ba469736d423",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        96,
+        1879,
+        1605,
+        1934
+      ],
+      "ocr_confidence": 0.973
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 30,
+      "raw_ocr_row_sha256": "45f30870afc043baa6e19a351cd6649be313e39bb074d978e5d12cd2358b8213",
+      "classification": "uncertain_glyphs",
+      "note": "Line break and punctuation at transition to wise trader rationale.",
+      "bbox": [
+        82,
+        1931,
+        1601,
+        1986
+      ],
+      "ocr_confidence": 0.963
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 31,
+      "raw_ocr_row_sha256": "bb9bc1243959395edea3bc66964c80bd5f9c1df465643c543328c36d8f74c33e",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        54,
+        1984,
+        1610,
+        2038
+      ],
+      "ocr_confidence": 0.96
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 32,
+      "raw_ocr_row_sha256": "aaea9db4facb00f2933cd7ce997464304dee17e5e63ea1c2afd61834c4df4ccd",
+      "classification": "uncertain_glyphs",
+      "note": "Term identifying previous team’s grass; archaic spacing unresolved.",
+      "bbox": [
+        128,
+        2041,
+        1606,
+        2101
+      ],
+      "ocr_confidence": 0.96
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 33,
+      "raw_ocr_row_sha256": "f033b910872e446b5d527e24786ec022e60300717f6f7a93d57e9700f089be95",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        124,
+        2094,
+        1638,
+        2152
+      ],
+      "ocr_confidence": 0.981
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 34,
+      "raw_ocr_row_sha256": "52bad85324a0bcbf1790db8c4237d086a8742b0f546e01e0d80a54e4f3abd7d2",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        129,
+        2147,
+        1615,
+        2202
+      ],
+      "ocr_confidence": 0.957
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 35,
+      "raw_ocr_row_sha256": "88ab38b8840abd6b4ad9c8178787b19f238c65276c3fdc000ebadaed113824ac",
+      "classification": "uncertain_glyphs",
+      "note": "Spacing and old conjunct of well/dug and price phrase.",
+      "bbox": [
+        129,
+        2200,
+        1601,
+        2254
+      ],
+      "ocr_confidence": 0.968
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 36,
+      "raw_ocr_row_sha256": "bc4337cfd075271117feefbe2ee5eab672c9b3e00735d9972322bd8ec64f288b",
+      "classification": "uncertain_glyphs",
+      "note": "Idiomatic line for preserving life, precise verb suffix uncertain.",
+      "bbox": [
+        129,
+        2256,
+        1606,
+        2316
+      ],
+      "ocr_confidence": 0.978
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 37,
+      "raw_ocr_row_sha256": "af864a0ffe286d2860e822c241535458ed986bfe50b43d5be290dcbdbd13ad0b",
+      "classification": "uncertain_glyphs",
+      "note": "OCR final clause after selling goods, joined particles need review.",
+      "bbox": [
+        133,
+        2309,
+        1606,
+        2368
+      ],
+      "ocr_confidence": 0.976
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 38,
+      "raw_ocr_row_sha256": "e4c9ed9b37a17d6adc4e90bb4e236e246706d89b2aa5bdce8118efc1a06fa24e",
+      "classification": "uncertain_glyphs",
+      "note": "OCR visibly garbled verb/quote and handwritten mark; exact no substitute.",
+      "bbox": [
+        129,
+        2361,
+        1657,
+        2421
+      ],
+      "ocr_confidence": 0.963
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 39,
+      "raw_ocr_row_sha256": "34c65fa610bc5743670ba8f52623403740245648dc93add9055b147438115b35",
+      "classification": "uncertain_glyphs",
+      "note": "Conjoined departure words under degraded print.",
+      "bbox": [
+        129,
+        2417,
+        1606,
+        2474
+      ],
+      "ocr_confidence": 0.961
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 40,
+      "raw_ocr_row_sha256": "19087f08a34052984d624736e7f804f29d2b3d2230c2ed31e4fda1095abaa2e4",
+      "classification": "uncertain_glyphs",
+      "note": "Printed route and jar phrase, OCR strange doubled consonants; reread.",
+      "bbox": [
+        128,
+        2474,
+        1611,
+        2532
+      ],
+      "ocr_confidence": 0.975
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 41,
+      "raw_ocr_row_sha256": "16896f3395898ef62a461e0aaeb10f8a62a777a1927388a21e530a828facd122",
+      "classification": "uncertain_glyphs",
+      "note": "OCR appears to confuse initial travel-verbal glyph; exact line remains unverified.",
+      "bbox": [
+        124,
+        2526,
+        1611,
+        2585
+      ],
+      "ocr_confidence": 0.967
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 42,
+      "raw_ocr_row_sha256": "7d904757fe6d8aba1f94f144db12f2163d1942fbea7d3cbc4bd0281915770e38",
+      "classification": "uncertain_glyphs",
+      "note": "Left margin artefact inserted by OCR and uncertain compound for inhabited wilderness.",
+      "bbox": [
+        6,
+        2577,
+        1611,
+        2638
+      ],
+      "ocr_confidence": 0.953
+    },
+    {
+      "pdf_page": 70,
+      "ocr_line": 43,
+      "raw_ocr_row_sha256": "df084ba6e93e0cbf4d3e5a5b2c4efa8cfe4cbf49a810dedbec267bce01f17ab6",
+      "classification": "uncertain_glyphs",
+      "note": "Page-ending dense compound; verify continuation with next page.",
+      "bbox": [
+        123,
+        2635,
+        1621,
+        2699
+      ],
+      "ocr_confidence": 0.966
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 0,
+      "raw_ocr_row_sha256": "51669dd2090d0b4d2422b42155c4c4e9ba589cb832f500878f720301e56df31c",
+      "classification": "uncertain_glyphs",
+      "note": "Page-leading partial grapheme, continuation from previous page; no reconstructed joining.",
+      "bbox": [
+        105,
+        313,
+        1587,
+        369
+      ],
+      "ocr_confidence": 0.98
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 1,
+      "raw_ocr_row_sha256": "7d1d7bb3b5cd40b4a8fabf357e4033411a141df2e709eae8928ad32b9b3130db",
+      "classification": "uncertain_glyphs",
+      "note": "Dense joined descriptive compounds and archaic glyphs, exact reading uncertain.",
+      "bbox": [
+        101,
+        366,
+        1587,
+        420
+      ],
+      "ocr_confidence": 0.969
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 2,
+      "raw_ocr_row_sha256": "9ea214d47906ed8095ee9b6fc1e3837e724cc9bf2106c670e753fd6b27c8b78d",
+      "classification": "uncertain_glyphs",
+      "note": "Botanical terms and word division in disguise description, glyph review needed.",
+      "bbox": [
+        -5,
+        398,
+        1596,
+        513
+      ],
+      "ocr_confidence": 0.982
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 3,
+      "raw_ocr_row_sha256": "8f8273659e8c0bde38bc827b9e14928f13efbf7c2060a342b135d47aca4958fe",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        82,
+        468,
+        1587,
+        524
+      ],
+      "ocr_confidence": 0.968
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 4,
+      "raw_ocr_row_sha256": "6f373ca8f13feb07625398a0573a63f9f24aa2b6ef67d662a1fc79fdec3dc642",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        96,
+        518,
+        1592,
+        576
+      ],
+      "ocr_confidence": 0.98
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 5,
+      "raw_ocr_row_sha256": "efb3116b7dd649a568e3c4e67b3725aee718fbb62617078569e5710b043cf1e2",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        91,
+        571,
+        1587,
+        627
+      ],
+      "ocr_confidence": 0.99
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 6,
+      "raw_ocr_row_sha256": "bc33bf71e8845b1bf145725691c76fb82fd542312ae8e7321d4f4373f68fe39a",
+      "classification": "uncertain_glyphs",
+      "note": "Plant-part words with old compounds; verify exact printed lexical forms.",
+      "bbox": [
+        96,
+        623,
+        1587,
+        678
+      ],
+      "ocr_confidence": 0.965
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 7,
+      "raw_ocr_row_sha256": "31f7573d1821f8c3d0bdac2df7b8ef26b64740841e2181e1d72daf14672160dd",
+      "classification": "uncertain_glyphs",
+      "note": "Merged words around seeing the caravan leader; OCR segmentation uncertain.",
+      "bbox": [
+        119,
+        679,
+        1587,
+        736
+      ],
+      "ocr_confidence": 0.981
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 8,
+      "raw_ocr_row_sha256": "2a8d0fea23762e8b6b23456c3bb8ac96dbd0ee35099ae19d3962d37caac00d99",
+      "classification": "uncertain_glyphs",
+      "note": "Quoted greeting and joining phrase, exact punctuation pending.",
+      "bbox": [
+        101,
+        736,
+        1587,
+        793
+      ],
+      "ocr_confidence": 0.97
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 9,
+      "raw_ocr_row_sha256": "2d910e4292d6640bd94deeb6180515c46512cea2e59c610fd4a72e566b094e14",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        101,
+        797,
+        1619,
+        851
+      ],
+      "ocr_confidence": 0.959
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 10,
+      "raw_ocr_row_sha256": "adc6e5985d0f766e13ceeff0337461e9ea990695e197b278197fcf84151a81a7",
+      "classification": "uncertain_glyphs",
+      "note": "OCR garbles short expression before Bārāṇasi; old print vowels unclear.",
+      "bbox": [
+        105,
+        853,
+        1605,
+        908
+      ],
+      "ocr_confidence": 0.95
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 11,
+      "raw_ocr_row_sha256": "82583e6d7340a3ad1c9ebccbb148e7dc365f9be87406dc5a3ef66642666f7884",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        106,
+        911,
+        1587,
+        966
+      ],
+      "ocr_confidence": 0.983
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 12,
+      "raw_ocr_row_sha256": "c4f7352bbc49274ca1037e458c40c13ec056fc951e8e546bddaa575688de7274",
+      "classification": "uncertain_glyphs",
+      "note": "Compounds describing the body and mud, line continues onto next.",
+      "bbox": [
+        125,
+        969,
+        1629,
+        1024
+      ],
+      "ocr_confidence": 0.972
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 13,
+      "raw_ocr_row_sha256": "22a105dba6855de2aa8cb37405903e6c3a1f62203bfb909f9a6b6ea28b2645db",
+      "classification": "uncertain_glyphs",
+      "note": "Ink blot in water-droplet phrase; exact word reading unclear.",
+      "bbox": [
+        106,
+        1027,
+        1586,
+        1081
+      ],
+      "ocr_confidence": 0.96
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 14,
+      "raw_ocr_row_sha256": "7d5f0d1b85c1351e90bc83484e00ae593dbec3aeac75479a342bb965638939f4",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        115,
+        1085,
+        1591,
+        1143
+      ],
+      "ocr_confidence": 0.981
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 15,
+      "raw_ocr_row_sha256": "1cf04887a780645f9f0b36d8bbf275e2950533f30c59e5e78f3ad9c7634d32dd",
+      "classification": "uncertain_glyphs",
+      "note": "Marginal marks and initial quote cluster; source line broadly visible.",
+      "bbox": [
+        111,
+        1141,
+        1671,
+        1195
+      ],
+      "ocr_confidence": 0.971
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 16,
+      "raw_ocr_row_sha256": "9b4b03b8828e93c40d3328601136141a3e37a7b8c9d8586f21151c4edc5b7bb3",
+      "classification": "uncertain_glyphs",
+      "note": "Word for water in foliage is ambiguous in OCR; do not infer from English.",
+      "bbox": [
+        106,
+        1200,
+        1596,
+        1255
+      ],
+      "ocr_confidence": 0.981
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 17,
+      "raw_ocr_row_sha256": "678521269cddd21aafbda63dff2a67c8ee8e610a03432386f43b961bde1677c5",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        110,
+        1257,
+        1596,
+        1316
+      ],
+      "ocr_confidence": 0.977
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 18,
+      "raw_ocr_row_sha256": "73c6cb313355b132c08f74b09f14f9d44027fe55c83443c6d0d886ce5717f2a4",
+      "classification": "uncertain_glyphs",
+      "note": "Joined clauses reporting movement along carts; punctuation and compounds.",
+      "bbox": [
+        101,
+        1318,
+        1591,
+        1372
+      ],
+      "ocr_confidence": 0.978
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 19,
+      "raw_ocr_row_sha256": "a0a7e5738a8ff267934a948bcb5d1baecaf75790b638f6d8af70cb5f45c15bb3",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        106,
+        1375,
+        1591,
+        1429
+      ],
+      "ocr_confidence": 0.986
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 20,
+      "raw_ocr_row_sha256": "bc550d0fff228fa89057087220e6676f8a05357c80d1007a833ef0b625cebccf",
+      "classification": "uncertain_glyphs",
+      "note": "Very long merged OCR clause; printed questions and answers need segmentation.",
+      "bbox": [
+        45,
+        1431,
+        1591,
+        1485
+      ],
+      "ocr_confidence": 0.99
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 21,
+      "raw_ocr_row_sha256": "447c301331ee5b3803f82e152dbde5720dab95fad78a392ac04092efab4f2a9a",
+      "classification": "uncertain_glyphs",
+      "note": "Double/unusual OCR glyph near cart word, visually unclear.",
+      "bbox": [
+        111,
+        1487,
+        1619,
+        1542
+      ],
+      "ocr_confidence": 0.974
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 22,
+      "raw_ocr_row_sha256": "524b7e648047a8b8713a382109455d564f3138a2bac6c9e5ae7617aeedcdb307",
+      "classification": "uncertain_glyphs",
+      "note": "Printed verb near end and punctuation; OCR terminal particles unclear.",
+      "bbox": [
+        120,
+        1546,
+        1601,
+        1603
+      ],
+      "ocr_confidence": 0.961
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 23,
+      "raw_ocr_row_sha256": "3244198504f478f274ba7df872a6092eba65c32ebe52cbb279554e15b52d97f6",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        125,
+        1605,
+        1600,
+        1662
+      ],
+      "ocr_confidence": 0.969
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 24,
+      "raw_ocr_row_sha256": "0533db27ef68948ce7c0a11fbf7003a6e6d08d1564d6f8a2f4efc09e5c8ba945",
+      "classification": "uncertain_glyphs",
+      "note": "Joined words around jars/water discard, exact historical compound pending.",
+      "bbox": [
+        106,
+        1661,
+        1596,
+        1715
+      ],
+      "ocr_confidence": 0.978
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 25,
+      "raw_ocr_row_sha256": "729bc7d6d028a1aa47f76dc8eaaa3e2b03070d6cf63a3ec69f8c26ea17c34e3f",
+      "classification": "uncertain_glyphs",
+      "note": "Quotation and archaic hurry phrase, punctuation uncertain.",
+      "bbox": [
+        129,
+        1712,
+        1596,
+        1769
+      ],
+      "ocr_confidence": 0.99
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 26,
+      "raw_ocr_row_sha256": "afdb8336e79f23487ddb25871f97be3c7251a0c2728e85472e00ecfbc65d4788",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        120,
+        1767,
+        1596,
+        1827
+      ],
+      "ocr_confidence": 0.983
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 27,
+      "raw_ocr_row_sha256": "c5198ee006b04fff79b61254d3e9e372ea96ef0504f0c743537797d9b75dc513",
+      "classification": "uncertain_glyphs",
+      "note": "Merchant lack-of-wisdom wording is visible broadly; precise first joined particles not yet verified.",
+      "bbox": [
+        115,
+        1822,
+        1605,
+        1878
+      ],
+      "ocr_confidence": 0.969
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 28,
+      "raw_ocr_row_sha256": "618762b257fc708e48ecf34b273d278214eeaa1e15a8bb703411e11bfe8350b8",
+      "classification": "uncertain_glyphs",
+      "note": "Measure compound and continuations; exact glyphs uncertain.",
+      "bbox": [
+        101,
+        1873,
+        1601,
+        1931
+      ],
+      "ocr_confidence": 0.981
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 29,
+      "raw_ocr_row_sha256": "cf913e3d325f8a1e43de13abea3eceafdf56152a33c9073057cc3482e9e94fe7",
+      "classification": "uncertain_glyphs",
+      "note": "Old measure expression and continuation; OCR spacing imperfect.",
+      "bbox": [
+        101,
+        1926,
+        1610,
+        1983
+      ],
+      "ocr_confidence": 0.98
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 30,
+      "raw_ocr_row_sha256": "480cce07e660603592dab4b756471f473dd06612c0ee2d53aa4e9f94660a1c97",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        77,
+        1978,
+        1606,
+        2035
+      ],
+      "ocr_confidence": 0.983
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 31,
+      "raw_ocr_row_sha256": "aa57ea741b3f307f54575a95c6195b8f99d94fadbe38213a10fee44a49e8ead3",
+      "classification": "uncertain_glyphs",
+      "note": "Joined animal and camp compounds, scan contrast patchy.",
+      "bbox": [
+        124,
+        2030,
+        1596,
+        2086
+      ],
+      "ocr_confidence": 0.985
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 32,
+      "raw_ocr_row_sha256": "3068b1a5066c4ab324f0bc2c8265e393d7657e8396568d3c0f970d712280e083",
+      "classification": "uncertain_glyphs",
+      "note": "Water measure term and continuation; exact old reading pending.",
+      "bbox": [
+        82,
+        2080,
+        1596,
+        2139
+      ],
+      "ocr_confidence": 0.967
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 33,
+      "raw_ocr_row_sha256": "f143c97a71c1e4fbe639ea92eb8497ee54815f768ca223ac8a085e7f2cca67a6",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        82,
+        2133,
+        1615,
+        2191
+      ],
+      "ocr_confidence": 0.989
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 34,
+      "raw_ocr_row_sha256": "aae19f9965961fb318169497d0731f9c365123e313f75b7d71902bd03a906885",
+      "classification": "uncertain_glyphs",
+      "note": "OCR verb cluster in narrative event may use old spelling; not proofread.",
+      "bbox": [
+        124,
+        2189,
+        1625,
+        2249
+      ],
+      "ocr_confidence": 0.975
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 35,
+      "raw_ocr_row_sha256": "9195a84a588a7aef188dd4bd677322f7aa70ab32c0b27690d1369911960788fd",
+      "classification": "uncertain_glyphs",
+      "note": "Missing/ambiguous vowel in causal phrase after caravan leader.",
+      "bbox": [
+        115,
+        2240,
+        1601,
+        2301
+      ],
+      "ocr_confidence": 0.976
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 36,
+      "raw_ocr_row_sha256": "a17c336216f93ea6b6c89774fba3e433bc8d15f30c069ec672112048d45cf198",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        100,
+        2291,
+        1606,
+        2353
+      ],
+      "ocr_confidence": 0.981
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 37,
+      "raw_ocr_row_sha256": "0adcd65fd1dc7fece062de307d637be953fc424ae636300f33fb3e457c90ab86",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        59,
+        2346,
+        1601,
+        2405
+      ],
+      "ocr_confidence": 0.964
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 38,
+      "raw_ocr_row_sha256": "4fe9466543e5a1ed541f3e4243935a13ae94182d80e4cc3f375af8983da377cf",
+      "classification": "uncertain_glyphs",
+      "note": "Ink/underline intersects duration expression and OCR strange cluster; do not normalize number.",
+      "bbox": [
+        124,
+        2399,
+        1605,
+        2457
+      ],
+      "ocr_confidence": 0.965
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 39,
+      "raw_ocr_row_sha256": "3f1bcb40e7f71f6812841ad6e72e8b1b8ebb77087e2156556ce1ec21bd8c1638",
+      "classification": "uncertain_glyphs",
+      "note": "Damaged line with dense wilderness/location compound; exact characters uncertain.",
+      "bbox": [
+        110,
+        2450,
+        1605,
+        2509
+      ],
+      "ocr_confidence": 0.976
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 40,
+      "raw_ocr_row_sha256": "572dcf30ef8f3d009f6da6849e293d531d1d9238d06f38b79eafa5c0b3dd7182",
+      "classification": "uncertain_glyphs",
+      "note": "First word continuation and joined prose; manuscript ink unclear.",
+      "bbox": [
+        124,
+        2502,
+        1610,
+        2561
+      ],
+      "ocr_confidence": 0.97
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 41,
+      "raw_ocr_row_sha256": "4d876f91fa16a189e7595ddce5111ab1aa6381e0c1ebf74fa35b813631dbe2e0",
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match; historical conjunct spelling and exact punctuation still require independent review.",
+      "bbox": [
+        124,
+        2560,
+        1615,
+        2620
+      ],
+      "ocr_confidence": 0.982
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 42,
+      "raw_ocr_row_sha256": "8d7c871260a60f1d571090266ef4b591882d8f38ecef3e0c76209b00abcbad10",
+      "classification": "uncertain_glyphs",
+      "note": "Line-ending injunction continues on next page, no inferred join.",
+      "bbox": [
+        110,
+        2621,
+        1615,
+        2676
+      ],
+      "ocr_confidence": 0.964
+    },
+    {
+      "pdf_page": 71,
+      "ocr_line": 43,
+      "bbox": [
+        670,
+        2679,
+        713,
+        2732
+      ],
+      "ocr_confidence": 0.919,
+      "classification": "non_narrative_scan_artifact",
+      "note": "Isolated punctuation/noise below narrative rather than separate body line.",
+      "raw_ocr_row_sha256": "59888eb3362d760fd79a80c57008ab68d0394982ea51803e62d5ada6277f20ae"
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 0,
+      "raw_ocr_row_sha256": "b9c94ca7e37eeb20d9b7de0d68497985780c98086498636bbce35cfb990151be",
+      "classification": "uncertain_glyphs",
+      "note": "Page-leading continuation, old word joining and heavy scan noise.",
+      "bbox": [
+        113,
+        280,
+        1598,
+        348
+      ],
+      "ocr_confidence": 0.981
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 1,
+      "bbox": [
+        1257,
+        316,
+        1514,
+        398
+      ],
+      "ocr_confidence": 0.993,
+      "classification": "unresolved_ocr_resegmentation",
+      "note": "Tiny high-confidence fragment boxed over existing adjacent text; overlapping OCR segmentation, cannot treat as independent row.",
+      "raw_ocr_row_sha256": "d4d6d0245b50a139fd4a11c2b0d9cbfb2ae3b43edc9d11fc9b2dd0d1c7e83ea6"
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 2,
+      "raw_ocr_row_sha256": "db22a1aa6f5fd209b282458ec9338286038c54df87ba4dc7a1cabe9d43116ac8",
+      "classification": "uncertain_glyphs",
+      "note": "Botanical objects at right edge corrupted by print damage and overlapping OCR fragment.",
+      "bbox": [
+        108,
+        344,
+        1593,
+        415
+      ],
+      "ocr_confidence": 0.973
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 3,
+      "raw_ocr_row_sha256": "56a3bba5791ed6ebc9322cafe1188f20289bbce834bc0794eba86f654119b640",
+      "classification": "uncertain_glyphs",
+      "note": "OCR lacks spaces and character in admonition; line-end joins uncertain.",
+      "bbox": [
+        109,
+        411,
+        1593,
+        483
+      ],
+      "ocr_confidence": 0.965
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 4,
+      "raw_ocr_row_sha256": "8d1c76c0e99f9d41e81ca7c5fefa884f5e4ef3f725fbc65db0d6b92cf12e97d7",
+      "classification": "uncertain_glyphs",
+      "note": "Damaged cart/wilderness compound; OCR may misidentify initial glyph.",
+      "bbox": [
+        118,
+        470,
+        1597,
+        540
+      ],
+      "ocr_confidence": 0.973
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 5,
+      "raw_ocr_row_sha256": "85704aae00f9e62bc0c71c843b3fef2025542c7704458b3493e6eca332393799",
+      "classification": "uncertain_glyphs",
+      "note": "Dense ink noise around arrival transition.",
+      "bbox": [
+        119,
+        526,
+        1592,
+        593
+      ],
+      "ocr_confidence": 0.962
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 6,
+      "raw_ocr_row_sha256": "c63158b2ae1bc10332e1e45e6c73794c86c34857054b6ac305beef72cc1283f9",
+      "classification": "uncertain_glyphs",
+      "note": "First words and final Bodhisatta continuation, print flecking obscures exact vowels.",
+      "bbox": [
+        114,
+        584,
+        1606,
+        650
+      ],
+      "ocr_confidence": 0.956
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 7,
+      "raw_ocr_row_sha256": "29b1030c9c1eeb4c326ea65c8743debfa390c44d11f1da8c117aeb1e80e5ef86",
+      "classification": "uncertain_glyphs",
+      "note": "Heavy print damage and word merging; no inferred reading.",
+      "bbox": [
+        104,
+        643,
+        1625,
+        708
+      ],
+      "ocr_confidence": 0.97
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 8,
+      "raw_ocr_row_sha256": "5142e6ce5cacbe81c948c461e6501d74a662412a946dc4c8d485fb9c6c120f4a",
+      "classification": "uncertain_glyphs",
+      "note": "OCR possible mistranscription of reason and wilderness qualification.",
+      "bbox": [
+        110,
+        700,
+        1592,
+        762
+      ],
+      "ocr_confidence": 0.968
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 9,
+      "raw_ocr_row_sha256": "a194f390b0b5b2d8523d42bf05768f7b2bfe894c8da09c956cd413ad668fe2d6",
+      "classification": "uncertain_glyphs",
+      "note": "Heavily merged OCR phrase and ink noise; individual conjuncts not resolved.",
+      "bbox": [
+        90,
+        758,
+        1593,
+        820
+      ],
+      "ocr_confidence": 0.969
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 10,
+      "raw_ocr_row_sha256": "c22e715bc617c934592c72a97e5daaea384e8dabbca1338f88ff7031e1294b11",
+      "classification": "uncertain_glyphs",
+      "note": "Right area damaged, OCR final phrase about merchant associates uncertain.",
+      "bbox": [
+        90,
+        817,
+        1583,
+        882
+      ],
+      "ocr_confidence": 0.951
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 11,
+      "raw_ocr_row_sha256": "6203a7cc97fc8aea4f60d9f573eed168656ec68f0d0207515f9636230d675bb4",
+      "classification": "uncertain_glyphs",
+      "note": "Ink damage near water/carts and verb; requires manual row resegmentation.",
+      "bbox": [
+        76,
+        873,
+        1588,
+        939
+      ],
+      "ocr_confidence": 0.974
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 12,
+      "raw_ocr_row_sha256": "b5548abb33d0a7575a3d4df02f30c0f7e010c4abd8237897755b94c8d2a4948c",
+      "classification": "uncertain_glyphs",
+      "note": "Heavy noise at both ends; OCR wisdom descriptor and viewpoint unresolved exact spelling.",
+      "bbox": [
+        19,
+        932,
+        1617,
+        999
+      ],
+      "ocr_confidence": 0.969
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 13,
+      "bbox": [
+        -5,
+        942,
+        33,
+        991
+      ],
+      "ocr_confidence": 0.808,
+      "classification": "non_narrative_scan_artifact",
+      "note": "Left margin scan mark; not a body line.",
+      "raw_ocr_row_sha256": "b98ecf0eca71814d718daa079e2bba3b5689ca272723b1df5a25626e744d2d8c"
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 14,
+      "raw_ocr_row_sha256": "b9bc3e631781d99406a95d0e85c4a19544673462dfa514563f38cd896cc9917b",
+      "classification": "uncertain_glyphs",
+      "note": "Spotted and faded text after speech opening, quotation marks not secure.",
+      "bbox": [
+        62,
+        990,
+        1593,
+        1058
+      ],
+      "ocr_confidence": 0.962
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 15,
+      "raw_ocr_row_sha256": "2c86ecb7b88add129def06d730d2308339614faa0519267a4ca9a7d89c1b982d",
+      "classification": "uncertain_glyphs",
+      "note": "Damaged words for alternate water source; exact reading uncertain.",
+      "bbox": [
+        104,
+        1050,
+        1588,
+        1113
+      ],
+      "ocr_confidence": 0.981
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 16,
+      "raw_ocr_row_sha256": "a0e4cbe3bf3630c237885c14f4efd626ef3c9214d37c9ea9010ef80a8f12f60d",
+      "classification": "uncertain_glyphs",
+      "note": "Severe print dropout around last clause and movement verb.",
+      "bbox": [
+        100,
+        1117,
+        1588,
+        1178
+      ],
+      "ocr_confidence": 0.984
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 17,
+      "raw_ocr_row_sha256": "41a3b9ce8828ab664177f566d53db548b4fe4906780bd05156e08e5a7d9856ec",
+      "classification": "uncertain_glyphs",
+      "note": "OCR time phrase garbled, scan damaged.",
+      "bbox": [
+        30,
+        1176,
+        1588,
+        1236
+      ],
+      "ocr_confidence": 0.964
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 18,
+      "raw_ocr_row_sha256": "3841ac7cb1a0ca4bb475fb07be93065f98490eb7a8096404a0b9f167d27a61f7",
+      "classification": "uncertain_glyphs",
+      "note": "Bodhisatta title corrupted in OCR; right-edge print flecking.",
+      "bbox": [
+        44,
+        1232,
+        1588,
+        1293
+      ],
+      "ocr_confidence": 0.961
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 19,
+      "raw_ocr_row_sha256": "d2685ecbba063e2f8dbf4a8f4bb9972944d47d577ec418c3fadad6c061ee583a",
+      "classification": "uncertain_glyphs",
+      "note": "Ink blot near initial phrase and damaged lotus term, no replacement.",
+      "bbox": [
+        6,
+        1289,
+        1611,
+        1352
+      ],
+      "ocr_confidence": 0.977
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 20,
+      "raw_ocr_row_sha256": "15afcf37e74dc14f8613561b46aa833490509ca0c2b77fc83d2080e9810c2328",
+      "classification": "uncertain_glyphs",
+      "note": "Blot near plant-part term; exact spelling uncertain.",
+      "bbox": [
+        77,
+        1344,
+        1606,
+        1402
+      ],
+      "ocr_confidence": 0.97
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 21,
+      "raw_ocr_row_sha256": "a03d1fb412142c4ac0dcdf0086157a7c9f8e4ff8c6838969723e6843c0be91f3",
+      "classification": "uncertain_glyphs",
+      "note": "Dense joined clause and print loss on right; provisional sense only.",
+      "bbox": [
+        86,
+        1405,
+        1592,
+        1463
+      ],
+      "ocr_confidence": 0.97
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 22,
+      "raw_ocr_row_sha256": "d6de85c6b5e54dbb9253f0e24397d6901650cbe13942235ad9b9ccbfbf97c64c",
+      "classification": "uncertain_glyphs",
+      "note": "Several garbled OCR clusters near lighter carts phrase.",
+      "bbox": [
+        95,
+        1462,
+        1587,
+        1520
+      ],
+      "ocr_confidence": 0.964
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 23,
+      "raw_ocr_row_sha256": "d8d88ef0244ab6779e2b1a5ef7ecd972679fa35cfd4596c7da3f03c803fbdecf",
+      "classification": "uncertain_glyphs",
+      "note": "Heavy scattered print marks; actor and group assembly words uncertain.",
+      "bbox": [
+        82,
+        1523,
+        1592,
+        1580
+      ],
+      "ocr_confidence": 0.965
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 24,
+      "raw_ocr_row_sha256": "0d5c812bccac5922961fb8fc3c61a8d5133b995db1c1c8e99249bc0921d8766d",
+      "classification": "uncertain_glyphs",
+      "note": "Scan damaged right side near water-body words, exact clusters unresolved.",
+      "bbox": [
+        82,
+        1579,
+        1582,
+        1637
+      ],
+      "ocr_confidence": 0.992
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 25,
+      "raw_ocr_row_sha256": "6b7cf1fe06a87c789cc72a067348c2becd11d72bf2c05f71a85fcc5405e5e4eb",
+      "classification": "uncertain_glyphs",
+      "note": "OCR and printed question boundary damaged; old spellings pending.",
+      "bbox": [
+        101,
+        1635,
+        1601,
+        1695
+      ],
+      "ocr_confidence": 0.989
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 26,
+      "raw_ocr_row_sha256": "140ca30316e0a78dd88227b0f8271130a135ec93df89c676dd4ba1c2b0c9e1a1",
+      "classification": "uncertain_glyphs",
+      "note": "Page-line clarity poor at left and right sides; uncertain particles.",
+      "bbox": [
+        -7,
+        1684,
+        1601,
+        1757
+      ],
+      "ocr_confidence": 0.963
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 27,
+      "raw_ocr_row_sha256": "be81c84ed3da8c9bc1f8c440c4b574119211fcfc75f40b0eaa1f0ce7d86dd376",
+      "classification": "uncertain_glyphs",
+      "note": "Right-side words partly degraded.",
+      "bbox": [
+        105,
+        1751,
+        1578,
+        1812
+      ],
+      "ocr_confidence": 0.972
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 28,
+      "raw_ocr_row_sha256": "ab35a8c82c320ebac7970dfcef834695a9cea86b3a9c773abc92846825c38b58",
+      "classification": "uncertain_glyphs",
+      "note": "Merged OCR, wind/distance question contains doubtful vowels.",
+      "bbox": [
+        72,
+        1809,
+        1582,
+        1870
+      ],
+      "ocr_confidence": 0.989
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 29,
+      "raw_ocr_row_sha256": "ca83755c066c4257d90cb9b7472026bd815aadd20f102ac2beccc3ee9e5e81e9",
+      "classification": "uncertain_glyphs",
+      "note": "Print noise around distance and answer; do not treat OCR spelling or distances alone as reliable evidence.",
+      "bbox": [
+        105,
+        1869,
+        1601,
+        1928
+      ],
+      "ocr_confidence": 0.971
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 30,
+      "raw_ocr_row_sha256": "6c9c4c0557081fac445b2e30b56d2b9648cb6e0be6a49b89866ef3dc98bdc17d",
+      "classification": "uncertain_glyphs",
+      "note": "Severe noise in final wind-contact compound.",
+      "bbox": [
+        106,
+        1928,
+        1619,
+        1985
+      ],
+      "ocr_confidence": 0.968
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 31,
+      "raw_ocr_row_sha256": "bd330c3b7e1dbe9f30604fe39ac9165c21c27e8abba8cd396fffd928e6f10c98",
+      "classification": "uncertain_glyphs",
+      "note": "Printed cloud-term exact historical cluster unclear.",
+      "bbox": [
+        97,
+        1986,
+        1572,
+        2040
+      ],
+      "ocr_confidence": 0.977
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 32,
+      "raw_ocr_row_sha256": "e908282f5049e6886010e430cead16c91d38660867bd759d3b6428055c28f1b9",
+      "classification": "uncertain_glyphs",
+      "note": "Comparison of visual cloud distance readable broadly; exact suffixes uncertain.",
+      "bbox": [
+        96,
+        2043,
+        1596,
+        2100
+      ],
+      "ocr_confidence": 0.965
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 33,
+      "raw_ocr_row_sha256": "8ea7620cd1989db74afff60a8382886eecb63d5a9f1e051d07cf417f27ae334d",
+      "classification": "uncertain_glyphs",
+      "note": "Dense joining and one missing glyph in cloud phrase; no reconstruction.",
+      "bbox": [
+        96,
+        2104,
+        1573,
+        2160
+      ],
+      "ocr_confidence": 0.98
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 34,
+      "raw_ocr_row_sha256": "5062b909039e00fc77754a2aa4b4116734acf56af66801b2b231d8a966a03c36",
+      "classification": "uncertain_glyphs",
+      "note": "Ink loss and corrupt OCR in first question/answer transition.",
+      "bbox": [
+        92,
+        2163,
+        1572,
+        2218
+      ],
+      "ocr_confidence": 0.976
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 35,
+      "raw_ocr_row_sha256": "de337ca1823534c301109088e774633f7c992ea1482e056b8fb69f06177945b4",
+      "classification": "uncertain_glyphs",
+      "note": "Damaged letter cluster in question verb; distance range is visible but exact wording uncertain.",
+      "bbox": [
+        87,
+        2219,
+        1572,
+        2274
+      ],
+      "ocr_confidence": 0.941
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 36,
+      "raw_ocr_row_sha256": "51ab12bedb33ed1e9286109b8c66ccca20f137d027fb764c35c2599e22edd564",
+      "classification": "uncertain_glyphs",
+      "note": "Severe scan flecking around answer and lightning term.",
+      "bbox": [
+        91,
+        2279,
+        1568,
+        2334
+      ],
+      "ocr_confidence": 0.97
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 37,
+      "raw_ocr_row_sha256": "594b94d4743ba419d389be7a7a5eec135c1dec8aec119a35c942a80e7a8a23eb",
+      "classification": "uncertain_glyphs",
+      "note": "Partial loss around question verb, response and lighting term.",
+      "bbox": [
+        82,
+        2335,
+        1573,
+        2390
+      ],
+      "ocr_confidence": 0.972
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 38,
+      "raw_ocr_row_sha256": "f1999a5b8f81e57093637091a2c1241e69e0482e425b8114035485e3f144ffd9",
+      "classification": "uncertain_glyphs",
+      "note": "Thunder-sound distance question; visual first quantity indicates one, not silently mapped to Chalmers two/three leagues; exact orthography not proofread.",
+      "bbox": [
+        82,
+        2395,
+        1568,
+        2451
+      ],
+      "ocr_confidence": 0.962
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 39,
+      "raw_ocr_row_sha256": "e2b6793e374c74a42a5e078bcc96adc2321f3709af44c4a4347215b18932ef50",
+      "classification": "uncertain_glyphs",
+      "note": "Apparent one-yojana-distance phrase in print differs from English Chalmers two or three leagues; preserve as witness-specific reading candidate, no geographic conversion or assumption.",
+      "bbox": [
+        82,
+        2457,
+        1568,
+        2512
+      ],
+      "ocr_confidence": 0.974
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 40,
+      "raw_ocr_row_sha256": "83d0f26b4e6e6e25b4bd1ae08a5348977815eefda1c0a6b89d71342d408c48c1",
+      "classification": "uncertain_glyphs",
+      "note": "OCR unusual phrase joining lightning and thunder; exact line must be resegmented against print.",
+      "bbox": [
+        82,
+        2513,
+        1582,
+        2569
+      ],
+      "ocr_confidence": 0.969
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 41,
+      "raw_ocr_row_sha256": "b2b3b01148a7c4df3baf61ca240f7ace654369089ed215795b1f10ea1ae38ce5",
+      "classification": "uncertain_glyphs",
+      "note": "Joined question and answer plus partial loss at line end.",
+      "bbox": [
+        73,
+        2570,
+        1568,
+        2625
+      ],
+      "ocr_confidence": 0.981
+    },
+    {
+      "pdf_page": 72,
+      "ocr_line": 42,
+      "raw_ocr_row_sha256": "902b069a99e2cee67d2249ca7310cfff541db7dae6e82a3fc80ff94ef3aeed72",
+      "classification": "uncertain_glyphs",
+      "note": "Page continuation and word splitting; last words need manual confirmation.",
+      "bbox": [
+        39,
+        2625,
+        1578,
+        2682
+      ],
+      "ocr_confidence": 0.962
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 0,
+      "bbox": [
+        634,
+        233,
+        1068,
+        296
+      ],
+      "ocr_confidence": 0.934,
+      "classification": "non_narrative_header",
+      "note": "Running book title, degraded print.",
+      "raw_ocr_row_sha256": "79eb2e4f792b6d9dae50904f4e50e6f89130cf044ab3f8526e642abb9e562dac"
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 1,
+      "bbox": [
+        132,
+        302,
+        1560,
+        362
+      ],
+      "ocr_confidence": 0.567,
+      "classification": "unresolved_ocr_resegmentation",
+      "note": "Degraded upper margin and overlapping first body line; do not discard until re-segmented.",
+      "raw_ocr_row_sha256": "0181ed674f08546104776523f076e12269c098369291df14a2a37fe29645f262"
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 2,
+      "raw_ocr_row_sha256": "23b1293d21f2e2b51294924032f78ffbfe1ae50ac72a4cf6345d903652ec6514",
+      "classification": "uncertain_glyphs",
+      "note": "Heavy print noise across opening line; last words garbled.",
+      "bbox": [
+        105,
+        333,
+        1592,
+        405
+      ],
+      "ocr_confidence": 0.94
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 3,
+      "raw_ocr_row_sha256": "392c5610c666020f337612f2b31186c25f329b46e3733e8d991037fd66b1b433",
+      "classification": "uncertain_glyphs",
+      "note": "Damaged text around discarded water; exact verbs unclear.",
+      "bbox": [
+        105,
+        396,
+        1573,
+        462
+      ],
+      "ocr_confidence": 0.977
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 4,
+      "raw_ocr_row_sha256": "a2ab252b06faa083248a04c7d9433c0ca8c66e499846d3cdd57c8e3aa37ba9f0",
+      "classification": "uncertain_glyphs",
+      "note": "Crowded clusters and punctuation around preceding merchant.",
+      "bbox": [
+        100,
+        453,
+        1573,
+        521
+      ],
+      "ocr_confidence": 0.962
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 5,
+      "raw_ocr_row_sha256": "c61eca2b60e9902facc0f2825b6c7bcf34d0e42c6943a1e60f15cbcffb618944",
+      "classification": "uncertain_glyphs",
+      "note": "Noise and word joining across narrative continuation.",
+      "bbox": [
+        100,
+        511,
+        1573,
+        577
+      ],
+      "ocr_confidence": 0.984
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 6,
+      "raw_ocr_row_sha256": "0098b6d102d1c6a4de2545d833554d7016e41addae339fff30425f9159f37238",
+      "classification": "uncertain_glyphs",
+      "note": "Dense loaded-cart compound; exact punctuation not verified.",
+      "bbox": [
+        105,
+        569,
+        1568,
+        631
+      ],
+      "ocr_confidence": 0.951
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 7,
+      "raw_ocr_row_sha256": "78f0565a8ccf0e162d8830a4be5d4a88eea70f47b3fbd0cc6f204df0f74fa973",
+      "classification": "uncertain_glyphs",
+      "note": "Joined cart/water measure and degraded print.",
+      "bbox": [
+        105,
+        626,
+        1568,
+        689
+      ],
+      "ocr_confidence": 0.973
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 8,
+      "raw_ocr_row_sha256": "2bb5d7282750a7c7228e9ca56aec2efc9f2d2c0289db9dc90f6e791326d9c794",
+      "classification": "uncertain_glyphs",
+      "note": "Ink loss around moving verb, OCR garbled.",
+      "bbox": [
+        101,
+        693,
+        1132,
+        748
+      ],
+      "ocr_confidence": 0.961
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 9,
+      "raw_ocr_row_sha256": "9535ebd83941e4d4a222d09f60ab3dd7055b3010d639bbead66f3aa601368f65",
+      "classification": "uncertain_glyphs",
+      "note": "Bodhisatta title misrecognized and print damaged.",
+      "bbox": [
+        138,
+        767,
+        1568,
+        827
+      ],
+      "ocr_confidence": 0.95
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 10,
+      "raw_ocr_row_sha256": "3db64d6410553953487dd13145f58fd8dfc104f97e7db00b621a55ec537affba",
+      "classification": "uncertain_glyphs",
+      "note": "Dense compound for remains and scattered objects.",
+      "bbox": [
+        101,
+        824,
+        1563,
+        881
+      ],
+      "ocr_confidence": 0.967
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 11,
+      "raw_ocr_row_sha256": "b7d6daeb2688a9b5e65b81862cfcccf0e20f31ad5ab79097690e0853ec699318",
+      "classification": "uncertain_glyphs",
+      "note": "Joined encampment clause, segmentation not adjudicated.",
+      "bbox": [
+        100,
+        880,
+        1564,
+        941
+      ],
+      "ocr_confidence": 0.975
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 12,
+      "raw_ocr_row_sha256": "057758a4e473c14523ece9253c9967a54ab20d851650739499330b35cc529af6",
+      "classification": "uncertain_glyphs",
+      "note": "Actor group description contains OCR cluster damage.",
+      "bbox": [
+        72,
+        939,
+        1563,
+        999
+      ],
+      "ocr_confidence": 0.963
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 13,
+      "raw_ocr_row_sha256": "1b28e418fb7784837fbe880bda5075f0535ca15f74bd27bcc0edab6b7e46bae1",
+      "classification": "uncertain_glyphs",
+      "note": "Old compounds at page margin; typography unresolved.",
+      "bbox": [
+        77,
+        993,
+        1569,
+        1056
+      ],
+      "ocr_confidence": 0.979
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 14,
+      "bbox": [
+        25,
+        1050,
+        1564,
+        1113
+      ],
+      "ocr_confidence": 0.957,
+      "classification": "unresolved_marginal_intrusion",
+      "note": "Latin OCR token corresponds to handwritten side marking, not Sinhala prose. Main line also needs manual character review.",
+      "raw_ocr_row_sha256": "0da967fe2e283c50c2b25e3bc352c47e8a3d88367a2869c709b43b50feec9e81"
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 15,
+      "raw_ocr_row_sha256": "cb2b0dce050b6d637672f31ad7c57b5725e46fc0ca95433a0000c4a0ed79a727",
+      "classification": "uncertain_glyphs",
+      "note": "OCR garbled household/work/cart terms.",
+      "bbox": [
+        63,
+        1107,
+        1573,
+        1168
+      ],
+      "ocr_confidence": 0.961
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 16,
+      "raw_ocr_row_sha256": "cd74b638b654c34f5623fc4bcf239ef33eb448aed7afa8351acec72674762e04",
+      "classification": "uncertain_glyphs",
+      "note": "Joined words around goods transfer.",
+      "bbox": [
+        100,
+        1163,
+        1601,
+        1229
+      ],
+      "ocr_confidence": 0.966
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 17,
+      "raw_ocr_row_sha256": "2826a09405e2a7429cae3f929866be2d1cf7c6e4ecce7a34850dec8b820de194",
+      "classification": "uncertain_glyphs",
+      "note": "Line broadly visible, exact lexical endings uncertain.",
+      "bbox": [
+        96,
+        1223,
+        1568,
+        1283
+      ],
+      "ocr_confidence": 0.985
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 18,
+      "raw_ocr_row_sha256": "5e8bb82e4e0cc888025df411068482308b0eb5cfea107bbb8c411b3a7f64fbe2",
+      "classification": "uncertain_glyphs",
+      "note": "Word forms around safe return require exact review.",
+      "bbox": [
+        101,
+        1281,
+        1573,
+        1343
+      ],
+      "ocr_confidence": 0.969
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 19,
+      "raw_ocr_row_sha256": "bb5a6317f6d59004863097ff5dc52cb25d3af10b2858b7259db2f06213fd1eaa",
+      "classification": "uncertain_glyphs",
+      "note": "Narrative shifts from previous life to present speaker; exact title/honorific cluster needs review.",
+      "bbox": [
+        68,
+        1337,
+        1578,
+        1400
+      ],
+      "ocr_confidence": 0.97
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 20,
+      "raw_ocr_row_sha256": "ed5745587f82dacb830c84c2c83cf8f2354f07cf65eb082d0960f795ffb8810a",
+      "classification": "uncertain_glyphs",
+      "note": "Doctrinal comparison and historical cluster in wrong-grasp term.",
+      "bbox": [
+        101,
+        1395,
+        1563,
+        1458
+      ],
+      "ocr_confidence": 0.982
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 21,
+      "raw_ocr_row_sha256": "1bd590e770b497c3a4eb6f9254543b217eae057d2c887d2094214bde95083e38",
+      "classification": "uncertain_glyphs",
+      "note": "Dense technical term and scan dropout.",
+      "bbox": [
+        101,
+        1454,
+        1563,
+        1513
+      ],
+      "ocr_confidence": 0.984
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 22,
+      "raw_ocr_row_sha256": "f17d6fc266cbc57d79015b74019cc969d63bfd753b1d2037630a5f95d732f286",
+      "classification": "uncertain_glyphs",
+      "note": "Complex success/return compound, exact wording pending.",
+      "bbox": [
+        77,
+        1513,
+        1563,
+        1571
+      ],
+      "ocr_confidence": 0.981
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 23,
+      "raw_ocr_row_sha256": "13732df1f9b4b7faa576453a054d8e264df51b2e3ac178f9436500d0a3651ffe",
+      "classification": "uncertain_glyphs",
+      "note": "Blot and dense conjunction near story connection.",
+      "bbox": [
+        101,
+        1573,
+        1567,
+        1626
+      ],
+      "ocr_confidence": 0.967
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 24,
+      "raw_ocr_row_sha256": "7770df31991b7ba130ae888cb4617dce40c7493dcbefa3788096ed5941cd14e3",
+      "classification": "uncertain_glyphs",
+      "note": "OCR corrupt title phrase; no inferred correction.",
+      "bbox": [
+        96,
+        1629,
+        1568,
+        1686
+      ],
+      "ocr_confidence": 0.987
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 25,
+      "raw_ocr_row_sha256": "a2afb9e10f19165ec5577457d0e08ec1b7e21f314e7cd728a9ee0f53f221b1c9",
+      "classification": "uncertain_glyphs",
+      "note": "Introduction to stanza, punctuation not secure.",
+      "bbox": [
+        97,
+        1678,
+        836,
+        1732
+      ],
+      "ocr_confidence": 0.988
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 26,
+      "bbox": [
+        336,
+        1745,
+        1300,
+        1803
+      ],
+      "ocr_confidence": 0.978,
+      "classification": "unresolved_stanza_ocr",
+      "note": "First of two printed Sinhala-script Pāli lines; OCR has corrupted characters. Keep four independently pinned MS verse IDs separate.",
+      "raw_ocr_row_sha256": "2c3b510eefe0bf38e98d4778164f8eac991aa55492bb4e7a2547538d784e0623"
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 27,
+      "bbox": [
+        341,
+        1808,
+        1319,
+        1861
+      ],
+      "ocr_confidence": 0.913,
+      "classification": "unresolved_stanza_ocr",
+      "note": "Second printed Pāli line damaged; OCR cannot authenticate the vernacular-script line, and no silent canonical substitution is allowed.",
+      "raw_ocr_row_sha256": "02c3412410fbe9cbf3e905fa8111ae48a375fbd70a6992813939eed80d0ed131"
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 28,
+      "raw_ocr_row_sha256": "a9d941b1ea4da424f4e24ab24f84ef6789398442555220b0c819176681849bd4",
+      "classification": "uncertain_glyphs",
+      "note": "Gloss after stanza, old conjuncts and refuge phrase.",
+      "bbox": [
+        190,
+        1876,
+        1568,
+        1931
+      ],
+      "ocr_confidence": 0.97
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 29,
+      "raw_ocr_row_sha256": "1eda6b296c649beb8719bde7bc230ce0e7011125f890e6c8aeed141a55573d75",
+      "classification": "uncertain_glyphs",
+      "note": "OCR precepts term ambiguous, no reconstruction.",
+      "bbox": [
+        87,
+        1935,
+        1567,
+        1990
+      ],
+      "ocr_confidence": 0.965
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 30,
+      "raw_ocr_row_sha256": "56a8f0333074d5d400353602b3a5ca0a489259eb4704065fc0500f2eb0b5bbd1",
+      "classification": "uncertain_glyphs",
+      "note": "Technical disciplinary categories and dense clusters.",
+      "bbox": [
+        78,
+        1990,
+        1568,
+        2048
+      ],
+      "ocr_confidence": 0.963
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 31,
+      "raw_ocr_row_sha256": "d4e397cdb6e5b37a9ad9cbbad26219503d04d94f154499b9dc519510095b533b",
+      "classification": "uncertain_glyphs",
+      "note": "Sense-restraint terminology damaged, no doctrinal graph claim.",
+      "bbox": [
+        96,
+        2051,
+        1577,
+        2110
+      ],
+      "ocr_confidence": 0.977
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 32,
+      "raw_ocr_row_sha256": "35cc6cfaf3034987a1c82062047f2c64b69f81ab9385bf03de5823a7255c4c3a",
+      "classification": "uncertain_glyphs",
+      "note": "Doctrinal categories partly lost in scan/recognition.",
+      "bbox": [
+        96,
+        2108,
+        1573,
+        2168
+      ],
+      "ocr_confidence": 0.971
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 33,
+      "raw_ocr_row_sha256": "89285bfca9590ad0356f45eddd7dfb409ee6f5d27cce81353f230e3b390e7568",
+      "classification": "uncertain_glyphs",
+      "note": "Meditation/attainment terms heavily merged.",
+      "bbox": [
+        96,
+        2162,
+        1573,
+        2227
+      ],
+      "ocr_confidence": 0.986
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 34,
+      "raw_ocr_row_sha256": "3e171233e0db0417eb429f8d1131111c83622cbcd568666b779e57364584298e",
+      "classification": "uncertain_glyphs",
+      "note": "Path/fruit and missing tokens; no harmonization.",
+      "bbox": [
+        96,
+        2220,
+        1563,
+        2283
+      ],
+      "ocr_confidence": 0.946
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 35,
+      "raw_ocr_row_sha256": "80764232104ad6c20398e36563b87de1ce32a3aca316adacfbc02d85a460edfa",
+      "classification": "uncertain_glyphs",
+      "note": "Practice term and nirvana phrase unclear.",
+      "bbox": [
+        92,
+        2276,
+        1563,
+        2340
+      ],
+      "ocr_confidence": 0.964
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 36,
+      "raw_ocr_row_sha256": "490700e0fd0d9008b248f462aad604e3aa2803462c476731d6a08c2b2550516f",
+      "classification": "uncertain_glyphs",
+      "note": "Critical contrast term clipped/misrecognized; no semantic inference.",
+      "bbox": [
+        97,
+        2322,
+        1572,
+        2387
+      ],
+      "ocr_confidence": 0.931
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 37,
+      "raw_ocr_row_sha256": "84b976438af67ace1493e4b698de36e0ffbddbd34dafe46f60e127b8137a4a5f",
+      "classification": "uncertain_glyphs",
+      "note": "Conduct terms and conjuncts unclear.",
+      "bbox": [
+        96,
+        2368,
+        1620,
+        2433
+      ],
+      "ocr_confidence": 0.983
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 38,
+      "raw_ocr_row_sha256": "7d98221091c654e04fc7a8d228d5494c8cd7039908e6708562e62a26d4f5142f",
+      "classification": "uncertain_glyphs",
+      "note": "Contrast of practices and destinies, print damaged.",
+      "bbox": [
+        92,
+        2420,
+        1563,
+        2482
+      ],
+      "ocr_confidence": 0.962
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 39,
+      "raw_ocr_row_sha256": "960470af03a4d2125039777007413cbee925e795897534d713264a3ed77925d3",
+      "classification": "uncertain_glyphs",
+      "note": "Words on low birth and suffering, spelling not proofread.",
+      "bbox": [
+        87,
+        2465,
+        1587,
+        2528
+      ],
+      "ocr_confidence": 0.972
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 40,
+      "raw_ocr_row_sha256": "15663b8078002315d0ce78d67b918a8be18c98cb2730a28b3be1edace8729b54",
+      "classification": "uncertain_glyphs",
+      "note": "Perfections and practice compounds corrupted.",
+      "bbox": [
+        82,
+        2509,
+        1587,
+        2574
+      ],
+      "ocr_confidence": 0.957
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 41,
+      "raw_ocr_row_sha256": "5dc373415df9cba9f76e6c8eeccd850b3bf4b23abd17919e9f1fc58c0508c63f",
+      "classification": "uncertain_glyphs",
+      "note": "Enlightenment terms damaged, specialist reread needed.",
+      "bbox": [
+        96,
+        2551,
+        1563,
+        2618
+      ],
+      "ocr_confidence": 0.955
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 42,
+      "raw_ocr_row_sha256": "07d887c7a602db9843bec952724232dc4b042a185420cb76e72d6c5dc4e13c23",
+      "classification": "uncertain_glyphs",
+      "note": "Paccekabuddha term exact clusters unclear.",
+      "bbox": [
+        82,
+        2595,
+        1573,
+        2664
+      ],
+      "ocr_confidence": 0.941
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 43,
+      "raw_ocr_row_sha256": "21e5e72eeb81267e31e14420363c5bc7fc7a07545ca31e0fdd29e80c49cc30ac",
+      "classification": "uncertain_glyphs",
+      "note": "Last narrative line, OCR stray signs and continuation.",
+      "bbox": [
+        76,
+        2654,
+        1569,
+        2724
+      ],
+      "ocr_confidence": 0.966
+    },
+    {
+      "pdf_page": 73,
+      "ocr_line": 44,
+      "bbox": [
+        866,
+        2840,
+        910,
+        2890
+      ],
+      "ocr_confidence": 0.405,
+      "classification": "non_narrative_scan_artifact",
+      "note": "Small isolated mark below last body row; OCR token not an independent narrative line.",
+      "raw_ocr_row_sha256": "5efdb0a89c854d7f49efb44cd6cb23bac4a6c04e4d44f44e325c63429708e695"
+    },
+    {
+      "pdf_page": 74,
+      "ocr_line": 0,
+      "raw_ocr_row_sha256": "21f2404df77c0ed691cf4a7393bfbec0adab0c16c5134ee8219f2df89bc8c322",
+      "classification": "uncertain_glyphs",
+      "note": "Continuation with obscured beginning of honorary phrase and doctrinal compound.",
+      "bbox": [
+        105,
+        313,
+        1620,
+        376
+      ],
+      "ocr_confidence": 0.957
+    },
+    {
+      "pdf_page": 74,
+      "ocr_line": 1,
+      "raw_ocr_row_sha256": "0cedd71ff1ebfbf2353311a309eabc0232db6be721b0d0097bed1c106afa47b9",
+      "classification": "uncertain_glyphs",
+      "note": "Key practice name and adjoining Pāli/Sinhala words visibly degraded; raw OCR not exact.",
+      "bbox": [
+        110,
+        370,
+        1619,
+        431
+      ],
+      "ocr_confidence": 0.949
+    },
+    {
+      "pdf_page": 74,
+      "ocr_line": 2,
+      "raw_ocr_row_sha256": "6c32cdd3943a55b32088e44056bdedca159f986a1a84566515371f434b5cc5ab",
+      "classification": "uncertain_glyphs",
+      "note": "OCR misrecognizes path term and compound around attaining liberation.",
+      "bbox": [
+        110,
+        423,
+        1638,
+        484
+      ],
+      "ocr_confidence": 0.955
+    },
+    {
+      "pdf_page": 74,
+      "ocr_line": 3,
+      "raw_ocr_row_sha256": "56a85a4d366f45c90453575e78759321472b5aae0b6be5e084bcb33468e33b9d",
+      "classification": "uncertain_glyphs",
+      "note": "Dense compounds around audience and commentary heading; segmentation uncertain.",
+      "bbox": [
+        115,
+        475,
+        1600,
+        535
+      ],
+      "ocr_confidence": 0.953
+    },
+    {
+      "pdf_page": 74,
+      "ocr_line": 4,
+      "raw_ocr_row_sha256": "a7abffd2f543fe51300ab53bd1d47667cbd04761d6c35d6b2d6553ff76ee89a8",
+      "classification": "uncertain_glyphs",
+      "note": "Noble truths/exposition terms merged and print damaged.",
+      "bbox": [
+        120,
+        527,
+        1605,
+        588
+      ],
+      "ocr_confidence": 0.969
+    },
+    {
+      "pdf_page": 74,
+      "ocr_line": 5,
+      "raw_ocr_row_sha256": "a40c5b408671db949689adb02c6420060b7796e8ecc75686edba1173b9de7fa7",
+      "classification": "uncertain_glyphs",
+      "note": "Blot and damaged words near discourse ending.",
+      "bbox": [
+        120,
+        579,
+        1619,
+        638
+      ],
+      "ocr_confidence": 0.944
+    },
+    {
+      "pdf_page": 74,
+      "ocr_line": 6,
+      "raw_ocr_row_sha256": "6aa0773748ae7d4bd0e90cb286376dcb6f330b5eca16ad53dfe02e5a95a372a7",
+      "classification": "uncertain_glyphs",
+      "note": "Number and defilement terms need precise source check; no quantity assertion from OCR.",
+      "bbox": [
+        115,
+        630,
+        1614,
+        690
+      ],
+      "ocr_confidence": 0.967
+    },
+    {
+      "pdf_page": 74,
+      "ocr_line": 7,
+      "raw_ocr_row_sha256": "29062a430c22a9356023f9f8edd05cbb10e56729a8904c937576994569a5b12b",
+      "classification": "uncertain_glyphs",
+      "note": "Noble fruit term printed, opening glyphs damaged and word boundaries uncertain.",
+      "bbox": [
+        92,
+        682,
+        1600,
+        742
+      ],
+      "ocr_confidence": 0.964
+    },
+    {
+      "pdf_page": 74,
+      "ocr_line": 8,
+      "raw_ocr_row_sha256": "bd02660a3457567bd159499cfb7953144a93a864442464c49c661b525f9dda09",
+      "classification": "uncertain_glyphs",
+      "note": "Closing story-title compound visibly damaged, exact spellings not adjudicated.",
+      "bbox": [
+        125,
+        734,
+        1614,
+        793
+      ],
+      "ocr_confidence": 0.932
+    },
+    {
+      "pdf_page": 74,
+      "ocr_line": 9,
+      "raw_ocr_row_sha256": "3d1615485ef96681677b94ec800e0d2112bcc46ca0801abcec9a32e7952c28be",
+      "classification": "provisional_lexical_support",
+      "note": "Visual traditional identification wording broadly supported by source line; exact historical conjunct spelling and punctuation remain unverified. This is commentary tradition, not proven history.",
+      "bbox": [
+        125,
+        786,
+        1619,
+        845
+      ],
+      "ocr_confidence": 0.975
+    },
+    {
+      "pdf_page": 74,
+      "ocr_line": 10,
+      "raw_ocr_row_sha256": "6633a9d2248d8d5b20fb5a29e8e6c29945e7a2bb9f7bfd7cf64be48a4e5c76ae",
+      "classification": "provisional_lexical_support",
+      "note": "Visual traditional identification wording broadly supported by source line; exact historical conjunct spelling and punctuation remain unverified. This is commentary tradition, not proven history.",
+      "bbox": [
+        124,
+        835,
+        1619,
+        898
+      ],
+      "ocr_confidence": 0.967
+    },
+    {
+      "pdf_page": 74,
+      "ocr_line": 11,
+      "raw_ocr_row_sha256": "98642f9b4dcf2e986fed827161c09a78df92503e0023c8acbc7fd1f112cc0ac8",
+      "classification": "provisional_lexical_support",
+      "note": "Visual traditional identification wording broadly supported by source line; exact historical conjunct spelling and punctuation remain unverified. This is commentary tradition, not proven history.",
+      "bbox": [
+        87,
+        887,
+        1615,
+        951
+      ],
+      "ocr_confidence": 0.983
+    },
+    {
+      "pdf_page": 74,
+      "ocr_line": 12,
+      "raw_ocr_row_sha256": "406c95c5080a5ec0f4c95fbd424b9e69a9efe505b816f608a6e015a1da3c8351",
+      "classification": "uncertain_glyphs",
+      "note": "Traditional wise merchant identification broadly evident, honorific compounds and damaged print require exact review.",
+      "bbox": [
+        86,
+        940,
+        1643,
+        1002
+      ],
+      "ocr_confidence": 0.963
+    },
+    {
+      "pdf_page": 74,
+      "ocr_line": 13,
+      "bbox": [
+        119,
+        994,
+        593,
+        1054
+      ],
+      "ocr_confidence": 0.98,
+      "classification": "closing_boundary",
+      "note": "Final printed identification line above next decorated story title; exact story boundary, punctuation not adjudicated.",
+      "raw_ocr_row_sha256": "dee8d0f27340dd4eb243eec90f047e305f97b600d99b0104af5d97c350dfa54c"
+    }
+  ],
+  "counts": {
+    "title_boundary": 1,
+    "non_narrative_ornament": 1,
+    "sample_requires_character_review": 1,
+    "provisional_lexical_support": 89,
+    "uncertain_glyphs": 203,
+    "non_narrative_header": 4,
+    "non_narrative_scan_artifact": 4,
+    "unresolved_ocr_resegmentation": 3,
+    "unresolved_marginal_intrusion": 1,
+    "unresolved_stanza_ocr": 2,
+    "closing_boundary": 1
+  },
+  "fully_proofread_rows": 0,
+  "complete_row_triage": true,
+  "ready_for_full_reader": false
+}

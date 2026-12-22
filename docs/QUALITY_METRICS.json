@@ -6,7 +6,7 @@
   "commentary_scoped_character_appearances": 142,
   "claimed_historical_identifications": 0,
   "release_notes": "See current verification_report.json. Source and browser checks do not establish historical identity.",
-  "paragraph_pinned_appearances": 131,
+  "paragraph_pinned_appearances": 134,
   "reviewed_edition_alignments": 1,
   "full_book_audit": {
     "reference_story": "ja28",
@@ -79,5 +79,59 @@
         "status": "pending_after_stage_2"
       }
     ]
+  },
+  "source_review_preparation": {
+    "policy": "Research-only visual comparison, separate from the generated verification report and public reader. No promotion from provisional OCR support.",
+    "ja3": {
+      "status": "provisional_visual_comparison_not_reader_promotion",
+      "audit_path": "packs/full-book-preparation/ja3-visual-audit.json",
+      "audit_sha256": "7fdb649736d61deddbb3c5aa70d990549d3676b8691462e724a66fae940130e4",
+      "source_preparation_sha256": "a4897fc53f943e30402a19991df56ba2c6048324329c7bdcf3bcbf1873e1fa6a",
+      "exact_preparation_replay": true,
+      "english_archive_paragraphs_reverified": 15,
+      "canonical_verse_segments_reverified": 4,
+      "canonical_nonverse_segments_reverified": 5,
+      "visual_rows_inspected": 97,
+      "provisionally_supported_rows": 25,
+      "uncertain_rows": 70,
+      "nontext_rows": 2,
+      "certified_transcription_rows": 0,
+      "reader_ready": false,
+      "published_story_scope": "summary_only",
+      "render_dpi": 280,
+      "new_source_text_published": false
+    },
+    "status": "local_candidate_pending_exact_ci_and_live_verification",
+    "report_sha256": "af2babb1fb8aaf43136959f8dfd0d661d72261286d2959b8a7309dfed47a79d0",
+    "ja1": {
+      "status": "complete_visual_row_triage_not_reader_promotion",
+      "audit_path": "packs/source-reviews/ja1.json",
+      "audit_sha256": "ae90074fd0369c85acfbab960174c27918f8caac7951aab9cba38722f730b5f3",
+      "source_preparation_sha256": "361fd86ca0281cf36aa3e3573f33b336ba5000d0446435ed05f75343cd707f43",
+      "exact_preparation_replay": true,
+      "english_archive_paragraphs_reverified": 37,
+      "canonical_verse_segments_reverified": 4,
+      "canonical_nonverse_segments_reverified": 6,
+      "whole_pages_visually_reviewed": 8,
+      "retained_ocr_rows": 310,
+      "selected_ocr_rows_checked": 18,
+      "low_confidence_rows_triaged": 7,
+      "unresolved_reading_or_segmentation_rows_sampled": 6,
+      "fully_proofread_rows": 0,
+      "new_exact_existing_role_pins": 3,
+      "reader_ready": false,
+      "published_story_scope": "summary_only",
+      "render_dpi": 280,
+      "new_source_text_published": false,
+      "complete_row_ledger_path": "packs/source-reviews/ja1-row-ledger.json",
+      "complete_row_ledger_sha256": "c9acc553c48113d3d585e1d3a476ed0eb1b7ed5f618d3e5bc80185fafdf10701",
+      "visual_rows_inspected": 310,
+      "provisionally_supported_rows": 89,
+      "uncertain_rows": 210,
+      "nontext_rows": 9,
+      "edition_boundary_rows": 2,
+      "complete_row_triage": true,
+      "still_needs_specialist_character_adjudication": 310
+    }
   }
 }

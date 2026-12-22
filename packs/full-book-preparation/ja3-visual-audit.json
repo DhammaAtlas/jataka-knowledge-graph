@@ -1,0 +1,2213 @@
+{
+  "schema_version": 1,
+  "story_id": "ja3",
+  "review_kind": "provisional_visual_comparison_not_reader_promotion",
+  "source_preparation_sha256": "a4897fc53f943e30402a19991df56ba2c6048324329c7bdcf3bcbf1873e1fa6a",
+  "source_pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+  "source_ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+  "pali_sha256": "01bff71ace82cf3feb8326f8fdb502653369cc1f9d0e255e93280f75ca826990",
+  "english_normalized_sha256": "458ec4cf27e546b6f8d487317609d2c349c1959f92ba809d93ab0a6e957416ac",
+  "source_pdf_url": "https://tipitaka.lk/library/1878",
+  "source_en_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja3.html",
+  "source_pali_url": "https://suttacentral.net/ja3/pli/ms",
+  "source_row_scope": {
+    "start": {
+      "page": 77,
+      "line": 16,
+      "text": "සෙරිවාණජ ජාතකය."
+    },
+    "end": {
+      "page": 79,
+      "line": 30,
+      "text": "ගුරු සම්යක්සම්බුදුරජවූ මම්මවේදැයි තමන්වහන්සේ දක්වා වදාළසේක."
+    },
+    "next_heading": {
+      "page": 79,
+      "line": 32,
+      "text": "අචූඡ චුල්ලසෙට්ඨි ජාතත්ය.ි"
+    }
+  },
+  "source_page_count": 914,
+  "render_dpi": 280,
+  "render_size_pixels": [
+    1680,
+    2744
+  ],
+  "ocr_size_pixels_by_page": {
+    "77": [
+      1837,
+      3000
+    ],
+    "78": [
+      1837,
+      3000
+    ],
+    "79": [
+      1837,
+      3000
+    ]
+  },
+  "source_render_hashes": {
+    "77": "6eafe1ae617ea39999d91d640dd379f7120801a8257b2212dcbb9406cda531d3",
+    "78": "f40ddff92fef0a05f7d5f810f19d0341baf01ccd3a088a0b758fc2274e573337",
+    "79": "b4d0aa964eec276f5764e4670f5c629b6bc7dc00bc9e39986060264466745843"
+  },
+  "status_definitions": {
+    "supported": "Visible wording and row boundary provisionally support machine reading, not a certified exact Unicode transcription or proof of punctuation/conjunct encoding. Specialist confirmation still required.",
+    "uncertain": "Visible source conflict, damage, archaic-encoding ambiguity or uncertain reading; retain OCR as unverified and do not promote.",
+    "nontext": "Visual scan region identifies ornament or marginal ink, not a narrative text line; retain row in audit rather than silently delete."
+  },
+  "checks": {
+    "preparation_replayed_byte_for_byte": true,
+    "english_archive_paragraphs": 15,
+    "canonical_verse_segments": 4,
+    "canonical_nonverse_segments": 5,
+    "visual_rows_inspected": 97,
+    "initial_low_confidence_rows": 2,
+    "rows_by_status": {
+      "uncertain": 70,
+      "nontext": 2,
+      "supported": 25
+    },
+    "certified_transcription_rows": 0,
+    "ready_for_full_reader": false,
+    "new_source_text_published": false,
+    "public_facsimile_reuse_rights_confirmed": false
+  },
+  "row_reviews": [
+    {
+      "line_ref": "77:16",
+      "pdf_page": 77,
+      "ocr_line": 16,
+      "ocr_bbox": [
+        463,
+        1222,
+        1178,
+        1307
+      ],
+      "ocr_text_sha256": "63712f3fca4b1473b93f781224d301e032df678469439fdfd6309dcd75d79c44",
+      "ocr_confidence": 0.976,
+      "review_crop_render_pixels": [
+        0,
+        1113,
+        1680,
+        1200
+      ],
+      "status": "uncertain",
+      "reason_en": "Decorated title is legible; the printed form appears සෙරිවාණිජ rather than the machine සෙරිවාණජ. Historical middle glyph needs a second reader.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "77:17",
+      "pdf_page": 77,
+      "ocr_line": 17,
+      "ocr_bbox": [
+        460,
+        1301,
+        1358,
+        1435
+      ],
+      "ocr_text_sha256": "2693a9e11195d63e29c6fd986b5eddeefa2a0afbcd0607c11220b7df6d5d8c59",
+      "ocr_confidence": 0.645,
+      "review_crop_render_pixels": [
+        0,
+        1185,
+        1680,
+        1317
+      ],
+      "status": "nontext",
+      "reason_en": "Ornamental lower border of the decorated title; machine recognized ගිං- from ornament. No narrative line here.",
+      "specialist_confirmation_required": false
+    },
+    {
+      "line_ref": "77:18",
+      "pdf_page": 77,
+      "ocr_line": 18,
+      "ocr_bbox": [
+        258,
+        1463,
+        1589,
+        1528
+      ],
+      "ocr_text_sha256": "af12ca43cb9400ea08cc053279bed89966f3f3d901c46034cf6b57c4a51707e9",
+      "ocr_confidence": 0.992,
+      "review_crop_render_pixels": [
+        0,
+        1334,
+        1680,
+        1402
+      ],
+      "status": "uncertain",
+      "reason_en": "Decorated initial ත of තවද is damaged; several glyphs near ගුණනිධානවූ are faint.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "77:19",
+      "pdf_page": 77,
+      "ocr_line": 19,
+      "ocr_bbox": [
+        81,
+        1546,
+        1625,
+        1605
+      ],
+      "ocr_text_sha256": "f167a7cfd00754b3d172d996d629e81713665d52d2edbc21878ccdffdc20e459",
+      "ocr_confidence": 0.976,
+      "review_crop_render_pixels": [
+        0,
+        1410,
+        1680,
+        1473
+      ],
+      "status": "supported",
+      "reason_en": "Entire line visually follows OCR; minor dot after නිසා may be scan speck; punctuation is not certified.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "77:20",
+      "pdf_page": 77,
+      "ocr_line": 20,
+      "ocr_bbox": [
+        119,
+        1603,
+        1587,
+        1663
+      ],
+      "ocr_text_sha256": "0fb92e64cb425d7ac5e006f394671e38d7abc9af9ca12c56e7ba29594258ba41",
+      "ocr_confidence": 0.978,
+      "review_crop_render_pixels": [
+        0,
+        1462,
+        1680,
+        1526
+      ],
+      "status": "uncertain",
+      "reason_en": "Historical conjunct in වීර්ය්ය and damaged letters of භික්ෂූන් require exact Unicode review.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "77:21",
+      "pdf_page": 77,
+      "ocr_line": 21,
+      "ocr_bbox": [
+        119,
+        1659,
+        1601,
+        1720
+      ],
+      "ocr_text_sha256": "36c2976536a35c7a66084d949c7176d9a4af3b6adc00575de29ae716dbac09e4",
+      "ocr_confidence": 0.98,
+      "review_crop_render_pixels": [
+        0,
+        1513,
+        1680,
+        1578
+      ],
+      "status": "uncertain",
+      "reason_en": "Machine වීයය visibly omits or misreads the historical conjunct (cf. preceding line); last word continues across boundary.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "77:22",
+      "pdf_page": 77,
+      "ocr_line": 22,
+      "ocr_bbox": [
+        124,
+        1715,
+        1587,
+        1775
+      ],
+      "ocr_text_sha256": "d8b1075aea8fa8e6afb72e5d1c39535289fec4b047d90a408727c43cac132dfc",
+      "ocr_confidence": 0.982,
+      "review_crop_render_pixels": [
+        0,
+        1564,
+        1680,
+        1628
+      ],
+      "status": "uncertain",
+      "reason_en": "භික්ෂුවහන්සේ is washed out; machine හික්ෂුවහන්සේ loses a lead consonant. Do not accept automatically.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "77:23",
+      "pdf_page": 77,
+      "ocr_line": 23,
+      "ocr_bbox": [
+        124,
+        1768,
+        1582,
+        1827
+      ],
+      "ocr_text_sha256": "f67e2b604ff8febf626e58430c17342a3f450bfc2dc22f3eba88090f58f16423",
+      "ocr_confidence": 0.963,
+      "review_crop_render_pixels": [
+        0,
+        1613,
+        1680,
+        1676
+      ],
+      "status": "uncertain",
+      "reason_en": "භික්ෂූන් and ආමන්ත්‍රණය region is partially faded.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "77:24",
+      "pdf_page": 77,
+      "ocr_line": 24,
+      "ocr_bbox": [
+        124,
+        1828,
+        1582,
+        1884
+      ],
+      "ocr_text_sha256": "ab486ec0c3393c3894905e7d4f2745efac217a1c532d6d263877f8e87144ae2d",
+      "ocr_confidence": 0.96,
+      "review_crop_render_pixels": [
+        0,
+        1668,
+        1680,
+        1728
+      ],
+      "status": "uncertain",
+      "reason_en": "Historical conjuncts in මාර්ගඵලදායක / වීර්ය්ය and ඝන at end need exact reading; overprinted marks.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "77:25",
+      "pdf_page": 77,
+      "ocr_line": 25,
+      "ocr_bbox": [
+        124,
+        1886,
+        1582,
+        1941
+      ],
+      "ocr_text_sha256": "25624e33de8b4f86de135d058776848369fd98914bca55370ea140f64541db23",
+      "ocr_confidence": 0.987,
+      "review_crop_render_pixels": [
+        0,
+        1721,
+        1680,
+        1780
+      ],
+      "status": "supported",
+      "reason_en": "Visible words and line break follow OCR; old spellings retained.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "77:26",
+      "pdf_page": 77,
+      "ocr_line": 26,
+      "ocr_bbox": [
+        124,
+        1945,
+        1633,
+        2002
+      ],
+      "ocr_text_sha256": "44217323e91cb1c580fbdf38df3f94f28ee5c5bb109edf81be752c4108bcdf36",
+      "ocr_confidence": 0.965,
+      "review_crop_render_pixels": [
+        0,
+        1775,
+        1680,
+        1836
+      ],
+      "status": "uncertain",
+      "reason_en": "තුෂ්ණීම්භූත / එකලහි region is smeared/faded; leading ශෝක form differs from machine.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "77:27",
+      "pdf_page": 77,
+      "ocr_line": 27,
+      "ocr_bbox": [
+        124,
+        2002,
+        1582,
+        2060
+      ],
+      "ocr_text_sha256": "0599e9af390ef2dfb1dfd6db185af634f3c6aa72328c60d3fcfeb38d98ab31e3",
+      "ocr_confidence": 0.959,
+      "review_crop_render_pixels": [
+        0,
+        1827,
+        1680,
+        1889
+      ],
+      "status": "uncertain",
+      "reason_en": "Faint භික්ෂූන් and phrase at start; boundary continuation from line 26.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "77:28",
+      "pdf_page": 77,
+      "ocr_line": 28,
+      "ocr_bbox": [
+        120,
+        2060,
+        1582,
+        2120
+      ],
+      "ocr_text_sha256": "d19d228032f9dfb07356938c0489b2d1da8a3f38a3094c93764db3c50d791565",
+      "ocr_confidence": 0.976,
+      "review_crop_render_pixels": [
+        0,
+        1880,
+        1680,
+        1944
+      ],
+      "status": "uncertain",
+      "reason_en": "Faint අභිමුඛව and බද්ධාඤ්ජලී wording; machine බඩාජලීව is not safe.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "77:29",
+      "pdf_page": 77,
+      "ocr_line": 29,
+      "ocr_bbox": [
+        -17,
+        2117,
+        1582,
+        2179
+      ],
+      "ocr_text_sha256": "f2390868a0a2219b165355c917ed423644f68bf7f5a84de741962173787596c5",
+      "ocr_confidence": 0.977,
+      "review_crop_render_pixels": [
+        0,
+        1932,
+        1680,
+        1998
+      ],
+      "status": "uncertain",
+      "reason_en": "Negative x bounding-box includes speck; beginning හොත් is continuation. Multiple historic conjuncts.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "77:30",
+      "pdf_page": 77,
+      "ocr_line": 30,
+      "ocr_bbox": [
+        124,
+        2175,
+        1596,
+        2236
+      ],
+      "ocr_text_sha256": "3c91d957784783f28c7f527a1a483ffb194da75f553b409eb827ea2856f033ee",
+      "ocr_confidence": 0.972,
+      "review_crop_render_pixels": [
+        0,
+        1985,
+        1680,
+        2050
+      ],
+      "status": "uncertain",
+      "reason_en": "Historical conjuncts in අර්ථය / ප්‍රකාශකරණ and සර්වඥයන් need exact reading; machine split වහන්සේ.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "77:31",
+      "pdf_page": 77,
+      "ocr_line": 31,
+      "ocr_bbox": [
+        125,
+        2223,
+        1586,
+        2283
+      ],
+      "ocr_text_sha256": "536b5772ee673173a8664c0aa7056db4a6f7a8eed60fe54fc11f3375d36e5e4f",
+      "ocr_confidence": 0.954,
+      "review_crop_render_pixels": [
+        0,
+        2029,
+        1680,
+        2093
+      ],
+      "status": "uncertain",
+      "reason_en": "Faint line beginning and ending; machine සැඟඋනා should not be accepted as exact.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "77:32",
+      "pdf_page": 77,
+      "ocr_line": 32,
+      "ocr_bbox": [
+        116,
+        2269,
+        981,
+        2328
+      ],
+      "ocr_text_sha256": "6a75a5851ceb28ec2ee92d35da7109692846b76f3699fba979e5520aaf7d3920",
+      "ocr_confidence": 0.972,
+      "review_crop_render_pixels": [
+        0,
+        2071,
+        1680,
+        2134
+      ],
+      "status": "supported",
+      "reason_en": "Visible closing frame sentence and line break match OCR in substance, pending encoding review.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "77:33",
+      "pdf_page": 77,
+      "ocr_line": 33,
+      "ocr_bbox": [
+        260,
+        2334,
+        1592,
+        2391
+      ],
+      "ocr_text_sha256": "c5962f5228c098d0298e2f61e010265b26e6a24d247e8484b6e29e3eb7fe3afb",
+      "ocr_confidence": 0.97,
+      "review_crop_render_pixels": [
+        0,
+        2130,
+        1680,
+        2191
+      ],
+      "status": "uncertain",
+      "reason_en": "Decorated initial ය and මහාබෝධිසත්වයෝ/සේරිව region blurred.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "77:34",
+      "pdf_page": 77,
+      "ocr_line": 34,
+      "ocr_bbox": [
+        86,
+        2397,
+        1587,
+        2458
+      ],
+      "ocr_text_sha256": "b1e485182d7e8f88c695716ca6120e1d095fb3c8411231896b4abe59c1b224cc",
+      "ocr_confidence": 0.977,
+      "review_crop_render_pixels": [
+        0,
+        2188,
+        1680,
+        2253
+      ],
+      "status": "uncertain",
+      "reason_en": "Historical trade term after රන්පසුම්බි is poorly resolved; preserve raw witness.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "77:35",
+      "pdf_page": 77,
+      "ocr_line": 35,
+      "ocr_bbox": [
+        120,
+        2445,
+        1582,
+        2505
+      ],
+      "ocr_text_sha256": "f43960479535fbc5f39bd8984b4212d56544e40be47905cb0d0e99c4bb5ef994",
+      "ocr_confidence": 0.97,
+      "review_crop_render_pixels": [
+        0,
+        2232,
+        1680,
+        2296
+      ],
+      "status": "uncertain",
+      "reason_en": "Historical කච්ඡපුටවාණිජය name and closing letters need specialist transcription.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "77:36",
+      "pdf_page": 77,
+      "ocr_line": 36,
+      "ocr_bbox": [
+        120,
+        2491,
+        1591,
+        2549
+      ],
+      "ocr_text_sha256": "54635ae1c3a7899653e033265700b3b9820aa80f64b6256853ce878627be7609",
+      "ocr_confidence": 0.953,
+      "review_crop_render_pixels": [
+        0,
+        2274,
+        1680,
+        2336
+      ],
+      "status": "uncertain",
+      "reason_en": "Name of river and ලෝභී historical spelling need second reader.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "77:37",
+      "pdf_page": 77,
+      "ocr_line": 37,
+      "ocr_bbox": [
+        119,
+        2536,
+        1582,
+        2596
+      ],
+      "ocr_text_sha256": "efa28940866bd91807f08cb133787a534d4b7c1c25512ff00573603004075148",
+      "ocr_confidence": 0.967,
+      "review_crop_render_pixels": [
+        0,
+        2315,
+        1680,
+        2379
+      ],
+      "status": "supported",
+      "reason_en": "Line continuation and visible sentence order agree; old word joins retained.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "77:38",
+      "pdf_page": 77,
+      "ocr_line": 38,
+      "ocr_bbox": [
+        105,
+        2587,
+        1578,
+        2654
+      ],
+      "ocr_text_sha256": "012047faaf8e9d7d60a9bfc1c3a3880d6ed108532dfed9bcea3f52492d676138",
+      "ocr_confidence": 0.96,
+      "review_crop_render_pixels": [
+        0,
+        2362,
+        1680,
+        2432
+      ],
+      "status": "uncertain",
+      "reason_en": "Machine ලෝහි and වීථිංායෙහි appear unreliable; line continues on next page.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:0",
+      "pdf_page": 78,
+      "ocr_line": 0,
+      "ocr_bbox": [
+        101,
+        295,
+        1643,
+        356
+      ],
+      "ocr_text_sha256": "72322c053b3eb3ce536b6b23f9a5f61ae1bdb3b30063275d7af9207bd29e1d77",
+      "ocr_confidence": 0.985,
+      "review_crop_render_pixels": [
+        0,
+        265,
+        1680,
+        330
+      ],
+      "status": "uncertain",
+      "reason_en": "Beginning word OCR ඇවිනේය appears incomplete; left marginal ink not text.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:1",
+      "pdf_page": 78,
+      "ocr_line": 1,
+      "ocr_bbox": [
+        143,
+        346,
+        1638,
+        411
+      ],
+      "ocr_text_sha256": "08417926b32fdfe8595899d1ff03bbc87b195c161cd372c76ee4e44ef9b0e86d",
+      "ocr_confidence": 0.974,
+      "review_crop_render_pixels": [
+        0,
+        312,
+        1680,
+        380
+      ],
+      "status": "uncertain",
+      "reason_en": "Dark initial මල්බෑයන් and word කුඩාකෙල්ලක් need exact old-glyph review.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:2",
+      "pdf_page": 78,
+      "ocr_line": 2,
+      "ocr_bbox": [
+        110,
+        406,
+        1634,
+        475
+      ],
+      "ocr_text_sha256": "76a92ee6fde91db866c205036930d55f29c9596a1ede37aa72eb783ac7e03778",
+      "ocr_confidence": 0.971,
+      "review_crop_render_pixels": [
+        0,
+        367,
+        1680,
+        439
+      ],
+      "status": "uncertain",
+      "reason_en": "Left edge smear and faint මුත්තනියන්; no invented correction.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:3",
+      "pdf_page": 78,
+      "ocr_line": 3,
+      "ocr_bbox": [
+        139,
+        455,
+        1643,
+        521
+      ],
+      "ocr_text_sha256": "31aede37b6cc9da867b810a31c5fba5182b99692d534292b33a0b63f917c055a",
+      "ocr_confidence": 0.958,
+      "review_crop_render_pixels": [
+        0,
+        412,
+        1680,
+        481
+      ],
+      "status": "uncertain",
+      "reason_en": "Leading dot appears a speck; joined words/punctuation not certain.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:4",
+      "pdf_page": 78,
+      "ocr_line": 4,
+      "ocr_bbox": [
+        147,
+        516,
+        1643,
+        579
+      ],
+      "ocr_text_sha256": "3a40e2f31fc7ced3a7899bd52f1d10f5fb51e90e93fcd0bc0fa9dda7f98b5fe9",
+      "ocr_confidence": 0.985,
+      "review_crop_render_pixels": [
+        0,
+        467,
+        1680,
+        534
+      ],
+      "status": "supported",
+      "reason_en": "Visible narrative words follow OCR; printed conjunct of ප්‍රයෝජන not normalized.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:5",
+      "pdf_page": 78,
+      "ocr_line": 5,
+      "ocr_bbox": [
+        152,
+        572,
+        1633,
+        634
+      ],
+      "ocr_text_sha256": "bb94c13a959cef3dadb73aec74a4844aa10f7e28327d25586fc65cae4365bbb9",
+      "ocr_confidence": 0.979,
+      "review_crop_render_pixels": [
+        0,
+        519,
+        1680,
+        584
+      ],
+      "status": "supported",
+      "reason_en": "Visible words and continuation follow OCR; old orthography retained.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:6",
+      "pdf_page": 78,
+      "ocr_line": 6,
+      "ocr_bbox": [
+        148,
+        624,
+        1629,
+        686
+      ],
+      "ocr_text_sha256": "0db05379036307f1b948fdf312da6dc395f9f749821bea4e134b982e00578c94",
+      "ocr_confidence": 0.961,
+      "review_crop_render_pixels": [
+        0,
+        566,
+        1680,
+        632
+      ],
+      "status": "uncertain",
+      "reason_en": "Machine ලොහි likely mistranscribes ලෝභි. Exact letterform needs second reader.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:7",
+      "pdf_page": 78,
+      "ocr_line": 7,
+      "ocr_bbox": [
+        96,
+        680,
+        1633,
+        746
+      ],
+      "ocr_text_sha256": "e1ac1417552abaccd1445790988335532d44046f9ad57c56357ef6b6ccb8141b",
+      "ocr_confidence": 0.971,
+      "review_crop_render_pixels": [
+        0,
+        617,
+        1680,
+        687
+      ],
+      "status": "uncertain",
+      "reason_en": "Asterisk appears marginal ink, not a printed character; prose otherwise clear.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:8",
+      "pdf_page": 78,
+      "ocr_line": 8,
+      "ocr_bbox": [
+        148,
+        735,
+        1629,
+        796
+      ],
+      "ocr_text_sha256": "52ada0754821ad5a065f19b708b18d50746784d34cd49dd32e677eedb762de4d",
+      "ocr_confidence": 0.968,
+      "review_crop_render_pixels": [
+        0,
+        668,
+        1680,
+        733
+      ],
+      "status": "supported",
+      "reason_en": "Visual line follows the OCR wording and row boundary.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:9",
+      "pdf_page": 78,
+      "ocr_line": 9,
+      "ocr_bbox": [
+        152,
+        789,
+        1629,
+        850
+      ],
+      "ocr_text_sha256": "035e73ba659f0366f488537d16c9115328aeaa4def8a1076e338ca16be679d2d",
+      "ocr_confidence": 0.98,
+      "review_crop_render_pixels": [
+        0,
+        717,
+        1680,
+        782
+      ],
+      "status": "supported",
+      "reason_en": "Visual line follows the OCR wording and row boundary.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:10",
+      "pdf_page": 78,
+      "ocr_line": 10,
+      "ocr_bbox": [
+        124,
+        845,
+        1648,
+        905
+      ],
+      "ocr_text_sha256": "eee3e313ecfbb163a38dd8f50c00fa33b9fd4b27daa31866030ad306cb0262b5",
+      "ocr_confidence": 0.969,
+      "review_crop_render_pixels": [
+        0,
+        768,
+        1680,
+        832
+      ],
+      "status": "supported",
+      "reason_en": "Visible wording matches; printed conjunct of ප්‍රයෝජන requires encoding convention.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:11",
+      "pdf_page": 78,
+      "ocr_line": 11,
+      "ocr_bbox": [
+        115,
+        901,
+        1624,
+        962
+      ],
+      "ocr_text_sha256": "166d88945779d2bd93cbbc66405c9e0ee8bab008c547fd9333f2101dca901881",
+      "ocr_confidence": 0.975,
+      "review_crop_render_pixels": [
+        0,
+        820,
+        1680,
+        884
+      ],
+      "status": "uncertain",
+      "reason_en": "Bracelet word printed with historical ල/ළ glyph; exact form unresolved.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:12",
+      "pdf_page": 78,
+      "ocr_line": 12,
+      "ocr_bbox": [
+        119,
+        952,
+        1624,
+        1016
+      ],
+      "ocr_text_sha256": "d3a11c81c94c084dbddd0453446efa76b776717e80fdbf4173e4c33681e4379e",
+      "ocr_confidence": 0.981,
+      "review_crop_render_pixels": [
+        0,
+        866,
+        1680,
+        934
+      ],
+      "status": "supported",
+      "reason_en": "Readable wording and continuation agree with OCR.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:13",
+      "pdf_page": 78,
+      "ocr_line": 13,
+      "ocr_bbox": [
+        152,
+        1010,
+        1624,
+        1072
+      ],
+      "ocr_text_sha256": "fb3a2d56d4e7f0c2998b7b03992d445f922feee513a3ff59947b637daed77f1b",
+      "ocr_confidence": 0.969,
+      "review_crop_render_pixels": [
+        0,
+        919,
+        1680,
+        985
+      ],
+      "status": "uncertain",
+      "reason_en": "Several vowels and spelling of නැගනියන් are hard to distinguish.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:14",
+      "pdf_page": 78,
+      "ocr_line": 14,
+      "ocr_bbox": [
+        152,
+        1064,
+        1629,
+        1123
+      ],
+      "ocr_text_sha256": "e5eff79681e35626c5f8d93c8dd96b1b246dda86afdd3f31ac6ce20a211b8893",
+      "ocr_confidence": 0.979,
+      "review_crop_render_pixels": [
+        0,
+        969,
+        1680,
+        1032
+      ],
+      "status": "supported",
+      "reason_en": "Visible wording and row order follow OCR; exact historical conjunct spelling pending.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:15",
+      "pdf_page": 78,
+      "ocr_line": 15,
+      "ocr_bbox": [
+        148,
+        1121,
+        1624,
+        1177
+      ],
+      "ocr_text_sha256": "1963561007a4a9e3fa263a5c8ac3e7c4decd3d17fac7dc43ea5a41a75d0ad14a",
+      "ocr_confidence": 0.969,
+      "review_crop_render_pixels": [
+        0,
+        1021,
+        1680,
+        1081
+      ],
+      "status": "uncertain",
+      "reason_en": "Faint first word and ඉඳිකටුවෙන්; machine හිරක් may be wrong.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:16",
+      "pdf_page": 78,
+      "ocr_line": 16,
+      "ocr_bbox": [
+        153,
+        1180,
+        1633,
+        1235
+      ],
+      "ocr_text_sha256": "22ea84549af9db212c2c06a2b05130648d43e41ea57dffa690bf83ff342b2789",
+      "ocr_confidence": 0.981,
+      "review_crop_render_pixels": [
+        0,
+        1075,
+        1680,
+        1134
+      ],
+      "status": "uncertain",
+      "reason_en": "Machine ගෙනයෙමි versus printed ගෙණයෙමි; letter form needs specialist.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:17",
+      "pdf_page": 78,
+      "ocr_line": 17,
+      "ocr_bbox": [
+        153,
+        1232,
+        1624,
+        1287
+      ],
+      "ocr_text_sha256": "c7c6c10dc6897fc64b3563ff0018d22177c89ea5588ceb5f992e5e74406f3038",
+      "ocr_confidence": 0.971,
+      "review_crop_render_pixels": [
+        0,
+        1122,
+        1680,
+        1182
+      ],
+      "status": "supported",
+      "reason_en": "Readable wording agrees with OCR; compound boundaries retained.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:18",
+      "pdf_page": 78,
+      "ocr_line": 18,
+      "ocr_bbox": [
+        162,
+        1286,
+        1671,
+        1344
+      ],
+      "ocr_text_sha256": "5f47795b80e940b158231e603c0ee70f227839618b931034b755148035f9177e",
+      "ocr_confidence": 0.981,
+      "review_crop_render_pixels": [
+        0,
+        1172,
+        1680,
+        1234
+      ],
+      "status": "supported",
+      "reason_en": "Readable wording and line continuation agree with OCR.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:19",
+      "pdf_page": 78,
+      "ocr_line": 19,
+      "ocr_bbox": [
+        157,
+        1342,
+        1634,
+        1401
+      ],
+      "ocr_text_sha256": "ab6484fcd5a777046f2c773e0c9c52906483d07bd6d121553459718e32e84ee1",
+      "ocr_confidence": 0.981,
+      "review_crop_render_pixels": [
+        0,
+        1223,
+        1680,
+        1286
+      ],
+      "status": "uncertain",
+      "reason_en": "Printed bracelet word old ල/ළ form and unit separators ambiguous.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:20",
+      "pdf_page": 78,
+      "ocr_line": 20,
+      "ocr_bbox": [
+        162,
+        1401,
+        1629,
+        1458
+      ],
+      "ocr_text_sha256": "3050ca01aae822d9ebe574b24a44544fe85702106bc4b98edd8f6d4388dc1b4d",
+      "ocr_confidence": 0.981,
+      "review_crop_render_pixels": [
+        0,
+        1277,
+        1680,
+        1338
+      ],
+      "status": "supported",
+      "reason_en": "Visible wording and line break agree with OCR.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:21",
+      "pdf_page": 78,
+      "ocr_line": 21,
+      "ocr_bbox": [
+        158,
+        1463,
+        1628,
+        1517
+      ],
+      "ocr_text_sha256": "6e6cea9f230746ad08aff39a9f6b7387886e19fe75289b2314d9dfc26109367e",
+      "ocr_confidence": 0.985,
+      "review_crop_render_pixels": [
+        0,
+        1334,
+        1680,
+        1392
+      ],
+      "status": "supported",
+      "reason_en": "Visible wording and line break agree with OCR.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:22",
+      "pdf_page": 78,
+      "ocr_line": 22,
+      "ocr_bbox": [
+        77,
+        1520,
+        1629,
+        1577
+      ],
+      "ocr_text_sha256": "bec3b1434ccbb42004db767bd1ea517ee21a4204e99a75f44e02061ba121c73b",
+      "ocr_confidence": 0.967,
+      "review_crop_render_pixels": [
+        0,
+        1386,
+        1680,
+        1447
+      ],
+      "status": "uncertain",
+      "reason_en": "Leading asterisk is a marginal speck, not accepted text; remainder readable.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:23",
+      "pdf_page": 78,
+      "ocr_line": 23,
+      "ocr_bbox": [
+        119,
+        1579,
+        1629,
+        1636
+      ],
+      "ocr_text_sha256": "16b875f3fb64567aef052f1d8353371289c70183b7416264d047b1a6a94b3c5c",
+      "ocr_confidence": 0.985,
+      "review_crop_render_pixels": [
+        0,
+        1440,
+        1680,
+        1501
+      ],
+      "status": "supported",
+      "reason_en": "Visual wording follows OCR; tiny punctuation not certified.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:24",
+      "pdf_page": 78,
+      "ocr_line": 24,
+      "ocr_bbox": [
+        124,
+        1636,
+        1624,
+        1697
+      ],
+      "ocr_text_sha256": "64abe21be970c21408f56638d9c9d51f82ca2b6c6938e297e7ea0b1d66b3f582",
+      "ocr_confidence": 0.956,
+      "review_crop_render_pixels": [
+        0,
+        1492,
+        1680,
+        1557
+      ],
+      "status": "supported",
+      "reason_en": "Visible wording and historical phrasing agree with OCR.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:25",
+      "pdf_page": 78,
+      "ocr_line": 25,
+      "ocr_bbox": [
+        157,
+        1694,
+        1634,
+        1759
+      ],
+      "ocr_text_sha256": "0167db894bd74acdaa84b9fdfd04a80dbc14925c9d48ae3bc842735c17f1441c",
+      "ocr_confidence": 0.971,
+      "review_crop_render_pixels": [
+        0,
+        1545,
+        1680,
+        1613
+      ],
+      "status": "supported",
+      "reason_en": "Readable old spelling; exact conjunct encoding remains provisional.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:26",
+      "pdf_page": 78,
+      "ocr_line": 26,
+      "ocr_bbox": [
+        157,
+        1752,
+        1634,
+        1817
+      ],
+      "ocr_text_sha256": "e9f1d20476435880016a4fdcd8da37dead408389c279f1dec750f7043025b95e",
+      "ocr_confidence": 0.969,
+      "review_crop_render_pixels": [
+        0,
+        1598,
+        1680,
+        1666
+      ],
+      "status": "uncertain",
+      "reason_en": "Vowel and retroflex marks in දුනමැණවැයි/වලලු need a second reader.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:27",
+      "pdf_page": 78,
+      "ocr_line": 27,
+      "ocr_bbox": [
+        162,
+        1812,
+        1624,
+        1874
+      ],
+      "ocr_text_sha256": "c065d2792a10dcc03c9f54306db289c20adb7c9dcdd59384ded8794dc427f0e6",
+      "ocr_confidence": 0.983,
+      "review_crop_render_pixels": [
+        0,
+        1653,
+        1680,
+        1719
+      ],
+      "status": "supported",
+      "reason_en": "Visible wording and line break agree with OCR.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:28",
+      "pdf_page": 78,
+      "ocr_line": 28,
+      "ocr_bbox": [
+        157,
+        1872,
+        1624,
+        1934
+      ],
+      "ocr_text_sha256": "ca900fc6514a9a562954552d6533f0c196df7bc3cda4d8394e2db9d7cb3796a7",
+      "ocr_confidence": 0.979,
+      "review_crop_render_pixels": [
+        0,
+        1708,
+        1680,
+        1773
+      ],
+      "status": "uncertain",
+      "reason_en": " කැඳවූම reading is unclear; old vowel marking may differ.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:29",
+      "pdf_page": 78,
+      "ocr_line": 29,
+      "ocr_bbox": [
+        157,
+        1929,
+        1629,
+        1991
+      ],
+      "ocr_text_sha256": "26a06e311c1e357854057cf82dc45a727e6ad94adb782c460f3d48b0d9cd608d",
+      "ocr_confidence": 0.965,
+      "review_crop_render_pixels": [
+        0,
+        1760,
+        1680,
+        1826
+      ],
+      "status": "supported",
+      "reason_en": "Visible wording and line break agree with OCR.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:30",
+      "pdf_page": 78,
+      "ocr_line": 30,
+      "ocr_bbox": [
+        161,
+        1984,
+        1629,
+        2049
+      ],
+      "ocr_text_sha256": "f7d314d9ea83583cb9742539163981dbfb7a795820e429e0e9e5e29e1a3a6ac4",
+      "ocr_confidence": 0.971,
+      "review_crop_render_pixels": [
+        0,
+        1810,
+        1680,
+        1879
+      ],
+      "status": "supported",
+      "reason_en": "Visible wording and line break agree with OCR.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:31",
+      "pdf_page": 78,
+      "ocr_line": 31,
+      "ocr_bbox": [
+        161,
+        2040,
+        1629,
+        2106
+      ],
+      "ocr_text_sha256": "7a88599ac9da6071781cd9bf3eb9636736db928afd9eeeedbfe93c29f990f7e6",
+      "ocr_confidence": 0.986,
+      "review_crop_render_pixels": [
+        0,
+        1861,
+        1680,
+        1931
+      ],
+      "status": "uncertain",
+      "reason_en": "Machine කුමාරකාවගේ appears to omit ඉ vowel; do not change silently.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:32",
+      "pdf_page": 78,
+      "ocr_line": 32,
+      "ocr_bbox": [
+        157,
+        2097,
+        1629,
+        2161
+      ],
+      "ocr_text_sha256": "6b517cf798a44254a3dcc7672b1ad49858e95cbf04583df1f920d99c56405185",
+      "ocr_confidence": 0.976,
+      "review_crop_render_pixels": [
+        0,
+        1914,
+        1680,
+        1981
+      ],
+      "status": "supported",
+      "reason_en": "Visible wording and old joins agree; old orthography retained.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:33",
+      "pdf_page": 78,
+      "ocr_line": 33,
+      "ocr_bbox": [
+        124,
+        2155,
+        1629,
+        2222
+      ],
+      "ocr_text_sha256": "5542f477300811dba50f5d2b3c75b088bdfd44f5a04a814c534ac707b0cead95",
+      "ocr_confidence": 0.972,
+      "review_crop_render_pixels": [
+        0,
+        1967,
+        1680,
+        2037
+      ],
+      "status": "uncertain",
+      "reason_en": "Faint area around රත්රන්ව; avoid accepting OCR without specialist.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:34",
+      "pdf_page": 78,
+      "ocr_line": 34,
+      "ocr_bbox": [
+        166,
+        2217,
+        1634,
+        2278
+      ],
+      "ocr_text_sha256": "fbcd441073e2803c521021c89c56184afadd13442b0c1cd539b55264ee16f0f2",
+      "ocr_confidence": 0.964,
+      "review_crop_render_pixels": [
+        0,
+        2023,
+        1680,
+        2088
+      ],
+      "status": "uncertain",
+      "reason_en": "Faint verbs and conjunctions in middle of line.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:35",
+      "pdf_page": 78,
+      "ocr_line": 35,
+      "ocr_bbox": [
+        129,
+        2278,
+        1634,
+        2337
+      ],
+      "ocr_text_sha256": "c473cdd02b9025181f4c5f07a712f4f1342476853f22291de12851cc4b573b71",
+      "ocr_confidence": 0.976,
+      "review_crop_render_pixels": [
+        0,
+        2079,
+        1680,
+        2142
+      ],
+      "status": "uncertain",
+      "reason_en": "Light damaged letters around අතතුබූ and පන්සියයක්; money terms require exact visual confirmation.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:36",
+      "pdf_page": 78,
+      "ocr_line": 36,
+      "ocr_bbox": [
+        161,
+        2337,
+        1634,
+        2396
+      ],
+      "ocr_text_sha256": "006048e0bb76e81a0523e55f074701d5e5a6c59d3336b7fc88f5337a71f61a4b",
+      "ocr_confidence": 0.979,
+      "review_crop_render_pixels": [
+        0,
+        2133,
+        1680,
+        2196
+      ],
+      "status": "uncertain",
+      "reason_en": "Faded scales/purse phrase; machine transcription not dependable.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:37",
+      "pdf_page": 78,
+      "ocr_line": 37,
+      "ocr_bbox": [
+        162,
+        2395,
+        1634,
+        2454
+      ],
+      "ocr_text_sha256": "9a45698a1519c5422073b48f8436fd4b27a467f891a38c3795ac2ee69fdd7324",
+      "ocr_confidence": 0.985,
+      "review_crop_render_pixels": [
+        0,
+        2186,
+        1680,
+        2249
+      ],
+      "status": "uncertain",
+      "reason_en": "Faded ඇරගෙණ region; no reconstructed letters.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:38",
+      "pdf_page": 78,
+      "ocr_line": 38,
+      "ocr_bbox": [
+        162,
+        2454,
+        1638,
+        2513
+      ],
+      "ocr_text_sha256": "51a9a7c5d12fa90bef17d56adf423285e3ce5f80002032fc08f34155c5807754",
+      "ocr_confidence": 0.962,
+      "review_crop_render_pixels": [
+        0,
+        2240,
+        1680,
+        2303
+      ],
+      "status": "supported",
+      "reason_en": "Visible wording and line break agree with OCR.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:39",
+      "pdf_page": 78,
+      "ocr_line": 39,
+      "ocr_bbox": [
+        157,
+        2510,
+        1638,
+        2569
+      ],
+      "ocr_text_sha256": "a75cdd509e2d38387a5fd65418cede969c89437458cc479e5fd222a4dba9926b",
+      "ocr_confidence": 0.955,
+      "review_crop_render_pixels": [
+        0,
+        2291,
+        1680,
+        2354
+      ],
+      "status": "supported",
+      "reason_en": "Visible wording and line break agree with OCR.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:40",
+      "pdf_page": 78,
+      "ocr_line": 40,
+      "ocr_bbox": [
+        161,
+        2568,
+        1639,
+        2628
+      ],
+      "ocr_text_sha256": "bacb55caa666894b2a9b39504759056a2be454843772e3b784f624054b307561",
+      "ocr_confidence": 0.972,
+      "review_crop_render_pixels": [
+        0,
+        2344,
+        1680,
+        2408
+      ],
+      "status": "uncertain",
+      "reason_en": "Faint glyphs around ඉල්විය; line continuation at end.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:41",
+      "pdf_page": 78,
+      "ocr_line": 41,
+      "ocr_bbox": [
+        156,
+        2627,
+        1634,
+        2688
+      ],
+      "ocr_text_sha256": "4b924fc0f86390e31af9508b8b6aa3f8d0d24b74622017386ad930b868992ee6",
+      "ocr_confidence": 0.981,
+      "review_crop_render_pixels": [
+        0,
+        2398,
+        1680,
+        2463
+      ],
+      "status": "supported",
+      "reason_en": "Visible wording follows OCR; continues to page 79.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "78:42",
+      "pdf_page": 78,
+      "ocr_line": 42,
+      "ocr_bbox": [
+        340,
+        2679,
+        396,
+        2728
+      ],
+      "ocr_text_sha256": "9530b34502ce6a508eaf4f8fc80dbbf6deace564685ca4798dc78b3f9deb7113",
+      "ocr_confidence": 0.787,
+      "review_crop_render_pixels": [
+        0,
+        2446,
+        1680,
+        2500
+      ],
+      "status": "nontext",
+      "reason_en": "Small marginal ink marks below narrative, recognized as *. ; no prose row.",
+      "specialist_confirmation_required": false
+    },
+    {
+      "line_ref": "79:0",
+      "pdf_page": 79,
+      "ocr_line": 0,
+      "ocr_bbox": [
+        110,
+        320,
+        1619,
+        374
+      ],
+      "ocr_text_sha256": "36abe03fdae9aedeb4fe3f9160be33252b7d1c3458d431fc93ec04d9d74a4bdc",
+      "ocr_confidence": 0.94,
+      "review_crop_render_pixels": [
+        0,
+        288,
+        1680,
+        347
+      ],
+      "status": "uncertain",
+      "reason_en": "Strong overinking at beginning and right edge; ධර්මෂඨ appears corrupt, likely ධර්මිෂ්ඨ. Not accepted.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "79:1",
+      "pdf_page": 79,
+      "ocr_line": 1,
+      "ocr_bbox": [
+        124,
+        382,
+        1615,
+        441
+      ],
+      "ocr_text_sha256": "1dad6cd7c3d015760e99e0a3d1ce063b3a67d84842aadc9807f21133b5213209",
+      "ocr_confidence": 0.951,
+      "review_crop_render_pixels": [
+        0,
+        345,
+        1680,
+        408
+      ],
+      "status": "uncertain",
+      "reason_en": "Overinked first word and tightly printed old glyphs.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "79:2",
+      "pdf_page": 79,
+      "ocr_line": 2,
+      "ocr_bbox": [
+        110,
+        446,
+        1610,
+        502
+      ],
+      "ocr_text_sha256": "641fb7482a7319ba193f29a566ebdb37dca02397f6b57477327c9d55c30e33af",
+      "ocr_confidence": 0.94,
+      "review_crop_render_pixels": [
+        0,
+        403,
+        1680,
+        464
+      ],
+      "status": "uncertain",
+      "reason_en": "Machine prefix යඒ has an extra trace from left smear; whole line requires specialist.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "79:3",
+      "pdf_page": 79,
+      "ocr_line": 3,
+      "ocr_bbox": [
+        115,
+        510,
+        1615,
+        566
+      ],
+      "ocr_text_sha256": "fb57a1593263d29aa6e56371989c9453719826955530617440eabdabf51c2cb9",
+      "ocr_confidence": 0.969,
+      "review_crop_render_pixels": [
+        0,
+        462,
+        1680,
+        522
+      ],
+      "status": "uncertain",
+      "reason_en": "Machine ගොක differs from visible ශෝක-like form; overinking affects letters.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "79:4",
+      "pdf_page": 79,
+      "ocr_line": 4,
+      "ocr_bbox": [
+        129,
+        573,
+        1615,
+        629
+      ],
+      "ocr_text_sha256": "b71c091ea5bea21fe3af581f921ff1ef9d613a8ee001dc7eb3526f1f81f00cbf",
+      "ocr_confidence": 0.962,
+      "review_crop_render_pixels": [
+        0,
+        520,
+        1680,
+        580
+      ],
+      "status": "uncertain",
+      "reason_en": "Left overinking and dense conjuncts around අසමර්ථව විසංඥව.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "79:5",
+      "pdf_page": 79,
+      "ocr_line": 5,
+      "ocr_bbox": [
+        115,
+        635,
+        1614,
+        688
+      ],
+      "ocr_text_sha256": "11477122eace67d9d6b720b51ea708a1431395dee29a5389bfa549c6a24a5d5d",
+      "ocr_confidence": 0.965,
+      "review_crop_render_pixels": [
+        0,
+        576,
+        1680,
+        634
+      ],
+      "status": "uncertain",
+      "reason_en": "Overinked prefix and පළම්දණ්ඩ word; end continues to following row.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "79:6",
+      "pdf_page": 79,
+      "ocr_line": 6,
+      "ocr_bbox": [
+        110,
+        697,
+        1610,
+        753
+      ],
+      "ocr_text_sha256": "39308ced64ab20abeff7c8852e5535414f956f9b28d4b24a5315d78dad3bef71",
+      "ocr_confidence": 0.958,
+      "review_crop_render_pixels": [
+        0,
+        633,
+        1680,
+        693
+      ],
+      "status": "uncertain",
+      "reason_en": "Left smear affects සෙහි, compound verb uncertain.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "79:7",
+      "pdf_page": 79,
+      "ocr_line": 7,
+      "ocr_bbox": [
+        115,
+        760,
+        1615,
+        820
+      ],
+      "ocr_text_sha256": "1524f0a588eb1ecc077c12576dec5252c40bccb945aabde5d0ee5844e58a84ae",
+      "ocr_confidence": 0.951,
+      "review_crop_render_pixels": [
+        0,
+        691,
+        1680,
+        755
+      ],
+      "status": "uncertain",
+      "reason_en": "Overinked opening and අඞ්ගසාලීය old forms; no exact acceptance.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "79:8",
+      "pdf_page": 79,
+      "ocr_line": 8,
+      "ocr_bbox": [
+        139,
+        825,
+        1610,
+        881
+      ],
+      "ocr_text_sha256": "129880a1ff42704aec47341a88bfee5c1d228901a68fb970332bcf36fdf66a6f",
+      "ocr_confidence": 0.979,
+      "review_crop_render_pixels": [
+        0,
+        750,
+        1680,
+        810
+      ],
+      "status": "uncertain",
+      "reason_en": "Dark leading word; visible remainder partly supports OCR but punctuation uncertain.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "79:9",
+      "pdf_page": 79,
+      "ocr_line": 9,
+      "ocr_bbox": [
+        115,
+        891,
+        1610,
+        951
+      ],
+      "ocr_text_sha256": "38e5aa56eed6f988663d3005773a506e312943bc9acbca22b9e9a5e70b1a6fcb",
+      "ocr_confidence": 0.962,
+      "review_crop_render_pixels": [
+        0,
+        810,
+        1680,
+        874
+      ],
+      "status": "uncertain",
+      "reason_en": "Strong left-edge damage to first word; old joining not certified.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "79:10",
+      "pdf_page": 79,
+      "ocr_line": 10,
+      "ocr_bbox": [
+        138,
+        956,
+        1605,
+        1017
+      ],
+      "ocr_text_sha256": "12989a82952dfe2e658e0073ced137231ccaa44d2a5a95c990b6a22595cbf3ee",
+      "ocr_confidence": 0.957,
+      "review_crop_render_pixels": [
+        0,
+        870,
+        1680,
+        935
+      ],
+      "status": "uncertain",
+      "reason_en": "Overinking at beginning; machine semantic words broadly visible, exact form unresolved.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "79:11",
+      "pdf_page": 79,
+      "ocr_line": 11,
+      "ocr_bbox": [
+        129,
+        1017,
+        1619,
+        1072
+      ],
+      "ocr_text_sha256": "b6c2ca6859b8ca18ed7e20658dbf8e4efaf5e8b1fc2d39394e22b6652e0aee77",
+      "ocr_confidence": 0.975,
+      "review_crop_render_pixels": [
+        0,
+        926,
+        1680,
+        985
+      ],
+      "status": "uncertain",
+      "reason_en": "Dark prefix; punctuation and letters in පැළී need exact reading.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "79:12",
+      "pdf_page": 79,
+      "ocr_line": 12,
+      "ocr_bbox": [
+        111,
+        1076,
+        1619,
+        1131
+      ],
+      "ocr_text_sha256": "6bcbffd874925987324bcd91d421f4f1101f1f22edf0e44d7a7b3ce59903541d",
+      "ocr_confidence": 0.979,
+      "review_crop_render_pixels": [
+        0,
+        980,
+        1680,
+        1039
+      ],
+      "status": "uncertain",
+      "reason_en": "Overinked prefix and dense ආඝාත ligatures.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "79:13",
+      "pdf_page": 79,
+      "ocr_line": 13,
+      "ocr_bbox": [
+        135,
+        1133,
+        1614,
+        1186
+      ],
+      "ocr_text_sha256": "d5915a074fbc6bf8ba6027762e7113a01af2c0c7db1d2e39b72da037714716cb",
+      "ocr_confidence": 0.975,
+      "review_crop_render_pixels": [
+        0,
+        1032,
+        1680,
+        1089
+      ],
+      "status": "uncertain",
+      "reason_en": "Left dense ink and historical name දෙවදත්තස්ථවිරයන්වහන්සේගේ; not certified.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "79:14",
+      "pdf_page": 79,
+      "ocr_line": 14,
+      "ocr_bbox": [
+        125,
+        1192,
+        1614,
+        1245
+      ],
+      "ocr_text_sha256": "8cf3f21f20567d1ef21409cca2a3b51df836c30e6547d45e33cea9b6d27edffe",
+      "ocr_confidence": 0.977,
+      "review_crop_render_pixels": [
+        0,
+        1086,
+        1680,
+        1143
+      ],
+      "status": "uncertain",
+      "reason_en": "Strong ink spots around joined words; exact old spelling not certified.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "79:15",
+      "pdf_page": 79,
+      "ocr_line": 15,
+      "ocr_bbox": [
+        125,
+        1250,
+        1614,
+        1304
+      ],
+      "ocr_text_sha256": "c687e8246409b8019a91051409f8574994182e9a8f0ae195f88420a82e7e726b",
+      "ocr_confidence": 0.962,
+      "review_crop_render_pixels": [
+        0,
+        1139,
+        1680,
+        1197
+      ],
+      "status": "uncertain",
+      "reason_en": "Left smear plus dense title; old orthography not accepted solely from OCR.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "79:16",
+      "pdf_page": 79,
+      "ocr_line": 16,
+      "ocr_bbox": [
+        125,
+        1311,
+        1618,
+        1363
+      ],
+      "ocr_text_sha256": "6f6857595e3e1266538fce124ca97c72f325eb5ece3f64941f3ee5a38b2758a4",
+      "ocr_confidence": 0.943,
+      "review_crop_render_pixels": [
+        0,
+        1195,
+        1680,
+        1251
+      ],
+      "status": "uncertain",
+      "reason_en": "Machine '-' resembles margin smudge; ධර්මදේශනා historical conjuncts.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "79:17",
+      "pdf_page": 79,
+      "ocr_line": 17,
+      "ocr_bbox": [
+        130,
+        1371,
+        1619,
+        1423
+      ],
+      "ocr_text_sha256": "1186671aa68b1ca3e0ecf8d08b2823ad51f0d06a5afb19652bbcaf360c5c464a",
+      "ocr_confidence": 0.977,
+      "review_crop_render_pixels": [
+        0,
+        1250,
+        1680,
+        1306
+      ],
+      "status": "uncertain",
+      "reason_en": "Dark prefix and ligatures; money/word boundary to check.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "79:18",
+      "pdf_page": 79,
+      "ocr_line": 18,
+      "ocr_bbox": [
+        125,
+        1429,
+        1614,
+        1481
+      ],
+      "ocr_text_sha256": "4b8289494b323507b81f3501a37c354284b9f12f48d1bfd1a794ea2e71c3d558",
+      "ocr_confidence": 0.949,
+      "review_crop_render_pixels": [
+        0,
+        1303,
+        1680,
+        1359
+      ],
+      "status": "uncertain",
+      "reason_en": "Leading dash/stray quote may be scan/segmentation artifact; old conjuncts in වීර්ය්ය/Pශ්චාත්තාප require review.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "79:19",
+      "pdf_page": 79,
+      "ocr_line": 19,
+      "ocr_bbox": [
+        125,
+        1488,
+        1614,
+        1540
+      ],
+      "ocr_text_sha256": "93d81a97f31766c42553a51b62760088df66f917eaba513c3df5a21b309b3805",
+      "ocr_confidence": 0.957,
+      "review_crop_render_pixels": [
+        0,
+        1357,
+        1680,
+        1413
+      ],
+      "status": "uncertain",
+      "reason_en": "Left smear, archaic joining; OCR phrase is not yet exact transcription.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "79:20",
+      "pdf_page": 79,
+      "ocr_line": 20,
+      "ocr_bbox": [
+        106,
+        1544,
+        1614,
+        1601
+      ],
+      "ocr_text_sha256": "ed3864ee5540453aaaca19a63afa8106d5cf2b39d847cb19988028843981461a",
+      "ocr_confidence": 0.954,
+      "review_crop_render_pixels": [
+        0,
+        1408,
+        1680,
+        1469
+      ],
+      "status": "uncertain",
+      "reason_en": "Machine රන්තලයක් and ආර්ය්යමාර්ගගයට contain possible missing/extra glyphs; compare print.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "79:21",
+      "pdf_page": 79,
+      "ocr_line": 21,
+      "ocr_bbox": [
+        125,
+        1602,
+        1638,
+        1654
+      ],
+      "ocr_text_sha256": "620d01d60a924e49a5a962195753bbd03f02239476e997bdcf0c27599289e1d3",
+      "ocr_confidence": 0.98,
+      "review_crop_render_pixels": [
+        0,
+        1461,
+        1680,
+        1517
+      ],
+      "status": "uncertain",
+      "reason_en": "Dark left margin; dense joined words. Machine සොක uncertain.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "79:22",
+      "pdf_page": 79,
+      "ocr_line": 22,
+      "ocr_bbox": [
+        125,
+        1653,
+        1614,
+        1707
+      ],
+      "ocr_text_sha256": "0ea383523b47d491f6bc154ee1c4a661dc49569abd5c805f571246197d764e89",
+      "ocr_confidence": 0.961,
+      "review_crop_render_pixels": [
+        0,
+        1507,
+        1680,
+        1566
+      ],
+      "status": "uncertain",
+      "reason_en": "Historical වීර්ය්‍ය spelling and phrase boundaries need specialist.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "79:23",
+      "pdf_page": 79,
+      "ocr_line": 23,
+      "ocr_bbox": [
+        125,
+        1712,
+        1614,
+        1766
+      ],
+      "ocr_text_sha256": "b02773b5163ecdd01533cb3d5b122be7439f7afdf509f5779a54bce8506c04fa",
+      "ocr_confidence": 0.984,
+      "review_crop_render_pixels": [
+        0,
+        1561,
+        1680,
+        1620
+      ],
+      "status": "uncertain",
+      "reason_en": "Left smudge at continuation and old spelling; semantic content visible.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "79:24",
+      "pdf_page": 79,
+      "ocr_line": 24,
+      "ocr_bbox": [
+        134,
+        1771,
+        1614,
+        1823
+      ],
+      "ocr_text_sha256": "7ced1a74d8238f3bdd864fed7003e1c4c4bc84513b31951579153812e2c99189",
+      "ocr_confidence": 0.986,
+      "review_crop_render_pixels": [
+        0,
+        1615,
+        1680,
+        1672
+      ],
+      "status": "uncertain",
+      "reason_en": "Left overprinting, joined title and භික්ෂූන් conjuncts need specialist.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "79:25",
+      "pdf_page": 79,
+      "ocr_line": 25,
+      "ocr_bbox": [
+        124,
+        1829,
+        1619,
+        1885
+      ],
+      "ocr_text_sha256": "c5806bc9dbd974be39db6bd4d063545a95bdac5b8dba0436c52f649e1819e8a9",
+      "ocr_confidence": 0.971,
+      "review_crop_render_pixels": [
+        0,
+        1668,
+        1680,
+        1729
+      ],
+      "status": "uncertain",
+      "reason_en": "Machine චර්තුරාර්ය්ය appears wrong; visible චතුරාර්ය්‍ය-like compound not certified.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "79:26",
+      "pdf_page": 79,
+      "ocr_line": 26,
+      "ocr_bbox": [
+        125,
+        1885,
+        1614,
+        1941
+      ],
+      "ocr_text_sha256": "7ffe34666c5fd400807551cbe6ccb1842fad60230d865b8b8ebde632b7ece949",
+      "ocr_confidence": 0.983,
+      "review_crop_render_pixels": [
+        0,
+        1720,
+        1680,
+        1780
+      ],
+      "status": "uncertain",
+      "reason_en": "Old conjuncts and tightly joined words; exact transcription remains pending.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "79:27",
+      "pdf_page": 79,
+      "ocr_line": 27,
+      "ocr_bbox": [
+        -17,
+        1940,
+        1620,
+        2002
+      ],
+      "ocr_text_sha256": "8bedc9297af84c5dabc85863cdb7d46a914044d8813dd58e148f434c732d2490",
+      "ocr_confidence": 0.963,
+      "review_crop_render_pixels": [
+        0,
+        1770,
+        1680,
+        1836
+      ],
+      "status": "uncertain",
+      "reason_en": "Machine අර්ගත්ඵලයෙහි appears misread; visible අර්හත්ඵලයෙහි-like term. Negative-x bbox includes margin.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "79:28",
+      "pdf_page": 79,
+      "ocr_line": 28,
+      "ocr_bbox": [
+        129,
+        2001,
+        1620,
+        2062
+      ],
+      "ocr_text_sha256": "861b24aa2fb99619a19d7791da69fe1662562d04d5c05dc30bd212356a79ebdb",
+      "ocr_confidence": 0.979,
+      "review_crop_render_pixels": [
+        0,
+        1826,
+        1680,
+        1891
+      ],
+      "status": "uncertain",
+      "reason_en": "Machine සෙරිවානිජ appears different from printed සෙරිවාණිජ; first letter obscured by ink.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "79:29",
+      "pdf_page": 79,
+      "ocr_line": 29,
+      "ocr_bbox": [
+        129,
+        2061,
+        1624,
+        2120
+      ],
+      "ocr_text_sha256": "765c06700383b6c717363c861f81860155dac21ae270fa57bad8f38804f98a08",
+      "ocr_confidence": 0.99,
+      "review_crop_render_pixels": [
+        0,
+        1881,
+        1680,
+        1944
+      ],
+      "status": "uncertain",
+      "reason_en": "Dark initial and dense name; visible identification wording needs precise specialist reading.",
+      "specialist_confirmation_required": true
+    },
+    {
+      "line_ref": "79:30",
+      "pdf_page": 79,
+      "ocr_line": 30,
+      "ocr_bbox": [
+        11,
+        2118,
+        1507,
+        2177
+      ],
+      "ocr_text_sha256": "ff07ab78559b1ea281a421081f704a1ef2b1769f41c2a7dbdf391606f6dbb70a",
+      "ocr_confidence": 0.977,
+      "review_crop_render_pixels": [
+        0,
+        1933,
+        1680,
+        1996
+      ],
+      "status": "uncertain",
+      "reason_en": "Final identification line visibly precedes next decorated title. Machine සම්යක්සම්බුදුරජවූ has historic conjuncts; first word partly obscured.",
+      "specialist_confirmation_required": true
+    }
+  ]
+}

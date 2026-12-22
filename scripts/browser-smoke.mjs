@@ -48,8 +48,15 @@ assert.equal(await evalJS("document.querySelectorAll('#reader details').length")
 assert.ok(await evalJS("document.querySelector('#reader blockquote small').textContent.includes('ja1:2.1')"));
 await evalJS("document.querySelector('[data-character]').click()");
 assert.ok(await evalJS("document.querySelector('#graph-list .read-section a')?.href.includes('/sc2016/sc/en/ja1.html')"));
+for(const [actor,paragraph] of [['first-merchant',29],['second-merchant',32],['deceivers',31]]){
+ await evalJS(`document.querySelector('[data-character="${actor}"]').click()`);
+ assert.equal(await evalJS("document.querySelector('[data-evidence-paragraph]').dataset.evidenceParagraph"),String(paragraph));
+ assert.equal(await evalJS("document.querySelector('[data-commentary-locator]').textContent"),'චාමර්ස් I සංස්කරණය · කතාව 1 · පිරික්සූ අටුවා ඡේදය '+paragraph);
+}
+assert.ok(await evalJS("document.querySelector('.summary-book')&&!document.querySelector('#puskola-book')"),'JA1 must remain summary-only');
 await evalJS("document.querySelector('#lang').click()");
 assert.equal(await evalJS("document.documentElement.lang"),'en');
+assert.equal(await evalJS("document.querySelector('[data-commentary-locator]').textContent"),'Chalmers I, story 1, archived commentary paragraph 31.');
 await command('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});
 assert.equal(await evalJS("document.querySelector('#graph svg').dataset.atlasView"),'flat');
 await evalJS("document.querySelector('.atlas-toolbar > button').focus()");

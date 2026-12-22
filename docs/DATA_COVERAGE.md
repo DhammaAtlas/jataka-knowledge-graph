@@ -15,21 +15,23 @@
 | Exact canonical Pāli segments | 126 |
 | Pinned primary source receipts | 90 |
 | Commentary-scoped character appearances | 142 |
-| Appearances linked to pinned commentary paragraphs | 131 |
+| Appearances linked to pinned commentary paragraphs (source-review candidate) | 134 |
 | Historical identity equivalences claimed | 0 |
 | Explicitly reviewed edition alignment | 1 |
 | Fully verified complete books | 0 |
 | Source-complete provisional full reader | 1 (JA28; four unresolved Sinhala readings) |
 | Indexed summary-only stories awaiting full reader upgrade | 29 |
 | Original JA28 Sinhala lines visually compared | 75/75 |
-| Source preparation awaiting proofreading | JA1 + JA3: 407 Sinhala OCR lines, 52 English paragraphs, 8 canonical Pāli lines |
+| Source preparation awaiting proofreading | JA1 + JA3: 407 Sinhala OCR rows, 52 English paragraphs, 8 canonical Pāli lines |
+| JA1 full visual row triage (not reader) | 310/310 inspected; 89 provisional, 210 uncertain, 9 nontext, 2 edition boundaries; 0 certified |
+| JA3 provisional visual comparison (audit, not reader) | 97/97 OCR rows inspected; 25 provisionally supported, 70 uncertain, 2 nontext; 0 certified transcription rows |
 
 All 550 catalogue rows are discoverable, but only 30 can open a source-linked story. Catalogue titles are not interchangeable identity proof. The 84 strict title candidates are unverified and not published as verified crosswalks.
 
 ## Per-story verified counts
 | Pāli story ID | Sinhala catalogue number | Pāli segments | Source receipts | Commentary appearances | Paragraph-pinned appearances |
 |---|---:|---:|---:|---:|---:|
-| ja1 | 001 | 4 | 3 | 3 | 0 |
+| ja1 | 001 | 4 | 3 | 3 | 3 |
 | ja3 | 003 | 4 | 3 | 4 | 0 |
 | ja4 | 004 | 4 | 3 | 5 | 5 |
 | ja5 | 005 | 4 | 3 | 4 | 4 |
@@ -66,6 +68,8 @@ All 550 catalogue rows are discoverable, but only 30 can open a source-linked st
 - Source evidence, commentary identifications, editorial summaries, illustrations and theme links are separate. No claims of actual historic identities or historical evidence from AI art.
 - UI: [UI/UX review log](UI_UX_REVIEW_LOG.md), [heritage reader](HERITAGE_READER.md), [architecture](ARCHITECTURE.md), [ontology](ONTOLOGY.md).
 - Live UI release: [PR #2](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/2), [main CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51144733760), [Pages CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51144733796). 75 automated tests and real native browser checks; both live sites verified.
+- [JA1 source audit](JA1_SOURCE_REVIEW.md): 8 pages inspected at 280 DPI, including the initial 18 selected checks and all 7 low-confidence rows; subsequent [complete row ledger](../packs/source-reviews/ja1-row-ledger.json) covers 310/310 rows (89 provisional, 210 uncertain, 9 nontext, 2 edition boundaries, zero certified). Exact preparation byte-for-byte replayed. Final specialist character-level adjudication remains outstanding; JA1 remains summary-only. Three existing commentary actor roles now have exact paragraph pins (source-review candidate; live coverage remains 131 until verified deployment).
+- [JA3 visual source audit](JA3_VISUAL_AUDIT.md): exact 1928 PDF/OCR preparation independently reproduced byte-for-byte; 15 English paragraphs, four canonical verse lines and five nonverse keys independently reverified. All 97 prepared rows inspected at 280 DPI, but 70 high-confidence OCR rows are uncertain and 25 visually supported rows still require specialist confirmation. Two nontext rows remain preserved. JA3 remains summary-only.
 - Remaining source work: finish the existing 29 source-text upgrades before adding new stories. Preserve source rights, exact passages, edition boundaries and any uncertainty; do not invent missing material.
 
 ## How to update this log
