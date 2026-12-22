@@ -16,11 +16,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
+      - run: npm ci
       - run: sudo apt-get update -qq && sudo apt-get install -y poppler-utils
       - run: node scripts/verify-sources.mjs
       - run: git diff --exit-code -- graph/verification_report.json
       - run: npm test
       - run: npm run build
+      - run: npm run build:site-worker
+      - run: npm run mcp:grounding
       - name: Verify desktop and mobile readers
         env:
           JATAKA_URL: http://127.0.0.1:4198/

@@ -1,0 +1,7 @@
+name = "jataka-cosmos"
+main = "mcp/worker.mjs"
+compatibility_date = "2026-12-22"
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+run_worker_first = ["/api/mcp"]

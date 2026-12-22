@@ -71,3 +71,7 @@ Build a public, read-only, keyless **Model Context Protocol (MCP)** server insid
 3. Add precise passage receipts for character identity and roles; explicitly separate traditional identifications from history.
 4. Add a 3D enhancement only after accessibility and mobile fallback tests, without degrading the keyboard-first reading experience.
 5. Add sharded retrieval, virtue comparison, offline-friendly reading and compatible read-only MCP only after real coverage.
+
+### Stage 3 candidate (23:15 UK run)
+
+Implementation and local verification in progress; no live or main claim. Preserve Stage 2 and all earlier UI, source data and uncertainty flags. Worker deployment must verify the exact public static release and MCP endpoint, then record release metadata. No new ingestion.
