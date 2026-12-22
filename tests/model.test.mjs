@@ -4,9 +4,9 @@ import {readFile} from 'node:fs/promises';
 import {findStories,simplify,shapeGraph,readLocator,validateCorpus} from '../web/model.mjs';
 const corpus=validateCorpus(JSON.parse(await readFile(new URL('../web/stories.json',import.meta.url),'utf8')));
 test('the reviewed stories retain distinct edition numbers',()=>{
- assert.deepEqual(corpus.stories.map(s=>[s.id,s.sinhalaNumber]),[['ja1',1],['ja3',3],['ja4',4],['ja5',5],['ja6',6],['ja7',7],['ja8',8],['ja9',9],['ja10',10],['ja11',11],['ja12',16],['ja13',17],['ja14',18],['ja15',19],['ja16',20],['ja17',12],['ja18',21],['ja19',13],['ja20',22],['ja21',14],['ja22',23],['ja23',24],['ja24',15],['ja25',25],['ja26',26],['ja27',27],['ja316',308],['ja407',396],['ja547',541]]);
+ assert.deepEqual(corpus.stories.map(s=>[s.id,s.sinhalaNumber]),[['ja1',1],['ja3',3],['ja4',4],['ja5',5],['ja6',6],['ja7',7],['ja8',8],['ja9',9],['ja10',10],['ja11',11],['ja12',16],['ja13',17],['ja14',18],['ja15',19],['ja16',20],['ja17',12],['ja18',21],['ja19',13],['ja20',22],['ja21',14],['ja22',23],['ja23',24],['ja24',15],['ja25',25],['ja26',26],['ja27',27],['ja28',28],['ja316',308],['ja407',396],['ja547',541]]);
  assert.equal(readLocator('JA12',corpus.stories).sinhalaNumber,16);
- assert.equal(readLocator('ja28',corpus.stories),null);
+ assert.equal(readLocator('ja29',corpus.stories),null);
  assert.equal(readLocator('JA407',corpus.stories).sinhalaNumber,396);
  assert.equal(readLocator('ja516',corpus.stories),null);
  assert.equal(readLocator('JA547',corpus.stories).sinhalaNumber,541);
@@ -314,5 +314,17 @@ test('Abhiṇha separates the canonical affection stanza from the story of frien
  assert.deepEqual(s.characters.map(c=>c.evidence.paragraph),[6,5,8,8,5,5,2,2,4]);
  assert.match(s.familyExcerpt.en,/friends/);
  assert.match(s.contentNote.en,/not animal health or handling advice/);
+ assert.match(s.caveats.en,/belong to the commentary/);
+});
+
+test('Nandivisāla keeps the six canonical lines distinct from the commentary wager',()=>{
+ const s=readLocator('ja28',corpus.stories);
+ assert.equal(findStories(corpus.stories,'#028')[0].id,'ja28');
+ assert.equal(findStories(corpus.stories,'Nandivisala')[0].id,'ja28');
+ assert.equal(findStories(corpus.stories,'නන්දිවිසාල')[0].id,'ja28');
+ assert.deepEqual(s.verse.segments.map(v=>v.ref),['ja28:1.1','ja28:1.2','ja28:1.3','ja28:1.4','ja28:1.5','ja28:1.6']);
+ assert.deepEqual(s.characters.map(c=>c.evidence.paragraph),[4,5,3,1,1]);
+ assert.doesNotMatch(s.familyExcerpt.en,/wager|bet|gambl/i);
+ assert.match(s.contentNote.en,/not advice about gambling/);
  assert.match(s.caveats.en,/belong to the commentary/);
 });

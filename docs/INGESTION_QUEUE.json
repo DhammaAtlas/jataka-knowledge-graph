@@ -275,6 +275,16 @@
       "source_receipts": 3,
       "paragraph_pinned_appearances": 9,
       "review_note": "Literal USJ 027 Abinha Jathakaya; canonical Ja27. Separate affection stanza from commentary reunion and traditional identities. Family excerpt emphasizes friendship and is not animal health advice."
+    },
+    {
+      "id": "ja28",
+      "status": "source_verified",
+      "title": "Nandivisālajātaka",
+      "sinhala_catalog_no": 28,
+      "exact_pali_segments": 6,
+      "source_receipts": 3,
+      "paragraph_pinned_appearances": 5,
+      "review_note": "Literal USJ 028 Nani visala Jathakaya; canonical Ja28, six-line stanza. Family excerpt emphasizes respectful speech and omits wagering details; no animal-handling advice."
     }
   ]
 }

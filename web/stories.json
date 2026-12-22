@@ -4786,6 +4786,210 @@
       }
     },
     {
+      "id": "ja28",
+      "sinhalaNumber": 28,
+      "title": {
+        "si": "නන්දිවිසාල ජාතකය",
+        "pi": "Nandivisālajātaka",
+        "en": "The Ox Named Nandivisāla"
+      },
+      "themes": [
+        {
+          "id": "compassion",
+          "si": "කරුණාව",
+          "en": "Compassion"
+        },
+        {
+          "id": "patience",
+          "si": "ඉවසීම",
+          "en": "Patience"
+        },
+        {
+          "id": "wisdom",
+          "si": "ප්‍රඥාව",
+          "en": "Wisdom"
+        }
+      ],
+      "familyExcerpt": {
+        "si": "නන්දිවිසාල නම් ශක්තිමත් ගවයා තමාව හදා වඩා ගත් බමුණාට උපකාර කිරීමට කැමති විය. එහෙත් බමුණා ඔහුට නපුරු වචන කී විට ගවයා ඉදිරියට ගියේ නැත. බමුණා තම වරද තේරුම් ගෙන කාරුණිකව කතා කළ විට ගවයා ඔහුට උපකාර කළ බව කතාව කියයි. එකිනෙකාට ගෞරවයෙන් කතා කිරීම අපට සහයෝගයෙන් වැඩ කිරීමට උපකාරී වේ.",
+        "en": "Nandivisāla was a strong ox who wanted to help the person who had cared for him. When the man spoke harshly, the ox stopped and would not move. The man realised his mistake and spoke kindly instead. In the traditional story the ox then helped him. Respectful words can make it easier for us to work together."
+      },
+      "summaries": {
+        "si": "අටුවාවේ වර්තමාන කතාවේ භික්ෂූන් හයදෙනකු අනෙක් භික්ෂූන්ට පරුෂ වචන කී බව සඳහන් වේ. බුදුන් වහන්සේ ඒ බව විමසා අතීත කතාවක් කියූ බව අටුවාව දක්වයි. ගන්ධාරයේ තක්සලාවේ නන්දිවිසාල නම් ගවයා බමුණකු විසින් හදා වඩා ගන්නා ලදී. ගවයා ඔහුගේ උපකාරයට ප්‍රතිඋපකාර කිරීමට කැමැති විය. ශක්තිය පෙන්වීමේ අභියෝගයකදී බමුණා ගවයාට අපහාස කළ හෙයින් ගවයා නොසෙල්වී සිටියේය. බමුණා පරාජිත වී මුදල් අහිමි කර ගත්තේය. ගවයා හේතුව පෙන්වා දුන් පසු බමුණා කාරුණික වචන භාවිතා කළ අතර ගවයා උපකාර කළේය. අටුවාව අවසානයේ බමුණා ආනන්ද තෙරුන් ලෙසත් ගවයා බෝසතාණන් ලෙසත් සම්ප්‍රදායිකව හඳුන්වයි.",
+        "en": "The commentary frames the story as a rebuke to six monks who used abusive speech. In the past-life account in Takkasilā, a brahmin raises an ox named Nandivisāla with care. The ox wishes to repay that care. During a strength contest, the brahmin insults the ox, who refuses to move, and the brahmin loses money. Afterwards the ox explains the reason. When the brahmin addresses him kindly instead, the ox pulls the load and the outcome changes. The closing traditional identification links the brahmin with Ānanda and the ox with the Bodhisatta."
+      },
+      "question": {
+        "si": "අපට යමක් කිරීමට කෙනෙකුගේ උපකාරය අවශ්‍ය වූ විට ගෞරවයෙන් ඉල්ලන්නේ කෙසේද?",
+        "en": "How could you ask someone for help in a kind and respectful way?"
+      },
+      "contentNote": {
+        "si": "අටුවාවේ මුදල් ඔට්ටුවක් සහ සතකුට බර ඇදීමට සැලැස්වීම සඳහන් වේ. පවුලේ කියවීම එම විස්තර අත්හැර කාරුණික කථාවට අවධානය දෙයි. මෙය ඔට්ටු ඇල්ලීමේ හෝ සැබෑ සතුන් හැසිරවීමේ උපදෙසක් නොවේ.",
+        "en": "The fuller commentary mentions a wager and an animal pulling a load. The family excerpt omits the wagering details and focuses on kind speech. This is not advice about gambling or handling real animals."
+      },
+      "caveats": {
+        "si": "පාලි ගාථාවේ කාරුණික වචන භාවිතා කිරීමත් එම කථාවට අනුව බරක් ඇදීමත් සඳහන් වේ. තක්සලාව, බමුණා, වෙළෙන්දා, භික්ෂූන් හා සම්ප්‍රදායික අනන්‍යතා අටුවාවට අයත් වේ. මෙය අලුතින් ලියූ අධ්‍යාපනික සාරාංශයක් මිස ඉතිහාසික අනන්‍යතා හෝ සත්ත්ව හැසිරීම තහවුරු කිරීමක් නොවේ.",
+        "en": "The canonical stanza commends pleasant speech and describes a heavy load being moved. The setting, brahmin, merchant, monks, and traditional identities belong to the commentary. These original educational summaries establish neither historical identities nor scientific claims about animal behaviour."
+      },
+      "sources": [
+        {
+          "kind": "pali",
+          "title": "SuttaCentral · Mahāsaṅgīti edition (Bilara)",
+          "url": "https://suttacentral.net/ja28/pli/ms",
+          "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja28_root-pli-ms.json",
+          "locator": "Complete six-line stanza ja28:1.1–1.6; excludes closing formula.",
+          "license": "CC0-1.0",
+          "sha256": "fea7723c598731e5dfb1039137314b599a95780188e614db2e4aa3caecd594de"
+        },
+        {
+          "kind": "commentary",
+          "title": "Robert Chalmers (trans.), The Jātaka I (1895), SuttaCentral 2016 archive",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja28.html",
+          "pin_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja28.html",
+          "locator": "Chalmers I, story 28; archive Pāli markers 192–193, English marker 72; frame ¶1, past narrative ¶2–5, teaching ¶6–7, traditional identifications ¶8.",
+          "license": "1895 English translation: public domain. Archived witness linked, not reproduced.",
+          "fingerprint": "sc2016-story-content-v1",
+          "archive_title": "28. Nandivisala Jātaka",
+          "archive_pali_markers": [
+            192,
+            193
+          ],
+          "archive_english_markers": [
+            72
+          ],
+          "archive_paragraph_count": 8,
+          "sha256": "7fa59199f98bc5d620fd0eb516e9e4b1c2098934970df0c4c2bc8016fb282eaf"
+        },
+        {
+          "kind": "sinhala_catalog",
+          "title": "University of Sri Jayewardenepura · Pansiyapanas Jātaka index",
+          "url": "https://dr.lib.sjp.ac.lk/handle/123456789/2178",
+          "pin_url": "https://www.sjp.ac.lk/buddhism/download-buddhist-555-jathaka-katha-free-pdf/",
+          "locator": "University index no. 028, Nani visala Jathakaya",
+          "license": "Link-only: modern Sinhala edition and scan redistribution rights unverified.",
+          "sha256": "e156cba90d49a3164998f121832691821212af90412d908451a7bfe65723fe19",
+          "fingerprint": "usj-catalogue-row-v1"
+        }
+      ],
+      "characters": [
+        {
+          "id": "ox-ja28",
+          "name": {
+            "si": "නන්දිවිසාල ගවයා",
+            "en": "Nandivisāla ox"
+          },
+          "role": {
+            "si": "අපහාසයට ප්‍රතිචාර වශයෙන් නොසෙල්වී සිටියි.",
+            "en": "Refuses to move after being addressed harshly."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 28, archived commentary paragraph 4.",
+          "evidence": {
+            "paragraph": 4,
+            "sha256": "90cc2af5a94b3ba7d960a72d65591699f3c0e8768744dc79ec1fe9b36366df79"
+          }
+        },
+        {
+          "id": "brahmin-ja28",
+          "name": {
+            "si": "බමුණා",
+            "en": "Brahmin"
+          },
+          "role": {
+            "si": "ගවයා හදා වඩා ගෙන පසුව කාරුණිකව කතා කරයි.",
+            "en": "Learns to address the ox kindly."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 28, archived commentary paragraph 5.",
+          "evidence": {
+            "paragraph": 5,
+            "sha256": "fb2b9f680702d9c8ca65ee1b2e526014ad6b9be950c0ffca251763ab53f77681"
+          }
+        },
+        {
+          "id": "merchant-ja28",
+          "name": {
+            "si": "වෙළෙන්දා",
+            "en": "Merchant"
+          },
+          "role": {
+            "si": "ගවයාගේ ශක්තිය ගැන බමුණා සමඟ විවාද කරයි.",
+            "en": "Discusses the ox’s strength with the brahmin."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 28, archived commentary paragraph 3.",
+          "evidence": {
+            "paragraph": 3,
+            "sha256": "c6d4fbfee832d1e88aaaa905b742035dafbc871350aba3b022cab18059dbeb8a"
+          }
+        },
+        {
+          "id": "buddha-ja28",
+          "name": {
+            "si": "බුදුන් වහන්සේ",
+            "en": "Buddha"
+          },
+          "role": {
+            "si": "පරුෂ වචන ගැන අවවාද කර අතීත කතාව කියයි.",
+            "en": "Rebukes harsh speech and tells the past-life account."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 28, archived commentary paragraph 1.",
+          "evidence": {
+            "paragraph": 1,
+            "sha256": "649cd2ce712368346e62a24d08ce43d5c1aa7b0ec9cc484606f5ce2369d2a35d"
+          }
+        },
+        {
+          "id": "six-monks-ja28",
+          "name": {
+            "si": "භික්ෂූන් හයදෙනා",
+            "en": "Six monks"
+          },
+          "role": {
+            "si": "අනෙක් භික්ෂූන්ට පරුෂ වචන කියූ බව වර්තමාන කතාවෙහි සඳහන් වේ.",
+            "en": "Are described as taunting other monks in the frame narrative."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 28, archived commentary paragraph 1.",
+          "evidence": {
+            "paragraph": 1,
+            "sha256": "649cd2ce712368346e62a24d08ce43d5c1aa7b0ec9cc484606f5ce2369d2a35d"
+          }
+        }
+      ],
+      "verse": {
+        "ref": "ja28:1.1",
+        "segments": [
+          {
+            "ref": "ja28:1.1",
+            "text": "“Manuññameva bhāseyya, "
+          },
+          {
+            "ref": "ja28:1.2",
+            "text": "nāmanuññaṁ kudācanaṁ; "
+          },
+          {
+            "ref": "ja28:1.3",
+            "text": "Manuññaṁ bhāsamānassa, "
+          },
+          {
+            "ref": "ja28:1.4",
+            "text": "garuṁ bhāraṁ udaddhari; "
+          },
+          {
+            "ref": "ja28:1.5",
+            "text": "Dhanañca naṁ alābhesi, "
+          },
+          {
+            "ref": "ja28:1.6",
+            "text": "tena cattamano ahū”ti. "
+          }
+        ],
+        "text": "“Manuññameva bhāseyya,\nnāmanuññaṁ kudācanaṁ;\nManuññaṁ bhāsamānassa,\ngaruṁ bhāraṁ udaddhari;\nDhanañca naṁ alābhesi,\ntena cattamano ahū”ti.",
+        "scope": "selected_complete_stanza"
+      }
+    },
+    {
       "id": "ja316",
       "sinhalaNumber": 308,
       "title": {

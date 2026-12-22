@@ -194,3 +194,8 @@ The Ja 547 English alignment checks the named Ancient Buddhist Texts HTML releas
 - [Mahāsaṅgīti Pāli](https://suttacentral.net/ja27/pli/ms) and [Sujato translation](https://suttacentral.net/ja27/en/sujato): complete four-line stanza 1.1–1.4 on the elephant’s affection for a dog and lack of appetite; closing formula excluded.
 - [Chalmers I, story 27](https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja27.html): archive Pāli markers 189–191, English marker 70, ten paragraphs. Present-life frame ¶1–4, past narrative ¶5–9, traditional identifications ¶10; actor paragraph pins 6,5,8,8,5,5,2,2,4. Narrative and historical or medical claims kept separate.
 - [USJ item 2177](https://dr.lib.sjp.ac.lk/handle/123456789/2177): literal catalogue row 027 Abinha Jathakaya; modern Sinhala scan link-only.
+
+### Nandivisāla Jātaka (Ja 28 / Sinhala 028)
+- [Mahāsaṅgīti Pāli](https://suttacentral.net/ja28/pli/ms) and [Sujato translation](https://suttacentral.net/ja28/en/sujato): six-line stanza 1.1–1.6, pleasant speech and the load being moved; closing formula excluded.
+- [Chalmers I, story 28](https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja28.html): Pāli markers 192–193, English marker 72, eight paragraphs. Frame ¶1, past narrative ¶2–5, teaching ¶6–7, traditional identification ¶8; five actor pins 4,5,3,1,1. Family excerpt omits the betting details.
+- [USJ item 2178](https://dr.lib.sjp.ac.lk/handle/123456789/2178): literal catalogue row 028 Nani visala Jathakaya; modern Sinhala scan link-only.

@@ -408,4 +408,17 @@ assert.ok(await evalJS("document.querySelector('#family-story-text').textContent
 await evalJS("document.querySelector('[aria-controls=family-story-text]').click()");
 assert.equal(await evalJS("document.querySelector('#family-story-text').dataset.reading"),'full');
 console.log('Ja27: Sinhala 027, exact stanza, friendship excerpt and evidence checked');
+
+await command('Page.navigate',{url:new URL('?story=ja28&lang=si',origin).href});
+await wait("document.querySelector('#reader blockquote small')?.textContent==='ja28:1.1'");
+assert.ok(await evalJS("document.querySelector('#reader .catalog-code').textContent.includes('028')"));
+assert.equal(await evalJS("document.querySelector('#family-story-text').dataset.reading"),'excerpt');
+assert.ok(await evalJS('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));
+await evalJS("document.querySelector('[data-character]').click()");
+assert.equal(await evalJS("document.querySelector('[data-evidence-paragraph]')?.dataset.evidenceParagraph"),'4');
+await evalJS("document.querySelector('#lang').click()");
+assert.ok(await evalJS("document.querySelector('#family-story-text').textContent.includes('Respectful words')"));
+await evalJS("document.querySelector('[aria-controls=family-story-text]').click()");
+assert.equal(await evalJS("document.querySelector('#family-story-text').dataset.reading"),'full');
+console.log('Ja28: Sinhala 028, six canonical lines, respectful speech and evidence checked');
 socket.close();
