@@ -1,4 +1,4 @@
-import {swipeDirection} from './heritage-model.mjs';
+import {physicalBook} from './physical-book.mjs';
 /** Independent source editions; narrative, canonical stanza and editorial reading remain separate. */
 export const bookIndex={ja28:'books/ja28.json'};
 export function sceneIndex(book,value){const n=Number(value);return Number.isInteger(n)&&n>=0&&n<book.scenes.length?n:0;}
@@ -39,59 +39,54 @@ export function renderBook(book,story,{lang,font,get,set,onScene}){
  const w=words[lang],e=(tag,text,attrs={})=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;for(const [k,v]of Object.entries(attrs))n.setAttribute(k,v);return n;};
  const button=(text,fn,attrs={})=>{const b=e('button',text,{type:'button',...attrs});b.onclick=fn;return b;};
  const link=(text,url)=>e('a',text,{href:url,target:'_blank',rel:'noopener noreferrer'});
- const key=book.id+':page',themeKey=book.id+':paper',markKey=book.id+':bookmark';
- let active=sceneIndex(book,get(key,'0')),night=get(themeKey,'day')==='night';
+ const key=book.id+':page',partKey=book.id+':leaf',themeKey=book.id+':paper',markKey=book.id+':bookmark';
+ const stored=get(key,'-1');let active=stored==='-1'?-1:sceneIndex(book,stored),night=get(themeKey,'day')==='night';
  const root=e('section',null,{class:'puskola-book',id:'puskola-book','aria-label':w.book,tabindex:'0'});
- const mast=e('div',null,{class:'puskola-mast'}),nav=e('div',null,{class:'puskola-controls'}),spread=e('div',null,{class:'puskola-spread'}),footer=e('div',null,{class:'puskola-footer'}),find=e('input',null,{type:'search',placeholder:w.find,'aria-label':w.find}),results=e('div',null,{class:'puskola-results','aria-live':'polite'}),toc=e('select',null,{'aria-label':w.toc}),scroll=e('div',null,{class:'puskola-text',tabindex:'0'});
- book.scenes.forEach((s,i)=>toc.append(e('option',(i+1)+' · '+s.title[lang],{value:i})));
- const previous=button(w.prev,()=>go(active-1)),next=button(w.next,()=>go(active+1)),mark=button(w.bookmark,()=>{set(markKey,get(markKey,'')===String(active)?'':String(active));paintMark();}),theme=button(w.day,()=>{night=!night;set(themeKey,night?'night':'day');root.dataset.paper=night?'night':'day';theme.setAttribute('aria-pressed',String(night));},{'aria-pressed':String(night)}),full=button(w.fullscreen,async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await root.requestFullscreen();}catch{root.classList.toggle('expanded');}});
- const counter=e('span',null,{class:'puskola-counter','aria-live':'polite'}),progress=e('progress',null,{max:book.scenes.length,'aria-label':w.resume});
- const visual=e('figure',null,{class:'puskola-visual'});spread.append(visual,scroll);
- const si=lang==='si',mobileSwitch=button(si?'දර්ශනය බලන්න':'Show illustration',()=>{const art=root.dataset.single==='art';root.dataset.single=art?'text':'art';set(book.id+':single',root.dataset.single);mobileSwitch.textContent=art?(si?'දර්ශනය බලන්න':'Show illustration'):(si?'පාඨය බලන්න':'Read page');},{class:'single-page-toggle'});
- root.dataset.single=get(book.id+':single','text')==='art'?'art':'text';if(root.dataset.single==='art')mobileSwitch.textContent=si?'පාඨය බලන්න':'Read page';
- const edgePrev=button('‹',()=>go(active-1),{class:'page-edge prev','aria-label':w.prev,title:w.prev}),edgeNext=button('›',()=>go(active+1),{class:'page-edge next','aria-label':w.next,title:w.next});
- spread.append(edgePrev,edgeNext);
- let pointer=null;
- spread.addEventListener('pointerdown',ev=>{if(ev.target.closest('button,a,input,select,summary,details')||ev.button!==0)return;const b=spread.getBoundingClientRect(),near=ev.clientX-b.left<36||b.right-ev.clientX<36;if(ev.pointerType==='touch'||near||ev.target.closest('.puskola-visual'))pointer={id:ev.pointerId,x:ev.clientX,y:ev.clientY};});
- spread.addEventListener('pointercancel',()=>pointer=null);
- spread.addEventListener('pointerup',ev=>{if(!pointer||pointer.id!==ev.pointerId)return;const d=swipeDirection(ev.clientX-pointer.x,ev.clientY-pointer.y);pointer=null;if(d)go(active+d);});
- spread.addEventListener('pointerleave',()=>pointer=null);
-
- mast.append(e('div',null,{class:'puskola-ornament','aria-hidden':'true'}),e('h3',w.book),e('p',story.title[lang],{class:'puskola-title'}),e('p',book.quality_note[lang],{class:'puskola-status',role:'note'}),e('p',book.variant_note[lang],{class:'edition-note'}));
- nav.append(toc,mark,theme,full,mobileSwitch,find,results);
- footer.append(previous,counter,progress,next);
- root.append(mast,nav,spread,footer);
  root.dataset.paper=night?'night':'day';
- const scrollKey=()=>book.id+':scroll:'+active+':'+lang;
- scroll.addEventListener('scroll',()=>set(scrollKey(),String(scroll.scrollTop)));
+ const mast=e('div',null,{class:'puskola-mast'}),nav=e('div',null,{class:'puskola-controls'}),footer=e('div',null,{class:'puskola-footer'}),find=e('input',null,{type:'search',placeholder:w.find,'aria-label':w.find}),results=e('div',null,{class:'puskola-results','aria-live':'polite'}),toc=e('select',null,{'aria-label':w.toc}),margin=e('div',null,{class:'puskola-source-margin'});
+ const si=lang==='si',sourcePanel=e('details',null,{class:'puskola-source-panel'});
+ sourcePanel.append(e('summary',si?'මූලාශ්‍ර හා සාක්ෂි':'Source & evidence'),margin);
+ mast.append(e('div',null,{class:'puskola-ornament','aria-hidden':'true'}),e('h3',w.book),e('p',story.title[lang],{class:'puskola-title'}),e('p',w.draft,{class:'puskola-status',role:'note'}));
+ book.scenes.forEach((scene,i)=>toc.append(e('option',(i+1)+' · '+scene.title[lang],{value:i})));
+ const chapters=book.scenes.map(scene=>{
+   const texts=si?[scene.sinhala_draft]:scene.english_paragraphs.map(n=>book.source_en.paragraphs[n-1]);
+   const blocks=texts.map(text=>({text,label:scene.title[lang],kind:'puskola-paragraph',lang}));
+   if(scene.id==='teaching'){blocks.push({text:book.verse.text,label:w.canonical,kind:'puskola-verse',lang:'pi-Latn'},{text:book.source_en.paragraphs[6],label:w.meaning,lang:'en'});}
+   return {title:scene.title[lang],image:'./'+scene.image,imageCaption:w.illustration,blocks};
+ });
+ const counter=e('span',null,{class:'puskola-counter','aria-live':'polite'}),progress=e('progress',null,{max:1,value:0,'aria-label':w.resume});
+ let bookView;
+ const previous=button(w.prev,()=>bookView.turn(-1)),next=button(w.next,()=>bookView.turn(1));
+ const mark=button(w.bookmark,()=>{set(markKey,get(markKey,'')===String(active)?'':String(active));paintMark();});
+ const theme=button(w.day,()=>{night=!night;set(themeKey,night?'night':'day');root.dataset.paper=night?'night':'day';theme.setAttribute('aria-pressed',String(night));},{'aria-pressed':String(night)});
+ const full=button(w.fullscreen,async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await root.requestFullscreen();}catch{root.classList.toggle('expanded');}});
  function paintMark(){const marked=get(markKey,'')===String(active);mark.textContent=marked?w.marked:w.bookmark;mark.setAttribute('aria-pressed',String(marked));}
- function go(n){if(n<0||n>=book.scenes.length)return;const direction=n>active?'forward':'back';active=n;set(key,String(active));paint();spread.dataset.turn=direction;spread.getAnimations().forEach(a=>a.cancel());if(!matchMedia('(prefers-reduced-motion: reduce)').matches)spread.animate([{transform:'perspective(1500px) rotateY('+(direction==='forward'?'-3':'3')+'deg)',filter:'brightness(.90)'},{transform:'perspective(1500px) rotateY(0deg)',filter:'brightness(1)'}],{duration:300,easing:'ease-out'});onScene?.(n);}
- function paint(){
-  const scene=book.scenes[active];root.dataset.scene=scene.id;toc.value=String(active);previous.disabled=active===0;next.disabled=active===book.scenes.length-1;edgePrev.disabled=previous.disabled;edgeNext.disabled=next.disabled;
-  counter.textContent=w.chapter+' '+(active+1)+' / '+book.scenes.length;progress.value=active+1;paintMark();
-  const img=e('img',null,{src:'./'+scene.image,alt:scene.title[lang],loading:active===0?'eager':'lazy',decoding:'async',width:'629',height:'615'});visual.replaceChildren(img,e('figcaption',w.illustration));
-  const title=e('h4',scene.title[lang]);scroll.replaceChildren(e('p',w.chapter+' '+(active+1),{class:'puskola-overline'}),title,e('p',lang==='si'?w.translation:w.english,{class:'puskola-edition'}));
+ function paintEvidence(scene){
+  margin.replaceChildren(e('p',book.quality_note[lang],{class:'edition-note'}),e('p',book.variant_note[lang],{class:'edition-note'}));
+  if(!scene)return;
   const sceneRows=book.proofreading.reviewed_lines.filter(row=>scene.sinhala_ranges.some(r=>r.pdf_page===row.pdf_page&&row.ocr_line>=r.start_line&&row.ocr_line<=r.end_line));
   const uncertain=sceneRows.filter(r=>r.status==='uncertain');
-  if(uncertain.length){const note=e('aside',null,{class:'puskola-proof-alert',role:'note'});note.append(e('strong',lang==='si'?'අවිනිශ්චිත පාඨ කියවීම්':'Unresolved source readings'));for(const row of uncertain)note.append(e('p','PDF '+row.pdf_page+' · '+row.ocr_line+' — '+row.uncertainty[lang]));scroll.append(note);}
-  const paragraphs=lang==='si'?[scene.sinhala_draft]:scene.english_paragraphs.map(n=>book.source_en.paragraphs[n-1]);
-  for(const p of paragraphs)scroll.append(e('p',p,{class:'puskola-paragraph',lang}));
-  if(scene.id==='teaching'){
-   scroll.append(e('h5',w.canonical),e('pre',book.verse.text,{lang:'pi-Latn',class:'puskola-verse'}),e('p',book.verse.ref+'–1.6',{class:'puskola-edition'}),e('h5',w.meaning),e('p',book.source_en.paragraphs[6],{lang:'en'}),link('Pāli ↗',story.sources[0].url));
-  }
-  if(scene.id==='identification'){scroll.append(e('h5',w.traditional));for(const id of book.identifications){const figure=story.characters.find(c=>c.id===id.figure);scroll.append(e('p',figure.name[lang]+' → '+id.identified_as[lang]));}scroll.append(e('h5',w.note),e('p',book.editorial[lang]));}
-  if(book.relations.some(r=>r.scene===scene.id)){const d=e('details');d.append(e('summary',w.links));for(const r of book.relations.filter(r=>r.scene===scene.id)){const name=id=>story.characters.find(c=>c.id===id).name[lang];d.append(e('p',name(r.source)+' → '+r.label[lang]+' → '+name(r.target)),e('p',r.quote,{lang:'en',class:'puskola-evidence'}),e('small','Chalmers ¶'+r.paragraph));}scroll.append(d);}
+  if(uncertain.length){const note=e('aside',null,{class:'puskola-proof-alert',role:'note'});note.append(e('strong',lang==='si'?'අවිනිශ්චිත පාඨ කියවීම්':'Unresolved source readings'));for(const row of uncertain)note.append(e('p','PDF '+row.pdf_page+' · '+row.ocr_line+' — '+row.uncertainty[lang]));margin.append(note);}
+  if(scene.id==='identification'){margin.append(e('h5',w.traditional));for(const id of book.identifications){const figure=story.characters.find(c=>c.id===id.figure);margin.append(e('p',figure.name[lang]+' → '+id.identified_as[lang]));}margin.append(e('h5',w.note),e('p',book.editorial[lang]));}
+  if(book.relations.some(r=>r.scene===scene.id)){const d=e('details');d.append(e('summary',w.links));for(const r of book.relations.filter(r=>r.scene===scene.id)){const name=id=>story.characters.find(c=>c.id===id).name[lang];d.append(e('p',name(r.source)+' → '+r.label[lang]+' → '+name(r.target)),e('p',r.quote,{lang:'en',class:'puskola-evidence'}),e('small','Chalmers ¶'+r.paragraph));}margin.append(d);}
   const source=e('details');source.append(e('summary',w.receipt),e('p','1928 · '+scene.sinhala_ranges.map(r=>'p. '+r.print_page+' / PDF '+r.pdf_page+' · '+r.start_line+'–'+r.end_line).join('; ')),link(w.source,book.source_si.url),e('p','Chalmers 1895 · ¶'+scene.english_paragraphs.join(', ')),link('Chalmers ↗',book.source_en.url),e('p',w.draft,{class:'puskola-edition'}));
   const raw=e('details');raw.append(e('summary',w.original));for(const r of scene.sinhala_ranges)raw.append(e('pre',r.lines.join('\n'),{lang:'si',class:'puskola-ocr'}));source.append(raw);
   const reviewed=e('details');reviewed.append(e('summary',lang==='si'?'පේළියෙන් පේළියට මුල් පිටු සසඳීම':'Line-by-line visual review'));
   for(const row of sceneRows){const item=e('div',null,{class:'puskola-proof-row','data-proof-status':row.status});item.append(e('small','PDF '+row.pdf_page+' · '+row.ocr_line+(row.status==='uncertain'?' ⚠':'')),e('p',row.reading,{lang:'si'}));if(row.uncertainty)item.append(e('p',row.uncertainty[lang]));reviewed.append(item);}source.append(reviewed);
   const fac=e('details');fac.append(e('summary',lang==='si'?'පැරණි මුද්‍රිත පිටු':'Original printed facsimiles'));
   for(const r of scene.sinhala_ranges){const f=book.source_si.facsimiles.find(x=>x.pdf_page===r.pdf_page);if(f){fac.append(e('p','1928 · p. '+f.print_page),link(lang==='si'?'විශාල මුල් පිටුව ↗':'Open high-resolution facsimile ↗','./'+f.path),e('img',null,{src:'./'+f.path,alt:'1928 · p. '+f.print_page,loading:'lazy',class:'puskola-facsimile'}));}}
-  source.append(fac);scroll.append(source);
-  if(scene.id==='teaching'){const related=e('details');related.append(e('summary',lang==='si'?'සංස්කාරක තේමා සබැඳි · ත්‍රිපිටකය':'Editorial thematic links · Tipiṭaka'));for(const rel of book.related){related.append(e('p',rel.ref+' · '+rel.label[lang]),link('Pāli ↗',rel.source_pali),document.createTextNode(' · '),link('සිංහල ↗',rel.source_sinhala));}scroll.append(related);}
-  requestAnimationFrame(()=>{scroll.scrollTop=Number(get(scrollKey(),'0'))||0;});
+  source.append(fac);margin.append(source);
+  if(scene.id==='teaching'){const related=e('details');related.append(e('summary',lang==='si'?'සංස්කාරක තේමා සබැඳි · ත්‍රිපිටකය':'Editorial thematic links · Tipiṭaka'));for(const rel of book.related){related.append(e('p',rel.ref+' · '+rel.label[lang]),link('Pāli ↗',rel.source_pali),document.createTextNode(' · '),link('සිංහල ↗',rel.source_sinhala));}margin.append(related);}
+
  }
- toc.onchange=()=>go(Number(toc.value));root.addEventListener('keydown',ev=>{if(['INPUT','SELECT','BUTTON','A','TEXTAREA'].includes(ev.target.tagName))return;if(ev.key==='ArrowLeft'){ev.preventDefault();go(active-1);}else if(ev.key==='ArrowRight'){ev.preventDefault();go(active+1);}});
- find.oninput=()=>{const q=find.value.trim().toLocaleLowerCase();results.replaceChildren();if(!q)return;const matches=book.scenes.map((s,i)=>[s,i]).filter(([s])=>[s.sinhala_draft,s.title.si,s.title.en,...s.english_paragraphs.map(p=>book.source_en.paragraphs[p-1])].some(x=>x.toLocaleLowerCase().includes(q)));if(!matches.length)results.append(e('span',w.no));for(const [s,i]of matches)results.append(button(s.title[lang],()=>{go(i);find.value='';results.replaceChildren();}));};
- paint();return root;
+ bookView=physicalBook({title:story.title[lang],subtitle:book.verse.ref,lang,chapters,coverImage:'./'+book.scenes[0].image,start:{scene:active,part:Number(get(partKey,'-1'))},onChange:meta=>{
+   active=meta.scene;set(key,String(active));set(partKey,String(meta.part));root.dataset.scene=active<0?'cover':book.scenes[active].id;
+   if(active>=0)toc.value=String(active);counter.textContent=(si?'පිටුව ':'Page ')+(meta.index+1)+' / '+meta.count;progress.max=meta.count;progress.value=meta.index+1;
+   previous.disabled=meta.index===0;next.disabled=meta.index===meta.count-1;paintMark();paintEvidence(book.scenes[active]);onScene?.(active);
+ }});
+ nav.append(toc,mark,theme,full,find,results);footer.append(previous,counter,progress,next);root.append(mast,nav,bookView.host,footer,sourcePanel);
+ toc.onchange=()=>bookView.goScene(Number(toc.value));
+ root.addEventListener('keydown',ev=>{if(ev.defaultPrevented||['INPUT','SELECT','BUTTON','A','TEXTAREA'].includes(ev.target.tagName))return;if(ev.key==='ArrowLeft'||ev.key==='ArrowRight'){ev.preventDefault();bookView.turn(ev.key==='ArrowLeft'?-1:1);}});
+ find.oninput=()=>{const q=find.value.trim().toLocaleLowerCase();results.replaceChildren();if(!q)return;const matches=book.scenes.map((s,i)=>[s,i]).filter(([s])=>[s.sinhala_draft,s.title.si,s.title.en,...s.english_paragraphs.map(p=>book.source_en.paragraphs[p-1])].some(x=>x.toLocaleLowerCase().includes(q)));if(!matches.length)results.append(e('span',w.no));for(const [s,i]of matches)results.append(button(s.title[lang],()=>{bookView.goScene(i);find.value='';results.replaceChildren();}));};
+ root.dispose=bookView.dispose;root.relayout=bookView.relayout;requestAnimationFrame(bookView.mount);return root;
 }
