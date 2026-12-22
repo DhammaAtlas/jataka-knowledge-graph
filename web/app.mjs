@@ -1,3 +1,4 @@
+import {bindVerification,filterLibrary,constellation} from './museum-model.mjs';
 import {orbitStep,projectAtlas,themesInOtherStories} from './atlas-perspective.mjs';
 import {findStories,hasFamilyReader,readLocator,shapeGraph,validateCorpus} from './model.mjs';
 const $=q=>document.querySelector(q);
@@ -11,7 +12,7 @@ const initial=new URL(location.href).searchParams.get('lang');
 let lang=initial==='si'||initial==='en'?initial:(safeGet('language')==='en'?'en':'si');
 let dark=safeGet('color','dark')!=='light', font=Number(safeGet('font','1.05'));
 if(!Number.isFinite(font)||font<.9||font>1.6)font=1.05;
-let corpus, selected=null, character=null, theme='', fullReading=null;
+let corpus, report, verified, selected=null, character=null, theme='', fullReading=null;
 const familyWords={
  si:{note:'කියවීමට පෙර',partial:'පවුලේ අය සමඟ කියවීමට කෙටි කොටස',help:'මෙය කතාවේ කොටසක් පමණි. සම්පූර්ණ සාරාංශය නොවේ.',show:'සම්පූර්ණ සාරාංශය පෙන්වන්න',hide:'කෙටි කොටසට ආපසු යන්න',full:'සම්පූර්ණ සංස්කාරක සාරාංශය'},
  en:{note:'Before reading',partial:'Short excerpt for families',help:'This is only part of the story, not the complete summary.',show:'Show the full summary',hide:'Return to the short excerpt',full:'Full editorial summary'},
@@ -21,7 +22,13 @@ const atlasStrings={
  en:{depth:'3D perspective',orbitControls:'Atlas view options',left:'Turn left',right:'Turn right',reset:'Reset view',sharedThemes:'Other stories with this theme',themeNote:'Themes are editorial reading suggestions, not links between character identities.',pinnedParagraph:'Checked commentary paragraph',excerptNote:'This is one selected stanza, not the complete Jātaka text.'},
 };
 let perspective=false,turn=0;
-const t=k=>strings[lang][k]??atlasStrings[lang][k]??k;
+const museumWords={
+ si:{museumTitle:'ජාතක කතා',virtues:'පාරමී ගවේෂකය',knowledge:'දත්ත ග්‍රාෆ්',familyMode:'පවුලේ මාදිලිය',searchShort:'සොයන්න',passed:'මූලාශ්‍ර විගණනය සමත්',segments:'පාලි පද',receipts:'මූලාශ්‍ර සටහන්',pins:'පිරික්සූ ඡේද සබැඳි',verifiedVerse:'පිරික්සූ ගාථාව',verifiedComment:'අටුවා සාක්ෂිය',crosswalk:'සංස්කරණ අංක සැසඳීම',pinned:'පිරික්සූ ඡේද',storyLevel:'කතා මට්ටමේ මූලාශ්‍රය',onlyPinned:'ඡේද සාක්ෂි ඇති කතා',animals:'සත්ත්ව චරිත',allCharacters:'සියලු චරිත',allLengths:'සියලු දිග',short:'කෙටි කියවීම',long:'දිග කියවීම',featuredCTA:'කතාව කියවන්න →',flat:'2D දසුන',zoom:'දසුන විශාලනය',viewOptions:'සිතියම් පාලන',stories:'කතා',characters:'චරිත',appearance:'අටුවාවේ පෙනී සිටීම',editorial:'සංස්කාරක තේමාව',related:'පොදු කියවීම් තේමාව',roleScope:'කතා රාමුව හෝ පෙරභව සම්බන්ධය වෙනම සත්‍යාපනය කර නැත.',identityScope:'මෙහි ඓතිහාසික අනන්‍යතාවක් තහවුරු නොකෙරේ.',sourceLane:'මූලාශ්‍ර තොරතුරු'},
+ en:{museumTitle:'Jātaka stories',virtues:'Virtue Explorer',knowledge:'Knowledge Graph',familyMode:'Family Mode',searchShort:'Search',passed:'Source audit passed',segments:'Pāli lines',receipts:'source receipts',pins:'paragraph-pinned appearances',verifiedVerse:'Canonical verse verified',verifiedComment:'Commentary pinned',crosswalk:'Edition crosswalk',pinned:'Paragraph-pinned',storyLevel:'Story-level locator',onlyPinned:'Paragraph-pinned only',animals:'Animal characters',allCharacters:'All characters',allLengths:'All lengths',short:'Short read',long:'Longer read',featuredCTA:'Explore story →',flat:'2D accessible view',zoom:'Zoom graph',viewOptions:'Graph controls',stories:'Stories',characters:'Characters',appearance:'Commentary appearance',editorial:'Editorial theme',related:'Shared editorial theme',roleScope:'Present-life and past-life scope are not separately attested for this appearance.',identityScope:'This does not establish a historical identity.',sourceLane:'Source apparatus'},
+};
+const t=k=>strings[lang][k]??atlasStrings[lang][k]??museumWords[lang][k]??k;
+const filters={pinned:false,animal:false,length:'',character:''};
+const sky={stories:true,characters:true,virtues:true,depth:false,zoom:1,active:null};
 const s=obj=>obj?.[lang]??obj?.si??'';
 const E=(tag,txt,attrs={})=>{const el=document.createElement(tag);if(txt!=null)el.textContent=txt;for(const[k,v]of Object.entries(attrs))el.setAttribute(k,v);return el;};
 const N=(tag,attrs={},label)=>{const el=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const[k,v]of Object.entries(attrs))el.setAttribute(k,v);if(label)el.textContent=label;return el;};
@@ -50,21 +57,22 @@ function select(id,focus=true){
  if(focus)$('#reader').focus();
 }
 function catalogue(){
- const all=corpus.stories, result=findStories(all,$('#query').value,theme);
+ const all=corpus.stories, result=filterLibrary(findStories(all,$('#query').value,theme),verified,filters);
  const regions=$('#status'), recent=readLocator(safeGet('recent'),all);
  const today=all[Math.floor(Date.now()/86400000)%all.length];
- regions.replaceChildren(E('strong',all.length+' '+t('verified')),document.createTextNode(' · '+t('initial')+' · '+t('featured')+': '),linkFor(today,s(today.title)));
+ regions.replaceChildren(...[[report.verified_stories,t('verified')],[report.exact_pali_segments,t('segments')],[report.source_receipts,t('receipts')],[report.paragraph_pinned_appearances,t('pins')]].map(([n,label])=>E('span',n+' '+label)),E('strong','✓ '+t('passed')));
+ drawFilters(all);
  if(recent)regions.append(document.createTextNode(' · '),linkFor(recent,t('resume')));
  const activeTheme=new Map(all.flatMap(x=>x.themes).map(x=>[x.id,x]));
  $('#themes').replaceChildren(...[['',t('all')],...[...activeTheme].map(([id,label])=>[id,s(label)])].map(([id,label])=>{
    const b=click(label,()=>{theme=id;catalogue();$('#themes button[aria-pressed=true]')?.focus();},{'aria-pressed':String(theme===id)});return b;
  }));
- $('#search-status').textContent=result.length===0?t('none'):String(result.length)+' / '+all.length;
+ $('#search-status').textContent=result.length===0?t('none'):String(result.length)+' / '+report.verified_stories;
  const marks=bookmarkSet();
  const cards=result.map(story=>{
    const card=E('article',null,{class:'card'}),head=E('div');
    head.append(E('span',code(story),{class:'catalog-code'}), E('h3',(marks.has(story.id)?'★ ':'')+s(story.title)), E('p',story.title.pi,{lang:'pi-Latn',class:'quiet'}), E('p',story.themes.map(s).join(' · '),{class:'quiet'}));
-   card.append(head,linkFor(story,t('read')));return card;
+   head.append(E('span',t(verified.get(story.id).paragraph_pinned_appearances?'pinned':'storyLevel'),{class:'stamp'}));card.append(head,linkFor(story,t('read')));return card;
  });
  $('#cards').replaceChildren(...cards);
 }
@@ -114,8 +122,11 @@ function reader(){
   family.append(E('h3',words.note),note,disclosure,content);
   renderFamily();section.append(family);
  }else section.append(E('h3',t('pilotSummary')),E('p',s(story.summaries)));
- section.append(E('p',t('summaryNote'),{class:'quiet'}),E('h3',t('verse')),cite,E('p',t('excerptNote'),{class:'quiet'}),E('h3',t('question')),E('p',s(story.question)),E('p',s(story.caveats),{class:'quiet'}),E('h3',t('sources')),...story.sources.map(sourceCard));
- panel.replaceChildren(heading,section);
+ section.append(E('p',t('summaryNote'),{class:'quiet'}),E('h3',t('question')),E('p',s(story.question)),E('p',s(story.caveats),{class:'quiet'}));
+ const witness=E('aside',null,{class:'witness', 'aria-label':t('sourceLane')});
+ witness.append(E('p','PĀLI / SOURCES',{class:'eyebrow'}),E('h3',t('verse')),cite,E('p',t('excerptNote'),{class:'quiet'}),E('h3',t('sources')),...story.sources.map(sourceCard));
+ const lanes=E('div',null,{class:'reading-lanes'});lanes.append(section,witness);
+ panel.replaceChildren(heading,lanes);
 }
 function atlas(){
  const choice=readLocator(selected,corpus.stories)??corpus.stories[0],m=shapeGraph(choice),list=$('#graph-list');
@@ -129,14 +140,15 @@ function atlas(){
  toolbar.append(toggle,rotation);
  function paint(){
   const display=perspective?projectAtlas(m,turn):m;
-  const graph=N('svg',{viewBox:'0 0 600 370',role:'img','aria-label':t('graphTitle'),'data-atlas-view':perspective?'perspective':'flat','data-angle':String(turn)});
+  const graph=N('svg',{viewBox:'0 0 600 370',role:'group','aria-label':t('graphTitle'),'data-atlas-view':perspective?'perspective':'flat','data-angle':String(turn)});
   if(perspective)graph.append(N('ellipse',{cx:m.origin.x,cy:m.origin.y,rx:167,ry:95,class:'atlas-orbit-ring'}));
-  for(const p of display.characters)graph.append(N('line',{x1:m.origin.x,y1:m.origin.y,x2:p.x,y2:p.y,class:'graph-line'}));
+  for(const p of display.characters){const edge=N('line',{x1:m.origin.x,y1:m.origin.y,x2:p.x,y2:p.y,class:'graph-line'+(p.id===character?' focused':'')});edge.append(N('title',{},t('appearance')));graph.append(edge);}
   const core=()=>graph.append(N('circle',{cx:m.origin.x,cy:m.origin.y,r:29,class:'graph-node selected'}),N('text',{x:m.origin.x,y:m.origin.y+5,class:'node-label',style:'fill:var(--deep)'},m.origin.id.toUpperCase()));
   function sceneNode(p){
    const r=Math.round(16*(p.scale??1)),focused=p.id===character;
-   const el=N('circle',{cx:p.x,cy:p.y,r,class:'graph-node'+(focused?' selected':''),style:'cursor:pointer'});
+   const el=N('circle',{cx:p.x,cy:p.y,r,class:'graph-node'+(focused?' selected':''),style:'cursor:pointer',role:'button',tabindex:'0','aria-label':s(p.name),'aria-pressed':String(focused),'data-atlas-character':p.id});
    el.onclick=()=>choose(p.id);
+   el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();choose(p.id);stage.querySelector('[data-atlas-character="'+p.id+'"]')?.focus();}};
    el.append(N('title',{},s(p.name)));
    graph.append(el,N('text',{x:p.x,y:p.y+r+20,class:'node-label'},s(p.name)));
   }
@@ -149,9 +161,9 @@ function atlas(){
  function choose(id){
   character=id;const c=m.characters.find(x=>x.id===id);
   for(const b of list.querySelectorAll('[data-character]'))b.setAttribute('aria-pressed',String(b.dataset.character===id));
-  description.replaceChildren(E('strong',s(c.name)),E('p',s(c.role),{class:'quiet'}));
+  description.replaceChildren(E('p',t('appearance'),{class:'eyebrow'}),E('strong',s(c.name)),E('p',s(c.role),{class:'quiet'}),E('p',c.locator,{class:'quiet'}));
   if(c.evidence)description.append(E('p',t('pinnedParagraph')+': '+c.evidence.paragraph,{class:'quiet','data-evidence-paragraph':c.evidence.paragraph}));
-  description.append(E('a',t('commentary')+' ↗',{href:choice.sources.find(x=>x.kind===c.source).url,target:'_blank',rel:'noopener noreferrer'}));paint();
+  description.append(E('p',t('roleScope'),{class:'quiet'}),E('p',t('identityScope'),{class:'quiet'}),E('a',t('commentary')+' ↗',{href:choice.sources.find(x=>x.kind===c.source).url,target:'_blank',rel:'noopener noreferrer'}));paint();
  }
  const controls=E('div',null,{class:'buttons'});for(const p of m.characters)controls.append(click(s(p.name),()=>choose(p.id),{'aria-pressed':'false','data-character':p.id}));
  const description=E('div',null,{'aria-live':'polite',class:'read-section'});
@@ -169,15 +181,99 @@ function atlas(){
  }
  target.replaceChildren(toolbar,stage);paint();if(character&&m.characters.some(x=>x.id===character))choose(character);
 }
-function draw(){decorate();catalogue();reader();atlas();}
+function drawFilters(all){
+ const region=$('#filters');
+ if(region.dataset.language===lang)return;
+ region.dataset.language=lang;
+ const toggle=(key,label)=>click(t(label),function(){filters[key]=!filters[key];this.setAttribute('aria-pressed',String(filters[key]));catalogue();},{'aria-pressed':String(filters[key])});
+ const selectFilter=(key,label,options)=>{
+  const el=E('select',null,{'aria-label':t(label)});
+  for(const [v,n] of options)el.append(E('option',n,{value:v}));
+  el.value=filters[key];el.onchange=()=>{filters[key]=el.value;catalogue();};return el;
+ };
+ const chars=all.flatMap(x=>x.characters.map(c=>[c.id,s(c.name)+' · '+x.id.toUpperCase()]));
+ region.replaceChildren(toggle('pinned','onlyPinned'),toggle('animal','animals'),selectFilter('length','allLengths',[['',t('allLengths')],['short',t('short')],['long',t('long')]]),selectFilter('character','allCharacters',[['',t('allCharacters')],...chars]));
+}
+function feature(){
+ const featured=readLocator('ja12',corpus.stories)??corpus.stories[0];
+ const badges=E('div',null,{class:'feature-badges'});
+ for(const k of ['verifiedVerse','verifiedComment','crosswalk'])badges.append(E('span',t(k),{class:'stamp'}));
+ const source=featured.sources.find(x=>x.kind==='pali');
+ const preview=s(featured.familyExcerpt??featured.summaries).split(/(?<=\.)\s+/u).slice(0,2).join(' ');
+ const progress=E('progress',null,{value:report.verified_stories,max:550,'aria-label':t('verified')});
+ const caption=linkFor(featured,t('featuredCTA'));caption.className='primary';
+ $('#featured').replaceChildren(E('p',t('featured'),{class:'feature-kicker'}),E('h2',s(featured.title)),E('p',featured.title.pi,{class:'pali-name',lang:'pi-Latn'}),badges,
+ E('p',t('pilotSummary'),{class:'feature-kicker feature-summary-label'}),E('p',preview,{class:'featured-summary'}),E('blockquote',featured.verse.segments.slice(0,2).map(v=>v.text.trim()).join('\n'),{lang:'pi-Latn',class:'stanza-preview'}),
+ E('code',source.sha256.slice(0,12)+' · '+featured.verse.ref,{class:'quiet'}),E('div',null,{class:'manuscript-actions'}));
+ $('#featured .manuscript-actions').append(caption,E('div',report.verified_stories+' / 550 · '+t('verified'),{class:'quiet'}),progress);
+ const seen=new Map(corpus.stories.flatMap(x=>x.themes).map(x=>[x.id,x]));
+ $('#virtue-grid').replaceChildren(...[...seen.values()].map(v=>click(s(v),()=>{theme=v.id;catalogue();location.hash='library';$('#themes button[aria-pressed=true]')?.focus();})));
+ $('#family-nav').onclick=ev=>{ev.preventDefault();select(corpus.stories.find(x=>x.familyExcerpt)?.id??featured.id);};
+ drawSky(featured);
+}
+function drawSky(featured){
+ const target=$('#astrolabe');target.setAttribute('aria-label',t('knowledge'));
+ const choice=readLocator(selected,corpus.stories)??featured, m=constellation(choice,corpus,sky);
+ const nodes=m.nodes;const detail=E('div',null,{class:'sky-evidence','aria-live':'polite'});
+ const graph=N('svg',{viewBox:'0 0 540 470',class:'sky-wheel','aria-label':t('knowledge'),role:'group'});
+ const C={x:270,y:230},ring=N('g',{class:'sky-rings','aria-hidden':'true'});
+ for(const r of [43,88,128,167,196,206])ring.append(N('circle',{cx:C.x,cy:C.y,r}));
+ for(let i=0;i<108;i++){const a=i*Math.PI/54,r=i%9===0?196:201;ring.append(N('line',{x1:C.x+Math.cos(a)*r,y1:C.y+Math.sin(a)*r,x2:C.x+Math.cos(a)*206,y2:C.y+Math.sin(a)*206}));}
+ for(let i=0;i<12;i++){const a=i*Math.PI/6;ring.append(N('text',{x:C.x+Math.cos(a)*220,y:C.y+Math.sin(a)*220+4},'✦'));}
+ graph.append(ring);
+ const points=nodes.slice(1).map((n,i)=>{
+  const a=-Math.PI/2+i*Math.PI*2/(nodes.length-1), r=(n.kind==='virtue'?124:167)*sky.zoom;
+  const x=C.x+Math.cos(a)*r,y=C.y+Math.sin(a)*r*(sky.depth?.70:1);
+  return {n,x,y};
+ });
+ for(const p of points){
+  const e=m.edges.find(x=>x.target===p.n.key), path=N('path',{d:`M ${C.x} ${C.y} Q ${(C.x+p.x)/2+17} ${(C.y+p.y)/2-17} ${p.x} ${p.y}`,class:'sky-edge '+e.type});
+  path.append(N('title',{},t(e.type==='commentary_appearance'?'appearance':e.type==='editorial_theme'?'editorial':'related')));graph.append(path);
+ }
+ const choose=(n)=>{
+  sky.active=n.key;
+  const row=verified.get(n.story.id);
+  detail.replaceChildren(E('p',t(n.kind==='character'?'appearance':n.kind==='virtue'?'editorial':'featured'),{class:'eyebrow'}),E('strong',s(n.name)));
+  if(n.character){detail.append(E('p',s(n.character.role)),E('small',n.character.evidence?t('pinnedParagraph')+' '+n.character.evidence.paragraph:t('storyLevel')));}
+  else detail.append(E('small',row.source_receipts+' '+t('receipts')+' · '+row.paragraph_pinned_appearances+' '+t('pins')));
+  detail.append(linkFor(n.story,t('read')));
+  for(const el of graph.querySelectorAll('[data-sky-node]'))el.setAttribute('aria-pressed',String(el.dataset.skyNode===n.key));
+ };
+ for(const {n,x,y} of [...points,{n:nodes[0],...C}]){
+  const el=N('g',{class:'sky-node '+n.kind,role:'button',tabindex:'0','aria-label':s(n.name),'data-sky-node':n.key,transform:`translate(${x},${y})`});
+  el.append(N('circle',{r:n===nodes[0]?28:13}),N('text',{y:5},n===nodes[0]?n.story.id.toUpperCase():n.kind==='virtue'?'❖':n.kind==='character'?'✦':'◈'),N('title',{},s(n.name)));
+  el.onclick=()=>choose(n);el.onfocus=()=>choose(n);el.onpointerenter=()=>choose(n);
+  el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();choose(n);}};
+  graph.append(el);
+ }
+ // SVG typography is redundant with exact names in the keyboard controls and evidence card.
+ // Keep the named near ring legible; related stories have exact labels in the keyed list.
+ const labels=N('g',{class:'sky-labels','aria-hidden':'true'});
+ for(const {n,x,y} of points.filter(p=>p.n.kind!=='story')){
+  const above=y<C.y,dy=above?-22:24;
+  const label=N('text',{x,y:y+dy,class:'sky-label '+n.kind},s(n.name));
+  const full=N('title',{},s(n.name));label.append(full);labels.append(label);
+ }
+ labels.append(N('text',{x:C.x,y:C.y+45,class:'sky-label sky-core-label'},s(nodes[0].name)));
+ graph.append(labels);
+ const keys=E('div',null,{class:'buttons sky-controls','aria-label':t('viewOptions')});
+ for(const key of ['stories','characters','virtues'])keys.append(click(t(key),()=>{sky[key]=!sky[key];drawSky(featured);target.querySelector('[data-sky-control="'+key+'"]')?.focus();},{'aria-pressed':String(sky[key]),'data-sky-control':key}));
+ for(const [key,label,action] of [['depth',t(sky.depth?'flat':'depth'),()=>sky.depth=!sky.depth],['zoom',t('zoom'),()=>sky.zoom=sky.zoom===1?.76:1]])keys.append(click(label,()=>{action();drawSky(featured);target.querySelector('[data-sky-control="'+key+'"]')?.focus();},{'aria-pressed':String(key==='depth'?sky.depth:sky.zoom!==1),'data-sky-control':key}));
+ const legend=E('ul',null,{class:'sky-legend'});for(const [k,label] of [['commentary_appearance','appearance'],['editorial_theme','editorial'],['shared_editorial_theme','related']])legend.append(E('li',t(label),{class:k}));
+ const fallback=E('details',null,{class:'sky-list'});fallback.append(E('summary',t('flat')));
+ for(const n of nodes)fallback.append(click(s(n.name),()=>choose(n)));
+ target.replaceChildren(E('p',t('knowledge'),{class:'eyebrow sky-title'}),graph,detail,legend,keys,fallback);
+ choose(nodes.find(n=>n.key===sky.active)??nodes[0]);
+}
+function draw(){decorate();catalogue();reader();atlas();feature();}
 $('#mode').onclick=()=>{dark=!dark;safeSet('color',dark?'dark':'light');decorate();};
 $('#lang').onclick=()=>{lang=lang==='si'?'en':'si';safeSet('language',lang);const u=new URL(location.href);u.searchParams.set('lang',lang);history.replaceState({},'',u);if(corpus)draw();else decorate();};
 $('#query').oninput=()=>{if(corpus)catalogue();};
 window.addEventListener('popstate',()=>{if(corpus){const v=new URL(location.href).searchParams.get('lang');if(v==='si'||v==='en')lang=v;applyUrl();draw();}});
 decorate();
 try{
- const r=await fetch('./stories.json');if(!r.ok)throw Error('Story data unavailable');
- corpus=validateCorpus(await r.json());applyUrl();draw();
+ const [r,v]=await Promise.all([fetch('./stories.json'),fetch('./verification_report.json')]);if(!r.ok||!v.ok)throw Error('Story data or verification report unavailable');
+ corpus=validateCorpus(await r.json());report=await v.json();verified=bindVerification(corpus,report);applyUrl();draw();
 }catch(error){
  $('#status').textContent=t('error');$('#status').setAttribute('role','alert');console.error(error.message);
 }

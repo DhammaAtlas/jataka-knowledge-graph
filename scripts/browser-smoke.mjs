@@ -27,6 +27,18 @@ await command('Emulation.setDeviceMetricsOverride',{width:1440,height:900,device
 await command('Page.navigate',{url:origin});
 await wait("document.querySelectorAll('.card').length>=3");
 assert.equal(await evalJS("document.documentElement.lang"),'si');
+const audit=await(await fetch(new URL('verification_report.json',origin))).json();
+assert.equal(await evalJS("Number(document.querySelector('.manuscript progress').value)"),audit.verified_stories);
+assert.equal(await evalJS("document.querySelectorAll('.views a').length"),5);
+assert.ok(await evalJS("document.querySelectorAll('.sky-node').length>1"));
+await evalJS("document.querySelector('.sky-node.character').focus()");
+await command('Input.dispatchKeyEvent',{type:'keyDown',key:'Enter',code:'Enter',windowsVirtualKeyCode:13,nativeVirtualKeyCode:13});
+assert.ok(await evalJS("document.querySelector('.sky-node.character[aria-pressed=true]')&&document.querySelector('.sky-evidence a').href.includes('story=ja12')"));
+await evalJS("document.querySelector('[data-sky-control=characters]').click()");
+assert.equal(await evalJS("document.querySelectorAll('.sky-node.character').length"),0);
+await evalJS("document.querySelector('[data-sky-control=characters]').click()");
+assert.ok(await evalJS("document.querySelectorAll('.sky-node.character').length>0"));
+
 assert.ok(await evalJS('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));
 await evalJS("document.querySelector('#query').value='Apannaka';document.querySelector('#query').dispatchEvent(new Event('input'));");
 await wait("document.querySelectorAll('.card').length===1");
@@ -60,6 +72,9 @@ await wait("document.querySelector('#reader blockquote small')?.textContent==='j
 assert.ok(await evalJS('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));
 assert.ok(await evalJS("document.querySelector('#reader .catalog-code').textContent.includes('016')"));
 assert.equal(await evalJS('document.querySelectorAll("#graph-list button").length'),4);
+assert.ok(await evalJS("document.querySelector('.astrolabe').getBoundingClientRect().top>=document.querySelector('.manuscript').getBoundingClientRect().bottom"));
+assert.ok(await evalJS("document.querySelector('#reader .reading-lanes>.reading')&&document.querySelector('#reader .witness')"));
+
 await evalJS("document.querySelector('.atlas-toolbar > button').click()");
 assert.equal(await evalJS("document.querySelector('#graph svg').dataset.atlasView"),'perspective');
 assert.ok(await evalJS('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));
