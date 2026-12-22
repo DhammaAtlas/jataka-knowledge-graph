@@ -342,11 +342,11 @@ function rail(featured){
   range.setAttribute('aria-valuetext',id.number+' '+id.title);title.textContent=id.number+' / 550';
   const first=Math.max(0,Math.min(n-4,543));
   tray.replaceChildren(...slots.slice(first,first+7).map(slot=>{
-   const entry=coverIdentity(slot,lang),name=entry.number+' · '+entry.title;
+   const entry=coverIdentity(slot,lang),name=entry.number+' · '+entry.title.replace(/^\d{3}\s+/,'');
    const b=click(null,()=>open(slot),{'data-volume':slot.number,'aria-current':slot.number===n,class:slot.story?'ready':'pending',title:name});
-   b.append(E('i',null,{'aria-hidden':true}),E('span',name),E('small',slot.story?t('read'):(si?'පෝලිමේ':'Queued')));return b;
+   b.append(E('i',null,{'aria-hidden':true}),E('span',name),E('small',slot.story?(si?'සත්‍යාපිතයි':'Verified'):(si?'පෝලිමේ':'Queued')));return b;
   }));
-  const current=tray.querySelector('[aria-current=true]');tray.scrollLeft=current.offsetLeft-(tray.clientWidth-current.offsetWidth)/2;
+  const current=tray.querySelector('[aria-current=true]');tray.scrollLeft=current.offsetLeft-Math.floor(tray.clientWidth/(2*(current.offsetWidth+12)))*(current.offsetWidth+12)-12;
  };
  range.oninput=paint;
  bar.append('001',range,'550',title,click(si?'තෝරන්න →':'Select →',()=>open(slots[Number(range.value)-1])));
@@ -378,11 +378,11 @@ function feature(){
  cover.onclick=()=>{if(!swiped)select(featured.id);};
  stage.append(cover,E('p',featured.id==='ja28'?(si?'කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රයකි':'AI illustration · not historical evidence'):(si?'අලංකරණ කවරය':'Decorative cover'),{class:'hero-cover-note'}));
  const info=E('div',null,{class:'featured-info'});
- info.append(E('h1',t('museumTitle'),{id:'hero-title'}));
+ info.append(E('h1',(si?'පන්සිය පනස් ජාතක පොත':'PANSIYA PANAS JĀTAKA')+' · '+identity.number,{id:'hero-title'}));
  const receipt=featured.sources.find(x=>x.kind==='pali');
- badges.lastChild.replaceWith(E('a','SHA-256 · '+receipt.sha256.slice(0,8),{class:'stamp',href:receipt.url,title:receipt.sha256,target:'_blank',rel:'noopener'}));
+ badges.lastChild.replaceWith(E('a','SHA-256 · '+receipt.sha256.slice(0,8)+'…',{class:'stamp',href:receipt.url,target:'_blank',rel:'noopener'}));
  $('#totals').textContent='✓ '+(si?'සත්‍යාපිත කතා ':'Verified stories ')+report.verified_stories+' / 550 · '+(si?'පාලි පාඨ ඛණ්ඩ ':'Pāli segments ')+report.exact_pali_segments+' · '+(si?'මූලාශ්‍ර ':'Sources ')+report.source_receipts;
- info.append(E('p',t('featured')+' · '+identity.number,{class:'feature-kicker'}),E('h2',name),E('p',featured.title.pi,{class:'pali-name',lang:'pi-Latn'}),badges,
+ info.append(E('h2',name),E('p',featured.title.pi,{class:'pali-name',lang:'pi-Latn'}),badges,
  E('p',t('pilotSummary'),{class:'feature-kicker feature-summary-label'}),E('p',preview,{class:'featured-summary'}));
  const row=E('div',null,{class:'featured-book-row'});row.append(stage,info);
  const actions=E('div',null,{class:'manuscript-actions'});
@@ -390,13 +390,13 @@ function feature(){
  const prev=click('← '+(si?'පෙර කතාව':'Previous book'),()=>browse(-1),{'data-hero-nav':'prev'}),next=click((si?'ඊළඟ කතාව':'Next book')+' →',()=>browse(1),{'data-hero-nav':'next'});
  nav.append(prev,E('small',identity.number,{class:'quiet','aria-live':'polite'}),next);
  info.append(E('p',(si?'පාලි ගාථාව':'Pāli verse')+' · '+featured.verse.text.split('\n')[0].replace(/^“/,'')+' …',{lang:'pi-Latn',class:'verse-sample'}));
- actions.append(progress,caption,click(si?'භව චාරිකාව · සසර බැඳීම් →':'Saṃsāra thread →',()=>{
+ actions.append(progress,caption,click(si?'භව චාරිකාව →':'Saṃsāra thread →',()=>{
  const panel=$('[data-thread-panel]');panel.open=true;
  const match=threads.find(x=>x.stops.some(y=>y.story.id===featured.id));
  threadId=match?.id??'';threadIndex=match?match.stops.findIndex(y=>y.story.id===featured.id):0;drawSky(featured);$('[data-thread-panel]').open=true;
  $('[data-thread-select]').focus();
  }),nav);rail(featured);
- $('#featured').replaceChildren(row,actions);
+ info.append(actions);$('#featured').replaceChildren(row);
  const seen=new Map(corpus.stories.flatMap(x=>x.themes).map(x=>[x.id,x]));
  $('#virtue-grid').replaceChildren(...[...seen.values()].map(v=>click(s(v),()=>{theme=v.id;catalogue();location.hash='library';$('#themes button[aria-pressed=true]')?.focus();})));
  $('#family-nav').onclick=ev=>{ev.preventDefault();select(corpus.stories.find(x=>x.familyExcerpt)?.id??featured.id);};
@@ -443,10 +443,23 @@ function drawSky(featured){
  const labels=N('g',{class:'sky-labels','aria-hidden':'true'});
  for(const {n,x,y} of points.filter(p=>p.n.kind!=='story')){
   const above=y<C.y,dy=above?-22:24;
-  const label=N('text',{x,y:y+dy,class:'sky-label '+n.kind},s(n.name));
+  const label=N('text',{x,y:y+dy,class:'sky-label '+n.kind},'• '+s(n.name));
   const full=N('title',{},s(n.name));label.append(full);labels.append(label);
  }
- labels.append(N('text',{x:C.x,y:C.y+45,class:'sky-label sky-core-label'},s(nodes[0].name)));
+ labels.prepend(N('text',{x:C.x,y:C.y+45,class:'sky-label sky-core-label'},'• '+s(nodes[0].name)));
+ const cullMap=()=>{
+  if(!graph.isConnected||graph.hasAttribute('hidden'))return;
+  const boxes=[],bounds=graph.getBoundingClientRect();
+  for(const el of labels.children){
+   el.style.visibility='visible';
+   const r=el.getBoundingClientRect();
+   if(!r.width||boxes.length>=(sky.zoom===1?6:9)||r.left<bounds.left||r.right>bounds.right||
+      r.top<bounds.top||r.bottom>bounds.bottom||
+      boxes.some(b=>r.left<b.right+6&&r.right+6>b.left&&r.top<b.bottom+5&&r.bottom+5>b.top))
+    el.style.visibility='hidden';
+   else boxes.push(r);
+  }
+ };
  graph.append(labels);
  const si=lang==='si';
  // One control bar; characters are a real evidence map, not fictional 3D stars.
@@ -487,6 +500,7 @@ function drawSky(featured){
  threadChoose.value=threadId;
  const threadControls=E('div',null,{class:'thread-controls'}),evidence=E('div',null,{class:'thread-evidence','aria-live':'polite','data-thread-evidence':'true'}),steps=E('div',null,{class:'thread-timeline','aria-label':si?'කතා අංක පිළිවෙළ':'Story-number order'});
  function updateJourney(){
+  for(const b of figures.children)b.setAttribute('aria-pressed',String(b.dataset.figure===threadId));
   const state=threadState(threads,threadId,threadIndex);const prev=click(si?'← පෙර කතාව':'← Previous',()=>{threadIndex--;updateJourney();},{'data-thread-prev':'true'}),next=click(si?'ඊළඟ කතාව →':'Next Life →',()=>{threadIndex++;updateJourney();},{'data-thread-next':'true'});
   prev.disabled=!state||state.step===0;next.disabled=!state||state.step===state.thread.stops.length-1;
   const focused=document.activeElement?.dataset?.threadPrev?'prev':document.activeElement?.dataset?.threadNext?'next':null;
@@ -494,7 +508,7 @@ function drawSky(featured){
   if(!state){delete journey.dataset.threadActive;skyDispose?.setThread?.(null);return;}
   threadIndex=state.step;const stop=state.stop;journey.dataset.threadActive=stop.story_id;
   evidence.append(E('p',si?'සාම්ප්‍රදායික අටුවා සමෝධානය':'Traditional Commentary Appearance',{class:'eyebrow'}),E('strong',numberOf(stop.story)+' · '+s(stop.story.title)),E('p',si?'කතා චරිතය: '+s(stop.actor.name):'Story role: '+s(stop.actor.name)),E('small',(si?'පිරික්සූ අටුවා ඡේදය ':'Pinned commentary paragraph ')+stop.paragraph+' · '+state.thread.stops.length+' '+(si?'කතා':'stories'),{'data-thread-paragraph':String(stop.paragraph)}));
-  evidence.append(E('small','SHA-256 '+stop.sha256,{class:'thread-digest'}),E('small',(si?'වෙනම කැනොනික ගාථාව: ':'Separate canonical stanza: ')+stop.story.verse.ref));
+  evidence.append(E('small','SHA-256 '+stop.sha256.slice(0,8)+'…',{class:'thread-digest'}),E('small',(si?'වෙනම කැනොනික ගාථාව: ':'Separate canonical stanza: ')+stop.story.verse.ref));
   const link=(label,url)=>E('a',label,{href:url,target:'_blank',rel:'noopener noreferrer'});
   const links=E('div',null,{class:'thread-links'});
   links.append(link(si?'අටුවා මූලාශ්‍රය ↗':'Commentary source ↗',stop.commentary.url),link(si?'පාලි ගාථාව ↗':'Canonical Pāli ↗',stop.pali.url));
@@ -508,14 +522,23 @@ function drawSky(featured){
   skyDispose?.setThread?.(state);
  }
  threadChoose.onchange=()=>{threadId=threadChoose.value;threadIndex=0;if(threadId&&!sky.stories){sky.stories=true;drawSky(featured);return;}updateJourney();};
- journey.append(threadControls,evidence,steps);
+ const figures=E('div',null,{class:'thread-figures'});
+ for(const th of threads)figures.append(click(s(th.name),()=>{
+  threadChoose.value=th.id;threadChoose.onchange();
+ },{'data-figure':th.id}));
+ journey.append(figures,threadControls,evidence,steps);
  target.replaceChildren(controls,three,graph,detail,journey,footer);
  updateJourney();
  graph.toggleAttribute('hidden',cosmosMode==='3d');three.hidden=cosmosMode==='2d';
  // Character evidence remains available through the accessible 2D map/list.
  choose(nodes.find(n=>n.key===sky.active)??nodes[0]);
+ if(cosmosMode==='2d'){
+  const resize=new ResizeObserver(cullMap);
+  resize.observe(graph);document.fonts.ready.then(cullMap);
+  skyDispose=()=>resize.disconnect();
+ }
  if(cosmosMode==='3d'){
-  mountCosmos(three,{slots:catalogueSlots(corpus.stories,catalogueData),onQueued:queued,onPreview:slot=>{const id=coverIdentity(slot,lang);tip.textContent=id.number+' · '+id.title+(si?' · පෝලිමේ':' · Queued')},stories:corpus.stories.filter(story=>verified.has(story.id)),featured,lang,showStories:sky.stories||Boolean(threadId),showVirtues:sky.virtues,zoom:sky.zoom,thread:threadState(threads,threadId,threadIndex),onOpen:id=>select(id),onHover:story=>{tip.textContent=story?numberOf(story)+' · '+s(story.title)+' · '+story.sources.length+(si?' මූලාශ්‍ර':' sources')+' · SHA-256 '+story.sources.find(x=>x.kind==='pali').sha256.slice(0,8):(si?'කතාවක් තෝරා තරුව ඔබන්න':'Choose a star to open a story');},onFailure:()=>{if(!three.isConnected)return;cosmosMode='2d';drawSky(featured);}}).then(dispose=>{if(three.isConnected){skyDispose=dispose;if(threadId)dispose.setThread?.(threadState(threads,threadId,threadIndex));}else dispose();});
+  mountCosmos(three,{slots:catalogueSlots(corpus.stories,catalogueData),onQueued:queued,onPreview:slot=>{const id=coverIdentity(slot,lang);tip.textContent=id.number+' · '+id.title+(si?' · පෝලිමේ':' · Queued')},stories:corpus.stories.filter(story=>verified.has(story.id)),featured,lang,showStories:sky.stories||Boolean(threadId),showVirtues:sky.virtues,zoom:sky.zoom,thread:threadState(threads,threadId,threadIndex),onOpen:id=>select(id),onHover:story=>{tip.textContent=story?numberOf(story)+' · '+s(story.title)+' · '+story.sources.length+(si?' මූලාශ්‍ර':' sources')+' · SHA-256 '+story.sources.find(x=>x.kind==='pali').sha256.slice(0,8)+'…':(si?'කතාවක් තෝරා තරුව ඔබන්න':'Choose a star to open a story');},onFailure:()=>{if(!three.isConnected)return;cosmosMode='2d';drawSky(featured);}}).then(dispose=>{if(three.isConnected){skyDispose=dispose;if(threadId)dispose.setThread?.(threadState(threads,threadId,threadIndex));}else dispose();});
  }
 
 }

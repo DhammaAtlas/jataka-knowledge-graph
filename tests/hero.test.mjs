@@ -20,11 +20,19 @@ test('hero navigation follows actual Sinhala catalogue order and wraps only inde
 });
 
 test('HTML label layout prioritizes active, skips rear stars and avoids collision and tooltip reserve',()=>{
- const items=Array.from({length:15},(_,i)=>({id:'ja'+i,kind:'story',active:i===0,depth:i===0?-1:i===14?-2:1+i/10,x:35+(i%4)*78,y:22+Math.floor(i/4)*47,width:68,height:24}));
- const placed=layoutLabels(items,340,270);assert.equal(placed[0].id,'ja0');assert.ok(placed.length>=5);assert.ok(placed.length<=8);assert.ok(!placed.some(p=>p.id==='ja14'));
+ const items=Array.from({length:15},(_,i)=>({id:'ja'+i,kind:'story',active:i===0,depth:i===14?-2:1+i/10,x:35+(i%4)*78,y:22+Math.floor(i/4)*47,width:68,height:24}));
+ const placed=layoutLabels(items,340,270);assert.equal(placed[0].id,'ja0');assert.ok(placed.length>=5);assert.ok(placed.length<=6);assert.ok(!placed.some(p=>p.id==='ja14'));
  for(const a of placed){assert.ok(a.x>=6&&a.y>=6&&a.x+a.w<=334&&a.y+a.h<=218);for(const b of placed.filter(b=>b!==a))assert.ok(a.x+a.w<=b.x||b.x+b.w<=a.x||a.y+a.h<=b.y||b.y+b.h<=a.y);}
  assert.ok(layoutLabels([{...items[0],x:900,y:-100}],340,270)[0].active);
 });
 test('projected titles use edition-appropriate catalogue identifier and selected language',()=>{
  const story=corpus.stories[0];assert.equal(localizedStoryLabel(story,'si'),'අංක 001'+' · '+story.title.si);assert.equal(localizedStoryLabel(story,'en'),story.id.toUpperCase()+' · '+story.title.en);
+});
+
+test('rear labels are culled even for a selected star and all kinds share the cap',()=>{
+ const items=Array.from({length:12},(_,i)=>({id:String(i),kind:i===9?'virtue':'story',depth:i===0?-1:i,active:i===0,x:40+i*80,y:80,width:43,height:20}));
+ const visible=layoutLabels(items,1100,300);
+ assert.equal(visible.length,6);
+ assert.ok(visible.every(i=>i.depth>=0));
+ assert.ok(visible.some(i=>i.kind==='virtue'));
 });
