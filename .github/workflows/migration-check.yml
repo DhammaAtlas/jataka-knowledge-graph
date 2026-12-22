@@ -1,0 +1,61 @@
+name: Verify and fast-forward imported Jataka history
+on:
+  push:
+    branches: [migration/verify-20261222]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          repository: chamarairesh1982/550-jathakatale-knowledge-grap
+          ref: 80b5240d369d128a4df82f4a2dce7a40ada0daab
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: sudo apt-get update -qq && sudo apt-get install -y poppler-utils
+      - run: node scripts/verify-sources.mjs
+      - run: git diff --exit-code -- graph/verification_report.json
+      - run: npm test
+      - run: npm run build
+      - name: Verify desktop and mobile readers
+        env:
+          JATAKA_URL: http://127.0.0.1:4198/
+          JATAKA_CDP: http://127.0.0.1:4199/
+          JATAKA_FAMILY_ID: ja7
+        run: |
+          set -euo pipefail
+          chrome=$(command -v google-chrome || command -v chromium)
+          profile=$(mktemp -d)
+          python3 -m http.server 4198 --bind 127.0.0.1 --directory dist > "$RUNNER_TEMP/jataka-http.log" 2>&1 &
+          web_pid=$!
+          "$chrome" --headless --no-sandbox --disable-dev-shm-usage --remote-debugging-port=4199 --user-data-dir="$profile" about:blank > "$RUNNER_TEMP/jataka-chrome.log" 2>&1 &
+          browser_pid=$!
+          trap 'kill "$web_pid" "$browser_pid" 2>/dev/null || true' EXIT
+          curl -fsS --retry 12 --retry-connrefused --retry-delay 1 --max-time 5 http://127.0.0.1:4199/json >/dev/null
+          node scripts/browser-smoke.mjs
+
+  sync:
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Import only the tested fast-forward to the private destination
+        run: |
+          set -eu
+          test "$GITHUB_REPOSITORY" = DhammaAtlas/jataka-knowledge-graph
+          test "$(git rev-parse HEAD)" = 4b2b17affc9035eca9918aa0f68c479d9d09d626
+          git fetch --no-tags https://github.com/chamarairesh1982/550-jathakatale-knowledge-grap.git refs/heads/main refs/heads/puskola-ja28-proofreading
+          test "$(git rev-parse FETCH_HEAD)" = 80b5240d369d128a4df82f4a2dce7a40ada0daab
+          test "$(git ls-remote https://github.com/chamarairesh1982/550-jathakatale-knowledge-grap.git refs/heads/puskola-ja28-proofreading | cut -f1)" = 80b5240d369d128a4df82f4a2dce7a40ada0daab
+          git merge-base --is-ancestor HEAD 80b5240d369d128a4df82f4a2dce7a40ada0daab
+          git push --atomic origin 80b5240d369d128a4df82f4a2dce7a40ada0daab:refs/heads/main 80b5240d369d128a4df82f4a2dce7a40ada0daab:refs/heads/puskola-ja28-proofreading
