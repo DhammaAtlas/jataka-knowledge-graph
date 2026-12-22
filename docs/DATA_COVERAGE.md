@@ -1,0 +1,77 @@
+# Jātaka Cosmos — data coverage and ongoing release log
+
+**Verified baseline: 22 December 2026.** This is the public Jātaka Cosmos project, not Tipiṭaka Cosmos. These counts come from the actual generated [verification report](../graph/verification_report.json), [catalogue](../packs/catalogue/catalogue.json), [quality metrics](QUALITY_METRICS.json) and [source register](SOURCE_REGISTER.md). A count of source records is not a count of fully verified books.
+
+## Corpus dashboard
+
+| Metric | Verified state |
+|---|---:|
+| Numbered catalogue slots (USJ witness) | 550 |
+| Separate Sinhala-script titles (temple index; one alternative source title) | 549 + 1 |
+| Independent Pāli catalogue titles | 547 |
+| Source-verified indexed story identities | 30 (5.45% of 550) |
+| Awaiting verified crosswalk/ingestion | 520 |
+| Strict title-match candidates, research-only | 84 |
+| Exact canonical Pāli segments | 126 |
+| Pinned primary source receipts | 90 |
+| Commentary-scoped character appearances | 142 |
+| Appearances linked to pinned commentary paragraphs | 131 |
+| Historical identity equivalences claimed | 0 |
+| Explicitly reviewed edition alignment | 1 |
+| Fully verified complete books | 0 |
+| Source-complete provisional full reader | 1 (JA28; four unresolved Sinhala readings) |
+| Indexed summary-only stories awaiting full reader upgrade | 29 |
+| Original JA28 Sinhala lines visually compared | 75/75 |
+| Source preparation awaiting proofreading | JA1 + JA3: 407 Sinhala OCR lines, 52 English paragraphs, 8 canonical Pāli lines |
+
+All 550 catalogue rows are discoverable, but only 30 can open a source-linked story. Catalogue titles are not interchangeable identity proof. The 84 strict title candidates are unverified and not published as verified crosswalks.
+
+## Per-story verified counts
+| Pāli story ID | Sinhala catalogue number | Pāli segments | Source receipts | Commentary appearances | Paragraph-pinned appearances |
+|---|---:|---:|---:|---:|---:|
+| ja1 | 001 | 4 | 3 | 3 | 0 |
+| ja3 | 003 | 4 | 3 | 4 | 0 |
+| ja4 | 004 | 4 | 3 | 5 | 5 |
+| ja5 | 005 | 4 | 3 | 4 | 4 |
+| ja6 | 006 | 4 | 3 | 4 | 4 |
+| ja7 | 007 | 4 | 3 | 3 | 3 |
+| ja8 | 008 | 4 | 3 | 3 | 3 |
+| ja9 | 009 | 4 | 3 | 3 | 3 |
+| ja10 | 010 | 4 | 3 | 4 | 4 |
+| ja11 | 011 | 6 | 3 | 5 | 5 |
+| ja12 | 016 | 4 | 3 | 4 | 0 |
+| ja13 | 017 | 6 | 3 | 5 | 5 |
+| ja14 | 018 | 4 | 3 | 4 | 4 |
+| ja15 | 019 | 4 | 3 | 4 | 4 |
+| ja16 | 020 | 4 | 3 | 5 | 5 |
+| ja17 | 012 | 4 | 3 | 5 | 5 |
+| ja18 | 021 | 4 | 3 | 4 | 4 |
+| ja19 | 013 | 4 | 3 | 4 | 4 |
+| ja20 | 022 | 4 | 3 | 5 | 5 |
+| ja21 | 014 | 4 | 3 | 5 | 5 |
+| ja22 | 023 | 4 | 3 | 5 | 5 |
+| ja23 | 024 | 4 | 3 | 5 | 5 |
+| ja24 | 015 | 4 | 3 | 5 | 5 |
+| ja25 | 025 | 4 | 3 | 7 | 7 |
+| ja26 | 026 | 4 | 3 | 9 | 9 |
+| ja27 | 027 | 4 | 3 | 9 | 9 |
+| ja28 | 028 | 6 | 3 | 5 | 5 |
+| ja316 | 308 | 4 | 3 | 5 | 5 |
+| ja407 | 396 | 4 | 3 | 3 | 3 |
+| ja547 | 541 | 4 | 3 | 6 | 6 |
+
+## Provenance and design review
+
+- Sources: pinned canonical Pāli stanza references, bounded public-domain English commentary, the explicitly registered Sinhala catalogue, the 1928 facsimile and source-located review lines. See [Source register](SOURCE_REGISTER.md), [catalogue scope](CATALOGUE_SCOPE.md), [gold standard](PUSKOLA_GOLD_STANDARD.md), and [full-book preparation](FULL_BOOK_PREPARATION.md).
+- Source evidence, commentary identifications, editorial summaries, illustrations and theme links are separate. No claims of actual historic identities or historical evidence from AI art.
+- UI: [UI/UX review log](UI_UX_REVIEW_LOG.md), [heritage reader](HERITAGE_READER.md), [architecture](ARCHITECTURE.md), [ontology](ONTOLOGY.md).
+- Live UI release: [PR #2](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/2), [main CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51144733760), [Pages CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51144733796). 75 automated tests and real native browser checks; both live sites verified.
+- Remaining source work: finish the existing 29 source-text upgrades before adding new stories. Preserve source rights, exact passages, edition boundaries and any uncertainty; do not invent missing material.
+
+## How to update this log
+
+After every verified release, update the dashboard and per-story counts directly from the generated report and catalogue, reconcile QUALITY_METRICS.json, append a dated release entry (exact commit/PR, tests, deployment links, new story data or UX changes), and refresh README's snapshot. Only report source-complete or fully verified when the full_book_audit supports that claim; never equate a candidate build with deployed coverage. Keep historical entries in RUN_HISTORY.md and UI_UX_REVIEW_LOG.md. The [living UI/UX review log](UI_UX_REVIEW_LOG.md) contains the external AI review prompt.
+
+### Release history
+- 2026-12-22: 550-slot catalogue and heritage reader, 30 indexed stories and 520 queued; no corpus expansion.
+- 2026-12-22: actual StPageFlip reader physics, warm day/night palette, Three.js hero and responsive navigation shipped. Source counts and evidence unchanged. Main 9303e86e5fb503e26178e8ab2f4f8c1c0941c6be, 75 tests, CI and both production endpoints verified.

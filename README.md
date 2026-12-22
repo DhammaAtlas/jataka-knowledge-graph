@@ -2,11 +2,23 @@
 
 A Sinhala-first explorer for discovering Jātaka stories, exploring story characters, and reading the underlying sources. Traditional Sinhala catalogue numbers are kept separate from Pāli edition identifiers. Canonical Pāli verses, public-domain English commentary editions, the Sinhala catalogue, and newly written reading summaries are visibly distinguished.
 
-[Open Jātaka Cosmos](https://jataka-cosmos.laceypigeon64.chatgpt.site/)
+[Live ChatGPT Site](https://jataka-cosmos.laceypigeon64.chatgpt.site/) · [GitHub Pages](https://dhammaatlas.github.io/jataka-knowledge-graph/) · [AI review log](docs/UI_UX_REVIEW_LOG.md) · [Data coverage dashboard](docs/DATA_COVERAGE.md)
 
-The current collection has 30 verified stories, 126 exact Pāli segments, 90 primary source receipts and 142 story-scoped character appearances. 131 appearances have pinned commentary-paragraph receipts.
+## Current data coverage (22 December 2026)
 
-The manuscript reader includes a keyboard-accessible celestial astrolabe, visible localized graph labels, source receipts, story/character/virtue filters, and a flat accessible view. The production build checks report totals against the corpus, then copies the exact verification report into the public bundle. Appearance links are commentary-scoped; theme links are editorial navigation, not historical identifications or proven doctrinal causality.
+| Metric | Coverage |
+|---|---:|
+| Catalogue titles | 550 |
+| Verified story identities | 30 (5.45%) |
+| Queued catalogue slots | 520 |
+| Exact Pāli segments / pinned source receipts | 126 / 90 |
+| Story-scoped commentary appearances / paragraph pinned | 142 / 131 |
+| Fully verified complete books | 0 |
+| Source-complete provisional reader / summary-only | 1 / 29 |
+
+The [data coverage log](docs/DATA_COVERAGE.md) contains all 30 per-story rows, source scope and progress. Catalogue titles are not verified narratives.
+
+The manuscript reader includes real StPageFlip page-curl physics, a centered responsive page stage, measured automatic pagination, dual-language navigation, warm heritage day/night styling and a real Three.js story cosmos with a keyboard-accessible 2D fallback. Source receipts, story/character/virtue filters and local bookmarks remain available. The production build checks report totals against the corpus, then copies the exact verification report into the public bundle. Appearance links are commentary-scoped; theme links are editorial navigation, not historical identifications or proven doctrinal causality.
 
 ```sh
 npm test
@@ -14,7 +26,7 @@ npm run build
 python3 -m http.server --directory dist 4173
 ```
 
-Open the localhost address printed by Python. Static assets use relative URLs; deploy `dist/` only after testing, without posting raw source snapshots. No build dependencies, paid services, tracking, or sign-in. Bookmarks and preferences stay on the device.
+Open the localhost address printed by Python. Static assets use relative URLs; deploy `dist/` only after testing, without posting raw source snapshots. No npm installation required for the static build; the local MIT-vendored renderer and page-turn library need no paid services, tracking or sign-in. Bookmarks and preferences stay on the device.
 
 ```text
 Reviewed source register -> Versioned story data -> Verify shape + scope -> Static build
@@ -22,7 +34,7 @@ Reviewed source register -> Versioned story data -> Verify shape + scope -> Stat
                                       |-> Keyboard-accessible appearance graph
 ```
 
-See [Architecture](docs/ARCHITECTURE.md) and [Ontology](docs/ONTOLOGY.md). This is a verified selection, not a complete catalogue or independent translation. The optional manual 3D perspective preserves an accessible flat view; linked themes are editorial, and character links stay inside their own commentary story. Vessantara and the Wood Gatherer open with clearly marked family excerpts and a bilingual content note; the full editorial summary is optional. The Vessantara [edition registry](packs/verse-alignments.json) keeps the selected MS stanza 224 distinct from Cowell/Rouse 226. A quiz and an MCP server are not yet part of this release.
+See [Architecture](docs/ARCHITECTURE.md) and [Ontology](docs/ONTOLOGY.md). This is a 550-title verified catalogue-metadata index with a 30-story source-linked selection, not a complete independently translated corpus. The 3D hero preserves an accessible 2D view; linked themes are editorial, and character links stay inside their own commentary story. Vessantara and the Wood Gatherer open with clearly marked family excerpts and a bilingual content note; the full editorial summary is optional. The Vessantara [edition registry](packs/verse-alignments.json) keeps the selected MS stanza 224 distinct from Cowell/Rouse 226. A quiz and an MCP server are not yet part of this release.
 
 Pinned source verification: `node scripts/verify-sources.mjs` (network and Poppler `pdftotext` needed; `JATAKA_SOURCE_FIXTURES` can point to an authorized local snapshot). See [Source register](docs/SOURCE_REGISTER.md) and [verification report](graph/verification_report.json). For GitHub Pages, select GitHub Actions as the publishing source; the Pages workflow builds and tests before uploading the artifact. Report a live link only after checking the actual deployment.
 
@@ -34,3 +46,7 @@ Update: every one of the 75 Sinhala source lines has been compared against the p
 ## UI/UX and release review log
 
 See the [living UI/UX engineering and release log](docs/UI_UX_REVIEW_LOG.md) for verified changes, architecture, test and deployment links, source limitations and a reusable external design-review prompt. Future verified releases update this log with dated changes, coverage and review status.
+
+## External design review
+
+Start with the [UI/UX release review log](docs/UI_UX_REVIEW_LOG.md), [data coverage dashboard](docs/DATA_COVERAGE.md), [architecture](docs/ARCHITECTURE.md), [source register](docs/SOURCE_REGISTER.md) and [generated verifier report](graph/verification_report.json). Open the [Sinhala full-reader reference](https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja28&lang=si#reader) and a [summary-only reader](https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja3&lang=si#reader) for a truthful comparison. Every release updates the dashboard, UI/UX log, run history and verification metrics; the log includes a ready-to-use AI review brief.
