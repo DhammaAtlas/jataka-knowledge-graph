@@ -2515,6 +2515,189 @@
       }
     },
     {
+      "id": "ja17",
+      "sinhalaNumber": 12,
+      "title": {
+        "si": "මාලුත ජාතකය",
+        "pi": "Mālutajātaka",
+        "en": "The Lion, the Tiger and the Wind"
+      },
+      "themes": [
+        {
+          "id": "friendship",
+          "si": "මිත්‍රත්වය",
+          "en": "Friendship"
+        },
+        {
+          "id": "wisdom",
+          "si": "ප්‍රඥාව",
+          "en": "Wisdom"
+        }
+      ],
+      "summaries": {
+        "si": "කඳු පාමුල ගුහාවක සිංහයෙක් හා කොටියෙක් මිතුරන් ලෙස වාසය කළහ. සීතල දැනෙන්නේ සඳ අඳුරු වන අඩමාසයේ යැයි කොටියා කීවේය. සිංහයා කීවේ සඳ එළිය වැඩි වන අඩමාසයේ බවයි. දෙදෙනා අසල විසූ තවුසාගෙන් ඇසූහ. සුළඟ හමන විට අඩමාස දෙකේදීම සීතල දැනිය හැකි යැයි ඔහු පැහැදිලි කළේය. අටුවාව කියන්නේ තවුසා එසේ දෙමිතුරන් සමගි කළ බවයි.",
+        "en": "A lion and a tiger shared a cave. The tiger said it felt cold in the dark half of the lunar month. The lion said it felt cold in the bright half. They asked a hermit who lived nearby. He explained that when the wind blew, either half could feel cold, so neither friend had to lose the argument. In the commentary, his answer restores their friendship."
+      },
+      "question": {
+        "si": "මිතුරන් දෙදෙනකුට එකම දෙය වෙනස් ලෙස දැනුණොත්, දෙදෙනාගේම අත්දැකීම් පැහැදිලි කළ හැකි පොදු හේතුවක් හොයන්නේ කොහොමද?",
+        "en": "If two friends notice different things, how could you look for an explanation that makes sense of both experiences?"
+      },
+      "caveats": {
+        "si": "පාලි ගාථාවේ සුළඟත් සීතලත් ගැන කියයි. සිංහයා, කොටියා හා තවුසා ගැන විස්තරත් වැඩිහිටි භික්ෂූන් දෙදෙනාගේ රාමු කතාවත් අටුවාවෙනි. මෙය කාලගුණය පිළිබඳ පොදු නීතියක් නොවේ. සිංහල නාමාවලියේ 012 යනු පාලි Ja 17 යි; පාලි Ja 12 වෙනත් කතාවකි.",
+        "en": "The Pāli stanza connects wind and cold; the lion, tiger, hermit and older monks belong to the commentary. The story is not a general law of weather, and its traditional identifications are not verified history. Sinhala catalogue 012 is Ja 17, not Pāli Ja 12."
+      },
+      "sources": [
+        {
+          "kind": "pali",
+          "title": "SuttaCentral · Mahāsaṅgīti edition (Bilara)",
+          "url": "https://suttacentral.net/ja17/pli/ms",
+          "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja17_root-pli-ms.json",
+          "locator": "Complete four-line stanza ja17:1.1–1.4, excluding closing line ja17:2.1.",
+          "license": "CC0-1.0",
+          "sha256": "428f1fa4278a21fe3637c98c2a7e4733b7d8104cf0ceca40394516285ae52b23"
+        },
+        {
+          "kind": "commentary",
+          "title": "Robert Chalmers (trans.), The Jātaka I (1895), SuttaCentral 2016 archive",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja17.html",
+          "pin_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja17.html",
+          "locator": "Chalmers I, story 17; archive English waypoint 51 and Pāli waypoints 165–166.",
+          "license": "1895 English translation: public domain. Archived witness linked, not reproduced.",
+          "fingerprint": "sc2016-story-content-v1",
+          "archive_title": "17. Maluta Jātaka",
+          "archive_pali_markers": [
+            165,
+            166
+          ],
+          "archive_english_markers": [
+            51
+          ],
+          "archive_paragraph_count": 8,
+          "sha256": "265d140d092d9ac596061cf75fbd827ce2f195cf47275545e048b604e7b2e1cf"
+        },
+        {
+          "kind": "sinhala_catalog",
+          "title": "University of Sri Jayewardenepura · Pansiyapanas Jātaka index",
+          "url": "https://dr.lib.sjp.ac.lk/handle/123456789/2162",
+          "pin_url": "https://www.sjp.ac.lk/buddhism/download-buddhist-555-jathaka-katha-free-pdf/",
+          "locator": "University index no. 012, Malutha Jathakaya",
+          "license": "Link-only: modern Sinhala edition and scan redistribution rights unverified.",
+          "sha256": "3cc3079d0fc14e5ffa1486724f0f027ff1508dae9ad0777fb668852f9195f169",
+          "fingerprint": "usj-catalogue-row-v1"
+        }
+      ],
+      "characters": [
+        {
+          "id": "lion-ja17",
+          "name": {
+            "si": "සිංහයා",
+            "en": "The lion"
+          },
+          "role": {
+            "si": "සඳ එළිය වැඩි වන අඩමාසයේ සීතල දැනේ යැයි කියයි.",
+            "en": "Thinks it is cold in the bright half of the lunar month."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 17, archived commentary paragraph 5.",
+          "evidence": {
+            "paragraph": 5,
+            "sha256": "8ae4dcadd874f462ed7414424d40f3c2f4df83f9bba283501454e07afc3ab264"
+          }
+        },
+        {
+          "id": "tiger-ja17",
+          "name": {
+            "si": "කොටියා",
+            "en": "The tiger"
+          },
+          "role": {
+            "si": "සඳ අඳුරු වන අඩමාසයේ සීතල දැනේ යැයි කියයි.",
+            "en": "Thinks it is cold in the dark half of the lunar month."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 17, archived commentary paragraph 5.",
+          "evidence": {
+            "paragraph": 5,
+            "sha256": "8ae4dcadd874f462ed7414424d40f3c2f4df83f9bba283501454e07afc3ab264"
+          }
+        },
+        {
+          "id": "hermit-ja17",
+          "name": {
+            "si": "තවුසා",
+            "en": "The hermit"
+          },
+          "role": {
+            "si": "මිතුරන් දෙදෙනා අතර සමගිය ඇති කරයි.",
+            "en": "Makes peace between the two friends."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 17, archived commentary paragraph 7.",
+          "evidence": {
+            "paragraph": 7,
+            "sha256": "efb44777dcac68711e59509cc4f706dd0578e9d26756daa64878f3696937bc37"
+          }
+        },
+        {
+          "id": "elder-dark-ja17",
+          "name": {
+            "si": "අඳුර ලෙස හැඳින්වූ තෙරුන්",
+            "en": "Elder Dark"
+          },
+          "role": {
+            "si": "රාමු කතාවේ අඳුරු අඩමාසය ගැන අදහස දක්වයි.",
+            "en": "In the framing story, argues for the dark half of the month."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 17, archived commentary paragraph 1.",
+          "evidence": {
+            "paragraph": 1,
+            "sha256": "fded8dedba6527d8d33bf99311a909ad0c84466b04f4cc300a41065dd3e0de2e"
+          }
+        },
+        {
+          "id": "elder-light-ja17",
+          "name": {
+            "si": "එළිය ලෙස හැඳින්වූ තෙරුන්",
+            "en": "Elder Light"
+          },
+          "role": {
+            "si": "රාමු කතාවේ එළිය වැඩි අඩමාසය ගැන අදහස දක්වයි.",
+            "en": "In the framing story, argues for the bright half of the month."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 17, archived commentary paragraph 1.",
+          "evidence": {
+            "paragraph": 1,
+            "sha256": "fded8dedba6527d8d33bf99311a909ad0c84466b04f4cc300a41065dd3e0de2e"
+          }
+        }
+      ],
+      "verse": {
+        "ref": "ja17:1.1",
+        "segments": [
+          {
+            "ref": "ja17:1.1",
+            "text": "“Kāḷe vā yadi vā juṇhe, "
+          },
+          {
+            "ref": "ja17:1.2",
+            "text": "yadā vāyati māluto; "
+          },
+          {
+            "ref": "ja17:1.3",
+            "text": "Vātajāni hi sītāni, "
+          },
+          {
+            "ref": "ja17:1.4",
+            "text": "ubhotthamaparājitā”ti. "
+          }
+        ],
+        "text": "“Kāḷe vā yadi vā juṇhe,\nyadā vāyati māluto;\nVātajāni hi sītāni,\nubhotthamaparājitā”ti.",
+        "scope": "selected_complete_stanza"
+      }
+    },
+    {
       "id": "ja316",
       "sinhalaNumber": 308,
       "title": {

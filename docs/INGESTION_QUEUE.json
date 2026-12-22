@@ -165,6 +165,16 @@
       "source_receipts": 3,
       "paragraph_pinned_appearances": 5,
       "review_note": "Literal USJ 020. The young deer escapes; do not merge the appearances or the outcome with Ja 15. Canonical stanza and commentary frame kept separate."
+    },
+    {
+      "id": "ja17",
+      "status": "source_verified",
+      "title": "Mālutajātaka",
+      "sinhala_catalog_no": 12,
+      "exact_pali_segments": 4,
+      "source_receipts": 3,
+      "paragraph_pinned_appearances": 5,
+      "review_note": "USJ literal 012; 021 is a different story. Distinguish canonical Ja 12 (USJ 016) and keep traditional identifications commentary-scoped."
     }
   ]
 }

@@ -134,3 +134,8 @@ The historical WisdomLib URLs, normalized fingerprints and paragraph pins remain
 - [Mahāsaṅgīti Pāli Ja 16](https://suttacentral.net/ja16/pli/ms), exact complete stanza 1.1–1.4; chapter headings and colophon excluded.
 - [Chalmers I, story 16](https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja16.html), sixteen exact normalized paragraphs; archive markers English 48–50 and Pāli 161–164. Paragraphs 1, 11 and 15 (one-based) support the five appearances. Paragraph 16 records the traditional identifications, not historical identities. The verse does not narrate the entire escape or the lodging episode.
 - [USJ Sinhala catalogue row 020](https://dr.lib.sjp.ac.lk/handle/123456789/2170), literal “020 Thipallaththa miga Jathakaya”; metadata linked, scan not redistributed. Ja 15 and Ja 16 are different stories despite related plot elements.
+
+### Māluta (Ja 17 / Sinhala 012)
+- [Mahāsaṅgīti Pāli Ja 17](https://suttacentral.net/ja17/pli/ms), complete stanza 1.1–1.4; headings and colophon excluded.
+- [Chalmers I, story 17](https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja17.html), eight normalized archive paragraphs, English waypoint 51 and Pāli waypoints 165–166. Paragraphs 1, 5 and 7 pin the five appearances. Paragraph 8 contains the traditional identifications; no shared historical identity is asserted.
+- [USJ Sinhala catalogue row 012](https://dr.lib.sjp.ac.lk/handle/123456789/2162), literal “012 Malutha Jathakaya”; scan linked only. USJ 021 is a different story, and canonical Ja 12 is USJ 016.
