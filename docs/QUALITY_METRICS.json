@@ -265,7 +265,7 @@
       }
     },
     "ja789_batch": {
-      "status": "local_candidate_pending_exact_ci_and_live_verification",
+      "status": "verified_main_and_live_release",
       "stories": {
         "ja7": {
           "audit_path": "packs/source-reviews/ja7-row-ledger.json",
@@ -348,7 +348,30 @@
         "new_paragraph": 12,
         "evidence_hash_unchanged": true
       },
-      "base_commit": "59382b0373f5e5130a825837db5fd24f40fcd518"
+      "base_commit": "59382b0373f5e5130a825837db5fd24f40fcd518",
+      "release": {
+        "commit": "66d63d23b53e636646fd226cf7b5d82260c69305",
+        "tree": "02bf36f8cabe93d66cec34791d13936e429f681c",
+        "pr": 8,
+        "tests_passed": 95,
+        "feature_ci": 51178972457,
+        "pr_ci": 51178981254,
+        "main_ci": 51179287339,
+        "pages_ci": 51179287340,
+        "main_ci_attempt": 3,
+        "pages_ci_attempt": 2,
+        "pages_verified_urls": 36,
+        "site_version": 38,
+        "site_source": "2513b42aee036de39729e9cd75a8570b35b59b01",
+        "site_version_id": "appgprj_6b28e49e6fec8191976c976419363f86~appgver_d49b5ba629188191be41c331b3d2dcd3",
+        "site_deployment": "appgdep_6b2af2969f90819184c7a4fccb2efc25",
+        "site_verified_urls": 36,
+        "site_html_hosting_script_normalizations": 2,
+        "static_manifest_sha256": "07d76d6d04523dfea8f96449eca293d3cfdafc5708bc24876e66a9b1cb3e1ccc",
+        "verification_report_sha256": "af2babb1fb8aaf43136959f8dfd0d661d72261286d2959b8a7309dfed47a79d0",
+        "paragraph_pinned_appearances": 134,
+        "exact_locator_regression": "bounded and archived templates, mismatch fail-safe, JA7 12 in en/si"
+      }
     }
   },
   "stage_1_release": {

@@ -24,11 +24,14 @@
 | Original JA28 Sinhala lines visually compared | 75/75 |
 | Released source preparation awaiting proofreading | JA1 + JA3: 407 Sinhala OCR rows, 52 English paragraphs, 8 canonical Pāli lines |
 | Released source-audit batch coverage (not reader-ready) | JA4 + JA5 + JA6: 588 further Sinhala OCR rows, 87 English paragraphs, 12 canonical Pāli lines, 15 nonverse keys |
-| Cumulative visual audit coverage across five audited stories | 995 rows: 250 provisional, 711 uncertain, 26 non-narrative, 8 edition boundaries; 0 certified transcription rows |
+| Cumulative visual audit coverage across eight audited stories | 1,166 rows: 304 provisional, 811 uncertain, 37 non-narrative, 14 edition boundaries; 0 certified transcription rows |
 | Cumulative exact witness checks across five audited stories | 139 English paragraphs, 20 canonical Pāli lines, 26 nonverse keys |
 | JA4 visual triage (verified metadata release) | 314/314: 93 provisional, 209 uncertain, 10 nontext, 2 boundaries |
 | JA5 visual triage (verified metadata release) | 116/116: 25 provisional, 86 uncertain, 3 nontext, 2 boundaries |
 | JA6 visual triage (verified metadata release) | 158/158: 18 provisional, 136 uncertain, 2 nontext, 2 boundaries |
+| JA7 visual triage (verified audit) | 74/74: 19 provisional, 51 uncertain, 2 nontext, 2 boundaries |
+| JA8 visual triage (verified audit) | 27/27: 11 provisional, 13 uncertain, 1 nontext, 2 boundaries |
+| JA9 visual triage (verified audit) | 70/70: 24 provisional, 36 uncertain, 8 nontext, 2 boundaries |
 | JA1 full visual row triage (not reader) | 310/310 inspected; 89 provisional, 210 uncertain, 9 nontext, 2 edition boundaries; 0 certified |
 | JA3 provisional visual comparison (audit, not reader) | 97/97 OCR rows inspected; 25 provisionally supported, 70 uncertain, 2 nontext; 0 certified transcription rows |
 
@@ -86,4 +89,4 @@ After every verified release, update the dashboard and per-story counts directly
 - 2026-12-22: 550-slot catalogue and heritage reader, 30 indexed stories and 520 queued; no corpus expansion.
 - 2026-12-22: actual StPageFlip reader physics, warm day/night palette, Three.js hero and responsive navigation shipped. Source counts and evidence unchanged. Main 9303e86e5fb503e26178e8ab2f4f8c1c0941c6be, 75 tests, CI and both production endpoints verified.
 
-**JA7–JA9 source-audit candidate (not reader-ready; release gates pending):** [JA7](JA7_SOURCE_REVIEW.md), [JA8](JA8_SOURCE_REVIEW.md), [JA9](JA9_SOURCE_REVIEW.md) add 171 visually triaged rows: 54 provisional, 100 uncertain, 11 nontext, six edition boundaries; zero certified. Including prior JA1/3/4/5/6 audits, cumulative visual triage is 1,166 rows (304 provisional, 811 uncertain, 37 nontext, 14 boundaries), 169 English commentary paragraphs, 32 canonical Pāli verse and 41 nonverse IDs. All eight remain summary-only. One display-only JA7 locator correction (paragraph 11 to exact structured pin 12) changes no receipt hash or character scope.
+**JA7–JA9 verified source-audit and citation-display release ([PR #8](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/8), not reader-ready):** [JA7](JA7_SOURCE_REVIEW.md), [JA8](JA8_SOURCE_REVIEW.md), [JA9](JA9_SOURCE_REVIEW.md) add 171 visually triaged rows: 54 provisional, 100 uncertain, 11 nontext, six edition boundaries; zero certified. Including prior JA1/3/4/5/6 audits, cumulative visual triage is 1,166 rows (304 provisional, 811 uncertain, 37 nontext, 14 boundaries), 169 English commentary paragraphs, 32 canonical Pāli verse and 41 nonverse IDs. All eight remain summary-only. One display-only JA7 locator correction (paragraph 11 to exact structured pin 12) changes no receipt hash or character scope.
