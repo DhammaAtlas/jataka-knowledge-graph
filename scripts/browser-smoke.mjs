@@ -428,6 +428,8 @@ assert.equal(await evalJS("document.querySelector('#puskola-book').dataset.scene
 await evalJS("document.querySelector('#lang').click()");
 assert.equal(await evalJS("document.querySelector('#puskola-book').dataset.scene"),'care');
 assert.ok(await evalJS("document.querySelector('.puskola-paragraph').textContent.includes('ගව')"));
+assert.equal(await evalJS("document.querySelectorAll('[data-proof-status=uncertain]').length"),1);
+assert.ok(await evalJS("document.querySelector('.puskola-proof-alert').textContent.includes('137')"));
 await evalJS("document.querySelector('#puskola-book select').value='4';document.querySelector('#puskola-book select').dispatchEvent(new Event('change'))");
 assert.ok(await evalJS("document.querySelector('.puskola-verse').textContent.includes('Manuññameva')"));
 assert.ok(await evalJS('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));

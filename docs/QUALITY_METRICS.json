@@ -19,10 +19,18 @@
     "unique_ai_illustrations": 4,
     "complete_english_paragraphs": 8,
     "sinhala_source_lines": 75,
+    "sinhala_visually_compared_lines": 75,
+    "sinhala_unresolved_lines": [
+      "137:21",
+      "137:23",
+      "137:37",
+      "138:13"
+    ],
+    "sinhala_review_sha256": "2d5ef47fdf5ee2f38bb43c0db51ab3669dc695a1b09eee8ad010272b999c4bdf",
     "canonical_pali_lines": 6,
     "directed_commentary_links": 5,
     "editorial_thematic_links": 2,
-    "source_scope": "Sinhala original PDF pages 137–139, printed 71–73, complete source boundaries. Unicode transcription provisional; no claim of full proofread verification.",
+    "source_scope": "Sinhala original PDF pages 137–139, printed 71–73, complete source boundaries. All 75 narrative rows visually compared at 280 DPI; four source readings unresolved. No claim of full proofread verification.",
     "sinhala_ocr_rows_sha256": "d980da379422806ff89adf66f63332602ffe62342c982348c0ae953fbc3a0701"
   }
 }

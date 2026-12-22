@@ -127,3 +127,5 @@
 .narrative-edge{fill:none;stroke:#c79a51;stroke-width:2;stroke-opacity:.82;stroke-dasharray:6 3;pointer-events:stroke}
 .narrative-receipt{padding:.55rem 0;border-top:1px solid var(--line,#ad895b)}
 .narrative-receipt button{display:block;margin-top:.4rem}
+
+.puskola-proof-alert{border-inline-start:3px solid var(--rule);background:#a9844f18;padding:.7rem 1rem;margin:1rem 0;font-size:.86em;line-height:1.65}.puskola-proof-alert p{margin:.4rem 0}.puskola-proof-row{padding:.45rem 0;border-bottom:1px solid var(--rule);font-size:.88em}.puskola-proof-row p{margin:.25rem 0}.puskola-proof-row[data-proof-status=uncertain]{border-inline-start:3px solid var(--rule);padding-inline-start:.5rem}

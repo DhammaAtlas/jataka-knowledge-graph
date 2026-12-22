@@ -609,7 +609,7 @@
         "needs_manual_review"
       ],
       "text_status": {
-        "si": "complete_source_facsimile_provisional_unicode",
+        "si": "complete_source_facsimile_visually_compared_four_unresolved_lines",
         "en": "complete_1895_source_verified",
         "pi": "exact_selected_complete_stanza"
       }
