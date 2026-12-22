@@ -164,3 +164,8 @@ The Ja 547 English alignment checks the named Ancient Buddhist Texts HTML releas
 - [Mahāsaṅgīti Pāli Ja 21](https://suttacentral.net/ja21/pli/ms) and [Sujato translation](https://suttacentral.net/ja21/en/sujato): complete stanza 1.1–1.4; not its closing formula.
 - [Chalmers I, story 21](https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja21.html): Pāli waypoints 173–174, English 58, six paragraphs; five appearances scoped to paragraphs 1, 1, 2, 3, 3. Paragraph 6 records traditional identities, not historicity.
 - [USJ catalogue record](https://dr.lib.sjp.ac.lk/handle/123456789/2164): literal **014 Kurunga miga Jathakaya** (not similarly titled 199); modern Sinhala edition remains link-only. Original bilingual retellings.
+
+### Ja 22 · Kukkurajātaka
+- [Mahāsaṅgīti Pāli](https://suttacentral.net/ja22/pli/ms) and [Sujato translation](https://suttacentral.net/ja22/en/sujato): exact complete stanza 1.1–1.4, excludes the closing formula. It criticizes unequal treatment of royal dogs and weaker dogs.
+- [Chalmers I, story 22](https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja22.html): Pāli waypoints 175–178, English 59–61, 15 paragraphs; appearances pinned to ¶6, ¶13, ¶3, ¶3 and ¶6. Traditional identities in ¶15 are not historical assertions.
+- [USJ record](https://dr.lib.sjp.ac.lk/handle/123456789/2173): literal **023 Kukkura Jathakaya**. Modern Sinhala scan link-only. Original family excerpt focuses on fair judgment and protects against animal-harm details; no imitation of the narrative's methods.

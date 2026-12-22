@@ -215,6 +215,16 @@
       "source_receipts": 3,
       "paragraph_pinned_appearances": 5,
       "review_note": "Literal USJ 014, canonical Ja 21; distinguish similarly named USJ 199. Exact stanza separated from the hunter narrative and traditional identities; family excerpt omits hunting."
+    },
+    {
+      "id": "ja22",
+      "status": "source_verified",
+      "title": "Kukkurajātaka",
+      "sinhala_catalog_no": 23,
+      "exact_pali_segments": 4,
+      "source_receipts": 3,
+      "paragraph_pinned_appearances": 5,
+      "review_note": "Literal USJ 023; canonical Ja 22. The stanza criticizes unequal punishment; the commentary’s investigation and traditional identities are separate. Family excerpt omits animal harm."
     }
   ]
 }

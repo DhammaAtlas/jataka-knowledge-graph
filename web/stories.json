@@ -3430,6 +3430,206 @@
       }
     },
     {
+      "id": "ja22",
+      "sinhalaNumber": 23,
+      "title": {
+        "si": "කුක්කුර ජාතකය",
+        "pi": "Kukkurajātaka",
+        "en": "The Dog Who Asked for Justice"
+      },
+      "themes": [
+        {
+          "id": "judgment",
+          "si": "විමසිලිමත් බව",
+          "en": "Careful judgment"
+        },
+        {
+          "id": "compassion",
+          "si": "කරුණාව",
+          "en": "Compassion"
+        },
+        {
+          "id": "non-harming",
+          "si": "අහිංසාව",
+          "en": "Non-harming"
+        }
+      ],
+      "familyExcerpt": {
+        "si": "රජුගේ රථයේ සම් පටිවලට හානි වී තිබුණි. ඒ ගැන කනස්සල්ලෙන් සිටි රජු හමුවට සුනඛ නායකයෙක් පැමිණියේය. වරද කළේ කවුදැයි හොඳින් විමසා බැලීමටත් සියල්ලන්ට එක ලෙස සැලකීමටත් ඔහු රජුට උපදෙස් දුන්නේය. රජු ඒ උපදෙස පිළිගෙන සියලු සතුන් ආරක්ෂා කිරීමට තීරණය කළේය.",
+        "en": "The king was upset when the straps of his carriage were damaged. A dog who led the other dogs came to speak with him. He asked the king to check who was responsible and to treat everyone fairly. The king listened and decided to protect all creatures."
+      },
+      "summaries": {
+        "si": "අටුවාව අනුව බ්‍රහ්මදත්ත රජුගේ සමයේ බෝසතාණෝ සුනඛ නායකයකු ලෙස උපන්හ. රජුගේ රථයේ සම් පටි රාජකීය සුනඛයෝ කා දැමූ නමුත් වරද නොකළ සුනඛයන්ට දඬුවම් දීමට රජු නියම කළේය. සුනඛ නායකයා රජු හමුවට ගොස් සාක්ෂි නොමැතිව දඬුවම් කිරීම අසාධාරණ බවත් රාජකීය සුනඛයන්ට විශේෂ සැලකිල්ලක් දීම වැරදි බවත් පැහැදිලි කළේය. කතාවේ වරද කළ සුනඛයන් හඳුනාගැනීමෙන් පසු රජු සියලු සතුන්ගේ ජීවිත ආරක්ෂා කිරීමට නියම කළ බව සඳහන් වේ. අවසානයේ රජු ආනන්ද තෙරුන් ලෙසත් සුනඛ නායකයා බෝසතාණන් ලෙසත් සම්ප්‍රදායිකව හඳුන්වා දෙයි.",
+        "en": "The commentary portrays the Bodhisatta as a dog who leads other dogs during Brahmadatta’s reign. The palace dogs damage the carriage straps, but the king orders punishment of innocent dogs while sparing his own. The dog leader challenges the unequal treatment and asks the king to establish who is responsible. After the true culprits are revealed in the story, the king orders protection for all creatures. The conclusion traditionally identifies the king with Ānanda and the dog leader with the Bodhisatta."
+      },
+      "question": {
+        "si": "කෙනෙකු වැරදි කළා යැයි සැක කළ විට, ඔහුට දොස් කීමට පෙර ඇත්ත කුමක්දැයි සාධාරණව සොයා බලන්නේ කොහොමද?",
+        "en": "If you think someone has done something wrong, how can you check what happened fairly before blaming them?"
+      },
+      "contentNote": {
+        "si": "සම්පූර්ණ කතාවේ සතුන්ට හිංසා කිරීමේ තර්ජනය හා මරණ ගැන සඳහන් වේ. පවුලේ කියවීම එම විස්තර නොදක්වයි. ගාථාවේ අසාධාරණ දඬුවම විවේචනය කරයි; සතුන්ට හානි කිරීම අනුකරණය කළ යුතු දෙයක් නොවේ.",
+        "en": "The fuller story and canonical verse concern unjust punishment, animal harm and death. The family excerpt leaves out those details. The tale criticizes discrimination; its methods of identifying the dogs are not instructions to imitate."
+      },
+      "caveats": {
+        "si": "මෙය අටුවාව ඇසුරින් අලුතින් ලියූ සාරාංශයකි. පාලි ගාථාව බලවත් රාජකීය සුනඛයන්ට සහ දුබල සුනඛයන්ට වෙනස් ලෙස සැලකීම විවේචනය කරයි. රථයේ සිදුවීම, රජුගේ තීරණය සහ අවසාන චරිත හඳුන්වාදීම් අටුවාවේ විස්තර මිස තහවුරු වූ ඉතිහාසය නොවේ.",
+        "en": "These are original retellings of the commentary. The canonical stanza criticizes the unequal treatment of powerful palace dogs and weaker dogs. The damaged carriage, the king’s decision and traditional identifications belong to the commentary, not established historical facts."
+      },
+      "sources": [
+        {
+          "kind": "pali",
+          "title": "SuttaCentral · Mahāsaṅgīti edition (Bilara)",
+          "url": "https://suttacentral.net/ja22/pli/ms",
+          "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja22_root-pli-ms.json",
+          "locator": "Complete four-line stanza ja22:1.1–1.4; excludes the closing formula.",
+          "license": "CC0-1.0",
+          "sha256": "414efb08e3484c1827484f4654d24337c67d57bd4b3fa620001d7786629672af"
+        },
+        {
+          "kind": "commentary",
+          "title": "Robert Chalmers (trans.), The Jātaka I (1895), SuttaCentral 2016 archive",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja22.html",
+          "pin_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja22.html",
+          "locator": "Chalmers I, story 22; archived English waypoints 59–61 and Pāli waypoints 175–178.",
+          "license": "1895 English translation: public domain. Archived witness linked, not reproduced.",
+          "fingerprint": "sc2016-story-content-v1",
+          "archive_title": "22. Kukkura Jātaka",
+          "archive_pali_markers": [
+            175,
+            176,
+            177,
+            178
+          ],
+          "archive_english_markers": [
+            59,
+            60,
+            61
+          ],
+          "archive_paragraph_count": 15,
+          "sha256": "d6a5e7df0c4250f0fe7d3bad184c882d8747aa0e4ac46bf9145e7d08c5f73191"
+        },
+        {
+          "kind": "sinhala_catalog",
+          "title": "University of Sri Jayewardenepura · Pansiyapanas Jātaka index",
+          "url": "https://dr.lib.sjp.ac.lk/handle/123456789/2173",
+          "pin_url": "https://www.sjp.ac.lk/buddhism/download-buddhist-555-jathaka-katha-free-pdf/",
+          "locator": "University index no. 023, Kukkura Jathakaya",
+          "license": "Link-only: modern Sinhala edition and scan redistribution rights unverified.",
+          "sha256": "c9e54b1ad58fb4015adf724d4aa76b1d6cfe827a382e66d4cee284220d94dcff",
+          "fingerprint": "usj-catalogue-row-v1"
+        }
+      ],
+      "characters": [
+        {
+          "id": "dog-leader-ja22",
+          "name": {
+            "si": "සුනඛ නායකයා",
+            "en": "The dog leader"
+          },
+          "role": {
+            "si": "වරද නොදැන සියලු සුනඛයන්ට දඬුවම් කිරීම අසාධාරණ බව රජුට කියයි.",
+            "en": "Challenges the king’s unjust collective punishment."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 22, archived commentary paragraph 6.",
+          "evidence": {
+            "paragraph": 6,
+            "sha256": "7a8eaafe0d568d57e353d62bd1f4f037ca07c47e549436d4240eadcced4adf95"
+          }
+        },
+        {
+          "id": "brahmadatta-ja22",
+          "name": {
+            "si": "බ්‍රහ්මදත්ත රජු",
+            "en": "King Brahmadatta"
+          },
+          "role": {
+            "si": "අටුවාවේ අවසානයේ සියලු සතුන් ආරක්ෂා කිරීමට නියම කරයි.",
+            "en": "Orders protection for all creatures at the conclusion."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 22, archived commentary paragraph 13.",
+          "evidence": {
+            "paragraph": 13,
+            "sha256": "7fa16b51604b929348a9653e8c077d6d2d6bd67f6db0df09913393084d9ff726"
+          }
+        },
+        {
+          "id": "palace-dogs-ja22",
+          "name": {
+            "si": "රාජකීය සුනඛයෝ",
+            "en": "Palace dogs"
+          },
+          "role": {
+            "si": "රජුගේ රථයේ සම් පටි කා දමති.",
+            "en": "Gnaw the leather straps of the royal carriage."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 22, archived commentary paragraph 3.",
+          "evidence": {
+            "paragraph": 3,
+            "sha256": "d43ae7564a60c371e3d7cdfcfd545dccf2178d708cefe691a522c00d47ffc8f7"
+          }
+        },
+        {
+          "id": "other-dogs-ja22",
+          "name": {
+            "si": "අනෙක් සුනඛයෝ",
+            "en": "Other dogs"
+          },
+          "role": {
+            "si": "බියට පත්ව සුනඛ නායකයා හමුවට පැමිණෙති.",
+            "en": "Seek help from their leader when threatened."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 22, archived commentary paragraph 3.",
+          "evidence": {
+            "paragraph": 3,
+            "sha256": "d43ae7564a60c371e3d7cdfcfd545dccf2178d708cefe691a522c00d47ffc8f7"
+          }
+        },
+        {
+          "id": "servants-ja22",
+          "name": {
+            "si": "රාජ සේවකයෝ",
+            "en": "King’s servants"
+          },
+          "role": {
+            "si": "රජුගේ සිංහාසනය යට සිටි සුනඛයා ඉවත් කිරීමට උත්සාහ කරති.",
+            "en": "Try to move the dog from beneath the king’s throne."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 22, archived commentary paragraph 6.",
+          "evidence": {
+            "paragraph": 6,
+            "sha256": "7a8eaafe0d568d57e353d62bd1f4f037ca07c47e549436d4240eadcced4adf95"
+          }
+        }
+      ],
+      "verse": {
+        "ref": "ja22:1.1",
+        "segments": [
+          {
+            "ref": "ja22:1.1",
+            "text": "“Ye kukkurā rājakulamhi vaddhā, "
+          },
+          {
+            "ref": "ja22:1.2",
+            "text": "Koleyyakā vaṇṇabalūpapannā; "
+          },
+          {
+            "ref": "ja22:1.3",
+            "text": "Teme na vajjhā mayamasma vajjhā, "
+          },
+          {
+            "ref": "ja22:1.4",
+            "text": "Nāyaṁ saghaccā dubbalaghātikāyan”ti. "
+          }
+        ],
+        "text": "“Ye kukkurā rājakulamhi vaddhā,\nKoleyyakā vaṇṇabalūpapannā;\nTeme na vajjhā mayamasma vajjhā,\nNāyaṁ saghaccā dubbalaghātikāyan”ti.",
+        "scope": "selected_complete_stanza"
+      }
+    },
+    {
       "id": "ja316",
       "sinhalaNumber": 308,
       "title": {

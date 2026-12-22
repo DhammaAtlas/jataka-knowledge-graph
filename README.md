@@ -4,7 +4,7 @@ A Sinhala-first explorer for discovering Jātaka stories, exploring story charac
 
 [Open Jātaka Cosmos](https://jataka-cosmos.laceypigeon64.chatgpt.site/)
 
-The current collection has twenty-three verified stories, 96 exact Pāli segments, 69 primary source receipts and 97 story-scoped character appearances. Eighty-six appearances have pinned commentary-paragraph receipts.
+The current collection has twenty-four verified stories, 100 exact Pāli segments, 72 primary source receipts and 102 story-scoped character appearances. Ninety-one appearances have pinned commentary-paragraph receipts.
 
 ```sh
 npm test

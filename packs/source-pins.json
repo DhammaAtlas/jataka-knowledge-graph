@@ -804,6 +804,46 @@
     ]
   },
   {
+    "id": "ja22",
+    "paliName": "Kukkurajātaka",
+    "number_by_edition": {
+      "suttacentral": 22,
+      "fausboll": 22,
+      "chalmers": 22,
+      "usj_sinhala_index": 23
+    },
+    "usj_catalog": "https://dr.lib.sjp.ac.lk/handle/123456789/2173",
+    "usj_republication": "unverified-link-only",
+    "verse_segment_ids": [
+      "ja22:1.1",
+      "ja22:1.2",
+      "ja22:1.3",
+      "ja22:1.4"
+    ],
+    "sources": [
+      {
+        "layer": "canonical_verse",
+        "language": "pli",
+        "edition": "ms",
+        "license": "Public domain; SuttaCentral curation CC0-1.0",
+        "sourceRevision": "8105c9fa86e604e7aa7399fc3b2453faceac9686",
+        "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja22_root-pli-ms.json",
+        "sha256": "414efb08e3484c1827484f4654d24337c67d57bd4b3fa620001d7786629672af",
+        "bytes": 399
+      },
+      {
+        "layer": "canonical_verse_translation",
+        "language": "en",
+        "edition": "sujato",
+        "license": "CC0-1.0",
+        "sourceRevision": "8105c9fa86e604e7aa7399fc3b2453faceac9686",
+        "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/translation/en/sujato/sutta/kn/ja/ja22_translation-en-sujato.json",
+        "sha256": "672f94e87fca8cc38297e08db0f5769e5baa610fd6e88f494316bf8f8d5be34a",
+        "bytes": 447
+      }
+    ]
+  },
+  {
     "id": "ja316",
     "paliName": "Sasapaṇḍitajātaka",
     "number_by_edition": {
