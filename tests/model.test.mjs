@@ -3,8 +3,8 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {findStories,simplify,shapeGraph,readLocator,validateCorpus} from '../web/model.mjs';
 const corpus=validateCorpus(JSON.parse(await readFile(new URL('../web/stories.json',import.meta.url),'utf8')));
-test('the twelve reviewed stories retain distinct edition numbers',()=>{
- assert.deepEqual(corpus.stories.map(s=>[s.id,s.sinhalaNumber]),[['ja1',1],['ja3',3],['ja4',4],['ja5',5],['ja6',6],['ja7',7],['ja8',8],['ja9',9],['ja10',10],['ja11',11],['ja12',16],['ja13',17],['ja14',18],['ja316',308],['ja407',396],['ja547',541]]);
+test('the reviewed stories retain distinct edition numbers',()=>{
+ assert.deepEqual(corpus.stories.map(s=>[s.id,s.sinhalaNumber]),[['ja1',1],['ja3',3],['ja4',4],['ja5',5],['ja6',6],['ja7',7],['ja8',8],['ja9',9],['ja10',10],['ja11',11],['ja12',16],['ja13',17],['ja14',18],['ja15',19],['ja316',308],['ja407',396],['ja547',541]]);
  assert.equal(readLocator('JA12',corpus.stories).sinhalaNumber,16);
  assert.equal(readLocator('ja16',corpus.stories),null);
  assert.equal(readLocator('JA407',corpus.stories).sinhalaNumber,396);
@@ -159,4 +159,18 @@ test('Vātamiga keeps Sinhala 018 and the commentary release separate from the f
  assert.match(s.familyExcerpt.en,/let it go back to the forest/);
  assert.match(s.sources[1].locator,/archived English waypoints/);
  assert.equal(s.characters.length,4);
+});
+
+test('Kharādiya keeps Sinhala 019, canonical verses, and the commentary ending distinct',()=>{
+ const s=readLocator('ja15',corpus.stories);
+ assert.equal(findStories(corpus.stories,'#019')[0].id,'ja15');
+ assert.equal(s.sinhalaNumber,19);
+ assert.deepEqual(s.verse.segments.map(v=>v.ref),['ja15:1.1','ja15:1.2','ja15:1.3','ja15:1.4']);
+ assert.equal(s.sources.find(x=>x.kind==='commentary').archive_paragraph_count,8);
+ assert(s.caveats.en.includes('render the stanza’s line about seven differently'));
+ assert(s.contentNote.en.includes('trapped and killed'));
+ assert(!s.familyExcerpt.en.includes('kills'));
+ assert(s.summaries.en.includes('hunter kills the young deer'));
+ assert.equal(s.characters.length,4);
+ assert.deepEqual(s.characters.map(x=>x.evidence.paragraph),[4,4,4,1]);
 });

@@ -524,6 +524,46 @@
     ]
   },
   {
+    "id": "ja15",
+    "paliName": "Kharādiyajātaka",
+    "number_by_edition": {
+      "suttacentral": 15,
+      "fausboll": 15,
+      "chalmers": 15,
+      "usj_sinhala_index": 19
+    },
+    "usj_catalog": "https://dr.lib.sjp.ac.lk/handle/123456789/2169",
+    "usj_republication": "unverified-link-only",
+    "verse_segment_ids": [
+      "ja15:1.1",
+      "ja15:1.2",
+      "ja15:1.3",
+      "ja15:1.4"
+    ],
+    "sources": [
+      {
+        "layer": "canonical_verse",
+        "language": "pli",
+        "edition": "ms",
+        "license": "Public domain; SuttaCentral curation CC0-1.0",
+        "sourceRevision": "8105c9fa86e604e7aa7399fc3b2453faceac9686",
+        "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja15_root-pli-ms.json",
+        "sha256": "6961537a3b1f39791f4b452ea2f7efa018e6b385e5f4107dd7b05504cf493538",
+        "bytes": 372
+      },
+      {
+        "layer": "canonical_verse_translation",
+        "language": "en",
+        "edition": "sujato",
+        "license": "CC0-1.0",
+        "sourceRevision": "8105c9fa86e604e7aa7399fc3b2453faceac9686",
+        "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/translation/en/sujato/sutta/kn/ja/ja15_translation-en-sujato.json",
+        "sha256": "55d173e161c973dfca82e01e1a7e6cbaf42df1b9f8db236e000cebcdddcecd8e",
+        "bytes": 418
+      }
+    ]
+  },
+  {
     "id": "ja316",
     "paliName": "Sasapaṇḍitajātaka",
     "number_by_edition": {

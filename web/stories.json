@@ -2147,6 +2147,179 @@
       }
     },
     {
+      "id": "ja15",
+      "sinhalaNumber": 19,
+      "title": {
+        "si": "ඛරාදිය ජාතකය",
+        "pi": "Kharādiyajātaka",
+        "en": "Kharādiya and the Missed Lessons"
+      },
+      "themes": [
+        {
+          "id": "preparation",
+          "si": "පෙර සූදානම",
+          "en": "Preparation"
+        },
+        {
+          "id": "responsibility",
+          "si": "වගකීම",
+          "en": "Responsibility"
+        }
+      ],
+      "familyExcerpt": {
+        "si": "මුව මවක් තම පැටවාට වනයේ ආරක්ෂිතව සිටීම උගන්වන්නැයි ඇගේ සොහොයුරාගෙන් ඉල්ලුවාය. ඔහු පාඩමට වේලාවක් නියම කළත් පැටවා නැවත නැවතත් එය මඟ හැරියේය. දිනක් පැටවා උගුලකට හසු විය. මෙතැනින් කෙටි කියවීම නවතී.",
+        "en": "A mother deer asked her brother to teach her young deer how to stay safe in the forest. The teacher set a time, but the youngster missed the lessons. Later, the young deer was caught in a trap. The short reading stops here."
+      },
+      "summaries": {
+        "si": "අටුවාවේ මුව රංචුවකට නායකත්වය දුන් මුවෙකුට තම සොහොයුරිය ඇගේ පැටවා භාර දෙයි. පැටවා පාඩම් හතක් මඟ හරියි. පසුව ඌ උගුලකට හසු වෙයි. මව පැටවා ගැන ඇසූ විට, ගුරු මුවා කියන්නේ ඌ පාඩම ඉගෙන නොගත් බවයි. දඩයක්කාරයෙක් පැටවා මරයි. රාමු කතාවේ බුදුන් වහන්සේ අවවාද නොපිළිගන්නා භික්ෂුවකට මේ කතාව කියා දෙති.",
+        "en": "In the commentary, a mother deer entrusts her young to her brother, who leads a herd. The youngster misses seven lessons and is later caught in a trap. When his mother asks what he learned, the teacher says he did not learn the lessons. A hunter kills the young deer. In the framing story, the Buddha tells this story to a monk who had not listened to advice."
+      },
+      "question": {
+        "si": "වැදගත් දෙයක් ඉගෙනීමට නියම කළ වේලාව මඟ හැරුණොත්, නැවත පාඩමට එක් වීමට ඔබ කාගෙන් උපකාර ඉල්ලනවාද?",
+        "en": "If you missed a chance to practise something important, who could help you try again?"
+      },
+      "contentNote": {
+        "si": "සම්පූර්ණ අටුවා කතාවේ මුව පැටවෙකු උගුලකට හසු වී මිය යන සිද්ධියක් තිබේ. කෙටි කියවීම එම අවසානයට පෙර නවතී.",
+        "en": "In the full commentary, a young deer is trapped and killed. The short reading stops before that ending."
+      },
+      "caveats": {
+        "si": "ඛරාදිය යන ඇමතුම හා අවවාද නොකිරීම පාලි ගාථාවෙහි ඇත. පාඩම් මඟ හැරීම සහ දඩයක්කාරයාගේ සිද්ධිය අටුවා කතාවේ විස්තර වේ. ගාථාවේ හත පිළිබඳ පද චාමර්ස් සහ සුජාත පරිවර්තනවල එකම ආකාරයට දක්වා නැත. සිංහල නාමාවලියේ අංකය 019 යි; පාලි අංකය Ja 15 යි.",
+        "en": "The Pāli stanza addresses Kharādiya and speaks of not giving more instruction. The missed lessons and hunting outcome are told in the commentary. Chalmers and Sujato render the stanza’s line about seven differently. Sinhala catalogue 019 is distinct from canonical Ja 15."
+      },
+      "sources": [
+        {
+          "kind": "pali",
+          "title": "SuttaCentral · Mahāsaṅgīti edition (Bilara)",
+          "url": "https://suttacentral.net/ja15/pli/ms",
+          "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja15_root-pli-ms.json",
+          "locator": "Complete four-line stanza ja15:1.1–1.4, excluding the closing marker ja15:2.1.",
+          "license": "CC0-1.0",
+          "sha256": "6961537a3b1f39791f4b452ea2f7efa018e6b385e5f4107dd7b05504cf493538"
+        },
+        {
+          "kind": "commentary",
+          "title": "Robert Chalmers (trans.), The Jātaka I (1895), SuttaCentral 2016 archive",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja15.html",
+          "pin_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja15.html",
+          "locator": "Chalmers I, story 15; archived English waypoint 47 and Pāli waypoint 160.",
+          "license": "1895 English translation: public domain. Archived witness linked, not reproduced.",
+          "sha256": "1157f4127a6a5e7a88bf030c79a22b888128cead06ad37f35ef69ff2ec743880",
+          "fingerprint": "sc2016-story-content-v1",
+          "archive_title": "15. Kharadiya Jātaka",
+          "archive_pali_markers": [
+            160
+          ],
+          "archive_english_markers": [
+            47
+          ],
+          "archive_paragraph_count": 8
+        },
+        {
+          "kind": "sinhala_catalog",
+          "title": "University of Sri Jayewardenepura · Pansiyapanas Jātaka index",
+          "url": "https://dr.lib.sjp.ac.lk/handle/123456789/2169",
+          "pin_url": "https://www.sjp.ac.lk/buddhism/download-buddhist-555-jathaka-katha-free-pdf/",
+          "locator": "University index no. 019, karadiya Jathakaya",
+          "license": "Link-only: modern Sinhala edition and scan redistribution rights unverified.",
+          "sha256": "180ac8f92ac4f107459d886b95dfb61a94fa82364f500f309ba38cd4bf50efa2",
+          "fingerprint": "usj-catalogue-row-v1"
+        }
+      ],
+      "characters": [
+        {
+          "id": "young-deer-ja15",
+          "name": {
+            "si": "මුව පැටවා",
+            "en": "The young deer"
+          },
+          "role": {
+            "si": "නියම කළ පාඩම් මඟ හැර පසුව උගුලකට හසු වෙයි.",
+            "en": "Misses the lessons and is later caught in a trap."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 15, archived commentary paragraph 4.",
+          "evidence": {
+            "paragraph": 4,
+            "sha256": "2238e35469ba5f6f513ea467d1d16e50acc0d8c4038995cde4a5f76d0d75cafa"
+          }
+        },
+        {
+          "id": "mother-deer-ja15",
+          "name": {
+            "si": "මුව මව",
+            "en": "The mother deer"
+          },
+          "role": {
+            "si": "තම සොහොයුරාගෙන් පැටවාට වනයේ ආරක්ෂා වීමට උගන්වන්නැයි ඉල්ලයි.",
+            "en": "Asks her brother to teach her young deer how to stay safe."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 15, archived commentary paragraph 4.",
+          "evidence": {
+            "paragraph": 4,
+            "sha256": "2238e35469ba5f6f513ea467d1d16e50acc0d8c4038995cde4a5f76d0d75cafa"
+          }
+        },
+        {
+          "id": "teacher-deer-ja15",
+          "name": {
+            "si": "ගුරු මුවා",
+            "en": "The teacher deer"
+          },
+          "role": {
+            "si": "තම බෑනාට පාඩමක් උගන්වන්නට වේලාවක් නියම කරයි.",
+            "en": "Sets a time to give his nephew a lesson."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 15, archived commentary paragraph 4.",
+          "evidence": {
+            "paragraph": 4,
+            "sha256": "2238e35469ba5f6f513ea467d1d16e50acc0d8c4038995cde4a5f76d0d75cafa"
+          }
+        },
+        {
+          "id": "monk-ja15",
+          "name": {
+            "si": "රාමු කතාවේ භික්ෂුව",
+            "en": "The monk in the framing story"
+          },
+          "role": {
+            "si": "අවවාදයට සවන් නොදීම ගැන බුදුන් වහන්සේ ඔහුගෙන් විමසති.",
+            "en": "Is asked whether he has been ignoring advice."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 15, archived commentary paragraph 1.",
+          "evidence": {
+            "paragraph": 1,
+            "sha256": "af437ba27126f7d1780d8aeb31b0441b9adee4b69a6cc77ed1fdd7c568958e7b"
+          }
+        }
+      ],
+      "verse": {
+        "text": "“Aṭṭhakkhuraṁ kharādiye,\nmigaṁ vaṅkātivaṅkinaṁ;\nSattahi kālātikkantaṁ,\nna naṁ ovaditussahe”ti.",
+        "ref": "ja15:1.1",
+        "segments": [
+          {
+            "ref": "ja15:1.1",
+            "text": "“Aṭṭhakkhuraṁ kharādiye, "
+          },
+          {
+            "ref": "ja15:1.2",
+            "text": "migaṁ vaṅkātivaṅkinaṁ; "
+          },
+          {
+            "ref": "ja15:1.3",
+            "text": "Sattahi kālātikkantaṁ, "
+          },
+          {
+            "ref": "ja15:1.4",
+            "text": "na naṁ ovaditussahe”ti. "
+          }
+        ],
+        "scope": "selected_complete_stanza"
+      }
+    },
+    {
       "id": "ja316",
       "sinhalaNumber": 308,
       "title": {

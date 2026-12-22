@@ -145,6 +145,16 @@
       "source_receipts": 3,
       "paragraph_pinned_appearances": 4,
       "review_note": "Literal USJ row 018. Chalmers I checked through the archived SuttaCentral transcription; the stanza and commentary’s release scene remain separate."
+    },
+    {
+      "id": "ja15",
+      "status": "source_verified",
+      "title": "Kharādiyajātaka",
+      "sinhala_catalog_no": 19,
+      "exact_pali_segments": 4,
+      "source_receipts": 3,
+      "paragraph_pinned_appearances": 4,
+      "review_note": "USJ literal 019; Chalmers and Sujato differ in rendering the line about seven. Family excerpt stops before the fatal hunting ending; no historical identifications."
     }
   ]
 }
