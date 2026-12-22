@@ -169,3 +169,8 @@ The Ja 547 English alignment checks the named Ancient Buddhist Texts HTML releas
 - [Mahāsaṅgīti Pāli](https://suttacentral.net/ja22/pli/ms) and [Sujato translation](https://suttacentral.net/ja22/en/sujato): exact complete stanza 1.1–1.4, excludes the closing formula. It criticizes unequal treatment of royal dogs and weaker dogs.
 - [Chalmers I, story 22](https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja22.html): Pāli waypoints 175–178, English 59–61, 15 paragraphs; appearances pinned to ¶6, ¶13, ¶3, ¶3 and ¶6. Traditional identities in ¶15 are not historical assertions.
 - [USJ record](https://dr.lib.sjp.ac.lk/handle/123456789/2173): literal **023 Kukkura Jathakaya**. Modern Sinhala scan link-only. Original family excerpt focuses on fair judgment and protects against animal-harm details; no imitation of the narrative's methods.
+
+### Bhojājānīya Jātaka (Ja 23 / Sinhala 024)
+- [Mahāsaṅgīti Pāli](https://suttacentral.net/ja23/pli/ms) and [Sujato translation](https://suttacentral.net/ja23/en/sujato): exact stanza 1.1–1.4, not closing formula. The horse asks to be harnessed again.
+- [Chalmers I, story 23](https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja23.html): archive Pāli markers 179–181, English 62–63, 8 paragraphs; characters pinned at paragraphs 6, 7, 4, 3 and 3. The mercy narrative and traditional identities are commentary, not the verse or historical claims.
+- [USJ item 2174](https://dr.lib.sjp.ac.lk/handle/123456789/2174): literal catalogue row 024 Boja janeeya Jathakaya; not canonical Ja 24. Modern edition link-only.

@@ -225,6 +225,16 @@
       "source_receipts": 3,
       "paragraph_pinned_appearances": 5,
       "review_note": "Literal USJ 023; canonical Ja 22. The stanza criticizes unequal punishment; the commentary’s investigation and traditional identities are separate. Family excerpt omits animal harm."
+    },
+    {
+      "id": "ja23",
+      "status": "source_verified",
+      "title": "Bhojājānīyajātaka",
+      "sinhala_catalog_no": 24,
+      "exact_pali_segments": 4,
+      "source_receipts": 3,
+      "paragraph_pinned_appearances": 5,
+      "review_note": "Literal USJ 024; canonical Ja 23. Canonical horse’s request and commentary’s mercy narrative distinguished. Family excerpt omits injury; no instruction to ignore medical care."
     }
   ]
 }

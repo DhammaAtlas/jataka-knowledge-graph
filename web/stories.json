@@ -3630,6 +3630,204 @@
       }
     },
     {
+      "id": "ja23",
+      "sinhalaNumber": 24,
+      "title": {
+        "si": "භෝජාජානීය ජාතකය",
+        "pi": "Bhojājānīyajātaka",
+        "en": "The King’s Thoroughbred"
+      },
+      "themes": [
+        {
+          "id": "compassion",
+          "si": "කරුණාව",
+          "en": "Compassion"
+        },
+        {
+          "id": "non-harming",
+          "si": "අහිංසාව",
+          "en": "Non-harming"
+        },
+        {
+          "id": "responsibility",
+          "si": "වගකීම",
+          "en": "Responsibility"
+        }
+      ],
+      "familyExcerpt": {
+        "si": "රජු සතු වූ විශිෂ්ට අශ්වයෙක් කතාවේ එයි. කතාව අවසානයේ අශ්වයා රජුට සතුරු රජවරුන්ට කරුණාව දක්වා නිදහස් කරන ලෙසත්, අශ්වාරෝහකයාගේ සේවය අගය කරන ලෙසත් උපදෙස් දෙයි. රජු එම උපදෙස් පිළිගෙන සාධාරණව රට පාලනය කරයි.",
+        "en": "The tale describes a king’s exceptional horse. Near the end, the horse asks the king to show mercy to the other kings, let them return home, and honour the rider’s work. The king listens and rules justly."
+      },
+      "summaries": {
+        "si": "අටුවාව අනුව බ්‍රහ්මදත්ත රජුගේ සමයේ බෝසතාණෝ උතුම් සින්ධව අශ්වයකු ලෙස උපන්හ. රජවරුන් සත්දෙනකු බරණැස් නුවර වට කළ විට අශ්වාරෝහකයා එම අශ්වයා සමඟ ගොස් රජවරුන් හයදෙනකු අල්ලා ගනියි. අශ්වයා තුවාල ලැබුවද සත්වැනි රජු ද අල්ලා ගැනීමට යළි සූදානම් වන ලෙස ඉල්ලයි. අවසානයේ ඔහු අල්ලාගත් රජවරුන් මරා නොදමා පොරොන්දුවක් ලබාගෙන නිදහස් කරන ලෙසත් අශ්වාරෝහකයාට ගෞරව කරන ලෙසත් රජුට උපදෙස් දෙයි. අශ්වයා මිය ගිය පසු රජු එම උපදෙස් පිළිපදියි. අටුවාවේ අවසානය රජු ආනන්ද තෙරුන් ලෙසත් අශ්වාරෝහකයා සැරියුත් තෙරුන් ලෙසත් අශ්වයා බෝසතාණන් ලෙසත් සම්ප්‍රදායිකව හඳුන්වයි.",
+        "en": "In Chalmers’s commentary, the Bodhisatta is born as a prized Sindh horse during Brahmadatta’s reign. Seven kings surround Benares. A knight riding the horse captures six; the horse is injured but asks to be harnessed again for the final task. After the seventh king is captured, the horse asks the king to spare all seven, release them under a pledge of peace, reward the knight, and govern justly. The horse dies, and the king follows his advice. The conclusion traditionally identifies the king as Ānanda, the knight as Sāriputta, and the horse as the Bodhisatta."
+      },
+      "question": {
+        "si": "දුෂ්කර අවස්ථාවක ජයග්‍රහණය කළ විටත් අන් අයට කරුණාව හා සාධාරණත්වය දැක්විය හැක්කේ කොහොමද?",
+        "en": "After succeeding in a difficult situation, how can we still treat others with kindness and fairness?"
+      },
+      "contentNote": {
+        "si": "සම්පූර්ණ කතාවේ යුද්ධය, සතකු තුවාල ලැබීම හා මරණය සඳහන් වේ. පවුලේ කියවීම කරුණාව හා සාධාරණත්වය ගැන පමණි. ගාථාවේ තුවාල සඳහන් වුවද තුවාල ඇති විට වෛද්‍ය උපකාර නොගෙන ඉදිරියට යාම අනුකරණය කළ යුතු දෙයක් නොවේ.",
+        "en": "The full story and canonical stanza include conflict and animal injury; the story also includes death. The family excerpt is about mercy and fair treatment. The wounded horse’s perseverance is not advice to ignore injury or medical care."
+      },
+      "caveats": {
+        "si": "මෙය අටුවාව ඇසුරින් අලුතින් ලියූ සාරාංශයකි. පාලි ගාථාව තුවාල ලැබූ අශ්වයා යළි යොදවන ලෙස කරන ඉල්ලීමයි. සතුරු රජවරුන්ට කරුණාව දැක්වීම හා චරිත හඳුන්වාදීම් අටුවාවේ විස්තර මිස ගාථාවේ ප්‍රකාශ හෝ තහවුරු වූ ඉතිහාසය නොවේ.",
+        "en": "These are original retellings of the commentary. The canonical verse is the wounded horse’s request to be harnessed again. The mercy shown to the kings and traditional identities belong to the commentary, not the canonical stanza or established history."
+      },
+      "sources": [
+        {
+          "kind": "pali",
+          "title": "SuttaCentral · Mahāsaṅgīti edition (Bilara)",
+          "url": "https://suttacentral.net/ja23/pli/ms",
+          "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja23_root-pli-ms.json",
+          "locator": "Complete four-line stanza ja23:1.1–1.4; excludes the closing formula.",
+          "license": "CC0-1.0",
+          "sha256": "136cf373efb5e53435cd9b0561a116db291d0ca364a863e3e661383e602ea6c7"
+        },
+        {
+          "kind": "commentary",
+          "title": "Robert Chalmers (trans.), The Jātaka I (1895), SuttaCentral 2016 archive",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja23.html",
+          "pin_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja23.html",
+          "locator": "Chalmers I, story 23; archived English waypoints 62–63 and Pāli waypoints 179–181.",
+          "license": "1895 English translation: public domain. Archived witness linked, not reproduced.",
+          "fingerprint": "sc2016-story-content-v1",
+          "archive_title": "23. Bhojajaniya Jātaka",
+          "archive_pali_markers": [
+            179,
+            180,
+            181
+          ],
+          "archive_english_markers": [
+            62,
+            63
+          ],
+          "archive_paragraph_count": 8,
+          "sha256": "f653621b81ebdc765ab142f55c629440ec89a74e3ffb07528f4672fff58980a8"
+        },
+        {
+          "kind": "sinhala_catalog",
+          "title": "University of Sri Jayewardenepura · Pansiyapanas Jātaka index",
+          "url": "https://dr.lib.sjp.ac.lk/handle/123456789/2174",
+          "pin_url": "https://www.sjp.ac.lk/buddhism/download-buddhist-555-jathaka-katha-free-pdf/",
+          "locator": "University index no. 024, Boja janeeya Jathakaya",
+          "license": "Link-only: modern Sinhala edition and scan redistribution rights unverified.",
+          "sha256": "22f175a4b2c314ef6922efce0d8fd9a063f784b4599b2ad722b7e91a669bf9c0",
+          "fingerprint": "usj-catalogue-row-v1"
+        }
+      ],
+      "characters": [
+        {
+          "id": "horse-ja23",
+          "name": {
+            "si": "සින්ධව අශ්වයා",
+            "en": "Sindh horse"
+          },
+          "role": {
+            "si": "අල්ලාගත් රජවරුන්ට කරුණාව දැක්වීමට රජුට උපදෙස් දෙයි.",
+            "en": "Urges the king to spare and release the captured kings."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 23, archived commentary paragraph 6.",
+          "evidence": {
+            "paragraph": 6,
+            "sha256": "47d5458c97b39c0eed8c20761366942066f90714a3742cfac662020e1074e456"
+          }
+        },
+        {
+          "id": "king-ja23",
+          "name": {
+            "si": "බ්‍රහ්මදත්ත රජු",
+            "en": "King Brahmadatta"
+          },
+          "role": {
+            "si": "අශ්වයාගේ උපදෙස් පිළිගෙන රජවරුන් නිදහස් කරයි.",
+            "en": "Follows the horse’s counsel and releases the kings."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 23, archived commentary paragraph 7.",
+          "evidence": {
+            "paragraph": 7,
+            "sha256": "f9bc8ecffc66c142d09301c6e04ec7404ab29e6fd8e49b96709ef2c8bcb17d1c"
+          }
+        },
+        {
+          "id": "knight-ja23",
+          "name": {
+            "si": "අශ්වාරෝහකයා",
+            "en": "Knight"
+          },
+          "role": {
+            "si": "අශ්වයා සමඟ රජු වෙනුවෙන් කටයුතු කරයි.",
+            "en": "Rides the horse to confront the seven kings."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 23, archived commentary paragraph 4.",
+          "evidence": {
+            "paragraph": 4,
+            "sha256": "09e3d367dc05993087f1ec3b19845b39905d5aa329f9ad7465b6d0344d5e10eb"
+          }
+        },
+        {
+          "id": "seven-kings-ja23",
+          "name": {
+            "si": "රජවරු සත්දෙනා",
+            "en": "Seven kings"
+          },
+          "role": {
+            "si": "බරණැස් නුවර වට කර යටත්වීමට ඉල්ලති.",
+            "en": "Surround Benares and demand surrender."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 23, archived commentary paragraph 3.",
+          "evidence": {
+            "paragraph": 3,
+            "sha256": "f87093e3d83d6da2edb6e89003b4fb1eddc07b1dfed1461cc8656d31a7963445"
+          }
+        },
+        {
+          "id": "ministers-ja23",
+          "name": {
+            "si": "අමාත්‍යවරු",
+            "en": "Ministers"
+          },
+          "role": {
+            "si": "රජුට මුලින්ම අශ්වාරෝහකයා යැවීමට උපදෙස් දෙති.",
+            "en": "Advise the king to send the knight first."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 23, archived commentary paragraph 3.",
+          "evidence": {
+            "paragraph": 3,
+            "sha256": "f87093e3d83d6da2edb6e89003b4fb1eddc07b1dfed1461cc8656d31a7963445"
+          }
+        }
+      ],
+      "verse": {
+        "ref": "ja23:1.1",
+        "segments": [
+          {
+            "ref": "ja23:1.1",
+            "text": "“Api passena semāno, "
+          },
+          {
+            "ref": "ja23:1.2",
+            "text": "sallebhi sallalīkato; "
+          },
+          {
+            "ref": "ja23:1.3",
+            "text": "Seyyova vaḷavā bhojjo, "
+          },
+          {
+            "ref": "ja23:1.4",
+            "text": "yuñja maññeva sārathī”ti. "
+          }
+        ],
+        "text": "“Api passena semāno,\nsallebhi sallalīkato;\nSeyyova vaḷavā bhojjo,\nyuñja maññeva sārathī”ti.",
+        "scope": "selected_complete_stanza"
+      }
+    },
+    {
       "id": "ja316",
       "sinhalaNumber": 308,
       "title": {

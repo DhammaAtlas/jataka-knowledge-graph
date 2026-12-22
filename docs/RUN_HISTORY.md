@@ -33,3 +33,5 @@
 - 2026-12-22: Repeated university catalogue timeouts blocked Ja21 PR CI while the same exact feature build passed. Retrieval now proves the one shared catalogue before other sources, bounds parallel story verification to six, and uses a bounded alternative HTTPS client on the same pinned publisher URL for a retry. Original hashes, locator rules and fail-closed checks are unchanged. No source HTML is bundled or committed.
 
 - 2026-12-22: Manuscript/astrolabe redesign candidate: ivory reading card, localized interactive labelled graph, accessible flat view, receipt drawer, story/virtue/character filters and report-driven provenance. No new stories or inferred historical identities; exact report/corpus consistency enforced at build. 46 tests and 1440/390 Chromium smoke passed locally.
+
+- 2026-12-22: Bhojājānīya (Ja 23 / Sinhala 024) adds four exact Pāli lines, three pinned sources and five commentary-paragraph appearances. Family excerpt focuses on mercy and fair government; injury and death stay in the clearly marked fuller retelling. The verse does not establish the other narrative events.
