@@ -14,6 +14,8 @@ function command(method,params={}){return new Promise((resolve,reject)=>{
 const evalJS=async expression=>{const r=await command('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.text);return r.result.value;};
 async function wait(p){for(let i=0;i<100;i++){if(await evalJS(p))return;await new Promise(r=>setTimeout(r,150));}throw Error('Timed out waiting for '+p);}
 await command('Page.enable');
+// The reader suite intentionally saves night mode. Test first-visit defaults in a clean origin.
+await command('Storage.clearDataForOrigin',{origin:new URL(origin).origin,storageTypes:'local_storage'});
 await command('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
 await command('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});
 await command('Page.navigate',{url:origin});
