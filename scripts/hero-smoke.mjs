@@ -64,7 +64,8 @@ async function auditModes(width){
  if(await evalJS("document.documentElement.dataset.color")!=='light')await evalJS("document.querySelector('#mode').click()");
 }
 await auditModes(1440);
-assert.equal(await evalJS("getComputedStyle(document.querySelector('.hero .manuscript')).backgroundColor"),'rgb(255, 253, 248)');
+assert.equal(await evalJS("getComputedStyle(document.querySelector('.featured-info')).backgroundColor"),'rgb(244, 235, 215)');
+assert.equal(await evalJS("getComputedStyle(document.querySelector('.hero .manuscript')).backgroundColor"),'rgb(243, 236, 224)');
 assert.ok(await evalJS("!document.querySelector('.cosmos-footer').open"));
 async function auditProjectedLabels(lang,width){
  await evalJS('document.fonts.ready.then(()=>true)');
@@ -139,6 +140,8 @@ if(required){
  projectedLabels.push(await auditProjectedLabels('en',390));
  await evalJS("document.querySelector('#lang').click()");
  projectedLabels.push(await auditProjectedLabels('si',390));
+ await auditModes(390);
+ assert.ok(await evalJS("[...document.querySelectorAll('#rail button[data-volume],.book-cover-front,.card [data-cover-title]')].every(e=>/[඀-෿]/.test(e.textContent)&&!/JA[0-9]+/.test(e.textContent))"));
  assert.ok(await evalJS("document.documentElement.scrollWidth<=document.documentElement.clientWidth+1"));
 }
 await command('Page.navigate',{url:new URL('?cosmos=2d&lang=en',origin).href});
