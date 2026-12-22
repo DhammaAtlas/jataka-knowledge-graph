@@ -49,6 +49,13 @@ async function auditModes(width){
   if(await evalJS("document.documentElement.dataset.color")!==theme)await evalJS("document.querySelector('#mode').click()");
   await evalJS("document.querySelector('.cosmos-footer').open=true;document.querySelector('.sky-list').open=true");
   contrast[width+'-'+theme]=await auditContrast();
+  await evalJS("document.querySelector('#mcp-discovery').open=true");
+  const discovery=await evalJS(`(()=>{const box=document.querySelector('#mcp-discovery'),root=document.documentElement,nums=v=>v.match(/[0-9.]+/g).map(Number).slice(0,3),lum=v=>v.map(x=>x/255).map(x=>x<=.04045?x/12.92:((x+.055)/1.055)**2.4).reduce((a,x,i)=>a+x*[.2126,.7152,.0722][i],0),bg=lum(nums(getComputedStyle(root).backgroundColor));return {label:box.querySelector('summary').textContent,commands:[...box.querySelectorAll('code')].map(e=>e.textContent),contrast:[...box.querySelectorAll('summary,p,code,a')].map(e=>{let fg=lum(nums(getComputedStyle(e).color));return (Math.max(fg,bg)+.05)/(Math.min(fg,bg)+.05)}),fit:box.scrollWidth<=box.clientWidth+1,lang:root.lang};})()`);
+  assert.equal(discovery.label,discovery.lang==='si'?'AI සම්බන්ධ කරන්න (MCP)':'Connect your AI (MCP)');
+  assert.equal(discovery.commands.length,2);assert.ok(discovery.commands.every(x=>x.endsWith('https://jataka-cosmos.laceypigeon64.chatgpt.site/api/mcp')));
+  assert.ok(discovery.fit,JSON.stringify(discovery));assert.ok(discovery.contrast.every(x=>x>=4.5),JSON.stringify(discovery));
+  await evalJS("document.querySelector('#mcp-discovery').open=false");
+
   assert.ok(await evalJS("document.documentElement.scrollWidth<=document.documentElement.clientWidth+1"));
   assert.equal(await evalJS("document.querySelectorAll('.cosmos-toolbar').length"),1);
   assert.ok(await evalJS("[...document.querySelectorAll('.cosmos-toolbar button')].every(e=>e.getBoundingClientRect().right<=document.querySelector('.astrolabe').getBoundingClientRect().right+1)"));
