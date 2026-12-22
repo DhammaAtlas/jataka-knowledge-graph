@@ -144,3 +144,9 @@ The historical WisdomLib URLs, normalized fingerprints and paragraph pins remain
 - [Mahāsaṅgīti Pāli Ja 18](https://suttacentral.net/ja18/pli/ms), exact complete stanza 1.1–1.4. The fourth line ascribes grief to the one who kills; the canonical stanza does not narrate the goat’s past lives.
 - [Chalmers I, story 18](https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja18.html), English waypoints 52–53, Pāli 167–168, eleven normalized paragraphs. Paragraphs 4, 7 and 8 ground the four appearances; paragraph 11 contains a traditional identification only.
 - [USJ catalogue entry](https://dr.lib.sjp.ac.lk/handle/123456789/2171), literal `021 Mathaka Baktha Jathakaya`. The catalogue is a crosswalk, not authority to reproduce the modern Sinhala scan. The independent reading summaries are original.
+
+### Āyācitabhatta (Ja 19 / Sinhala 013)
+
+- [Mahāsaṅgīti Pāli Ja 19](https://suttacentral.net/ja19/pli/ms) and [Sujato’s separately pinned translation](https://suttacentral.net/ja19/en/sujato): native whole stanza at 1.1–1.4 contrasts release and bondage; the closing line 2.1 is not part of the stanza.
+- [Chalmers I, story 19](https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja19.html), native English waypoint 54 and Pāli waypoint 169; seven normalized paragraphs. The merchants, monks, headman and tree spirit are supported at ¶1, ¶2 and ¶4. The attribution in ¶7 is traditional, not a verified historical identity.
+- [USJ catalogue record](https://dr.lib.sjp.ac.lk/handle/123456789/2163): literal **013 Aayachitha bakktha Jathakaya**. Sinhala 019 is Kharādiya (canonical Ja 15); Sinhala 022 is Nalapāna, not Ja 19. The catalogue fixes the edition crosswalk only; the Sinhala scan is link-only.

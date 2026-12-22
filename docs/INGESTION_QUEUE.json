@@ -185,6 +185,16 @@
       "source_receipts": 3,
       "paragraph_pinned_appearances": 4,
       "review_note": "Literal USJ 021. The anti-killing stanza is separate from the commentary’s memorial rite and past-life narrative. The family excerpt omits animal harm."
+    },
+    {
+      "id": "ja19",
+      "status": "source_verified",
+      "title": "Āyācitabhattajātaka",
+      "sinhala_catalog_no": 13,
+      "exact_pali_segments": 4,
+      "source_receipts": 3,
+      "paragraph_pinned_appearances": 4,
+      "review_note": "Literal USJ 013, not Sinhala 019 or 022. The verse contrasts release and bondage; the commentary supplies the vow narrative. Family excerpt omits animal harm."
     }
   ]
 }

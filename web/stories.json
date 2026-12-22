@@ -2873,6 +2873,179 @@
       }
     },
     {
+      "id": "ja19",
+      "sinhalaNumber": 13,
+      "title": {
+        "si": "ආයාචිතභත්ත ජාතකය",
+        "pi": "Āyācitabhattajātaka",
+        "en": "The Vowed Offering"
+      },
+      "themes": [
+        {
+          "id": "non-harming",
+          "si": "අහිංසාව",
+          "en": "Non-harming"
+        },
+        {
+          "id": "wisdom",
+          "si": "ප්‍රඥාව",
+          "en": "Wisdom"
+        }
+      ],
+      "familyExcerpt": {
+        "si": "වෙළෙන්දෝ තම ගමන සාර්ථක වී ආපසු පැමිණියොත් පූජාවක් කරන්නට පොරොන්දු වූහ. මේ සිරිත ගැන අසා සිටි භික්ෂූහු, එසේ කිරීමෙන් යහපතක් සිදු වේදැයි බුදුන් වහන්සේගෙන් ඇසූහ. උන්වහන්සේ පිළිතුරු දීමට පැරණි කතාවක් පැවසූහ.",
+        "en": "Merchants promised an offering if they returned safely from a journey. When the monks heard about the custom, they asked the Buddha whether it did any good. He answered by telling a story from the past."
+      },
+      "summaries": {
+        "si": "අටුවා කතාවේ කාසි රටේ ගමක ප්‍රධානියෙක් නුග ගසක සිටින දෙවියකුට පූජාවක් දීමට පොරොන්දු වෙයි. ගමනින් ආපසු පැමිණි ඔහු පොරොන්දුවෙන් නිදහස් වීමට සතුන් බිලි දෙයි. ගසේ දෙවියා ගාථාවකින් පෙන්වා දෙන්නේ එවැනි ක්‍රියාවකින් නිදහස් වීමට සිතුවත් ඉන් තවත් බැඳීමක් ඇති වන බවයි. ඉන්පසු මිනිසුන් එසේ ජීවිත හානි කිරීමෙන් වැළකුණු බව අටුවාව කියයි.",
+        "en": "In the commentary, a village headman in Kāsi promises an offering to the spirit of a banyan tree. On returning, he sacrifices animals to discharge the vow. The tree spirit answers in verse: what the headman thinks will release him can bind him instead. The commentary says people then stopped taking life in this way."
+      },
+      "question": {
+        "si": "යම් පොරොන්දුවක් ඉටු කිරීමෙන් කෙනෙකුට හෝ සතෙකුට හානියක් වේ නම්, ඒ වෙනුවට අපට කරන්න පුළුවන් මොනවාද?",
+        "en": "If keeping a promise would hurt someone or an animal, what could we do instead?"
+      },
+      "contentNote": {
+        "si": "සම්පූර්ණ කතාවේ සතුන් බිලි දීම සඳහන් වේ. පවුලේ කියවීමට තෝරාගත් කොටස එම සිදුවීම විස්තර නොකරයි.",
+        "en": "The fuller reading mentions animal sacrifice. The family excerpt does not describe it."
+      },
+      "caveats": {
+        "si": "මෙය අටුවාව ඇසුරින් අලුතින් ලියූ සාරාංශයකි. ගාථාවෙහි නිදහස් වීම හා බැඳීම අතර වෙනස දැක්වෙයි. වෙළෙන්දන්, ගමේ ප්‍රධානියා සහ වෘක්ෂ දෙවියා ගැන කියැවෙන්නේ අටුවාවේ මිස පාලි ගාථාවෙහි නොවේ.",
+        "en": "These are original retellings of the commentary. The canonical stanza contrasts release and bondage; the merchants, headman and tree spirit belong to the commentary, not the stanza."
+      },
+      "sources": [
+        {
+          "kind": "pali",
+          "title": "SuttaCentral · Mahāsaṅgīti edition (Bilara)",
+          "url": "https://suttacentral.net/ja19/pli/ms",
+          "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja19_root-pli-ms.json",
+          "locator": "Complete four-line stanza ja19:1.1–1.4, excluding closing line ja19:2.1.",
+          "license": "CC0-1.0",
+          "sha256": "97eb8d98f95230e0009ad1fa1b62dcdf3ccb1140f8612ffeec27a22242aa6df1"
+        },
+        {
+          "kind": "commentary",
+          "title": "Robert Chalmers (trans.), The Jātaka I (1895), SuttaCentral 2016 archive",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja19.html",
+          "pin_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja19.html",
+          "locator": "Chalmers I, story 19; archive English waypoint 54 and Pāli waypoint 169.",
+          "license": "1895 English translation: public domain. Archived witness linked, not reproduced.",
+          "fingerprint": "sc2016-story-content-v1",
+          "archive_title": "19. Ayacitabhatta Jātaka",
+          "archive_pali_markers": [
+            169
+          ],
+          "archive_english_markers": [
+            54
+          ],
+          "archive_paragraph_count": 7,
+          "sha256": "d0b2fcf2038c9f84141042a008f85a8732b2e5f5eca84187e1d032f77c201d6d"
+        },
+        {
+          "kind": "sinhala_catalog",
+          "title": "University of Sri Jayewardenepura · Pansiyapanas Jātaka index",
+          "url": "https://dr.lib.sjp.ac.lk/handle/123456789/2163",
+          "pin_url": "https://www.sjp.ac.lk/buddhism/download-buddhist-555-jathaka-katha-free-pdf/",
+          "locator": "University index no. 013, Aayachitha bakktha Jathakaya",
+          "license": "Link-only: modern Sinhala edition and scan redistribution rights unverified.",
+          "sha256": "014d739513ac2a9cb8b321e001b2452266aa078d8bb628690cfcee338380dbaa",
+          "fingerprint": "usj-catalogue-row-v1"
+        }
+      ],
+      "characters": [
+        {
+          "id": "merchants-ja19",
+          "name": {
+            "si": "වෙළෙන්දෝ",
+            "en": "The merchants"
+          },
+          "role": {
+            "si": "ගමන සාර්ථක වුවහොත් පූජාවක් දීමට පොරොන්දු වෙති.",
+            "en": "Promise an offering if their journey succeeds."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 19, archived commentary paragraph 1.",
+          "evidence": {
+            "paragraph": 1,
+            "sha256": "f551f250807e2fc93edb2bba01293ceaf65a3c44f210e992833b39c9958db4e7"
+          }
+        },
+        {
+          "id": "monks-ja19",
+          "name": {
+            "si": "භික්ෂූහු",
+            "en": "The monks"
+          },
+          "role": {
+            "si": "මේ සිරිතෙන් යහපතක් සිදු වේදැයි බුදුන් වහන්සේගෙන් අසති.",
+            "en": "Ask the Buddha whether the practice does any good."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 19, archived commentary paragraph 2.",
+          "evidence": {
+            "paragraph": 2,
+            "sha256": "06ab3600ee27f49285a2d02a7557902a3dee15e47d934d2fdce7d1e23e6ec466"
+          }
+        },
+        {
+          "id": "village-headman-ja19",
+          "name": {
+            "si": "ගමේ ප්‍රධානියා",
+            "en": "The village headman"
+          },
+          "role": {
+            "si": "නුග ගසේ දෙවියාට දුන් පොරොන්දුවෙන් නිදහස් වීමට උත්සාහ කරයි.",
+            "en": "Tries to discharge a vow made to the spirit of a banyan tree."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 19, archived commentary paragraph 4.",
+          "evidence": {
+            "paragraph": 4,
+            "sha256": "eeccae6a69417afc71c118f25a8f7f4176bf9106596a824104086fd8873db887"
+          }
+        },
+        {
+          "id": "tree-spirit-ja19",
+          "name": {
+            "si": "වෘක්ෂ දෙවියා",
+            "en": "The tree spirit"
+          },
+          "role": {
+            "si": "පොරොන්දුවෙන් නිදහස් වීමට පැමිණි ප්‍රධානියාට ගාථාවකින් පිළිතුරු දෙයි.",
+            "en": "Answers the headman in verse when he comes to be released from his vow."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 19, archived commentary paragraph 4.",
+          "evidence": {
+            "paragraph": 4,
+            "sha256": "eeccae6a69417afc71c118f25a8f7f4176bf9106596a824104086fd8873db887"
+          }
+        }
+      ],
+      "verse": {
+        "ref": "ja19:1.1",
+        "segments": [
+          {
+            "ref": "ja19:1.1",
+            "text": "“Sace mucce pecca mucce, "
+          },
+          {
+            "ref": "ja19:1.2",
+            "text": "Muccamāno hi bajjhati; "
+          },
+          {
+            "ref": "ja19:1.3",
+            "text": "Na hevaṁ dhīrā muccanti, "
+          },
+          {
+            "ref": "ja19:1.4",
+            "text": "Mutti bālassa bandhanan”ti. "
+          }
+        ],
+        "text": "“Sace mucce pecca mucce,\nMuccamāno hi bajjhati;\nNa hevaṁ dhīrā muccanti,\nMutti bālassa bandhanan”ti.",
+        "scope": "selected_complete_stanza"
+      }
+    },
+    {
       "id": "ja316",
       "sinhalaNumber": 308,
       "title": {
