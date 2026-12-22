@@ -157,6 +157,90 @@
       "source_rows_inspected": 407,
       "certified_transcription_rows": 0,
       "paragraph_pinned_appearances": 134
+    },
+    "ja4_ja5_ja6_candidate": {
+      "status": "local_candidate_pending_separate_release_gate",
+      "base_commit": "630e1bb18d496912b44cd868f9cafb4690fd835b",
+      "source_report_sha256": "af2babb1fb8aaf43136959f8dfd0d661d72261286d2959b8a7309dfed47a79d0",
+      "data_changed": false,
+      "new_source_text_published": false,
+      "stories": {
+        "ja4": {
+          "audit_path": "packs/source-reviews/ja4-row-ledger.json",
+          "audit_sha256": "19f1a86aa89d0edb7fac606d4a5ccf71e57077837dd3bcbb6023766b1c44cdb9",
+          "exact_row_replay": true,
+          "visual_rows_inspected": 314,
+          "provisionally_supported_rows": 93,
+          "uncertain_rows": 209,
+          "nontext_rows": 10,
+          "edition_boundary_rows": 2,
+          "certified_transcription_rows": 0,
+          "english_archive_paragraphs_reverified": 47,
+          "canonical_verse_segments_reverified": 4,
+          "canonical_nonverse_segments_reverified": 5,
+          "reader_ready": false,
+          "published_story_scope": "summary_only",
+          "render_dpi": 280
+        },
+        "ja5": {
+          "audit_path": "packs/source-reviews/ja5-row-ledger.json",
+          "audit_sha256": "de0af51d8f574f5780e0218d6e533408f8423da8651fc07770358948249abf0a",
+          "exact_row_replay": true,
+          "visual_rows_inspected": 116,
+          "provisionally_supported_rows": 25,
+          "uncertain_rows": 86,
+          "nontext_rows": 3,
+          "edition_boundary_rows": 2,
+          "certified_transcription_rows": 0,
+          "english_archive_paragraphs_reverified": 17,
+          "canonical_verse_segments_reverified": 4,
+          "canonical_nonverse_segments_reverified": 5,
+          "reader_ready": false,
+          "published_story_scope": "summary_only",
+          "render_dpi": 280
+        },
+        "ja6": {
+          "audit_path": "packs/source-reviews/ja6-row-ledger.json",
+          "audit_sha256": "f3ba53fa48875e65860754e4d8f95cff569970b2c88c6085f98a34acba914d0b",
+          "exact_row_replay": true,
+          "visual_rows_inspected": 158,
+          "provisionally_supported_rows": 18,
+          "uncertain_rows": 136,
+          "nontext_rows": 2,
+          "edition_boundary_rows": 2,
+          "certified_transcription_rows": 0,
+          "english_archive_paragraphs_reverified": 23,
+          "canonical_verse_segments_reverified": 4,
+          "canonical_nonverse_segments_reverified": 5,
+          "reader_ready": false,
+          "published_story_scope": "summary_only",
+          "render_dpi": 280
+        }
+      },
+      "batch_totals": {
+        "visual_rows_inspected": 588,
+        "provisionally_supported_rows": 136,
+        "uncertain_rows": 431,
+        "nontext_rows": 15,
+        "edition_boundary_rows": 6,
+        "certified_transcription_rows": 0,
+        "english_archive_paragraphs_reverified": 87,
+        "canonical_verse_segments_reverified": 12,
+        "canonical_nonverse_segments_reverified": 15
+      },
+      "cumulative_including_candidate": {
+        "visual_rows_inspected": 995,
+        "provisionally_supported_rows": 250,
+        "uncertain_rows": 711,
+        "nontext_rows": 26,
+        "edition_boundary_rows": 8,
+        "certified_transcription_rows": 0,
+        "english_archive_paragraphs_reverified": 139,
+        "canonical_verse_segments_reverified": 20,
+        "canonical_nonverse_segments_reverified": 26
+      },
+      "base_ui_release_commit": "07f8be6a774978bf2e1773814d8d033079754a82",
+      "base_site_version": 37
     }
   },
   "stage_1_release": {

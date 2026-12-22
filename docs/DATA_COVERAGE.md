@@ -22,7 +22,13 @@
 | Source-complete provisional full reader | 1 (JA28; four unresolved Sinhala readings) |
 | Indexed summary-only stories awaiting full reader upgrade | 29 |
 | Original JA28 Sinhala lines visually compared | 75/75 |
-| Source preparation awaiting proofreading | JA1 + JA3: 407 Sinhala OCR rows, 52 English paragraphs, 8 canonical Pāli lines |
+| Released source preparation awaiting proofreading | JA1 + JA3: 407 Sinhala OCR rows, 52 English paragraphs, 8 canonical Pāli lines |
+| Pending source-audit batch coverage (not reader-ready) | JA4 + JA5 + JA6: 588 further Sinhala OCR rows, 87 English paragraphs, 12 canonical Pāli lines, 15 nonverse keys |
+| Cumulative visual audit coverage including pending batch | 995 rows: 250 provisional, 711 uncertain, 26 non-narrative, 8 edition boundaries; 0 certified transcription rows |
+| Cumulative exact witness checks including pending batch | 139 English paragraphs, 20 canonical Pāli lines, 26 nonverse keys |
+| JA4 visual triage (candidate) | 314/314: 93 provisional, 209 uncertain, 10 nontext, 2 boundaries |
+| JA5 visual triage (candidate) | 116/116: 25 provisional, 86 uncertain, 3 nontext, 2 boundaries |
+| JA6 visual triage (candidate) | 158/158: 18 provisional, 136 uncertain, 2 nontext, 2 boundaries |
 | JA1 full visual row triage (not reader) | 310/310 inspected; 89 provisional, 210 uncertain, 9 nontext, 2 edition boundaries; 0 certified |
 | JA3 provisional visual comparison (audit, not reader) | 97/97 OCR rows inspected; 25 provisionally supported, 70 uncertain, 2 nontext; 0 certified transcription rows |
 

@@ -1,0 +1,2284 @@
+{
+  "story_id": "ja6",
+  "schema_version": 1,
+  "source_pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+  "source_ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+  "source_ocr_rows_sha256": "7cb48ec45c3ebff261f670204e2cf70b311aab9520d6d0b8019eddc811c5962c",
+  "status": "source_scope_reviewed_manual_transcription_still_required",
+  "complete_row_triage": true,
+  "ready_for_full_reader": false,
+  "fully_proofread_rows": 0,
+  "source_witness_url": "https://tipitaka.lk/library/1878",
+  "visual_dpi": 280,
+  "scope": {
+    "start": {
+      "page": 90,
+      "line": 8
+    },
+    "end": {
+      "page": 94,
+      "line": 3
+    },
+    "next_heading_exclusive": {
+      "page": 94,
+      "line": 5
+    }
+  },
+  "image_sha256": {
+    "90": "9526c4cd1f78431e31485903b61b0584c086db4d64b23b537e54e351440fe895",
+    "91": "f0be732612b4b67e8f8de04a6e60a7978eb81e9c4bb44bd1844c7721dd09a396",
+    "92": "3bbb7f2b0f46c9a9315c983fcf2ed006c0a602d37d06066f1e4e51fc2d96ed7b",
+    "93": "52c6781ef05dcdf07f2104fba3516a52815ec11c59747e58404028fd8f11598b",
+    "94": "c132c407d7048ffd1c70fc75b2c3bfc4ceec1d43d6f7810d22c70a161864f423"
+  },
+  "source_refs": {
+    "pali_sha256": "673212b48221508fe0e67e8b49cc8176941efac379a3bf21c9322d10f7bdb79e",
+    "canonical_verse_refs": [
+      "ja6:1.1",
+      "ja6:1.2",
+      "ja6:1.3",
+      "ja6:1.4"
+    ],
+    "canonical_nonverse_refs": [
+      "ja6:0.1",
+      "ja6:0.2",
+      "ja6:0.3",
+      "ja6:0.4",
+      "ja6:2.1"
+    ],
+    "commentary_sha256": "4a5e73169ae5a84323c8c76ad8ca36074c7d63b36952c09e3a965fbb678c13d9",
+    "commentary_paragraph_count": 23,
+    "catalogue_sha256": "c243b7af0e715d5e3b0ba1750a0d5a3673709cbc1cb641bef4542dd4ea25c04f",
+    "paragraph_pinned_appearances": 4
+  },
+  "counts": {
+    "title_boundary": 1,
+    "non_narrative_ornament": 1,
+    "uncertain_glyphs": 131,
+    "provisional_lexical_support": 18,
+    "uncertain_marginal_intrusion": 5,
+    "non_narrative_print_signature": 1,
+    "boundary_closing": 1
+  },
+  "low_confidence_rows": [
+    [
+      90,
+      9
+    ]
+  ],
+  "row_hashes_sha256": "e7249886bb18268fefe0432af780f989f863fdf031006e928be35ccc25b1712e",
+  "rows": [
+    {
+      "pdf_page": 90,
+      "ocr_line": 8,
+      "raw_ocr_row_sha256": "d8608d48557627a39553c0fd44ceb3a1a4898eca30dcb74515865e582d1f7ba2",
+      "bbox": [
+        504,
+        781,
+        1029,
+        871
+      ],
+      "ocr_confidence": 0.919,
+      "classification": "title_boundary",
+      "note": "Decorated JA6 title, ornamental OCR prefix noise."
+    },
+    {
+      "pdf_page": 90,
+      "ocr_line": 9,
+      "raw_ocr_row_sha256": "236672daac4b262bd8d86a8155187452fe98aecce5b9da3f5223e900cdee1670",
+      "bbox": [
+        496,
+        839,
+        1130,
+        988
+      ],
+      "ocr_confidence": 0.683,
+      "classification": "non_narrative_ornament",
+      "note": "Heading ornament, not independent prose."
+    },
+    {
+      "pdf_page": 90,
+      "ocr_line": 10,
+      "raw_ocr_row_sha256": "4a856c47ac8f9412469452bdd716f0e25b6edf2d5d873675895f9188e07ba48a",
+      "bbox": [
+        208,
+        1030,
+        1587,
+        1089
+      ],
+      "ocr_confidence": 0.968,
+      "classification": "uncertain_glyphs",
+      "note": "Faded opening honorific and punctuation artifact."
+    },
+    {
+      "pdf_page": 90,
+      "ocr_line": 11,
+      "raw_ocr_row_sha256": "9aac57988574826e34dc63d3fe61f534bcb86d5f03a1c4b00be03310695df6a6",
+      "bbox": [
+        58,
+        1117,
+        1540,
+        1178
+      ],
+      "ocr_confidence": 0.953,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 90,
+      "ocr_line": 12,
+      "raw_ocr_row_sha256": "4e2f6fec298a2b75c71c88b7e2a1e8ae4b626c2acb2e0c3fcd353b634db26429",
+      "bbox": [
+        63,
+        1180,
+        1559,
+        1241
+      ],
+      "ocr_confidence": 0.97,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 90,
+      "ocr_line": 13,
+      "raw_ocr_row_sha256": "9c60b3b24fe2d18538544bed019a6760b035b20cd79fb2ca96939a97a799c8b5",
+      "bbox": [
+        64,
+        1239,
+        288,
+        1292
+      ],
+      "ocr_confidence": 0.926,
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match the source OCR; historical conjuncts and punctuation still need adjudication."
+    },
+    {
+      "pdf_page": 90,
+      "ocr_line": 14,
+      "raw_ocr_row_sha256": "7d198a4675ce1de4c458705db9dabdcda53da8a6346e5cea7dbc05b77ce7cd53",
+      "bbox": [
+        162,
+        1312,
+        1600,
+        1375
+      ],
+      "ocr_confidence": 0.972,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 90,
+      "ocr_line": 15,
+      "raw_ocr_row_sha256": "9752934fe024b5c0c416feefc4b0179fb280cc5245dd647ea4b7cae13ebcd9fa",
+      "bbox": [
+        63,
+        1374,
+        1544,
+        1433
+      ],
+      "ocr_confidence": 0.978,
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match the source OCR; historical conjuncts and punctuation still need adjudication."
+    },
+    {
+      "pdf_page": 90,
+      "ocr_line": 16,
+      "raw_ocr_row_sha256": "78fe98f259d5cea127f5692ce4fecc56aee1db9d16c214da448f6b13cb4ad3c4",
+      "bbox": [
+        68,
+        1431,
+        1540,
+        1492
+      ],
+      "ocr_confidence": 0.984,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 90,
+      "ocr_line": 17,
+      "raw_ocr_row_sha256": "e09a73b0b2d983054dbb521a3abc1e343a94b98dcc0d69bf922f97ad3742ec5c",
+      "bbox": [
+        68,
+        1491,
+        1544,
+        1551
+      ],
+      "ocr_confidence": 0.987,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 90,
+      "ocr_line": 18,
+      "raw_ocr_row_sha256": "6c127f4071d3e59e2150917b97518f0b69daac3ef8db31d88ff13760a029a9e2",
+      "bbox": [
+        12,
+        1550,
+        1530,
+        1611
+      ],
+      "ocr_confidence": 0.938,
+      "classification": "uncertain_marginal_intrusion",
+      "note": "Visible marginal or OCR noise; independent adjudication required."
+    },
+    {
+      "pdf_page": 90,
+      "ocr_line": 19,
+      "raw_ocr_row_sha256": "8abe4e7a839dd453bca542d4392d673959f77f80c8db142ac8e3f562be8fef5a",
+      "bbox": [
+        68,
+        1606,
+        1540,
+        1667
+      ],
+      "ocr_confidence": 0.98,
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match the source OCR; historical conjuncts and punctuation still need adjudication."
+    },
+    {
+      "pdf_page": 90,
+      "ocr_line": 20,
+      "raw_ocr_row_sha256": "4a3363e234712e1bae96c5e5af9ca559d9eb15ba42bd3d6173c2d2f91087444d",
+      "bbox": [
+        68,
+        1658,
+        1540,
+        1724
+      ],
+      "ocr_confidence": 0.971,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 90,
+      "ocr_line": 21,
+      "raw_ocr_row_sha256": "14a5c5cc27047ed0bdd87e8c543606c0bd92ec09c5019ffcbd862874c973cb27",
+      "bbox": [
+        73,
+        1727,
+        1554,
+        1787
+      ],
+      "ocr_confidence": 0.972,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 90,
+      "ocr_line": 22,
+      "raw_ocr_row_sha256": "f4df55145347b246dcfca1bbb0507a3212be00c9eb6bad0ff8bac03e07a1313a",
+      "bbox": [
+        64,
+        1783,
+        1539,
+        1844
+      ],
+      "ocr_confidence": 0.98,
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match the source OCR; historical conjuncts and punctuation still need adjudication."
+    },
+    {
+      "pdf_page": 90,
+      "ocr_line": 23,
+      "raw_ocr_row_sha256": "e58ef1e3dbae7cfb3b25143e74b953353a9421795e46f859553fcc907fc5bfda",
+      "bbox": [
+        73,
+        1841,
+        1544,
+        1904
+      ],
+      "ocr_confidence": 0.975,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 90,
+      "ocr_line": 24,
+      "raw_ocr_row_sha256": "46189079fdddb6675ef09d3d4aa63a41242cd9b44d4565ca570bef15f49dc70d",
+      "bbox": [
+        78,
+        1894,
+        1544,
+        1960
+      ],
+      "ocr_confidence": 0.984,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 90,
+      "ocr_line": 25,
+      "raw_ocr_row_sha256": "e1879257aea15e5ccfaddd98e8a3048096e4f6d7a79da01f5f1713a990a9ff5e",
+      "bbox": [
+        73,
+        1953,
+        1539,
+        2021
+      ],
+      "ocr_confidence": 0.979,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 90,
+      "ocr_line": 26,
+      "raw_ocr_row_sha256": "1f341e3f7276ed768f143c628c2287264c10f60ce5eb4156c7b8ef28a1877f14",
+      "bbox": [
+        73,
+        2017,
+        1549,
+        2078
+      ],
+      "ocr_confidence": 0.965,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 90,
+      "ocr_line": 27,
+      "raw_ocr_row_sha256": "9a39a33f6a4ae9018bcf003330ee80391d36608b00b98e131693fbdfb6d29ca6",
+      "bbox": [
+        73,
+        2076,
+        1539,
+        2138
+      ],
+      "ocr_confidence": 0.969,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 90,
+      "ocr_line": 28,
+      "raw_ocr_row_sha256": "3430d1fe3796c37fb64e965f1c5af4611311d8c1f98850248118e36588c88bde",
+      "bbox": [
+        69,
+        2129,
+        1539,
+        2195
+      ],
+      "ocr_confidence": 0.987,
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match the source OCR; historical conjuncts and punctuation still need adjudication."
+    },
+    {
+      "pdf_page": 90,
+      "ocr_line": 29,
+      "raw_ocr_row_sha256": "7e84ab837a62ca26e620f3736523ef21829c06c52511df3d54e7b8a6f6cd87f9",
+      "bbox": [
+        68,
+        2187,
+        1549,
+        2254
+      ],
+      "ocr_confidence": 0.986,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 90,
+      "ocr_line": 30,
+      "raw_ocr_row_sha256": "105884149ac544fd392e04bf1c53ab1d41a73bd72ee69eba23f394461c5c6289",
+      "bbox": [
+        73,
+        2241,
+        1544,
+        2305
+      ],
+      "ocr_confidence": 0.955,
+      "classification": "uncertain_glyphs",
+      "note": "Few-desires compound missing glyphs, do not reconstruct."
+    },
+    {
+      "pdf_page": 90,
+      "ocr_line": 31,
+      "raw_ocr_row_sha256": "a3539f87a757f6a7fbe436d163e968610ebc861582e34495e6b868bb65a47e72",
+      "bbox": [
+        82,
+        2292,
+        1554,
+        2364
+      ],
+      "ocr_confidence": 0.978,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 90,
+      "ocr_line": 32,
+      "raw_ocr_row_sha256": "ab4dbaed222b0a5d130cc977286b4e057be0fd579f1814e3213230d48e33d501",
+      "bbox": [
+        59,
+        2350,
+        1544,
+        2421
+      ],
+      "ocr_confidence": 0.958,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 90,
+      "ocr_line": 33,
+      "raw_ocr_row_sha256": "116265e7444214133454e4858174e57b088885d7c91edb75046750912f126a2d",
+      "bbox": [
+        73,
+        2411,
+        1549,
+        2479
+      ],
+      "ocr_confidence": 0.957,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 90,
+      "ocr_line": 34,
+      "raw_ocr_row_sha256": "7e84593ce1d8c195bdd7119708f3a84b0f76ad063aa82810bb45cb79b128fda7",
+      "bbox": [
+        73,
+        2469,
+        1545,
+        2539
+      ],
+      "ocr_confidence": 0.98,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 90,
+      "ocr_line": 35,
+      "raw_ocr_row_sha256": "0ed770156a02389115bce646fb1f89e9f7e9914d3dc815abc43bc8dafdeaa4a3",
+      "bbox": [
+        68,
+        2526,
+        1587,
+        2598
+      ],
+      "ocr_confidence": 0.978,
+      "classification": "uncertain_glyphs",
+      "note": "Dense technical terms for belongings and requisites."
+    },
+    {
+      "pdf_page": 90,
+      "ocr_line": 36,
+      "raw_ocr_row_sha256": "32fad5f81a841efb004bda9e44c651f530b86cb8df4b24dd02400a9d68620ac3",
+      "bbox": [
+        59,
+        2587,
+        1549,
+        2657
+      ],
+      "ocr_confidence": 0.974,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 90,
+      "ocr_line": 37,
+      "raw_ocr_row_sha256": "dbfbcad16d218fb2e612ff612103acb4973c216e6fc5fe031ff6f3b6e356ec24",
+      "bbox": [
+        63,
+        2645,
+        1587,
+        2714
+      ],
+      "ocr_confidence": 0.974,
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match the source OCR; historical conjuncts and punctuation still need adjudication."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 0,
+      "raw_ocr_row_sha256": "d4837fd2e3f8e6bfafc5a704d20cc19cd2fd0aa0c42cb6c54ed863c2bfdc2311",
+      "bbox": [
+        110,
+        349,
+        1662,
+        412
+      ],
+      "ocr_confidence": 0.98,
+      "classification": "uncertain_marginal_intrusion",
+      "note": "Visible marginal or OCR noise; independent adjudication required."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 1,
+      "raw_ocr_row_sha256": "b945c3fcb06d9ad5ad55e0f9d6519c36cf92754b5ce0661bfa90c6c84b5e1d4f",
+      "bbox": [
+        101,
+        409,
+        1662,
+        469
+      ],
+      "ocr_confidence": 0.983,
+      "classification": "uncertain_glyphs",
+      "note": "Doctrinal compound sequence (contentment, seclusion, insight cultivation) visually recognizable; not exact transcription."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 2,
+      "raw_ocr_row_sha256": "0aca24dd07ef59ea9f17124cb144174dc904d505edabe9f204db82492ad80273",
+      "bbox": [
+        96,
+        464,
+        1662,
+        530
+      ],
+      "ocr_confidence": 0.964,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 3,
+      "raw_ocr_row_sha256": "0ce3dd79119ea030322f70782f5c97431c84b3ab6b2b8327aeb4ac20e3e9c949",
+      "bbox": [
+        134,
+        526,
+        1662,
+        588
+      ],
+      "ocr_confidence": 0.962,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 4,
+      "raw_ocr_row_sha256": "ac3a058881b6f9ead0a2e37d7d11f7fb71d15bf9928e6dd7fd948faec1a715d9",
+      "bbox": [
+        138,
+        580,
+        1662,
+        647
+      ],
+      "ocr_confidence": 0.979,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 5,
+      "raw_ocr_row_sha256": "f2cbbbc79975a1fbc0f25e28601880b9e607f4f9836bbee645a2b3bffb28d226",
+      "bbox": [
+        101,
+        642,
+        1657,
+        706
+      ],
+      "ocr_confidence": 0.975,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 6,
+      "raw_ocr_row_sha256": "3e76f20d5a059fd113a228245c0f81216917f46e4cd63f6d7d9eb2a8cb643d69",
+      "bbox": [
+        100,
+        700,
+        1653,
+        766
+      ],
+      "ocr_confidence": 0.982,
+      "classification": "uncertain_glyphs",
+      "note": "Fear/shame terminology and guardian name require independent adjudication."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 7,
+      "raw_ocr_row_sha256": "73213e4d1384edca8c93ed6c7884c13c60d8e4d394f65fe9e6805844513592a3",
+      "bbox": [
+        134,
+        761,
+        1652,
+        824
+      ],
+      "ocr_confidence": 0.972,
+      "classification": "uncertain_glyphs",
+      "note": "Duration and ethical qualities sense-level only."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 8,
+      "raw_ocr_row_sha256": "7836d5567637573f53d20fd67c38cf83f4d40bd541732b5f19ce183611f12e16",
+      "bbox": [
+        134,
+        819,
+        1652,
+        885
+      ],
+      "ocr_confidence": 0.983,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 9,
+      "raw_ocr_row_sha256": "d2c453a067c012b0e03f29533d33e7c5745d3f09cdb067719c31cc77abd48dd3",
+      "bbox": [
+        101,
+        876,
+        1657,
+        946
+      ],
+      "ocr_confidence": 0.959,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 10,
+      "raw_ocr_row_sha256": "106d49d45c620d08354dfc356af6403316ddeb086c19c97ad81c213f97dc03a9",
+      "bbox": [
+        128,
+        936,
+        1653,
+        1006
+      ],
+      "ocr_confidence": 0.969,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 11,
+      "raw_ocr_row_sha256": "ba427878743a7bfa9e15df67537bb66b550b2350787f5a033698ef410f802845",
+      "bbox": [
+        124,
+        994,
+        1653,
+        1065
+      ],
+      "ocr_confidence": 0.957,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 12,
+      "raw_ocr_row_sha256": "2742306442d1736aa9ebeccc97a8d5092c93f4bbac2afc347bfb2da0fc5f3461",
+      "bbox": [
+        110,
+        1051,
+        1648,
+        1125
+      ],
+      "ocr_confidence": 0.976,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 13,
+      "raw_ocr_row_sha256": "38c854b74510f8f22249ffbaa2ed2e4e6c4e1e275e664f78edc749b7cc5c47b2",
+      "bbox": [
+        133,
+        1114,
+        1648,
+        1185
+      ],
+      "ocr_confidence": 0.963,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 14,
+      "raw_ocr_row_sha256": "2b1709461e5c428ce3986013bdee00a87d2494c5c6a44b14d44c5ef16b8f663a",
+      "bbox": [
+        118,
+        1177,
+        370,
+        1242
+      ],
+      "ocr_confidence": 1,
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match the source OCR; historical conjuncts and punctuation still need adjudication."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 15,
+      "raw_ocr_row_sha256": "9989dadd6c7f1ca551bcb58e3e14f8b27b7f6f82e692f3bf52c1ac95c285bea2",
+      "bbox": [
+        273,
+        1293,
+        1649,
+        1363
+      ],
+      "ocr_confidence": 0.985,
+      "classification": "uncertain_glyphs",
+      "note": "Past-life narrative begins here; proper name and decorative initial not certified."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 16,
+      "raw_ocr_row_sha256": "381930cb12312aeb3a3b3c760174b323eff66512c2eacec9ac0eba4ff8702f93",
+      "bbox": [
+        123,
+        1371,
+        1644,
+        1445
+      ],
+      "ocr_confidence": 0.969,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 17,
+      "raw_ocr_row_sha256": "1a117051b09a4fcc6d751c79ac2d431f41e775ef6fc7d129c3f4548cebb5e858",
+      "bbox": [
+        110,
+        1430,
+        1644,
+        1506
+      ],
+      "ocr_confidence": 0.971,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 18,
+      "raw_ocr_row_sha256": "dd0bb71de2babcfc79431185ef06e416de0b20ee8ed042647882c73dc11461d4",
+      "bbox": [
+        119,
+        1493,
+        1639,
+        1569
+      ],
+      "ocr_confidence": 0.969,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 19,
+      "raw_ocr_row_sha256": "1eeafb77503fa7cbd35f5168ae10e67b7ec504906d53f3aac945fb88f168d231",
+      "bbox": [
+        119,
+        1553,
+        1644,
+        1626
+      ],
+      "ocr_confidence": 0.981,
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match the source OCR; historical conjuncts and punctuation still need adjudication."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 20,
+      "raw_ocr_row_sha256": "b81de32cf89a1bafe7e29f4de2475c68c2db22fdb95df49d1466abc71df2aff5",
+      "bbox": [
+        114,
+        1618,
+        1709,
+        1687
+      ],
+      "ocr_confidence": 0.967,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 21,
+      "raw_ocr_row_sha256": "8bca67b1b051972fe00db9cd4b6118954fc6a8ded6c9ac39498eb60f129bc908",
+      "bbox": [
+        119,
+        1676,
+        1644,
+        1751
+      ],
+      "ocr_confidence": 0.971,
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match the source OCR; historical conjuncts and punctuation still need adjudication."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 22,
+      "raw_ocr_row_sha256": "40d6496739642eff8cb71cfbe74a69e7ac5bf6fdd3ab86382d431563d9f26de0",
+      "bbox": [
+        114,
+        1738,
+        1643,
+        1810
+      ],
+      "ocr_confidence": 0.973,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 23,
+      "raw_ocr_row_sha256": "0f01b43730ee7c7760160892d8bae855088d9747d8d8698b4de62c4bf563ce1b",
+      "bbox": [
+        114,
+        1795,
+        1639,
+        1869
+      ],
+      "ocr_confidence": 0.972,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 24,
+      "raw_ocr_row_sha256": "f1641d047a5d7113adc87612d6ab07ef77bc74e1a15406826389af103cbb8a28",
+      "bbox": [
+        114,
+        1853,
+        1639,
+        1932
+      ],
+      "ocr_confidence": 0.962,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 25,
+      "raw_ocr_row_sha256": "d4d9b2dffd32ed7558b04ea35e181742c1b15d6b72df8d7ccae24171527fe80b",
+      "bbox": [
+        72,
+        1915,
+        1667,
+        1993
+      ],
+      "ocr_confidence": 0.984,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 26,
+      "raw_ocr_row_sha256": "6f8de842c3c22d8104ff6996a7ae9d7f285c89794221d6bdd52ca999e92d09bd",
+      "bbox": [
+        114,
+        1974,
+        1635,
+        2053
+      ],
+      "ocr_confidence": 0.977,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 27,
+      "raw_ocr_row_sha256": "9f20a0a3f7a2b34fd66a99bec66227c20f12b08e291bddb97efb3046d7ea2127",
+      "bbox": [
+        114,
+        2033,
+        1630,
+        2112
+      ],
+      "ocr_confidence": 0.964,
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match the source OCR; historical conjuncts and punctuation still need adjudication."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 28,
+      "raw_ocr_row_sha256": "0a1e862e664d7dadd5d473e23e25c3bcd981610b85154e13132683064f2a23f2",
+      "bbox": [
+        104,
+        2092,
+        1635,
+        2176
+      ],
+      "ocr_confidence": 0.987,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 29,
+      "raw_ocr_row_sha256": "bdc96dc347dcb5b2d8773149f0dc9d68603aa76c2cfac370c4f2229ddcb13c72",
+      "bbox": [
+        104,
+        2149,
+        1654,
+        2230
+      ],
+      "ocr_confidence": 0.987,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 30,
+      "raw_ocr_row_sha256": "6ebbda85fa1c69b660512220122a0f8687adebcffa55da2d00f32b7f3b1f870e",
+      "bbox": [
+        109,
+        2214,
+        1644,
+        2294
+      ],
+      "ocr_confidence": 0.97,
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match the source OCR; historical conjuncts and punctuation still need adjudication."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 31,
+      "raw_ocr_row_sha256": "3fe68458287e4134c37c637313d9cf2b3eb623570e4c691877c45fd0e26fe858",
+      "bbox": [
+        104,
+        2269,
+        1649,
+        2353
+      ],
+      "ocr_confidence": 0.976,
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match the source OCR; historical conjuncts and punctuation still need adjudication."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 32,
+      "raw_ocr_row_sha256": "724cce1e060c9207a8d9119141ffd23343a03d391eb2af9b763634919999b341",
+      "bbox": [
+        100,
+        2326,
+        1639,
+        2412
+      ],
+      "ocr_confidence": 0.989,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 33,
+      "raw_ocr_row_sha256": "fbd33edfd84264293b85a0a53e74e65c38f71a1cbf8f6fcf98a23723986bdbe9",
+      "bbox": [
+        100,
+        2388,
+        1639,
+        2473
+      ],
+      "ocr_confidence": 0.987,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 34,
+      "raw_ocr_row_sha256": "e460b045b74e28ac916bf6dee51ec920451b8f4be164f136665cdbbf2af64d44",
+      "bbox": [
+        105,
+        2442,
+        1639,
+        2527
+      ],
+      "ocr_confidence": 0.963,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 35,
+      "raw_ocr_row_sha256": "b057a3607d554e609ec598bd1d7c8029736112feb098f63915c3fdfdcc227c6c",
+      "bbox": [
+        95,
+        2495,
+        1648,
+        2579
+      ],
+      "ocr_confidence": 0.982,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 36,
+      "raw_ocr_row_sha256": "e6657f544a7c542c11e3d6f3ebc4c824812404849bb5db7db7ef72340ac40c55",
+      "bbox": [
+        91,
+        2550,
+        1630,
+        2633
+      ],
+      "ocr_confidence": 0.962,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 37,
+      "raw_ocr_row_sha256": "8a146af3b026e5c8171e1a116e27670c1aea144e2c7b4a9b090e2e52c90f5537",
+      "bbox": [
+        85,
+        2608,
+        1626,
+        2694
+      ],
+      "ocr_confidence": 0.962,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 38,
+      "raw_ocr_row_sha256": "16c84ce50d762c998ffd2fea42dd9b1e319c8e015e68ed907e49fdd1495ded16",
+      "bbox": [
+        76,
+        2666,
+        1667,
+        2753
+      ],
+      "ocr_confidence": 0.948,
+      "classification": "uncertain_glyphs",
+      "note": "Narrative speaker's gendered assertion, not endorsed or extracted."
+    },
+    {
+      "pdf_page": 91,
+      "ocr_line": 39,
+      "raw_ocr_row_sha256": "f01d2ed9af179bcba67ef849a38bfaec74656cd70ffa30757da76dea9d619de7",
+      "bbox": [
+        48,
+        2724,
+        1620,
+        2809
+      ],
+      "ocr_confidence": 0.977,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 0,
+      "raw_ocr_row_sha256": "428dea1f410a5c67a0cf05bccde301d263a07b764b75c91f9382408b9ec65cc9",
+      "bbox": [
+        91,
+        333,
+        1643,
+        407
+      ],
+      "ocr_confidence": 0.977,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 1,
+      "raw_ocr_row_sha256": "901559a63b9e6422056919894e6d0f86beac22ad37be0f35ec61b32fe9ad2f94",
+      "bbox": [
+        91,
+        406,
+        1573,
+        474
+      ],
+      "ocr_confidence": 0.971,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 2,
+      "raw_ocr_row_sha256": "d1fe027e792aea5d1002febfb4f20c4918e2096baeb84ce2b40904b8d7d99f90",
+      "bbox": [
+        96,
+        466,
+        1577,
+        530
+      ],
+      "ocr_confidence": 0.965,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 3,
+      "raw_ocr_row_sha256": "a76dc51800bc9da87ce78a052d8d2a1286108e9b9038a9e919432198b62dd462",
+      "bbox": [
+        87,
+        523,
+        1577,
+        585
+      ],
+      "ocr_confidence": 0.964,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 4,
+      "raw_ocr_row_sha256": "b4ff091e0061a9182b30dfecf921261b12f86eb0b26e0b278ef2d6a6d8249398",
+      "bbox": [
+        91,
+        582,
+        1568,
+        645
+      ],
+      "ocr_confidence": 0.979,
+      "classification": "uncertain_glyphs",
+      "note": "Forest designation visible as narrative setting only; not proof of geographic identification."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 5,
+      "raw_ocr_row_sha256": "6ced596f3ba46cc18537e2dcf0067b99caad468de349ec709736bc81e8aa9dea",
+      "bbox": [
+        91,
+        641,
+        1564,
+        710
+      ],
+      "ocr_confidence": 0.956,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 6,
+      "raw_ocr_row_sha256": "85a95d21c27486a79e2855f636e38c32ce6c6eac1183cf77786c9ec27fd8e3a7",
+      "bbox": [
+        87,
+        701,
+        1582,
+        768
+      ],
+      "ocr_confidence": 0.967,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 7,
+      "raw_ocr_row_sha256": "afb86a8a73af949c26fda1c82ddfc7444a44449c2b85f9731b2566abd09af948",
+      "bbox": [
+        91,
+        756,
+        1573,
+        822
+      ],
+      "ocr_confidence": 0.956,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 8,
+      "raw_ocr_row_sha256": "3e65919b36ff4fa278a4713a906d23fac91915854f5b84db720adb022852578f",
+      "bbox": [
+        86,
+        814,
+        1564,
+        880
+      ],
+      "ocr_confidence": 0.971,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 9,
+      "raw_ocr_row_sha256": "0bdab9c567ac362ae3792d995b1035e01225d466a22b751bc3b3bed3da4aa900",
+      "bbox": [
+        91,
+        871,
+        1573,
+        937
+      ],
+      "ocr_confidence": 0.973,
+      "classification": "uncertain_glyphs",
+      "note": "Guardian's ethical qualification, proper-name spelling unresolved."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 10,
+      "raw_ocr_row_sha256": "ece5a95703a3b989e73804712601b0350d93150ce57e546be38bf2cd0e88d104",
+      "bbox": [
+        91,
+        927,
+        1568,
+        992
+      ],
+      "ocr_confidence": 0.986,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 11,
+      "raw_ocr_row_sha256": "ce06dd166ebfeb1b2fa9a6cd9da778ebfe03b263ad9ca2a5bcdad54050282dbd",
+      "bbox": [
+        91,
+        985,
+        1564,
+        1051
+      ],
+      "ocr_confidence": 0.988,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 12,
+      "raw_ocr_row_sha256": "75267a4019f134d5f4bb14cc04cdd73d38ffd214b47ce710c2022958764ebd56",
+      "bbox": [
+        91,
+        1042,
+        1564,
+        1107
+      ],
+      "ocr_confidence": 0.976,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 13,
+      "raw_ocr_row_sha256": "13da2d472432dbbc7860e6f3eeabdf6200ee86954bd2728e88bc76835396a202",
+      "bbox": [
+        91,
+        1099,
+        1569,
+        1164
+      ],
+      "ocr_confidence": 0.995,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 14,
+      "raw_ocr_row_sha256": "784c29c7b304f59e6504e24aa4f988461906ceb8bc6d11d70807d85dfab8b96f",
+      "bbox": [
+        87,
+        1154,
+        1568,
+        1220
+      ],
+      "ocr_confidence": 0.981,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 15,
+      "raw_ocr_row_sha256": "2c503307edbc7154c8df375856c0e2553ee609e4cc13a577879823fd3603f693",
+      "bbox": [
+        91,
+        1213,
+        1564,
+        1277
+      ],
+      "ocr_confidence": 0.957,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 16,
+      "raw_ocr_row_sha256": "75b46cf3e298bf4d05e4781e358ffc51be3d1b7bf384c09324054c0824f37b53",
+      "bbox": [
+        87,
+        1269,
+        1563,
+        1335
+      ],
+      "ocr_confidence": 0.978,
+      "classification": "uncertain_glyphs",
+      "note": "Sun/moon answer explicitly unsuccessful, not the teaching."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 17,
+      "raw_ocr_row_sha256": "e6d95f10692ea4b2678338e236f98f49232581c730b2a1ffe3d7f315f4e85f87",
+      "bbox": [
+        91,
+        1328,
+        1568,
+        1394
+      ],
+      "ocr_confidence": 0.971,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 18,
+      "raw_ocr_row_sha256": "d2238a495d0bc79d71862e18e4992f2a9516085925c56fa42a717d88f79c823b",
+      "bbox": [
+        91,
+        1385,
+        1592,
+        1453
+      ],
+      "ocr_confidence": 0.974,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 19,
+      "raw_ocr_row_sha256": "c2741885a8a24e8279d155ca45725a43e6f9a37d8d8d26b7754c58896ef75b42",
+      "bbox": [
+        91,
+        1442,
+        1559,
+        1510
+      ],
+      "ocr_confidence": 0.971,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 20,
+      "raw_ocr_row_sha256": "bf7092835958656023e3de04ed2857c44c59b86465f07bfc22c168df9ecb55fb",
+      "bbox": [
+        91,
+        1498,
+        1555,
+        1567
+      ],
+      "ocr_confidence": 0.98,
+      "classification": "uncertain_glyphs",
+      "note": "Four-directions answer unsuccessful, not endorsed definition."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 21,
+      "raw_ocr_row_sha256": "bbef8b837a8d28c5bddcb436639af704b239da118af5819a80cf4e91d327ae6c",
+      "bbox": [
+        81,
+        1555,
+        1560,
+        1625
+      ],
+      "ocr_confidence": 0.972,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 22,
+      "raw_ocr_row_sha256": "8515d03c8a017ce6317423cd4d5e89bde2943b5dec35316ee61f8499542d5ba8",
+      "bbox": [
+        91,
+        1614,
+        1559,
+        1681
+      ],
+      "ocr_confidence": 0.949,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 23,
+      "raw_ocr_row_sha256": "5c7d48ac9239bd6797b2606de1c316598209672684218788061bc7032bcee735",
+      "bbox": [
+        86,
+        1673,
+        1559,
+        1742
+      ],
+      "ocr_confidence": 0.963,
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match the source OCR; historical conjuncts and punctuation still need adjudication."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 24,
+      "raw_ocr_row_sha256": "f7ed172bc40e00adf41aaf64ad74b381c1ee951b4d21dc517b7dfbb4954dde58",
+      "bbox": [
+        87,
+        1734,
+        1559,
+        1799
+      ],
+      "ocr_confidence": 0.971,
+      "classification": "uncertain_glyphs",
+      "note": "Footprint/pond wording requires exact reading; no geographical inference."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 25,
+      "raw_ocr_row_sha256": "834002019470d325ae1b47b1913fb61dd08ba667e04ce11a1b69e044387520b6",
+      "bbox": [
+        86,
+        1791,
+        1554,
+        1856
+      ],
+      "ocr_confidence": 0.966,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 26,
+      "raw_ocr_row_sha256": "a7ae27cdea6db2969bc07171ee8c48f60b89bb120bdcdc33ed5e836a7d2cf64b",
+      "bbox": [
+        -17,
+        1851,
+        1554,
+        1914
+      ],
+      "ocr_confidence": 0.96,
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match the source OCR; historical conjuncts and punctuation still need adjudication."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 27,
+      "raw_ocr_row_sha256": "0bf5e96bddeac1500400017cc626abec71ce4ca68070e7ca1e8d9665a868bb29",
+      "bbox": [
+        82,
+        1909,
+        1550,
+        1974
+      ],
+      "ocr_confidence": 0.96,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 28,
+      "raw_ocr_row_sha256": "10bb5f39950c94a36e06638eed46997dce69bc64b357fa9f810bd653e38a24b0",
+      "bbox": [
+        82,
+        1965,
+        1554,
+        2031
+      ],
+      "ocr_confidence": 0.986,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 29,
+      "raw_ocr_row_sha256": "fd25ab5942c2ecb46ce4de9b56681a8671912ce1b1a6ff10eef57920990b260b",
+      "bbox": [
+        82,
+        2021,
+        1549,
+        2088
+      ],
+      "ocr_confidence": 0.983,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 30,
+      "raw_ocr_row_sha256": "2c112edc1ed1f8c7a5669a7361eba8fdd26106215fa0255c41308a7fdb2943f8",
+      "bbox": [
+        82,
+        2076,
+        1545,
+        2145
+      ],
+      "ocr_confidence": 0.97,
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match the source OCR; historical conjuncts and punctuation still need adjudication."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 31,
+      "raw_ocr_row_sha256": "ad8f7dd8a1de9138f489b371ce48098ba8281b40ab4ea1f0089ef05354528061",
+      "bbox": [
+        82,
+        2137,
+        1554,
+        2201
+      ],
+      "ocr_confidence": 0.963,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 32,
+      "raw_ocr_row_sha256": "ba1b864b60700f358c253d3b32eba6de0883e3a3c8906b7c67aa63b52ba82783",
+      "bbox": [
+        82,
+        2195,
+        1545,
+        2258
+      ],
+      "ocr_confidence": 0.988,
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match the source OCR; historical conjuncts and punctuation still need adjudication."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 33,
+      "raw_ocr_row_sha256": "764d4a2a020b13a8801efbbb3906481daa714b11b36779ab28a4805ee0cb08a7",
+      "bbox": [
+        82,
+        2254,
+        1545,
+        2316
+      ],
+      "ocr_confidence": 0.978,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 34,
+      "raw_ocr_row_sha256": "bfdf07e4a96277554d593a832b636d3657f26ff330fa5e6052046eb2f907ce78",
+      "bbox": [
+        77,
+        2313,
+        1550,
+        2376
+      ],
+      "ocr_confidence": 0.97,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 35,
+      "raw_ocr_row_sha256": "0c9fcdb15831f7464f4fd7ad0c1e8809078319172fcfc2317f53561e566f3371",
+      "bbox": [
+        77,
+        2371,
+        1545,
+        2434
+      ],
+      "ocr_confidence": 0.968,
+      "classification": "uncertain_glyphs",
+      "note": "OCR corrupts devadhamma form."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 36,
+      "raw_ocr_row_sha256": "dfd8d6d29ab41c8c4e387db5d6e7ca7f7d2207b7144a2308464e702284c1999a",
+      "bbox": [
+        77,
+        2428,
+        1541,
+        2492
+      ],
+      "ocr_confidence": 0.981,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 37,
+      "raw_ocr_row_sha256": "37f64d068e48199de6b643273fae32af09444436a0c567f523bd008a4a7cf67f",
+      "bbox": [
+        72,
+        2486,
+        1541,
+        2553
+      ],
+      "ocr_confidence": 0.966,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 38,
+      "raw_ocr_row_sha256": "7bb12ee2fc89e880f553bdef82805a444aac106ca327ea4caacec679f4300bac",
+      "bbox": [
+        67,
+        2547,
+        1550,
+        2608
+      ],
+      "ocr_confidence": 0.959,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 39,
+      "raw_ocr_row_sha256": "16b1432bfbe738549f6ba3fea597d68722748e477daf8802ed960256278d4eb2",
+      "bbox": [
+        62,
+        2604,
+        1588,
+        2666
+      ],
+      "ocr_confidence": 0.96,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 40,
+      "raw_ocr_row_sha256": "53a4ad5797a82b382b29fb34c07dbf7e2b9eca499569f30a9cb6b76c457f1440",
+      "bbox": [
+        62,
+        2662,
+        1597,
+        2723
+      ],
+      "ocr_confidence": 0.93,
+      "classification": "uncertain_glyphs",
+      "note": "Latin r OCR artifact and washing/action words distorted."
+    },
+    {
+      "pdf_page": 92,
+      "ocr_line": 41,
+      "raw_ocr_row_sha256": "d6e05d6be9322c33e5e445eeeda4d5bd410dbcdaa0cea938be4bf73ad9bfef16",
+      "bbox": [
+        1597,
+        2781,
+        1647,
+        2841
+      ],
+      "ocr_confidence": 0.874,
+      "classification": "non_narrative_print_signature",
+      "note": "Printer's signature at foot, not narrative."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 0,
+      "raw_ocr_row_sha256": "c33006093e35787af0106caf1948f427d8e352765bc7d661da0c5d48d8812ba8",
+      "bbox": [
+        124,
+        260,
+        1596,
+        319
+      ],
+      "ocr_confidence": 0.975,
+      "classification": "uncertain_glyphs",
+      "note": "Dense old conjunct and seated arrangement phrase."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 1,
+      "raw_ocr_row_sha256": "b95337069ab12c947ce5cdb8a210c9429ba82cc9c02818811be670e8f64ad649",
+      "bbox": [
+        40,
+        318,
+        1591,
+        380
+      ],
+      "ocr_confidence": 0.984,
+      "classification": "uncertain_marginal_intrusion",
+      "note": "Handwritten mark left of line; honorific and throne term."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 2,
+      "raw_ocr_row_sha256": "ef63b20f11a09daae23df75e3a86e1b71bff41fddbf754d6e06182ef6d8d0d62",
+      "bbox": [
+        134,
+        375,
+        1591,
+        437
+      ],
+      "ocr_confidence": 0.965,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 3,
+      "raw_ocr_row_sha256": "86b8e7ae6d4aed0df0691dacc79f2830e45550562597571bd21a2a98f126f1be",
+      "bbox": [
+        124,
+        432,
+        1596,
+        495
+      ],
+      "ocr_confidence": 0.979,
+      "classification": "uncertain_glyphs",
+      "note": "Start Sinhala prose rendering of canonical stanza, sense-level only; punctuation and word division uncertain."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 4,
+      "raw_ocr_row_sha256": "3b2bcc45b65fcf1477b911005117932f943a456c31970231920f242e378dad64",
+      "bbox": [
+        124,
+        491,
+        1596,
+        556
+      ],
+      "ocr_confidence": 0.98,
+      "classification": "uncertain_glyphs",
+      "note": "Unwholesome conduct term and clause require exact transcription."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 5,
+      "raw_ocr_row_sha256": "17a8809fd85b9b2ab00a40cbc1b6301bcbdc5b24b3cc667ecab196a63cad4d3c",
+      "bbox": [
+        124,
+        548,
+        1596,
+        609
+      ],
+      "ocr_confidence": 0.969,
+      "classification": "uncertain_glyphs",
+      "note": "Fear/shame and wholesome qualities visibly supported, exact glyphs not certified."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 6,
+      "raw_ocr_row_sha256": "768b33e64e3f6adb16de391e213960a91374c5263c4da4f8e2e736b81fe33025",
+      "bbox": [
+        124,
+        604,
+        1596,
+        668
+      ],
+      "ocr_confidence": 0.985,
+      "classification": "uncertain_glyphs",
+      "note": "Virtues and good-person terminology need character-level adjudication."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 7,
+      "raw_ocr_row_sha256": "052cd269c89a73f96efaad84c135e48e19b6044c781304c6077c368c13f25b0e",
+      "bbox": [
+        119,
+        663,
+        1596,
+        723
+      ],
+      "ocr_confidence": 0.942,
+      "classification": "uncertain_glyphs",
+      "note": "Conclusion of Sinhala prose rendering; no 1:1 alignment to four Pāli segments inferred."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 8,
+      "raw_ocr_row_sha256": "8f169933588e89465872ec7223cb40416cf1e331037b138b9a0b28bf733ee842",
+      "bbox": [
+        115,
+        714,
+        1596,
+        776
+      ],
+      "ocr_confidence": 0.969,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 9,
+      "raw_ocr_row_sha256": "4656bd3c23072ebd78ae263a93fd2a53064631b73aa5117041c5aef1bf2136aa",
+      "bbox": [
+        124,
+        774,
+        1596,
+        830
+      ],
+      "ocr_confidence": 0.981,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 10,
+      "raw_ocr_row_sha256": "cafbc5ee24813652e585939b90ed3360fa300f6403c0d508d27ac224279ed2bc",
+      "bbox": [
+        129,
+        829,
+        1596,
+        887
+      ],
+      "ocr_confidence": 0.971,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 11,
+      "raw_ocr_row_sha256": "533f03308651e4e3c6616a4b1ff41fbc6e1f6c3e081b0f746451933ce75535d5",
+      "bbox": [
+        -7,
+        886,
+        1592,
+        963
+      ],
+      "ocr_confidence": 0.949,
+      "classification": "uncertain_marginal_intrusion",
+      "note": "OCR Latin mark and marginal interference."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 12,
+      "raw_ocr_row_sha256": "ee3180e172371d835e966feb182f019f165487121a1c0b5dd56968c0b1785c57",
+      "bbox": [
+        129,
+        947,
+        1591,
+        1006
+      ],
+      "ocr_confidence": 0.964,
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match the source OCR; historical conjuncts and punctuation still need adjudication."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 13,
+      "raw_ocr_row_sha256": "cbbb0a8ef0c8da01a438843810c0967892f0ea83e4541b2717ba4ce15bcb7930",
+      "bbox": [
+        40,
+        1005,
+        1591,
+        1063
+      ],
+      "ocr_confidence": 0.966,
+      "classification": "uncertain_marginal_intrusion",
+      "note": "OCR numeral/handwritten margin and damaged compound."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 14,
+      "raw_ocr_row_sha256": "a78c3a909db9c0cd41a1814fae78a227d488bb9da713caedb1ca977e00dc259c",
+      "bbox": [
+        130,
+        1063,
+        1595,
+        1118
+      ],
+      "ocr_confidence": 0.976,
+      "classification": "uncertain_glyphs",
+      "note": "Elder-respect term and rationale need exact proofread."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 15,
+      "raw_ocr_row_sha256": "20f472e0e4641cba64d0ed7eed6c67ab70e52dd019e12ebbaa16ef5196c54355",
+      "bbox": [
+        130,
+        1118,
+        1595,
+        1169
+      ],
+      "ocr_confidence": 0.983,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 16,
+      "raw_ocr_row_sha256": "ac1b7895091b591236d4390774343c883b39f5c349df79c96cb8487840aa86fd",
+      "bbox": [
+        87,
+        1174,
+        1591,
+        1230
+      ],
+      "ocr_confidence": 0.974,
+      "classification": "uncertain_glyphs",
+      "note": "Narrative claim of knowing and practising devadhamma, not independent canonical line."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 17,
+      "raw_ocr_row_sha256": "0d263d66d20900257f9a35f23e4aeae467b834d13df2ca0d2116cb69c89beaed",
+      "bbox": [
+        106,
+        1227,
+        1596,
+        1282
+      ],
+      "ocr_confidence": 0.984,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 18,
+      "raw_ocr_row_sha256": "05af9a786f35659b6002814d02c89579cb558aa6a983824c795fa1875a6aaa9b",
+      "bbox": [
+        92,
+        1285,
+        1596,
+        1340
+      ],
+      "ocr_confidence": 0.975,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 19,
+      "raw_ocr_row_sha256": "25642bf623fd60dd0d012ab7deb4f79c42437dde7883e9d321ff7f56f071ea8e",
+      "bbox": [
+        125,
+        1341,
+        1591,
+        1398
+      ],
+      "ocr_confidence": 0.965,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 20,
+      "raw_ocr_row_sha256": "e21945ba033472a7f2fa9399f3c41cab67917c78ec1fd0853d54e37943e71bf9",
+      "bbox": [
+        125,
+        1390,
+        1595,
+        1443
+      ],
+      "ocr_confidence": 0.971,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 21,
+      "raw_ocr_row_sha256": "182e475d4ed518f502e562d25179b2671a4a4130ae4ff5ca688e8d2b28b7d49b",
+      "bbox": [
+        124,
+        1444,
+        1592,
+        1504
+      ],
+      "ocr_confidence": 0.99,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 22,
+      "raw_ocr_row_sha256": "e574fd1753219aea472f1347e978aece178aebc9e2b8fe810b52dc4eb26a12d5",
+      "bbox": [
+        124,
+        1501,
+        1591,
+        1559
+      ],
+      "ocr_confidence": 0.971,
+      "classification": "uncertain_glyphs",
+      "note": "Narrative choice and fear of blame context; no unqualified doctrinal claim."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 23,
+      "raw_ocr_row_sha256": "9c7dc5561de2ffc13b66f0f2a18b5eee8d0479d8211686562b2c32c46e5c39fa",
+      "bbox": [
+        124,
+        1556,
+        1592,
+        1616
+      ],
+      "ocr_confidence": 0.984,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 24,
+      "raw_ocr_row_sha256": "2dd4ea7591aa72de870bba2100021973ce487318df63974101ad1d5303ce7ce1",
+      "bbox": [
+        124,
+        1617,
+        1591,
+        1673
+      ],
+      "ocr_confidence": 0.974,
+      "classification": "uncertain_glyphs",
+      "note": "Guardian's recognition of knowledge and practice, exact phrase uncertain."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 25,
+      "raw_ocr_row_sha256": "5c92a620e24108ca7b8b61fb49d7f366c1105274c3f71d14d6918291ba047fa9",
+      "bbox": [
+        124,
+        1674,
+        1592,
+        1731
+      ],
+      "ocr_confidence": 0.946,
+      "classification": "uncertain_glyphs",
+      "note": "Release of both brothers supported in sense; damaged wording."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 26,
+      "raw_ocr_row_sha256": "f8367c1115fed7173bccf88f9d65288c40aebc51eb19c84673be176833568f7b",
+      "bbox": [
+        124,
+        1730,
+        1591,
+        1788
+      ],
+      "ocr_confidence": 0.982,
+      "classification": "uncertain_glyphs",
+      "note": "Start guardian admonition concerning past unwholesome action; commentary context."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 27,
+      "raw_ocr_row_sha256": "3ae105b26aacdd2ae2d16e8b8e33aa0469c2143dc4075e9aedd05d5d344f425e",
+      "bbox": [
+        129,
+        1785,
+        1587,
+        1846
+      ],
+      "ocr_confidence": 0.959,
+      "classification": "uncertain_glyphs",
+      "note": "Damaged compounds re conduct and birth, not historical proof."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 28,
+      "raw_ocr_row_sha256": "3e53846d4de55f425d10a7830b6c2d66293408781a19e7b58682ad2b616e0965",
+      "bbox": [
+        124,
+        1845,
+        1591,
+        1906
+      ],
+      "ocr_confidence": 0.987,
+      "classification": "uncertain_glyphs",
+      "note": "Traditional consequences narrative, exact technical terms need proofread."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 29,
+      "raw_ocr_row_sha256": "af385daf8a4de10dc33ffc65958ece45b32978fc168f15c9a227c211469e8953",
+      "bbox": [
+        129,
+        1903,
+        1591,
+        1966
+      ],
+      "ocr_confidence": 0.982,
+      "classification": "uncertain_glyphs",
+      "note": "Admonition to abandon unwholesome and cultivate wholesome action; OCR joined compounds, not extra canonical stanza."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 30,
+      "raw_ocr_row_sha256": "564a049330f5ddbe027d205e0695a3b79bf1f1f022c5758568c3cab76a559eca",
+      "bbox": [
+        124,
+        1963,
+        1587,
+        2021
+      ],
+      "ocr_confidence": 0.973,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 31,
+      "raw_ocr_row_sha256": "fc3e44cba9c2aed380b32cad0d3ce00815c171c09a5b2090296d710544965377",
+      "bbox": [
+        124,
+        2018,
+        1587,
+        2080
+      ],
+      "ocr_confidence": 0.976,
+      "classification": "provisional_lexical_support",
+      "note": "Visual line sequence and broad lexical content match the source OCR; historical conjuncts and punctuation still need adjudication."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 32,
+      "raw_ocr_row_sha256": "89132402fcababd13de5e5c59f65bd0e88602e79c51e7aa055ca63db3786cbdf",
+      "bbox": [
+        124,
+        2076,
+        1591,
+        2139
+      ],
+      "ocr_confidence": 0.974,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 33,
+      "raw_ocr_row_sha256": "75aee3095cd2b961efad28f1151044d10d7091dad675092adad3c68cb87968a8",
+      "bbox": [
+        124,
+        2134,
+        1591,
+        2195
+      ],
+      "ocr_confidence": 0.972,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 34,
+      "raw_ocr_row_sha256": "03db4722a46a42332f46bfce9840a531088fe52221db9094b20f68c3fc7d09b5",
+      "bbox": [
+        124,
+        2193,
+        1592,
+        2256
+      ],
+      "ocr_confidence": 0.979,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 35,
+      "raw_ocr_row_sha256": "a5038bd22fb40772f57dff9b6fb79374054e27848cefb34fea5fd12ccf1a7d04",
+      "bbox": [
+        119,
+        2250,
+        1592,
+        2315
+      ],
+      "ocr_confidence": 0.964,
+      "classification": "uncertain_glyphs",
+      "note": "Shrine narrative and joined compounds, not archaeological evidence."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 36,
+      "raw_ocr_row_sha256": "dae99614591f8116484838700e5cf2eb2980df84a198e1877f49d5a3ef171a4c",
+      "bbox": [
+        123,
+        2307,
+        1592,
+        2374
+      ],
+      "ocr_confidence": 0.97,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 37,
+      "raw_ocr_row_sha256": "95e11109edde9be0023ab0e1ac1c28c59a5021b38846e9f43d934d389badacd0",
+      "bbox": [
+        119,
+        2362,
+        1587,
+        2428
+      ],
+      "ocr_confidence": 0.988,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 38,
+      "raw_ocr_row_sha256": "4e2e713c6ff55c737f868f12a7e2b090eabfbaff167b3934bcbd10a834ee0fe1",
+      "bbox": [
+        119,
+        2412,
+        1592,
+        2480
+      ],
+      "ocr_confidence": 0.968,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 39,
+      "raw_ocr_row_sha256": "ce7781acc3cf2c20738c84102f693711dc61f862f327cc5800ee44ef33206018",
+      "bbox": [
+        119,
+        2466,
+        1587,
+        2532
+      ],
+      "ocr_confidence": 0.955,
+      "classification": "uncertain_glyphs",
+      "note": "Four truths commentary reference, exact terminology uncertain."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 40,
+      "raw_ocr_row_sha256": "deefe7e2e1172bc679301b7f734c6016cb55c01644409a3d42e97b362899c25d",
+      "bbox": [
+        100,
+        2521,
+        1587,
+        2590
+      ],
+      "ocr_confidence": 0.974,
+      "classification": "uncertain_glyphs",
+      "note": "Traditional attainment narrative, not a verified historical event."
+    },
+    {
+      "pdf_page": 93,
+      "ocr_line": 41,
+      "raw_ocr_row_sha256": "b00c6c96217fbdd690f523f3c70f4cdeebb1eabc85ed3620c539b6ba615f3672",
+      "bbox": [
+        109,
+        2577,
+        1583,
+        2650
+      ],
+      "ocr_confidence": 0.97,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared: at least one worn glyph, joined word or historical conjunct is unresolved; no exact reading certified."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 0,
+      "raw_ocr_row_sha256": "fb4f4abf7141d261e12ee1826f693457af12b15295198d8605529c55ccd80b8a",
+      "bbox": [
+        111,
+        281,
+        1596,
+        339
+      ],
+      "ocr_confidence": 0.955,
+      "classification": "uncertain_glyphs",
+      "note": "JA6 closing begins below running header naming next story."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 1,
+      "raw_ocr_row_sha256": "6091a3a3d5fb05a6cb1f4b2fa18f55525b571d0534b6b8010b828f33d7810bd8",
+      "bbox": [
+        106,
+        340,
+        1614,
+        400
+      ],
+      "ocr_confidence": 0.963,
+      "classification": "uncertain_glyphs",
+      "note": "Guardian/Sun identification in traditional linkage, OCR proper names uncertain."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 2,
+      "raw_ocr_row_sha256": "fc36c8987510cbbcefedb3fa1324e6b7fcf16fbe92ea6f004557a6bed0413973",
+      "bbox": [
+        106,
+        398,
+        1596,
+        455
+      ],
+      "ocr_confidence": 0.959,
+      "classification": "uncertain_glyphs",
+      "note": "Latin X OCR artifact in honorific; Moon/Sāriputta and eldest prince wording requires proofread."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 3,
+      "raw_ocr_row_sha256": "23e15ce4dfa0d3e9a1128cdf63eec63930f5800bfa2c0e8e02e9d771a6cbfe62",
+      "bbox": [
+        110,
+        453,
+        1592,
+        515
+      ],
+      "ocr_confidence": 0.977,
+      "classification": "boundary_closing",
+      "note": "Final closing sentence; next decorated JA7 title at row5 is excluded."
+    }
+  ]
+}

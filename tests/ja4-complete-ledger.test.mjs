@@ -1,0 +1,46 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {attest} from '../scripts/source-content.mjs';
+const read=async p=>JSON.parse(await readFile(new URL('../'+p,import.meta.url),'utf8'));
+const ledger=await read('packs/source-reviews/ja4-row-ledger.json');
+const pin=(await read('packs/full-book-preparation/manifest.json')).sinhala_witness;
+const story=(await read('web/stories.json')).stories.find(s=>s.id==='ja4');
+test('JA4 quote-free audit covers all 314 pinned rows without promoting OCR to proofread',()=>{
+ assert.equal(ledger.source_pdf_sha256,pin.pdf_sha256);
+ assert.equal(ledger.source_ocr_sha256,pin.ocr_sha256);
+ assert.equal(ledger.source_ocr_rows_sha256,'c40d5d6636fbaaf16598962a5d8ad5932153b08ffa60c5793e4efef8c64683ab');
+ assert.equal(ledger.complete_row_triage,true);
+ assert.equal(ledger.ready_for_full_reader,false);assert.equal(ledger.fully_proofread_rows,0);
+ const bounds=[[79,32,37],[80,0,42],[81,0,41],[82,0,42],[83,0,40],[84,0,41],[85,0,43],[86,0,41],[87,0,10]];
+ const ids=bounds.flatMap(([p,a,b])=>Array.from({length:b-a+1},(_,i)=>[p,a+i]));
+ assert.equal(ids.length,314);assert.deepEqual(ledger.rows.map(r=>[r.pdf_page,r.ocr_line]),ids);
+ assert.equal(new Set(ledger.rows.map(r=>r.raw_ocr_row_sha256)).size,314);
+ assert.equal(attest(ledger.rows.map(r=>r.raw_ocr_row_sha256)),ledger.row_hashes_sha256);
+ assert.equal(ledger.row_hashes_sha256,'1a6c37a62a606f3fb17d0a5c8301709a8f2e1fbe981e596d0a5f81ef6db9aa3d');
+ const counts={};
+ for(const row of ledger.rows){
+  assert.deepEqual(Object.keys(row).sort(),['bbox','classification','note','ocr_confidence','ocr_line','pdf_page','raw_ocr_row_sha256'].sort());
+  assert.match(row.raw_ocr_row_sha256,/^[0-9a-f]{64}$/);
+  assert.equal(row.bbox.length,4);assert.ok(row.bbox.every(Number.isFinite));assert.ok(row.ocr_confidence>=0&&row.ocr_confidence<=1);
+  assert.ok(row.note.trim());counts[row.classification]=(counts[row.classification]??0)+1;
+ }
+ assert.deepEqual(counts,ledger.counts);
+ assert.equal(counts.provisional_lexical_support,93);
+ assert.equal(Object.entries(counts).filter(([k])=>k.startsWith('uncertain_')||k.startsWith('unresolved_')).reduce((s,[,n])=>s+n,0),209);
+ assert.equal(Object.entries(counts).filter(([k])=>k.startsWith('non_narrative_')).reduce((s,[,n])=>s+n,0),10);
+ assert.equal(counts.title_boundary+counts.boundary_closing,2);
+ assert.deepEqual(ledger.rows.filter(r=>r.ocr_confidence<.85).map(r=>[r.pdf_page,r.ocr_line]),[[79,33],[82,0],[82,2],[83,0]]);
+ assert.deepEqual(ledger.low_confidence_rows,[[79,33],[82,0],[82,2],[83,0]]);
+ assert.equal(ledger.source_refs.pali_sha256,story.sources.find(s=>s.kind==='pali').sha256);
+ assert.deepEqual(ledger.source_refs.canonical_verse_refs,story.verse.segments.map(s=>s.ref));
+ assert.deepEqual(ledger.source_refs.canonical_nonverse_refs,['ja4:0.1','ja4:0.2','ja4:0.3','ja4:0.4','ja4:2.1']);
+ assert.equal(ledger.source_refs.commentary_sha256,story.sources.find(s=>s.kind==='commentary').sha256);
+ assert.equal(ledger.source_refs.commentary_paragraph_count,47);
+ assert.equal(ledger.source_refs.catalogue_sha256,story.sources.find(s=>s.kind==='sinhala_catalog').sha256);
+ assert.equal(Object.keys(ledger.image_sha256).length,9);
+ const row=(p,l)=>ledger.rows.find(r=>r.pdf_page===p&&r.ocr_line===l);
+ assert.equal(row(82,2).classification,'unresolved_ocr_resegmentation');
+ assert.equal(row(87,10).classification,'boundary_closing');
+ assert.deepEqual(ledger.scope.next_heading_exclusive,{page:87,line:12});
+});
