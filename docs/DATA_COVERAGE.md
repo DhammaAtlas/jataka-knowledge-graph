@@ -15,7 +15,7 @@
 | Exact canonical Pāli segments | 126 |
 | Pinned primary source receipts | 90 |
 | Commentary-scoped character appearances | 142 |
-| Appearances linked to pinned commentary paragraphs (source-review candidate) | 134 |
+| Appearances linked to pinned commentary paragraphs | 134 |
 | Historical identity equivalences claimed | 0 |
 | Explicitly reviewed edition alignment | 1 |
 | Fully verified complete books | 0 |
@@ -68,7 +68,7 @@ All 550 catalogue rows are discoverable, but only 30 can open a source-linked st
 - Source evidence, commentary identifications, editorial summaries, illustrations and theme links are separate. No claims of actual historic identities or historical evidence from AI art.
 - UI: [UI/UX review log](UI_UX_REVIEW_LOG.md), [heritage reader](HERITAGE_READER.md), [architecture](ARCHITECTURE.md), [ontology](ONTOLOGY.md).
 - Live UI release: [PR #2](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/2), [main CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51144733760), [Pages CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51144733796). 75 automated tests and real native browser checks; both live sites verified.
-- [JA1 source audit](JA1_SOURCE_REVIEW.md): 8 pages inspected at 280 DPI, including the initial 18 selected checks and all 7 low-confidence rows; subsequent [complete row ledger](../packs/source-reviews/ja1-row-ledger.json) covers 310/310 rows (89 provisional, 210 uncertain, 9 nontext, 2 edition boundaries, zero certified). Exact preparation byte-for-byte replayed. Final specialist character-level adjudication remains outstanding; JA1 remains summary-only. Three existing commentary actor roles now have exact paragraph pins (source-review candidate; live coverage remains 131 until verified deployment).
+- [JA1 source audit](JA1_SOURCE_REVIEW.md): 8 pages inspected at 280 DPI, including the initial 18 selected checks and all 7 low-confidence rows; subsequent [complete row ledger](../packs/source-reviews/ja1-row-ledger.json) covers 310/310 rows (89 provisional, 210 uncertain, 9 nontext, 2 edition boundaries, zero certified). Exact preparation byte-for-byte replayed. Final specialist character-level adjudication remains outstanding; JA1 remains summary-only. Three existing commentary actor roles now have exact paragraph pins (released and verified on both live sites).
 - [JA3 visual source audit](JA3_VISUAL_AUDIT.md): exact 1928 PDF/OCR preparation independently reproduced byte-for-byte; 15 English paragraphs, four canonical verse lines and five nonverse keys independently reverified. All 97 prepared rows inspected at 280 DPI, but 70 high-confidence OCR rows are uncertain and 25 visually supported rows still require specialist confirmation. Two nontext rows remain preserved. JA3 remains summary-only.
 - Remaining source work: finish the existing 29 source-text upgrades before adding new stories. Preserve source rights, exact passages, edition boundaries and any uncertainty; do not invent missing material.
 

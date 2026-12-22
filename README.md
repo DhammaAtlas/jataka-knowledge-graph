@@ -12,7 +12,7 @@ A Sinhala-first explorer for discovering Jātaka stories, exploring story charac
 | Verified story identities | 30 (5.45%) |
 | Queued catalogue slots | 520 |
 | Exact Pāli segments / pinned source receipts | 126 / 90 |
-| Story-scoped commentary appearances / paragraph pinned | 142 / 134 (source-review candidate; live 131) |
+| Story-scoped commentary appearances / paragraph pinned | 142 / 134 |
 | Fully verified complete books | 0 |
 | Source-complete provisional reader / summary-only | 1 / 29 |
 
@@ -47,7 +47,7 @@ The separate [JA3 visual source audit](docs/JA3_VISUAL_AUDIT.md) reproduces its 
 
 ## UI/UX and release review log
 
-The current verified release is [41d4c4d](https://github.com/DhammaAtlas/jataka-knowledge-graph/commit/41d4c4d5bd99f6dcd2a7fe384e3daa4a2c6dbaa9) ([PR #4](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/4)), ChatGPT Site v35 and GitHub Pages. 79 tests, exact source audit, native Chromium and all CI gates passed; 35 Pages URLs exact and Site 35/35 URLs verified (33 exact bytes; two HTML pages byte-identical after removing only the observed Cloudflare hosting-injected challenge script). The [full review pack](docs/FULL_UI_UX_REVIEW_PACK.md) consolidates release history, metrics, UX review prompt and architecture. The [hourly staged roadmap](docs/ROADMAP.md) lists Verify 1 Line, Saṃsāra Thread and MCP in release order; stage 1/2 prototypes are not production.
+The current verified release is [d73f032](https://github.com/DhammaAtlas/jataka-knowledge-graph/commit/d73f0321f3a53f6f5feedba64997b6d2f0c3105d) ([PR #5](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/5)), ChatGPT Site v36 and GitHub Pages. 84 tests, exact source audit, native Chromium and all exact CI gates passed. Pages 35/35 byte-exact; Site 35/35 URLs verified (33 exact bytes; two HTML pages byte-identical after removing only the observed Cloudflare hosting-injected challenge script). The [full review pack](docs/FULL_UI_UX_REVIEW_PACK.md) consolidates release history, metrics, UX review prompt and architecture. The [hourly staged roadmap](docs/ROADMAP.md) lists Verify 1 Line, Saṃsāra Thread and MCP in release order; stage 1/2 prototypes are not production.
 
 See the [living UI/UX engineering and release log](docs/UI_UX_REVIEW_LOG.md) for verified changes, architecture, test and deployment links, source limitations and a reusable external design-review prompt. Future verified releases update this log with dated changes, coverage and review status.
 
