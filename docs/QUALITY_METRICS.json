@@ -158,8 +158,8 @@
       "certified_transcription_rows": 0,
       "paragraph_pinned_appearances": 134
     },
-    "ja4_ja5_ja6_candidate": {
-      "status": "local_candidate_pending_separate_release_gate",
+    "ja4_ja5_ja6_release": {
+      "status": "verified_main_metadata_release_production_static_bytes_unchanged",
       "base_commit": "630e1bb18d496912b44cd868f9cafb4690fd835b",
       "source_report_sha256": "af2babb1fb8aaf43136959f8dfd0d661d72261286d2959b8a7309dfed47a79d0",
       "data_changed": false,
@@ -228,7 +228,9 @@
         "canonical_verse_segments_reverified": 12,
         "canonical_nonverse_segments_reverified": 15
       },
-      "cumulative_including_candidate": {
+      "base_ui_release_commit": "07f8be6a774978bf2e1773814d8d033079754a82",
+      "base_site_version": 37,
+      "cumulative_audit_coverage": {
         "visual_rows_inspected": 995,
         "provisionally_supported_rows": 250,
         "uncertain_rows": 711,
@@ -239,8 +241,28 @@
         "canonical_verse_segments_reverified": 20,
         "canonical_nonverse_segments_reverified": 26
       },
-      "base_ui_release_commit": "07f8be6a774978bf2e1773814d8d033079754a82",
-      "base_site_version": 37
+      "release": {
+        "commit": "f1cadd1184fc30e9570dc4e8762774a9e098d5ba",
+        "tree": "f9067a339b75b086da5bc1c91c3788d45d8b575d",
+        "pr": 7,
+        "local_tests": 90,
+        "feature_ci": 51175316052,
+        "pr_ci": 51175362247,
+        "main_ci": 51175747377,
+        "pages_ci": 51175747290,
+        "pages_run_attempt": 2,
+        "pages_verified_urls": 36,
+        "site_version": 37,
+        "site_verified_urls": 36,
+        "site_html_hosting_script_normalizations": 2,
+        "site_redeployed": false,
+        "public_files_unchanged": 35,
+        "static_asset_sha_list_sha256": "baea521312f41456c11ba89ec61a21666ac3d56c569645cbdba8a728f05dd9c9",
+        "source_report_sha256": "af2babb1fb8aaf43136959f8dfd0d661d72261286d2959b8a7309dfed47a79d0",
+        "source_rows_inspected": 995,
+        "certified_transcription_rows": 0,
+        "paragraph_pinned_appearances": 134
+      }
     }
   },
   "stage_1_release": {
