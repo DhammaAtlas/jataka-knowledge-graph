@@ -27,7 +27,7 @@ export function themesInOtherStories(stories,current){
 export function commentaryLocator(character,lang){
  const locator=character.locator;
  if(lang!=='si')return locator;
- const matched=/^Chalmers ([IVXLCDM]+), story (\d+), archived commentary paragraph (\d+)\.$/.exec(locator);
+ const matched=/^Chalmers ([IVXLCDM]+), story (\d+), (?:archived|bounded) commentary paragraph (\d+)\.$/.exec(locator);
  if(!matched||Number(matched[3])!==character.evidence?.paragraph)return locator;
  return 'චාමර්ස් '+matched[1]+' සංස්කරණය · කතාව '+matched[2]+' · පිරික්සූ අටුවා ඡේදය '+matched[3];
 }

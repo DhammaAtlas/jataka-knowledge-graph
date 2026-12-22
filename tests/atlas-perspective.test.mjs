@@ -32,3 +32,13 @@ test('localized atlas locator preserves exact pinned paragraph and distinct cata
  assert.deepEqual(characterSourceLinks(story,c).map(s=>s.url),story.sources.filter(s=>['commentary','sinhala_catalog'].includes(s.kind)).map(s=>s.url));
  assert.equal(characterSourceLinks({...story,sources:story.sources.filter(s=>s.kind!=='sinhala_catalog')},c).length,1);
 });
+
+test('bounded Chalmers locator localizes only the exact verified paragraph, never an unsupported or mismatched pin',()=>{
+ const story=stories.find(s=>s.id==='ja7'),c=story.characters.find(c=>c.id==='katthavahana');
+ assert.equal(c.evidence.paragraph,12);
+ assert.equal(commentaryLocator(c,'si'),'චාමර්ස් I සංස්කරණය · කතාව 7 · පිරික්සූ අටුවා ඡේදය 12');
+ assert.equal(commentaryLocator(c,'en'),c.locator);
+ assert.equal(commentaryLocator({...c,evidence:{paragraph:11}},'si'),c.locator);
+ assert.equal(commentaryLocator({...c,evidence:undefined},'si'),c.locator);
+ assert.equal(commentaryLocator({...c,locator:'Chalmers I, story 7, approximate commentary paragraph 12.'},'si'),'Chalmers I, story 7, approximate commentary paragraph 12.');
+});
