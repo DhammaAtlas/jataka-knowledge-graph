@@ -1,5 +1,5 @@
 import {sha256,commentaryContent,archivedCommentaryContent,archivedJa14Content,catalogueContent,attest,verifyCanonicalStanza,fixtureName,verifyAppearanceEvidence,verifyEditionAlignment,extractEnglishPdfStanza,verifyEnglishPublisherIdentity} from './source-content.mjs';
-import {retrieveChecked} from './source-retrieval.mjs';
+import {retrieveChecked,mapBounded} from './source-retrieval.mjs';
 import {readFile,writeFile,mkdtemp,rm} from 'node:fs/promises';
 import {execFile} from 'node:child_process';
 import {promisify} from 'node:util';
@@ -20,9 +20,10 @@ if(alignmentRegistry.schema_version!==1||!Array.isArray(alignmentRegistry.alignm
    a.publisherPdf?.printedPages?.join(',')!=='3131,3132'))throw Error('Invalid edition alignment register');
 const alignments=new Map(alignmentRegistry.alignments.map(a=>[a.story,a]));
 const options=snapshotsDir?{attempts:1}:undefined;
-async function loadEnglishAlignment(alignment){
+async function loadEnglishAlignment(alignment,attempt){
  if(snapshotsDir)return readFile(snapshotsDir+'/cowell-rouse-ja547.html','utf8');
- const res=await fetch(alignment.englishUrl,{signal:AbortSignal.timeout(18000),redirect:'error'});
+ if(attempt===2)return (await curlExactUrl(alignment.englishUrl,2*1024*1024)).toString('utf8');
+ const res=await fetch(alignment.englishUrl,{signal:AbortSignal.timeout(25000),redirect:'error'});
  if(!res.ok)throw Error('English publisher HTML HTTP '+res.status);
  return (await boundedBody(res,2*1024*1024,'English publisher HTML')).toString('utf8');
 }
@@ -60,9 +61,26 @@ const load=async (story,receipt)=>{
  if(!res.ok)throw Error('Source HTTP '+res.status);
  return Buffer.from(await res.arrayBuffer());
 };
+// Use a second HTTPS client only on the same pinned URL. Every returned byte
+// still passes the original title, section, stanza or catalogue row proof.
+async function curlExactUrl(url,max){
+ if(!['https://www.sjp.ac.lk/buddhism/download-buddhist-555-jathaka-katha-free-pdf/','https://ancient-buddhist-texts.net/English-Texts/Jataka/547.htm'].includes(url))throw Error('Unapproved alternate transport URL');
+ const {stdout}=await promisify(execFile)('curl',['--fail','--silent','--show-error','--proto','=https','--connect-timeout','15','--max-time','45','--max-filesize',String(max),url],
+  {encoding:'buffer',timeout:50000,maxBuffer:max+1024});
+ if(!stdout.length||stdout.length>max)throw Error('Alternate transport size limit');
+ return stdout;
+}
+async function loadCatalogue(story,receipt,attempt){
+ if(snapshotsDir)return load(story,receipt);
+ if(receipt.pin_url!=='https://www.sjp.ac.lk/buddhism/download-buddhist-555-jathaka-katha-free-pdf/')throw Error('Unexpected university catalogue URL');
+ if(attempt===2)return curlExactUrl(receipt.pin_url,1024*1024);
+ const response=await fetch(receipt.pin_url,{signal:AbortSignal.timeout(35000),redirect:'error'});
+ if(!response.ok)throw Error('Catalogue HTTP '+response.status);
+ return boundedBody(response,1024*1024,'USJ catalogue');
+}
 let sharedCatalogue;
 function checkCatalogue(story,receipt){
- return sharedCatalogue??=retrieveChecked('USJ Sinhala catalogue',()=>load(story,receipt),bytes=>{
+ return sharedCatalogue??=retrieveChecked('USJ Sinhala catalogue',attempt=>loadCatalogue(story,receipt,attempt),bytes=>{
   const html=bytes.toString('utf8');
   for(const member of corpus.stories){
    const rowPin=member.sources.find(r=>r.kind==='sinhala_catalog');
@@ -74,7 +92,10 @@ function checkCatalogue(story,receipt){
   return true;
  },options);
 }
-const output=await Promise.all(corpus.stories.map(async story=>{
+// Fetch and prove the shared catalogue before opening the other publisher requests.
+const firstStory=corpus.stories[0];
+await checkCatalogue(firstStory,firstStory.sources.find(r=>r.kind==='sinhala_catalog'));
+const output=await mapBounded(corpus.stories,6,async story=>{
  let appearanceReceipts=0,editionAlignment=null;
  for(const receipt of story.sources){
   if(receipt.number_separator!==undefined&&(receipt.kind!=='sinhala_catalog'||story.id!=='ja547'||story.sinhalaNumber!==541||receipt.number_separator!=='hyphen'))throw Error('Unsafe catalogue formatting override');
@@ -102,9 +123,9 @@ const output=await Promise.all(corpus.stories.map(async story=>{
    if(alignment){
     // Both editions must independently match the existing stanza and negative-control pins.
     // Changed HTML content or PDF bytes are never promoted to evidence.
-    editionAlignment=await retrieveChecked(story.id+' English edition witness',async()=>{
+    editionAlignment=await retrieveChecked(story.id+' English edition witness',async attempt=>{
      try {
-      const html=await loadEnglishAlignment(alignment);
+      const html=await loadEnglishAlignment(alignment,attempt);
       if(!snapshotsDir)verifyEnglishPublisherIdentity(html,alignment.englishTitle);
       return verifyEditionAlignment(story,result,html,alignment);
      } catch(htmlError){
@@ -123,7 +144,7 @@ const output=await Promise.all(corpus.stories.map(async story=>{
 
  }
  return {id:story.id,sinhala_catalog_no:story.sinhalaNumber,pali_segments:story.verse.segments.length,source_receipts:story.sources.length,commentary_appearances:shapeGraph(story).edges.length,paragraph_pinned_appearances:appearanceReceipts,...(editionAlignment?{edition_alignment:editionAlignment}:{})};
-}));
+});
 const sum=k=>output.reduce((a,b)=>a+b[k],0);
 const report={schema_version:1,audit:'passed',verified_stories:output.length,exact_pali_segments:sum('pali_segments'),source_receipts:sum('source_receipts'),commentary_appearances:sum('commentary_appearances'),paragraph_pinned_appearances:sum('paragraph_pinned_appearances'),cross_story_historical_identifications:0,reviewed_edition_alignments:output.filter(r=>r.edition_alignment?.status==='checked').length,scope:'Exact pinned Pāli stanzas, bounded English commentary edition fingerprints, and exact Sinhala catalogue records. Paragraph pins identify the evidence for specific commentary appearances; legacy story-level locators are counted separately. Neither editorial summaries nor appearances are historical identifications.',stories:output};
 await writeFile(new URL('../graph/verification_report.json',import.meta.url),JSON.stringify(report,null,2)+'\n');

@@ -30,3 +30,4 @@
 - 2026-12-22: Naḷapāna (Ja 20 / Sinhala 022) adds four exact canonical lines, three source receipts and five paragraph-pinned appearances. The commentary miracle and water-ogre stay separate from the canonical stanza; the family excerpt omits the threat.
 
 - 2026-12-22: Kuruṅgamiga (Ja 21 / Sinhala 014) adds four exact Pāli lines, three source receipts and five paragraph-pinned appearances. The family excerpt focuses on noticing unusual fruit and choosing another tree; the hunter narrative and traditional identities remain commentary.
+- 2026-12-22: Repeated university catalogue timeouts blocked Ja21 PR CI while the same exact feature build passed. Retrieval now proves the one shared catalogue before other sources, bounds parallel story verification to six, and uses a bounded alternative HTTPS client on the same pinned publisher URL for a retry. Original hashes, locator rules and fail-closed checks are unchanged. No source HTML is bundled or committed.
