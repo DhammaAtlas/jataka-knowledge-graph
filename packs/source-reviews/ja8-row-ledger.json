@@ -1,0 +1,456 @@
+{
+  "story_id": "ja8",
+  "schema_version": 1,
+  "source_pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+  "source_ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+  "source_ocr_rows_sha256": "bbc24d16e9e30a066d69fb2c1dd0de8a426aa9bfc6fe03dfe4071a177365ffab",
+  "status": "source_scope_reviewed_manual_transcription_still_required",
+  "complete_row_triage": true,
+  "ready_for_full_reader": false,
+  "fully_proofread_rows": 0,
+  "source_witness_url": "https://tipitaka.lk/library/1878",
+  "visual_dpi": 280,
+  "scope": {
+    "start": {
+      "page": 96,
+      "line": 0
+    },
+    "end": {
+      "page": 96,
+      "line": 26
+    },
+    "next_heading_exclusive": {
+      "page": 96,
+      "line": 28
+    },
+    "excluded_after_closing": [
+      {
+        "page": 96,
+        "line": 27,
+        "reason": "next decorated title ornament; not JA8 prose"
+      }
+    ]
+  },
+  "image_sha256": {
+    "96": "158951c2b2957775a940c7bfec6405aec8865145bfdd4583663acef516560b01"
+  },
+  "source_refs": {
+    "pali_sha256": "4331a88b6c22bbc78cc4335de26a9c9f89ed79fe790d9451767e9a8306fd25fd",
+    "canonical_verse_refs": [
+      "ja8:1.1",
+      "ja8:1.2",
+      "ja8:1.3",
+      "ja8:1.4"
+    ],
+    "canonical_nonverse_refs": [
+      "ja8:0.1",
+      "ja8:0.2",
+      "ja8:0.3",
+      "ja8:0.4",
+      "ja8:2.1"
+    ],
+    "commentary_sha256": "bbe6a9cedd188f0d5dd5a3201c2eb5cbb27051d63a56d78a489be64b1cea72dd",
+    "commentary_paragraph_count": 5,
+    "catalogue_sha256": "95e475f8058d45ee90859d2450ac5bec0cdcb3c936df417afd2b813d04c3f2df",
+    "paragraph_pinned_appearances": 3,
+    "commentary_scope": "abridged entry; cross-reference to JA462, narrative distinct from verse",
+    "distinct_appearance_paragraphs": [
+      2,
+      5
+    ]
+  },
+  "counts": {
+    "title_boundary": 1,
+    "non_narrative_ornament": 1,
+    "uncertain_glyphs": 13,
+    "provisional_lexical_support": 11,
+    "boundary_closing": 1
+  },
+  "low_confidence_rows": [
+    [
+      96,
+      1
+    ]
+  ],
+  "row_hashes_sha256": "5f2ecdddd48f1262a615ba142afff76bdfddd415e3843bb0297bfdcaa1b7535d",
+  "rows": [
+    {
+      "pdf_page": 96,
+      "ocr_line": 0,
+      "raw_ocr_row_sha256": "028dfa3ae1dd5060592bd20533af9fae067938c6317f1fee6bb9e3ebeb26a3e1",
+      "bbox": [
+        605,
+        492,
+        1185,
+        589
+      ],
+      "ocr_confidence": 0.947,
+      "classification": "title_boundary",
+      "note": "JA8 decorated title; preceding JA7 excluded."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 1,
+      "raw_ocr_row_sha256": "963c8daa94623612934df216d86ee6df72e3c1515d87e32479b118d3dce9759e",
+      "bbox": [
+        600,
+        550,
+        1299,
+        677
+      ],
+      "ocr_confidence": 0.644,
+      "classification": "non_narrative_ornament",
+      "note": "OCR mark below ornament; low confidence, no prose."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 2,
+      "raw_ocr_row_sha256": "69ba0519e138fb6655d692ba7835807a297ed0cd7bcff292ae38b9a36e88f1fd",
+      "bbox": [
+        302,
+        710,
+        1672,
+        774
+      ],
+      "ocr_confidence": 0.966,
+      "classification": "uncertain_glyphs",
+      "note": "Opening formula; damaged initial and several joined glyphs."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 3,
+      "raw_ocr_row_sha256": "a90725df2da31e0cc03988bcfb43cfb6fcf01f2798eaf7764b8bf9cdcf19bdf4",
+      "bbox": [
+        166,
+        777,
+        1671,
+        839
+      ],
+      "ocr_confidence": 0.966,
+      "classification": "provisional_lexical_support",
+      "note": "Jetavana setting and discouraged monk discernible; not historical location proof."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 4,
+      "raw_ocr_row_sha256": "81ca9db53c06f3c4a5de9cc356f4dd2938c72b8682164fd44d77db7038a5faeb",
+      "bbox": [
+        153,
+        830,
+        1671,
+        890
+      ],
+      "ocr_confidence": 0.97,
+      "classification": "uncertain_glyphs",
+      "note": "Both present and past stories referenced, several worn letters."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 5,
+      "raw_ocr_row_sha256": "338342e1da192e1cc1d864d80dfa95b73529f3ade4b871806bafc7a5a959e1bb",
+      "bbox": [
+        167,
+        883,
+        1670,
+        942
+      ],
+      "ocr_confidence": 0.961,
+      "classification": "provisional_lexical_support",
+      "note": "Eleventh nipāta and Saṃvara Jātaka cross-reference discernible."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 6,
+      "raw_ocr_row_sha256": "da54b2f7671b98ccb894e5eba42116eda796965042d02633e9136e5a20054ea0",
+      "bbox": [
+        167,
+        934,
+        1661,
+        994
+      ],
+      "ocr_confidence": 0.957,
+      "classification": "provisional_lexical_support",
+      "note": "Same narrative but different stanza explicitly distinguished."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 7,
+      "raw_ocr_row_sha256": "5fd1bf8110774798ba4a731fa432a28def3cf16c7a19d659ea838e93fb072d99",
+      "bbox": [
+        172,
+        986,
+        1670,
+        1045
+      ],
+      "ocr_confidence": 0.973,
+      "classification": "provisional_lexical_support",
+      "note": "Gāmani follows Bodhisatta guidance, visible lexical support."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 8,
+      "raw_ocr_row_sha256": "40db9a6bc200bba7949000e7165f787a90fe4bb8398a052109a1e5e66e4e53ec",
+      "bbox": [
+        172,
+        1040,
+        1670,
+        1097
+      ],
+      "ocr_confidence": 0.974,
+      "classification": "uncertain_glyphs",
+      "note": "Royal brothers and numbers in narrative; compound spellings uncertain."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 9,
+      "raw_ocr_row_sha256": "97d189978437cd99cff995a4305afc8337cd5e0f34fe5c667ec72121ca354982",
+      "bbox": [
+        139,
+        1092,
+        1665,
+        1148
+      ],
+      "ocr_confidence": 0.979,
+      "classification": "uncertain_glyphs",
+      "note": "Royal insignia and seat, damaged glyphs."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 10,
+      "raw_ocr_row_sha256": "94bbc4a644e1388c6aeb41966a5268f3065c24909a7488df5d0e84d321204461",
+      "bbox": [
+        172,
+        1143,
+        1656,
+        1200
+      ],
+      "ocr_confidence": 0.951,
+      "classification": "provisional_lexical_support",
+      "note": "Gratitude to teacher discernible from printed row."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 11,
+      "raw_ocr_row_sha256": "d2351d89188eaddd49f59797f0cab251c422676eed4e3e219a18f6e26ec33481",
+      "bbox": [
+        172,
+        1196,
+        1666,
+        1251
+      ],
+      "ocr_confidence": 0.985,
+      "classification": "uncertain_glyphs",
+      "note": "Wise advice and not rushing, wording continues across rows; no exact line mapping."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 12,
+      "raw_ocr_row_sha256": "926d3c34c7992661cd7bb5c6cfbbb4ca07ce24ca3e8f4483872cbe6defd96a6e",
+      "bbox": [
+        172,
+        1248,
+        1666,
+        1303
+      ],
+      "ocr_confidence": 0.953,
+      "classification": "provisional_lexical_support",
+      "note": "Methodical effort without haste; sense-level support only."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 13,
+      "raw_ocr_row_sha256": "2206bdb6b3396b6ad69e6e41b52119564b0185d4a4172f6c57c93f9af63bc5f1",
+      "bbox": [
+        177,
+        1301,
+        1670,
+        1355
+      ],
+      "ocr_confidence": 0.974,
+      "classification": "uncertain_glyphs",
+      "note": "Hoped-for outcome and social-giving vocabulary in extended prose; do not extract extra canonical stanza."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 14,
+      "raw_ocr_row_sha256": "47f63073fe16b3c3d1517ee92b7ae108dd8f440f28d4c4eb6da106315b35908d",
+      "bbox": [
+        172,
+        1351,
+        1656,
+        1408
+      ],
+      "ocr_confidence": 0.967,
+      "classification": "uncertain_glyphs",
+      "note": "Expanded brahmacariya interpretation and attainment language; old conjuncts need verification."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 15,
+      "raw_ocr_row_sha256": "3481b3c275942213d738dd181caf916acab58a00c53d7ba8998c7f2a63ec60d2",
+      "bbox": [
+        148,
+        1403,
+        1661,
+        1457
+      ],
+      "ocr_confidence": 0.977,
+      "classification": "provisional_lexical_support",
+      "note": "First-person attainment and address to Gāmani discernible; not a certified translation of canonical Pāli."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 16,
+      "raw_ocr_row_sha256": "c515371fc1b1bc60b3322734282ff0ce83d6ffd335bdf78a0433e6c1909dcd19",
+      "bbox": [
+        149,
+        1455,
+        1665,
+        1510
+      ],
+      "ocr_confidence": 0.974,
+      "classification": "uncertain_glyphs",
+      "note": "Self-address explanation in commentary; distinguish English verse rendering from Pāli first person."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 17,
+      "raw_ocr_row_sha256": "7d1ed0677137dfff5d02e8e97869e1a0d4df5b2e20f397d24d400cda2d827b3f",
+      "bbox": [
+        167,
+        1507,
+        1675,
+        1561
+      ],
+      "ocr_confidence": 0.976,
+      "classification": "provisional_lexical_support",
+      "note": "Teacher credited for royal achievement, visually supported sense."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 18,
+      "raw_ocr_row_sha256": "3284151a96fa6a372982aa203c30c13837d2b569d03606ac08110fcb7db8464c",
+      "bbox": [
+        148,
+        1558,
+        1661,
+        1614
+      ],
+      "ocr_confidence": 0.985,
+      "classification": "uncertain_glyphs",
+      "note": "Time after accession; numbers/joins must be checked."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 19,
+      "raw_ocr_row_sha256": "39a010b2489783406db0a81818bcc414115abd1cb3a80980ad71c6fb25da9881",
+      "bbox": [
+        172,
+        1610,
+        1661,
+        1664
+      ],
+      "ocr_confidence": 0.966,
+      "classification": "provisional_lexical_support",
+      "note": "Brothers return to own places, narrative continuation."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 20,
+      "raw_ocr_row_sha256": "e5294a872c8ef54a556b92c0d27bf2f4431f8afb7e8a8181f99cb26074abd374",
+      "bbox": [
+        177,
+        1665,
+        1656,
+        1718
+      ],
+      "ocr_confidence": 0.963,
+      "classification": "uncertain_glyphs",
+      "note": "Rule and death according to kamma; exact orthography uncertain."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 21,
+      "raw_ocr_row_sha256": "15b7bcca1e48dec48e3bdc6c148201cedc414adf306c42496ba55fb7a91a9501",
+      "bbox": [
+        172,
+        1715,
+        1665,
+        1769
+      ],
+      "ocr_confidence": 0.978,
+      "classification": "uncertain_glyphs",
+      "note": "Giving and deeds narrative, not canonical stanza."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 22,
+      "raw_ocr_row_sha256": "a87c4bf235e0dbf901a70db7409f1f9269b1c093773cc929bb861f41ba18953b",
+      "bbox": [
+        172,
+        1767,
+        1661,
+        1821
+      ],
+      "ocr_confidence": 0.968,
+      "classification": "uncertain_glyphs",
+      "note": "Closing teaching formula and merged characters."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 23,
+      "raw_ocr_row_sha256": "06794ef56d0508d7f9a6cb0f701ef85eb5f2b22002d4ce708f9eea89dcda1ff5",
+      "bbox": [
+        149,
+        1821,
+        1656,
+        1872
+      ],
+      "ocr_confidence": 0.984,
+      "classification": "provisional_lexical_support",
+      "note": "Four truths mentioned in closing commentary."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 24,
+      "raw_ocr_row_sha256": "8963c75c3501656bcd2a42b715d5c6caf210b2850bdd144656d7df407ce6db89",
+      "bbox": [
+        172,
+        1866,
+        1661,
+        1925
+      ],
+      "ocr_confidence": 0.956,
+      "classification": "provisional_lexical_support",
+      "note": "Discouraged monk reported as attaining arahantship; traditional narrative claim, not independently verified event."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 25,
+      "raw_ocr_row_sha256": "584f2909203a47783a7425d0f47bffe0a5288240cc367cf31ad31ead01c5608d",
+      "bbox": [
+        167,
+        1918,
+        1661,
+        1979
+      ],
+      "ocr_confidence": 0.949,
+      "classification": "uncertain_glyphs",
+      "note": "Closing connection of present and past stories, title letters uncertain."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 26,
+      "raw_ocr_row_sha256": "2ffc41553a5f06274b197c4a523bdcfc11b77d1d111161fc2b80e54ac14488f0",
+      "bbox": [
+        176,
+        1971,
+        616,
+        2030
+      ],
+      "ocr_confidence": 0.97,
+      "classification": "boundary_closing",
+      "note": "Short printed conclusion; following next-title ornament excluded."
+    }
+  ]
+}

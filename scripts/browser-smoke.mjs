@@ -534,6 +534,20 @@ await evalJS("document.querySelector('[data-reader-lang]').click()");
 await wait("document.documentElement.lang==='si'");
 await evalJS("document.querySelector('[data-reader-back]').click()");
 assert.ok(await evalJS("!location.search.includes('story=')&&document.querySelector('#reader').hidden"));
+// JA7 corrective display-only locator must agree with its exact structured pin
+// in the visible Character Atlas, not merely the underlying JSON.
+await command('Page.navigate',{url:new URL('?story=ja7&lang=si&view=cosmos',origin).href});
+await wait("document.querySelector('[data-atlas-character=katthavahana]')");
+await evalJS("document.querySelector('[data-atlas-character=katthavahana]').dispatchEvent(new MouseEvent('click',{bubbles:true}))");
+const ja7=JSON.parse(await (await fetch(new URL('stories.json',origin))).text()).stories.find(s=>s.id==='ja7');
+const prince=ja7.characters.find(c=>c.id==='katthavahana');
+assert.equal(prince.evidence.paragraph,12);
+assert.equal(await evalJS("document.querySelector('[data-commentary-locator]').textContent"),'චාමර්ස් I සංස්කරණය · කතාව 7 · පිරික්සූ අටුවා ඡේදය 12');
+assert.equal(await evalJS("document.querySelector('[data-atlas-source=commentary]').href"),ja7.sources.find(s=>s.kind==='commentary').url);
+await evalJS("document.querySelector('#lang').click();document.querySelector('[data-atlas-character=katthavahana]').dispatchEvent(new MouseEvent('click',{bubbles:true}))");
+assert.equal(await evalJS("document.querySelector('[data-commentary-locator]').textContent"),prince.locator);
+assert.match(prince.locator,/paragraph 12\.$/);
+console.log('JA7 exact structured pin 12 matches both localized display locators');
 // JA26 source labels distinguish the actual commentary paragraph from the
 // existing Sinhala story-level catalogue receipt, without inventing a PDF.
 await command('Page.navigate',{url:new URL('?story=ja26&lang=si&view=cosmos',origin).href});

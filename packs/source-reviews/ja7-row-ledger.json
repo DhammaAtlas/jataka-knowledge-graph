@@ -1,0 +1,1128 @@
+{
+  "story_id": "ja7",
+  "schema_version": 1,
+  "source_pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+  "source_ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+  "source_ocr_rows_sha256": "7eee223ea17048a6d86b7f61fe169eccb6425164ebb3c206ec30dbe904f8e068",
+  "status": "source_scope_reviewed_manual_transcription_still_required",
+  "complete_row_triage": true,
+  "ready_for_full_reader": false,
+  "fully_proofread_rows": 0,
+  "source_witness_url": "https://tipitaka.lk/library/1878",
+  "visual_dpi": 280,
+  "scope": {
+    "start": {
+      "page": 94,
+      "line": 5
+    },
+    "end": {
+      "page": 95,
+      "line": 40
+    },
+    "next_heading_exclusive": {
+      "page": 96,
+      "line": 0
+    },
+    "excluded_after_closing": [
+      {
+        "page": 95,
+        "line": 41,
+        "reason": "print signature 12"
+      },
+      {
+        "page": 95,
+        "line": 42,
+        "reason": "non-narrative scan noise"
+      }
+    ]
+  },
+  "image_sha256": {
+    "94": "c132c407d7048ffd1c70fc75b2c3bfc4ceec1d43d6f7810d22c70a161864f423",
+    "95": "b88f33098191930f563d0b0b6668953b0b2acd3459903adc6974011fc0d6bed3",
+    "96": "158951c2b2957775a940c7bfec6405aec8865145bfdd4583663acef516560b01"
+  },
+  "source_refs": {
+    "pali_sha256": "f71de069af2ea6c552e16972da528a501b9564badfa0bb7161a033ab0424bca3",
+    "canonical_verse_refs": [
+      "ja7:1.1",
+      "ja7:1.2",
+      "ja7:1.3",
+      "ja7:1.4"
+    ],
+    "canonical_nonverse_refs": [
+      "ja7:0.1",
+      "ja7:0.2",
+      "ja7:0.3",
+      "ja7:0.4",
+      "ja7:2.1"
+    ],
+    "commentary_sha256": "155d3fd0ce10c7f3ee2095e0cd8b4455ae2c0c6f92ff55347bd1d2df83193b69",
+    "commentary_paragraph_count": 14,
+    "catalogue_sha256": "eb71b68a8315c6a400db8e4b39d1c1fc401f0179cd8a432b875e9fdc161caef0",
+    "paragraph_pinned_appearances": 3,
+    "appearance_locator_observation": {
+      "actor_id": "katthavahana",
+      "display_locator_paragraph": 11,
+      "structured_verified_paragraph": 12,
+      "verified_paragraph_sha256": "9e2806b9f1ff03e9247b24967a0f9aa7ee6008b1cf10fd681adee59067d8f55b",
+      "note": "Paragraph 11 introduces speech; paragraph 12 contains the exact request for care. Audit changes no receipt or graph."
+    }
+  },
+  "counts": {
+    "title_boundary": 1,
+    "non_narrative_ornament": 1,
+    "provisional_lexical_support": 19,
+    "uncertain_glyphs": 51,
+    "non_narrative_margin_artifact": 1,
+    "boundary_closing": 1
+  },
+  "low_confidence_rows": [
+    [
+      94,
+      6
+    ],
+    [
+      95,
+      19
+    ]
+  ],
+  "row_hashes_sha256": "96d495781427e9128ef2e7e386418d6163ba58c9f1517f3c24007639c6d36dd1",
+  "rows": [
+    {
+      "pdf_page": 94,
+      "ocr_line": 5,
+      "raw_ocr_row_sha256": "e7e746f3387480480b5a563bd7d596b78301f0e24ec7736ff34edb8d8e30a5ee",
+      "bbox": [
+        561,
+        665,
+        1154,
+        750
+      ],
+      "ocr_confidence": 0.875,
+      "classification": "title_boundary",
+      "note": "Decorated JA7 title, separately bounded from JA6 above."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 6,
+      "raw_ocr_row_sha256": "f27b1b5629cafb3194d64d70d1ff26f801408ddc60da043da55e37c7a36fa2c4",
+      "bbox": [
+        410,
+        750,
+        1329,
+        881
+      ],
+      "ocr_confidence": 0.72,
+      "classification": "non_narrative_ornament",
+      "note": "Low-confidence OCR reads ornament marks below title; not prose."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 7,
+      "raw_ocr_row_sha256": "af395499d8d3c28fd1b7b5baaeb2e6713da87e5dce46d63220d0813d43d6a1bc",
+      "bbox": [
+        211,
+        936,
+        1607,
+        998
+      ],
+      "ocr_confidence": 0.97,
+      "classification": "provisional_lexical_support",
+      "note": "Opening formula and reference to Buddha visually discernible; old glyphs still need proofread."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 8,
+      "raw_ocr_row_sha256": "75857fcdb0da3941c707120b093e93f14d1b536cf613a922f00cb15d6d23af9c",
+      "bbox": [
+        119,
+        1008,
+        1611,
+        1068
+      ],
+      "ocr_confidence": 0.994,
+      "classification": "uncertain_glyphs",
+      "note": "Jetavana and Vāsabhakhattiyā context; conjuncts and proper name require exact review."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 9,
+      "raw_ocr_row_sha256": "716900bda1ba296673d37a116b27ee31af37e88e6c13a0c2aa9efa1168e3ce93",
+      "bbox": [
+        115,
+        1077,
+        1606,
+        1134
+      ],
+      "ocr_confidence": 0.952,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print line; variable ink/damaged conjuncts and token segmentation not certified."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 10,
+      "raw_ocr_row_sha256": "9672ddbce1af95ee6c0744f19809ee6fe0f6aad66460b0e7c02b660ba2e84de8",
+      "bbox": [
+        120,
+        1130,
+        1610,
+        1187
+      ],
+      "ocr_confidence": 0.988,
+      "classification": "uncertain_glyphs",
+      "note": "Cross-reference to Bhaddasāla Jātaka; do not merge the later story into this witness."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 11,
+      "raw_ocr_row_sha256": "da4e86b654d5ad2f557be9285a1ddfd63a600ab871d016e41fac2f1bd372e3bf",
+      "bbox": [
+        124,
+        1187,
+        1596,
+        1245
+      ],
+      "ocr_confidence": 0.974,
+      "classification": "uncertain_glyphs",
+      "note": "Mahanama and maternal lineage terminology printed; proper names and old orthography require review."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 12,
+      "raw_ocr_row_sha256": "4c9c0d42dbf6c092d298f48faebae0131841daea46eb42cf050cbc185509d76c",
+      "bbox": [
+        129,
+        1244,
+        1605,
+        1301
+      ],
+      "ocr_confidence": 0.976,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print line; variable ink/damaged conjuncts and token segmentation not certified."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 13,
+      "raw_ocr_row_sha256": "909d06a2e5f65695a34fd1f1664d139f45472a8ca0d926d43450edbfe39a654c",
+      "bbox": [
+        129,
+        1295,
+        1610,
+        1354
+      ],
+      "ocr_confidence": 0.961,
+      "classification": "provisional_lexical_support",
+      "note": "Son born to king and parental context visually supported, exact letters not certified."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 14,
+      "raw_ocr_row_sha256": "7dd318fa378b088bbf13d7486efe276754ecfab1a95ef9bbc5ddbf80cd95052d",
+      "bbox": [
+        129,
+        1354,
+        1606,
+        1412
+      ],
+      "ocr_confidence": 0.972,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print line; variable ink/damaged conjuncts and token segmentation not certified."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 15,
+      "raw_ocr_row_sha256": "3579fc824280d65e56bf425c5d44f5ac011448590a761093648e2afb2f523632",
+      "bbox": [
+        124,
+        1412,
+        1605,
+        1469
+      ],
+      "ocr_confidence": 0.988,
+      "classification": "provisional_lexical_support",
+      "note": "Both mother and son remain in royal house after demotion; lexical support only."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 16,
+      "raw_ocr_row_sha256": "99e4346ac4d28f99aa437fd1ca9db2ae9f01a058d2af6943c78a69e047b7698b",
+      "bbox": [
+        124,
+        1468,
+        1606,
+        1529
+      ],
+      "ocr_confidence": 0.975,
+      "classification": "provisional_lexical_support",
+      "note": "Buddha knowing the matter and monastic entourage discernible."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 17,
+      "raw_ocr_row_sha256": "b9fb1d66df9da084491e36bdf82becba348d745f4adc90a78b5041d3885f6d85",
+      "bbox": [
+        125,
+        1528,
+        1600,
+        1583
+      ],
+      "ocr_confidence": 0.973,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print line; variable ink/damaged conjuncts and token segmentation not certified."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 18,
+      "raw_ocr_row_sha256": "b9ee3e89d34dc393077f55ec790ea51143d143a4f62d3f10b4f19a0162f9c50f",
+      "bbox": [
+        130,
+        1587,
+        1595,
+        1640
+      ],
+      "ocr_confidence": 0.97,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print line; variable ink/damaged conjuncts and token segmentation not certified."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 19,
+      "raw_ocr_row_sha256": "f397801c141ea5eab0619db571375555a622922c721f3e031ea08fd3d895a953",
+      "bbox": [
+        125,
+        1646,
+        1600,
+        1699
+      ],
+      "ocr_confidence": 0.981,
+      "classification": "provisional_lexical_support",
+      "note": "Question about Vāsabhakhattiyā parentage supported by visible words."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 20,
+      "raw_ocr_row_sha256": "638e964697f3e551127deaf8e4358903f47a5f9d1ab2442ac3c9ad8a066a3ada",
+      "bbox": [
+        130,
+        1704,
+        1600,
+        1759
+      ],
+      "ocr_confidence": 0.984,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print line; variable ink/damaged conjuncts and token segmentation not certified."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 21,
+      "raw_ocr_row_sha256": "7343433a47452f6ab812b20753f2133a927ef028d104a4a4cfc3b0c2b6a9dcc4",
+      "bbox": [
+        125,
+        1761,
+        1605,
+        1816
+      ],
+      "ocr_confidence": 0.958,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print line; variable ink/damaged conjuncts and token segmentation not certified."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 22,
+      "raw_ocr_row_sha256": "cd79759acf7c8148fba8f16e86de777f04839e2b28663483ada9d000c9856a41",
+      "bbox": [
+        125,
+        1819,
+        1600,
+        1873
+      ],
+      "ocr_confidence": 0.972,
+      "classification": "provisional_lexical_support",
+      "note": "Royal parentage and son described in the frame; no historical confirmation implied."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 23,
+      "raw_ocr_row_sha256": "dcb0bea515a459da087e1ccaab8a5bc415bcb4f275629c4dee8405fbcd9eedf2",
+      "bbox": [
+        129,
+        1876,
+        1596,
+        1929
+      ],
+      "ocr_confidence": 0.955,
+      "classification": "provisional_lexical_support",
+      "note": "Question about entitlement to paternal kingship: editorial context, not canonical stanza."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 24,
+      "raw_ocr_row_sha256": "010339b24aa28f03661d9865adafcf2e420aae2b6747a82a699b851ccffd5967",
+      "bbox": [
+        125,
+        1932,
+        1610,
+        1987
+      ],
+      "ocr_confidence": 0.977,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print line; variable ink/damaged conjuncts and token segmentation not certified."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 25,
+      "raw_ocr_row_sha256": "ce5bdf440dccb40c3a94dbf2c46b324fbcc912100ab2f9c26b438792ff33507a",
+      "bbox": [
+        125,
+        1979,
+        1605,
+        2034
+      ],
+      "ocr_confidence": 0.954,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print line; variable ink/damaged conjuncts and token segmentation not certified."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 26,
+      "raw_ocr_row_sha256": "dd2ae9b81191661881e92aeff080b8ff87844d96058902d20acaa988755e9be4",
+      "bbox": [
+        129,
+        2022,
+        1605,
+        2076
+      ],
+      "ocr_confidence": 0.966,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print line; variable ink/damaged conjuncts and token segmentation not certified."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 27,
+      "raw_ocr_row_sha256": "e0cd34bf5dc49535a3e12bb1d52c2fccfd0e4a18b5e0bcae9578503a77e5b682",
+      "bbox": [
+        129,
+        2069,
+        1605,
+        2125
+      ],
+      "ocr_confidence": 0.983,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print line; variable ink/damaged conjuncts and token segmentation not certified."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 28,
+      "raw_ocr_row_sha256": "e8c7dfee6f5623440ac2c21ac50122e28433a2e4ecfffccaafaa27578bfd57da",
+      "bbox": [
+        135,
+        2117,
+        488,
+        2166
+      ],
+      "ocr_confidence": 0.951,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print line; variable ink/damaged conjuncts and token segmentation not certified."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 29,
+      "raw_ocr_row_sha256": "9301ddbf8976c3f0f460095c0a185745e49dcc5f2ca20fb4defd622699e46a83",
+      "bbox": [
+        264,
+        2202,
+        1606,
+        2263
+      ],
+      "ocr_confidence": 0.979,
+      "classification": "provisional_lexical_support",
+      "note": "Past-story opening and Benares/Brahmadatta names discernible; not a modern location finding."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 30,
+      "raw_ocr_row_sha256": "45b4eb9ef5b9836b6a0d0e0edbfab6ee8c87072746dfac9838a05dab496e1fb5",
+      "bbox": [
+        138,
+        2281,
+        1611,
+        2343
+      ],
+      "ocr_confidence": 0.972,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print line; variable ink/damaged conjuncts and token segmentation not certified."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 31,
+      "raw_ocr_row_sha256": "901592844f387bec7ac2239a57f26e9a269b8c401b80dbbe179c8feb332f720e",
+      "bbox": [
+        129,
+        2328,
+        1610,
+        2390
+      ],
+      "ocr_confidence": 0.974,
+      "classification": "provisional_lexical_support",
+      "note": "Woman singing and gathering wood appears in narrative."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 32,
+      "raw_ocr_row_sha256": "066d3a6e80c4b94514f0b8606a15f9aad1329753391c2055cdd53a0c0032d4fd",
+      "bbox": [
+        134,
+        2375,
+        1619,
+        2434
+      ],
+      "ocr_confidence": 0.967,
+      "classification": "uncertain_glyphs",
+      "note": "Desire/intimate relationship context; exact glyphs and phrasing unresolved, not part of stanza."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 33,
+      "raw_ocr_row_sha256": "55f6e4945d9a5290c56ead8040c42b75b2df6e60d30cf3627ee69ebf202434ac",
+      "bbox": [
+        134,
+        2421,
+        1619,
+        2479
+      ],
+      "ocr_confidence": 0.966,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print line; variable ink/damaged conjuncts and token segmentation not certified."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 34,
+      "raw_ocr_row_sha256": "650ec6755b75e0a22a3a3690a2d6c7f2f93ebb77b2e8223d429238b75464a071",
+      "bbox": [
+        129,
+        2469,
+        1615,
+        2533
+      ],
+      "ocr_confidence": 0.97,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print line; variable ink/damaged conjuncts and token segmentation not certified."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 35,
+      "raw_ocr_row_sha256": "d06285132de1135e1ec9d7e2ae611e865f0410dfb2b6b3126e008d13f9817b11",
+      "bbox": [
+        106,
+        2517,
+        1615,
+        2577
+      ],
+      "ocr_confidence": 0.977,
+      "classification": "provisional_lexical_support",
+      "note": "Pregnancy announcement discernible; commentary context only."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 36,
+      "raw_ocr_row_sha256": "7ecb382d0defc3b60b4b99604b3262de54fe17397b65cd7165e643f6e2f5dead",
+      "bbox": [
+        91,
+        2562,
+        1615,
+        2623
+      ],
+      "ocr_confidence": 0.961,
+      "classification": "uncertain_glyphs",
+      "note": "Ring and instruction; exact combined consonants require checking."
+    },
+    {
+      "pdf_page": 94,
+      "ocr_line": 37,
+      "raw_ocr_row_sha256": "670388f2bff7db78143f1f18642ad51a23c41f7eaf2e857ab2ef4ec9dde6cd1f",
+      "bbox": [
+        123,
+        2617,
+        1616,
+        2680
+      ],
+      "ocr_confidence": 0.943,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print line; variable ink/damaged conjuncts and token segmentation not certified."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 0,
+      "raw_ocr_row_sha256": "cca5b6244500a5cab1056f1efcc6b39de8d5b7f45213c5437bce8220e9a5593d",
+      "bbox": [
+        59,
+        337,
+        1577,
+        398
+      ],
+      "ocr_confidence": 0.948,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared heavily inked print line; OCR joins and left-margin characters remain uncertain."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 1,
+      "raw_ocr_row_sha256": "1a9bfc25dd9f6e6241538863279d4bf20f723f227afee12b2d6213b763d6a25d",
+      "bbox": [
+        59,
+        407,
+        1582,
+        468
+      ],
+      "ocr_confidence": 0.971,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared heavily inked print line; OCR joins and left-margin characters remain uncertain."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 2,
+      "raw_ocr_row_sha256": "3c1aaae15de9a953606f8de109d2d2d9d2a57af1eee9c42769a81d7c73b97e41",
+      "bbox": [
+        82,
+        478,
+        1572,
+        542
+      ],
+      "ocr_confidence": 0.951,
+      "classification": "uncertain_glyphs",
+      "note": "Child teased in play; ink density and worn edges impair OCR confidence interpretation."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 3,
+      "raw_ocr_row_sha256": "f48b677c067ae2b401791f1d63056b10987c3c31f2ea4c38123f65e9dc4a61e5",
+      "bbox": [
+        68,
+        535,
+        1577,
+        597
+      ],
+      "ocr_confidence": 0.965,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared heavily inked print line; OCR joins and left-margin characters remain uncertain."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 4,
+      "raw_ocr_row_sha256": "921e1266c1d5a7942ed7c97870bc068256441ed38a5d6b31c4ed9e9e775a44bc",
+      "bbox": [
+        64,
+        596,
+        1614,
+        656
+      ],
+      "ocr_confidence": 0.941,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared heavily inked print line; OCR joins and left-margin characters remain uncertain."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 5,
+      "raw_ocr_row_sha256": "d64f63c326f6bd862098db919c6b96cd0b8514c646f72a67200d4077d5c8dcd5",
+      "bbox": [
+        64,
+        654,
+        1563,
+        714
+      ],
+      "ocr_confidence": 0.954,
+      "classification": "uncertain_glyphs",
+      "note": "Father identified in story, damaged signs prevent exact transcription."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 6,
+      "raw_ocr_row_sha256": "76ae59e6cf5d3d834428f569c8fe59186d9289f711eac9459caaeb760507ed18",
+      "bbox": [
+        63,
+        711,
+        1563,
+        775
+      ],
+      "ocr_confidence": 0.974,
+      "classification": "provisional_lexical_support",
+      "note": "Child asks for identifying sign; ring mentioned."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 7,
+      "raw_ocr_row_sha256": "81a915cd6165bc09b14050bd298f76cf0e54d94b33d05946e563fc9e43e4bc69",
+      "bbox": [
+        59,
+        772,
+        1567,
+        832
+      ],
+      "ocr_confidence": 0.961,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared heavily inked print line; OCR joins and left-margin characters remain uncertain."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 8,
+      "raw_ocr_row_sha256": "88022bc46336c7b6bc571c59e6de1ea1ff2b957c34d797fc8feb34e916192eab",
+      "bbox": [
+        64,
+        832,
+        1558,
+        889
+      ],
+      "ocr_confidence": 0.973,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared heavily inked print line; OCR joins and left-margin characters remain uncertain."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 9,
+      "raw_ocr_row_sha256": "1c933fd02c2f5a86ff375736ccc3a8d2fe07706d4cb3346c8de249b065631da2",
+      "bbox": [
+        46,
+        889,
+        1562,
+        943
+      ],
+      "ocr_confidence": 0.972,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared heavily inked print line; OCR joins and left-margin characters remain uncertain."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 10,
+      "raw_ocr_row_sha256": "5cab415bf8a2cccf5a64bd9148dc2949279173ca00e2b9a05fe2a730a1e83ffb",
+      "bbox": [
+        50,
+        947,
+        1562,
+        1001
+      ],
+      "ocr_confidence": 0.963,
+      "classification": "uncertain_glyphs",
+      "note": "Mother proceeding to palace gate, line-ending joins uncertain."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 11,
+      "raw_ocr_row_sha256": "264d8eb577812256b2a666655781040bd67eb3ef34d0577a7dcd19fdc9d20c5a",
+      "bbox": [
+        92,
+        1006,
+        1563,
+        1062
+      ],
+      "ocr_confidence": 0.966,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared heavily inked print line; OCR joins and left-margin characters remain uncertain."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 12,
+      "raw_ocr_row_sha256": "884e157b1e86091cf6e0debfb5ae1ac3098d4bf33ef5044324861903e8fbc291",
+      "bbox": [
+        50,
+        1066,
+        1567,
+        1118
+      ],
+      "ocr_confidence": 0.954,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared heavily inked print line; OCR joins and left-margin characters remain uncertain."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 13,
+      "raw_ocr_row_sha256": "1337317912166f7cca4efefcae4d36859050fccd1ee15c847dfffc048ba56834",
+      "bbox": [
+        64,
+        1123,
+        1572,
+        1175
+      ],
+      "ocr_confidence": 0.97,
+      "classification": "provisional_lexical_support",
+      "note": "King denies paternity despite knowing it; visibly supported sense."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 14,
+      "raw_ocr_row_sha256": "3e49431307dbc5f92110124df901104dd7c43f55553ec8c134ff8926500fbc0a",
+      "bbox": [
+        64,
+        1182,
+        1572,
+        1234
+      ],
+      "ocr_confidence": 0.944,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared heavily inked print line; OCR joins and left-margin characters remain uncertain."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 15,
+      "raw_ocr_row_sha256": "1a75317829c4ab5c852aaeb2ac575e4d03b7bd4d7c6a0fa8d95e0c3c3c0e0ca0",
+      "bbox": [
+        32,
+        1242,
+        1365,
+        1293
+      ],
+      "ocr_confidence": 0.955,
+      "classification": "provisional_lexical_support",
+      "note": "King denies ring; sense-level check only."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 16,
+      "raw_ocr_row_sha256": "c58babf09d6590b52a4e2ce5efd21d7f0cc540f463147649022bc0b9bf74a4e2",
+      "bbox": [
+        186,
+        1340,
+        1572,
+        1396
+      ],
+      "ocr_confidence": 0.961,
+      "classification": "provisional_lexical_support",
+      "note": "Truth-act presented as testimony within the commentary story, not verified historical evidence."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 17,
+      "raw_ocr_row_sha256": "816a77a063bf25dddd11fa144e279de2070864b2e934bec4a52b02b2e70bb0ef",
+      "bbox": [
+        64,
+        1399,
+        1572,
+        1456
+      ],
+      "ocr_confidence": 0.961,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared heavily inked print line; OCR joins and left-margin characters remain uncertain."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 18,
+      "raw_ocr_row_sha256": "113ebdb6820eeace858a1a4a305892482cd263e102f07f62d5ce1cb46694d163",
+      "bbox": [
+        17,
+        1459,
+        1567,
+        1513
+      ],
+      "ocr_confidence": 0.97,
+      "classification": "uncertain_glyphs",
+      "note": "Child-in-danger episode in the commentary, not canonical stanza; exact letters uncertain."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 19,
+      "raw_ocr_row_sha256": "537e531a6ef5324ed6ff709b90da9dc962b1919cc16ae914bf98d98fbc22c7d3",
+      "bbox": [
+        -5,
+        1456,
+        33,
+        1521
+      ],
+      "ocr_confidence": 0.501,
+      "classification": "non_narrative_margin_artifact",
+      "note": "Low-confidence tiny marginal dot overlaps previous row vertically; not narrative."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 20,
+      "raw_ocr_row_sha256": "8b450af989a523863676e35730d7a7f1e093e562e2416159250e00cea34db82d",
+      "bbox": [
+        27,
+        1516,
+        1558,
+        1574
+      ],
+      "ocr_confidence": 0.957,
+      "classification": "uncertain_glyphs",
+      "note": "Supernatural narrative context with line margin intrusion; not canonical content."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 21,
+      "raw_ocr_row_sha256": "ecf5a159e052b39fed392fea91ab9690fa46355260ea243131feb4f7987528ca",
+      "bbox": [
+        64,
+        1572,
+        1567,
+        1630
+      ],
+      "ocr_confidence": 0.969,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared heavily inked print line; OCR joins and left-margin characters remain uncertain."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 22,
+      "raw_ocr_row_sha256": "9290c4c324e5a6c041b67e1c8b68b0af7506d52dbb8a7c7ec1b388adf615d0ce",
+      "bbox": [
+        -16,
+        1628,
+        1647,
+        1690
+      ],
+      "ocr_confidence": 0.984,
+      "classification": "provisional_lexical_support",
+      "note": "Child addresses king; opening of Sinhala prose sense of the Pāli stanza."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 23,
+      "raw_ocr_row_sha256": "92de63ccfc94c342b12664b149beecd84461060d111ff519af833f62b2a4a878",
+      "bbox": [
+        68,
+        1689,
+        1568,
+        1749
+      ],
+      "ocr_confidence": 0.975,
+      "classification": "provisional_lexical_support",
+      "note": "Child states parentage and asks for protection, visible lexical sense only."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 24,
+      "raw_ocr_row_sha256": "cd45c471c9d0ca6a2e1acd6a0e1dfe5ecfc1a0b92f914e87b48d9435591fe932",
+      "bbox": [
+        46,
+        1748,
+        1572,
+        1807
+      ],
+      "ocr_confidence": 0.948,
+      "classification": "uncertain_glyphs",
+      "note": "Source prose expands on king caring for attendants; no row-level one-to-one Pāli alignment."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 25,
+      "raw_ocr_row_sha256": "d6bfe855b3e047bcd091e9b28180f03b46e8f7dc60e54cc281f5a09389dae072",
+      "bbox": [
+        73,
+        1805,
+        1568,
+        1868
+      ],
+      "ocr_confidence": 0.964,
+      "classification": "provisional_lexical_support",
+      "note": "Care extended to other living beings and child; Sinhala prose sense not one-to-one verse mapping."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 26,
+      "raw_ocr_row_sha256": "0242771ad0c7393974f47983294a53a632002cb757e92fa408e5950200ff6986",
+      "bbox": [
+        73,
+        1863,
+        1572,
+        1922
+      ],
+      "ocr_confidence": 0.98,
+      "classification": "uncertain_glyphs",
+      "note": "Care and reproach language; exact terms need specialist adjudication."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 27,
+      "raw_ocr_row_sha256": "7ab6555dd16a51167802a2249826ab6009ef63eb35fa3b8583142e0730a59b56",
+      "bbox": [
+        83,
+        1919,
+        1591,
+        1979
+      ],
+      "ocr_confidence": 0.968,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared heavily inked print line; OCR joins and left-margin characters remain uncertain."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 28,
+      "raw_ocr_row_sha256": "efa2a467cde9558fc1cbc4be60633ac125568aee245ae5c8f40d219f496eeffa",
+      "bbox": [
+        64,
+        1975,
+        1576,
+        2036
+      ],
+      "ocr_confidence": 0.956,
+      "classification": "provisional_lexical_support",
+      "note": "King responds with promise to raise the child, narrative only."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 29,
+      "raw_ocr_row_sha256": "cf9383e2c6180778b46fe5bfa6d69615902e4ef858191ec21e7433b87bcdf181",
+      "bbox": [
+        78,
+        2034,
+        1572,
+        2096
+      ],
+      "ocr_confidence": 0.978,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared heavily inked print line; OCR joins and left-margin characters remain uncertain."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 30,
+      "raw_ocr_row_sha256": "741f650f668ca6fa8756805c14a50c71e8a2b3598bf5440fe738cfe05d2791cc",
+      "bbox": [
+        -16,
+        2089,
+        1572,
+        2157
+      ],
+      "ocr_confidence": 0.976,
+      "classification": "provisional_lexical_support",
+      "note": "Child returns to king, story continuation, not Pāli verse."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 31,
+      "raw_ocr_row_sha256": "c6d949fbe306b9dfee532d99f7803a1cd64e85c82598a0464f42e6b382ff5dbc",
+      "bbox": [
+        73,
+        2151,
+        1572,
+        2214
+      ],
+      "ocr_confidence": 0.964,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared heavily inked print line; OCR joins and left-margin characters remain uncertain."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 32,
+      "raw_ocr_row_sha256": "117b028f2563084f404b602cd4ce5748b4ee42e5148e1b66874ff4d8a51cc0d7",
+      "bbox": [
+        74,
+        2209,
+        1577,
+        2273
+      ],
+      "ocr_confidence": 0.951,
+      "classification": "uncertain_glyphs",
+      "note": "Royal appointment and recognition of mother; old spelling and line endings uncertain."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 33,
+      "raw_ocr_row_sha256": "8d3bca679e6ecec71e0dc8c14e778639ae2bbbd0c9304e4c88a7c37d3b8d6243",
+      "bbox": [
+        102,
+        2266,
+        1576,
+        2331
+      ],
+      "ocr_confidence": 0.973,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared heavily inked print line; OCR joins and left-margin characters remain uncertain."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 34,
+      "raw_ocr_row_sha256": "1464b25aa916382b93943904597aef8dde4d64835dc5a1ee8a0ab294c7d8e9f3",
+      "bbox": [
+        83,
+        2320,
+        1572,
+        2391
+      ],
+      "ocr_confidence": 0.979,
+      "classification": "uncertain_glyphs",
+      "note": "Later life and death in story; no historical or chronological inference."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 35,
+      "raw_ocr_row_sha256": "f6d5dcbc28d5c7f07d0fb53d43da1078d81eabe6a2af38c325457d6a9f2e0b54",
+      "bbox": [
+        78,
+        2378,
+        1572,
+        2448
+      ],
+      "ocr_confidence": 0.961,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared heavily inked print line; OCR joins and left-margin characters remain uncertain."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 36,
+      "raw_ocr_row_sha256": "48a78148f083403e695f6f0409f2453a584abe32c600a4956875b7dd41843c60",
+      "bbox": [
+        92,
+        2437,
+        1573,
+        2506
+      ],
+      "ocr_confidence": 0.958,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared heavily inked print line; OCR joins and left-margin characters remain uncertain."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 37,
+      "raw_ocr_row_sha256": "c3e8ff9f338f60cae73d01ecb925e4599ef9a2004fd012627521bc9ce236d099",
+      "bbox": [
+        77,
+        2496,
+        1577,
+        2567
+      ],
+      "ocr_confidence": 0.938,
+      "classification": "uncertain_glyphs",
+      "note": "Traditional closing identification of mother, names need character-level verification."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 38,
+      "raw_ocr_row_sha256": "2b85302af306c1ce7c35e10a23ac8241b32ebd3b63d296415d3b55dfc195cacc",
+      "bbox": [
+        78,
+        2551,
+        1591,
+        2620
+      ],
+      "ocr_confidence": 0.955,
+      "classification": "uncertain_glyphs",
+      "note": "Traditional closing father and son identification; no historical identity claim."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 39,
+      "raw_ocr_row_sha256": "39b28d1bdc07b04605bbdc8ca7110a7ba55a0825a133fb4a7085a1dfd103bf40",
+      "bbox": [
+        72,
+        2611,
+        1587,
+        2682
+      ],
+      "ocr_confidence": 0.955,
+      "classification": "uncertain_glyphs",
+      "note": "Traditional first-person Bodhisatta identification; only commentary scope."
+    },
+    {
+      "pdf_page": 95,
+      "ocr_line": 40,
+      "raw_ocr_row_sha256": "1c36cf8d7d097e3c7ccaa6a0354499625b9369eff8a3826b691fd0788b7789cf",
+      "bbox": [
+        76,
+        2670,
+        328,
+        2734
+      ],
+      "ocr_confidence": 0.932,
+      "classification": "boundary_closing",
+      "note": "Printed closing formula, last narrative row. Page signature and noise below excluded."
+    }
+  ]
+}

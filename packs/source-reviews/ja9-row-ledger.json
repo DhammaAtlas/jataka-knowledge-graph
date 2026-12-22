@@ -1,0 +1,1084 @@
+{
+  "story_id": "ja9",
+  "schema_version": 1,
+  "source_pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+  "source_ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+  "source_ocr_rows_sha256": "5fa876c54b672c1b688c6890044bbc2aece3f737f8500ba877da6758400cda03",
+  "status": "source_scope_reviewed_manual_transcription_still_required",
+  "complete_row_triage": true,
+  "ready_for_full_reader": false,
+  "fully_proofread_rows": 0,
+  "source_witness_url": "https://tipitaka.lk/library/1878",
+  "visual_dpi": 280,
+  "scope": {
+    "start": {
+      "page": 96,
+      "line": 28
+    },
+    "end": {
+      "page": 98,
+      "line": 14
+    },
+    "next_heading_exclusive": {
+      "page": 98,
+      "line": 16
+    },
+    "excluded_after_closing": [
+      {
+        "page": 98,
+        "line": 15,
+        "reason": "next-title ornament"
+      }
+    ]
+  },
+  "image_sha256": {
+    "96": "158951c2b2957775a940c7bfec6405aec8865145bfdd4583663acef516560b01",
+    "97": "f32c0ce3e489841ebc4066cfaf2eca439a9c35f131a63195921fa1ca0c76d7c9",
+    "98": "32819ba1d26210695a99453df3d8944e177a89bd09ecbe0c1d4060a589e84c99"
+  },
+  "source_refs": {
+    "pali_sha256": "e05e331bd8c5973a9dd59ea748f29ea25e9023ef144566d059eb227ebea0fc93",
+    "canonical_verse_refs": [
+      "ja9:1.1",
+      "ja9:1.2",
+      "ja9:1.3",
+      "ja9:1.4"
+    ],
+    "canonical_nonverse_refs": [
+      "ja9:0.1",
+      "ja9:0.2",
+      "ja9:0.3",
+      "ja9:0.4",
+      "ja9:2.1"
+    ],
+    "commentary_sha256": "78171885dd47ef6d605c7c9d38245b2ec07359a58147b72be42e4925b043b8f9",
+    "commentary_paragraph_count": 11,
+    "catalogue_sha256": "71129977c16ab2f483c7799ef1a669c38cb2cb67d2e4077fbd30452e8d9a9b86",
+    "paragraph_pinned_appearances": 3,
+    "distinct_appearance_paragraphs": [
+      6,
+      5
+    ],
+    "edition_name_note": "Pāli Maghadeva and Chalmers/Sinhala Makhādeva retained as respective witness spellings"
+  },
+  "counts": {
+    "title_boundary": 1,
+    "non_narrative_ornament": 1,
+    "uncertain_glyphs": 36,
+    "provisional_lexical_support": 24,
+    "non_narrative_scan_artifact": 3,
+    "non_narrative_margin_artifact": 1,
+    "non_narrative_header_artifact": 2,
+    "non_narrative_running_header": 1,
+    "boundary_closing": 1
+  },
+  "low_confidence_rows": [
+    [
+      96,
+      29
+    ],
+    [
+      96,
+      38
+    ],
+    [
+      97,
+      42
+    ],
+    [
+      97,
+      43
+    ],
+    [
+      98,
+      0
+    ],
+    [
+      98,
+      1
+    ]
+  ],
+  "row_hashes_sha256": "f30ad8e8ae000dc0476e31fe8d45d20ac122b12a69be8dbfb782378a718aef4b",
+  "rows": [
+    {
+      "pdf_page": 96,
+      "ocr_line": 28,
+      "raw_ocr_row_sha256": "8bb8b0b4a1ec9b6d2c4cfdbabf7919b29989e6f54b9d2c9298d983c0eef554f9",
+      "bbox": [
+        527,
+        2125,
+        1273,
+        2220
+      ],
+      "ocr_confidence": 0.966,
+      "classification": "title_boundary",
+      "note": "Decorated Makhādeva heading; JA8 above excluded."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 29,
+      "raw_ocr_row_sha256": "9043402245019a11c38be200abbb349941497ac27c6c1b10cd7dd68ee7e45bbe",
+      "bbox": [
+        637,
+        2201,
+        1247,
+        2297
+      ],
+      "ocr_confidence": 0.669,
+      "classification": "non_narrative_ornament",
+      "note": "OCR ornament marks below title, not prose."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 30,
+      "raw_ocr_row_sha256": "d4a48ec6979160cba5c02f22d0ac05b9300eaf30efeffd66fccf6a31cf25c3de",
+      "bbox": [
+        306,
+        2334,
+        1667,
+        2397
+      ],
+      "ocr_confidence": 0.957,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print row; heavy ink, old conjuncts and OCR joins remain unresolved."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 31,
+      "raw_ocr_row_sha256": "a82356de76ce1106b6d6636c9e2a7d5cabb735ae076b5b4a9d1c93c62eab7488",
+      "bbox": [
+        157,
+        2401,
+        1657,
+        2456
+      ],
+      "ocr_confidence": 0.972,
+      "classification": "provisional_lexical_support",
+      "note": "Jetavana/Sāvatthī narrative frame, not independent geographical evidence."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 32,
+      "raw_ocr_row_sha256": "93594e1a59124573209c6db0ac759a5780bb9951d114fce0a871497b6cdba40c",
+      "bbox": [
+        171,
+        2455,
+        1657,
+        2511
+      ],
+      "ocr_confidence": 0.973,
+      "classification": "provisional_lexical_support",
+      "note": "Great departure occasion visibly discernible."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 33,
+      "raw_ocr_row_sha256": "8a1de58fc92565dfd02f910791ad5634e9178bfa59a142efef72294f34899665",
+      "bbox": [
+        139,
+        2509,
+        1666,
+        2564
+      ],
+      "ocr_confidence": 0.952,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print row; heavy ink, old conjuncts and OCR joins remain unresolved."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 34,
+      "raw_ocr_row_sha256": "0907fa7f87b0acd644a336dcdc8974b3496feb5451ddb8f5925e15a762be4f44",
+      "bbox": [
+        176,
+        2561,
+        1671,
+        2614
+      ],
+      "ocr_confidence": 0.971,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print row; heavy ink, old conjuncts and OCR joins remain unresolved."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 35,
+      "raw_ocr_row_sha256": "14081199d74ce3486b2696e8622674b830f1c62c8983012d276d1bf60c94f52f",
+      "bbox": [
+        139,
+        2604,
+        1680,
+        2663
+      ],
+      "ocr_confidence": 0.978,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print row; heavy ink, old conjuncts and OCR joins remain unresolved."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 36,
+      "raw_ocr_row_sha256": "66cc90226451d34cd594d8298defdac3e4be376572747bad3df853d21c50d44e",
+      "bbox": [
+        172,
+        2653,
+        1671,
+        2708
+      ],
+      "ocr_confidence": 0.951,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print row; heavy ink, old conjuncts and OCR joins remain unresolved."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 37,
+      "raw_ocr_row_sha256": "8d1034a2705406df32ae5ac72151e0d3ef5fe7eecddea3755a44cd05b3e13369",
+      "bbox": [
+        171,
+        2696,
+        1695,
+        2753
+      ],
+      "ocr_confidence": 0.96,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print row; heavy ink, old conjuncts and OCR joins remain unresolved."
+    },
+    {
+      "pdf_page": 96,
+      "ocr_line": 38,
+      "raw_ocr_row_sha256": "a9b470dbedef23d6ce9651a416fc7427e22c611c7690164412bdb1a0aef09924",
+      "bbox": [
+        805,
+        2829,
+        855,
+        2898
+      ],
+      "ocr_confidence": 0.636,
+      "classification": "non_narrative_scan_artifact",
+      "note": "Bottom margin scan mark beneath prose."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 0,
+      "raw_ocr_row_sha256": "1d9f1157397944564d9d262e3921ecce1853c202b13db508e04116221d8fe399",
+      "bbox": [
+        92,
+        243,
+        1601,
+        298
+      ],
+      "ocr_confidence": 0.972,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print row; heavy ink, old conjuncts and OCR joins remain unresolved."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 1,
+      "raw_ocr_row_sha256": "c957a53ae9a41e2cefba78cedb16b9a1e07105ca5f3a930159a10ff7556acfd0",
+      "bbox": [
+        96,
+        301,
+        1596,
+        356
+      ],
+      "ocr_confidence": 0.948,
+      "classification": "provisional_lexical_support",
+      "note": "Earlier renunciation contrasted with present departure in commentary."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 2,
+      "raw_ocr_row_sha256": "7252e42568c9d52f9c94fa354f105900a65b5cd252443e219faf5bdd76216a30",
+      "bbox": [
+        91,
+        356,
+        1596,
+        413
+      ],
+      "ocr_confidence": 0.97,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print row; heavy ink, old conjuncts and OCR joins remain unresolved."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 3,
+      "raw_ocr_row_sha256": "1601734c80b6c2a2faa227bfb60e7c928012aeb577e3f93bd302fa208e6b1519",
+      "bbox": [
+        110,
+        413,
+        1587,
+        471
+      ],
+      "ocr_confidence": 0.948,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print row; heavy ink, old conjuncts and OCR joins remain unresolved."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 4,
+      "raw_ocr_row_sha256": "b467108086cc056df71be1a3a882d35f683ea3604d2a57489082cf336112ce56",
+      "bbox": [
+        92,
+        474,
+        780,
+        527
+      ],
+      "ocr_confidence": 0.972,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print row; heavy ink, old conjuncts and OCR joins remain unresolved."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 5,
+      "raw_ocr_row_sha256": "18e3906b641629267214d92daa6876bf5ebe67b3fd086e0650d5be29a6fa908a",
+      "bbox": [
+        250,
+        549,
+        1597,
+        611
+      ],
+      "ocr_confidence": 0.95,
+      "classification": "provisional_lexical_support",
+      "note": "Past-story opening, Videha and Mithilā and Makhādeva names discernible."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 6,
+      "raw_ocr_row_sha256": "3582aab7ae515c02ee942ac0089e0475d80ea7324ca2bdd43ee1d2356c81ac3f",
+      "bbox": [
+        96,
+        613,
+        1587,
+        676
+      ],
+      "ocr_confidence": 0.965,
+      "classification": "uncertain_glyphs",
+      "note": "Ten royal duties asserted by narrative; not part of canonical stanza."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 7,
+      "raw_ocr_row_sha256": "8e4bc44d2c6420a235dc8dca79065f720ec017edfd676cad2787d46d7b4f15a4",
+      "bbox": [
+        96,
+        673,
+        1591,
+        731
+      ],
+      "ocr_confidence": 0.967,
+      "classification": "uncertain_glyphs",
+      "note": "Long lifespan numbers; traditional narrative numbers not historical dating."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 8,
+      "raw_ocr_row_sha256": "f93293c974af10fa1188ce22d40be0b0ea7b9738d4936222aff80e10b2b9c14c",
+      "bbox": [
+        96,
+        729,
+        1596,
+        794
+      ],
+      "ocr_confidence": 0.982,
+      "classification": "uncertain_glyphs",
+      "note": "Repeated lifespan figures and reign stages require exact checking."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 9,
+      "raw_ocr_row_sha256": "36de71a47cbab0a0e98348675f499c7c787aae0e2424e3bdfd5c619cbf4e0763",
+      "bbox": [
+        96,
+        784,
+        1591,
+        846
+      ],
+      "ocr_confidence": 0.967,
+      "classification": "provisional_lexical_support",
+      "note": "Requests notice of grey hair from barber."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 10,
+      "raw_ocr_row_sha256": "37a005e521944d9716355363447f64ff36e6ad5883562c7cb3a648face5a2273",
+      "bbox": [
+        101,
+        844,
+        1601,
+        906
+      ],
+      "ocr_confidence": 0.957,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print row; heavy ink, old conjuncts and OCR joins remain unresolved."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 11,
+      "raw_ocr_row_sha256": "6b32442baede8e45f1f354c9eaf71348398a914bc4ccba5398ce4ec4fb4608fb",
+      "bbox": [
+        101,
+        902,
+        1601,
+        962
+      ],
+      "ocr_confidence": 0.982,
+      "classification": "provisional_lexical_support",
+      "note": "One grey hair among black hairs discernible."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 12,
+      "raw_ocr_row_sha256": "ecb8157b88f39ca19253494ae82ee4a4c7e1ed0ac97caf09f7deba3f613b81f1",
+      "bbox": [
+        101,
+        958,
+        1591,
+        1020
+      ],
+      "ocr_confidence": 0.96,
+      "classification": "provisional_lexical_support",
+      "note": "Barber announces grey hair."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 13,
+      "raw_ocr_row_sha256": "b9a6f59924eb8abcd0c49aa92d7fb371d123579156c24f1541ce3028ecc8616f",
+      "bbox": [
+        101,
+        1016,
+        1596,
+        1073
+      ],
+      "ocr_confidence": 0.968,
+      "classification": "uncertain_glyphs",
+      "note": "Barber directed to remove hair; tool description continues next line."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 14,
+      "raw_ocr_row_sha256": "7807b53cb63a02e0e64c7219119119ff670084785d7b879ccc345e561f7af1bf",
+      "bbox": [
+        119,
+        1073,
+        1601,
+        1134
+      ],
+      "ocr_confidence": 0.954,
+      "classification": "provisional_lexical_support",
+      "note": "Grey hair placed in hand with gold implement; narrative only."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 15,
+      "raw_ocr_row_sha256": "d2b69679c03f0b17c2cb09b054f786375e03014bc6146d7b2fa04db89767d441",
+      "bbox": [
+        92,
+        1135,
+        1600,
+        1190
+      ],
+      "ocr_confidence": 0.969,
+      "classification": "uncertain_glyphs",
+      "note": "Remaining lifespan number and response; no chronological inference."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 16,
+      "raw_ocr_row_sha256": "f559d4729bdb16c092ab101f8f88131a6bc80a15b9ce99d4588094210ed3bfa9",
+      "bbox": [
+        101,
+        1192,
+        1600,
+        1245
+      ],
+      "ocr_confidence": 0.977,
+      "classification": "provisional_lexical_support",
+      "note": "Death/fear image in response to grey hair; commentary."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 17,
+      "raw_ocr_row_sha256": "509c4a3585df1ee8eca9c53074cb85199f9bc6fc72bca6d128c9eb919158fd9c",
+      "bbox": [
+        92,
+        1248,
+        1601,
+        1307
+      ],
+      "ocr_confidence": 0.962,
+      "classification": "provisional_lexical_support",
+      "note": "Sense of urgency and self-admonition discernible."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 18,
+      "raw_ocr_row_sha256": "0a8d14060fd23c4d970aeec2f9997421fed46ec07920fb55d0bf3d778d5160db",
+      "bbox": [
+        87,
+        1309,
+        1605,
+        1367
+      ],
+      "ocr_confidence": 0.963,
+      "classification": "uncertain_glyphs",
+      "note": "Self-admonishment and defilements; exact old glyphs uncertain."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 19,
+      "raw_ocr_row_sha256": "f5ad8526310039eb0f1f95e7a207b53c1baec1f8e35da16a9290486a0a3b62e8",
+      "bbox": [
+        101,
+        1367,
+        1600,
+        1424
+      ],
+      "ocr_confidence": 0.948,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print row; heavy ink, old conjuncts and OCR joins remain unresolved."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 20,
+      "raw_ocr_row_sha256": "9d6fa17c5b11440570fc4ed4784f15f0ba761de3d325ab7c0a652aceec4343b7",
+      "bbox": [
+        116,
+        1427,
+        1600,
+        1482
+      ],
+      "ocr_confidence": 0.979,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print row; heavy ink, old conjuncts and OCR joins remain unresolved."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 21,
+      "raw_ocr_row_sha256": "e715f70ce95f98a350c2d8e9b5829e2a42e77c815f70cb7bfa44da1abc97c3d3",
+      "bbox": [
+        102,
+        1485,
+        1605,
+        1537
+      ],
+      "ocr_confidence": 0.97,
+      "classification": "provisional_lexical_support",
+      "note": "Sweating with anxiety, narrative only."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 22,
+      "raw_ocr_row_sha256": "4b3afa9736a936a51a13f73cdff0e568d1ac0f2b8017eb70ad6edcdc6507d52a",
+      "bbox": [
+        97,
+        1538,
+        1605,
+        1597
+      ],
+      "ocr_confidence": 0.98,
+      "classification": "provisional_lexical_support",
+      "note": "Immediate decision to depart and undertake ascetic life."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 23,
+      "raw_ocr_row_sha256": "2ba91226229f2c6c9dcfdf6db2f9c77ac7350ed67026695a0573964e1ad8770d",
+      "bbox": [
+        96,
+        1595,
+        1601,
+        1655
+      ],
+      "ocr_confidence": 0.965,
+      "classification": "uncertain_glyphs",
+      "note": "Gift and eldest son summoned, joins and numerical value need review."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 24,
+      "raw_ocr_row_sha256": "bc674139b09054ef9bef21448e4e41a2c4777b31be0c7c323705f71a0b5c9d2f",
+      "bbox": [
+        106,
+        1655,
+        1600,
+        1711
+      ],
+      "ocr_confidence": 0.973,
+      "classification": "provisional_lexical_support",
+      "note": "Grey hair and ageing explicitly stated to son."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 25,
+      "raw_ocr_row_sha256": "7dad6f596e5613f2c0cc72d5329cef9809f8a0d123599bc5594529d0b57f2cbb",
+      "bbox": [
+        101,
+        1707,
+        1600,
+        1764
+      ],
+      "ocr_confidence": 0.974,
+      "classification": "uncertain_glyphs",
+      "note": "Human and celestial enjoyments distinguished; not canonical stanza."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 26,
+      "raw_ocr_row_sha256": "94d5ba8fa04d6c08f4c679ad756898db7fc864dda3487e69d8542baeec8d6902",
+      "bbox": [
+        101,
+        1763,
+        1591,
+        1823
+      ],
+      "ocr_confidence": 0.963,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print row; heavy ink, old conjuncts and OCR joins remain unresolved."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 27,
+      "raw_ocr_row_sha256": "a8689b3b0ddd5cf64490a9ea4e0e4e85fa613e5362c6dc6d3711fe960ed94647",
+      "bbox": [
+        106,
+        1820,
+        1596,
+        1880
+      ],
+      "ocr_confidence": 0.977,
+      "classification": "provisional_lexical_support",
+      "note": "Kingdom handed over; Makhādeva mango grove named."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 28,
+      "raw_ocr_row_sha256": "5b121320e65644be1c3014ee9ea9569e1df191a2a6e23b5529870ae32564bb5b",
+      "bbox": [
+        97,
+        1881,
+        1586,
+        1938
+      ],
+      "ocr_confidence": 0.954,
+      "classification": "provisional_lexical_support",
+      "note": "Intention to undertake ascetic life in grove."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 29,
+      "raw_ocr_row_sha256": "20e6cef10330d4160915905fdb333bca8ad62d37f4c74118e08ee4e1bc81d62f",
+      "bbox": [
+        97,
+        1933,
+        1586,
+        1996
+      ],
+      "ocr_confidence": 0.97,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print row; heavy ink, old conjuncts and OCR joins remain unresolved."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 30,
+      "raw_ocr_row_sha256": "40ef45be6d1193df5ab342e9eec12e22d6a02c732407a127a2b30c0d7b908661",
+      "bbox": [
+        97,
+        1989,
+        1591,
+        2055
+      ],
+      "ocr_confidence": 0.975,
+      "classification": "uncertain_glyphs",
+      "note": "Ministers ask reason for departure; held grey hair."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 31,
+      "raw_ocr_row_sha256": "ad906de5f43ef4685698c0b7060bf0914537d041511fe333af481865ed3a10c4",
+      "bbox": [
+        82,
+        2048,
+        1596,
+        2116
+      ],
+      "ocr_confidence": 0.971,
+      "classification": "uncertain_glyphs",
+      "note": "Prose explanation of first and middle age stages."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 32,
+      "raw_ocr_row_sha256": "474e410293ca1de1410639105c609c07c87b74164a0f10a11fc776693c1114cc",
+      "bbox": [
+        49,
+        2113,
+        1601,
+        2182
+      ],
+      "ocr_confidence": 0.984,
+      "classification": "uncertain_glyphs",
+      "note": "Last age and wasting youth; no one-to-one row translation of canonical Pāli."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 33,
+      "raw_ocr_row_sha256": "aee04034c9749e6e0d0f6992d5d0abf90f538e7df1418cf84047cb17969d1227",
+      "bbox": [
+        55,
+        2166,
+        1604,
+        2233
+      ],
+      "ocr_confidence": 0.928,
+      "classification": "provisional_lexical_support",
+      "note": "Grey hair on head and mortality visually discernible."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 34,
+      "raw_ocr_row_sha256": "74892f5b7182e77e811825fbac4adc8844e9dd7982a55004d445d4256a803e36",
+      "bbox": [
+        106,
+        2220,
+        1600,
+        2287
+      ],
+      "ocr_confidence": 0.987,
+      "classification": "provisional_lexical_support",
+      "note": "Death imagery and messenger source named in Sinhala commentary."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 35,
+      "raw_ocr_row_sha256": "40732865017f9105f6bdaf1837955c789ff066c4f132307832e566cabb37f1cf",
+      "bbox": [
+        101,
+        2272,
+        1600,
+        2339
+      ],
+      "ocr_confidence": 0.955,
+      "classification": "provisional_lexical_support",
+      "note": "Messenger image and time to go forth; verse sense supported, not a certified bilingual alignment."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 36,
+      "raw_ocr_row_sha256": "d125a2d5bd9f27368cb7e7e077eff30f7417f6325ef771384d44e3b7d2d59007",
+      "bbox": [
+        97,
+        2322,
+        1605,
+        2392
+      ],
+      "ocr_confidence": 0.966,
+      "classification": "provisional_lexical_support",
+      "note": "Leaves kingdom for ascetic life, commentary continuation."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 37,
+      "raw_ocr_row_sha256": "72c82c1d157efe320f0957bd190eca5576a7e90d6fdbd299abe190f6c013ae40",
+      "bbox": [
+        110,
+        2373,
+        1606,
+        2446
+      ],
+      "ocr_confidence": 0.978,
+      "classification": "uncertain_glyphs",
+      "note": "Extended narrative lifespan and brahmavihāra list begins."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 38,
+      "raw_ocr_row_sha256": "0acc494492d0768d9d39237fe4021b1b688290c214a3956b7f46d0b1e0543ad7",
+      "bbox": [
+        105,
+        2425,
+        1606,
+        2499
+      ],
+      "ocr_confidence": 0.965,
+      "classification": "provisional_lexical_support",
+      "note": "Four brahmavihāras named; narrative commentary, not additional canonical claim."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 39,
+      "raw_ocr_row_sha256": "cb23df9331100e653d57c10b3c4dbaf80ca261dbdd2fe322cf7274136f14c764",
+      "bbox": [
+        101,
+        2476,
+        1606,
+        2551
+      ],
+      "ocr_confidence": 0.977,
+      "classification": "uncertain_glyphs",
+      "note": "Brahmā rebirth in traditional narrative, not independent historical evidence."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 40,
+      "raw_ocr_row_sha256": "02b7e3b1e3f66fb7d90fda5d63525ea5a06e3949ab3a8ba9cd17deb080a54750",
+      "bbox": [
+        104,
+        2532,
+        1611,
+        2609
+      ],
+      "ocr_confidence": 0.98,
+      "classification": "uncertain_glyphs",
+      "note": "Return to Mithilā in tradition; text continues next page."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 41,
+      "raw_ocr_row_sha256": "9529793d6c1b3a65acfdc40f10e166bebff02d215363aed2e4fd2311c25d35a8",
+      "bbox": [
+        1575,
+        2632,
+        1612,
+        2683
+      ],
+      "ocr_confidence": 0.998,
+      "classification": "non_narrative_margin_artifact",
+      "note": "Detached tiny right marginal mark below last narrative line."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 42,
+      "raw_ocr_row_sha256": "1466cccfc575c4de3ae3268f6c642f2be13d9c0b9ff7e42c5e3550937d3ef6ed",
+      "bbox": [
+        856,
+        2854,
+        906,
+        2932
+      ],
+      "ocr_confidence": 0.644,
+      "classification": "non_narrative_scan_artifact",
+      "note": "Bottom scan noise, low-confidence detached glyph."
+    },
+    {
+      "pdf_page": 97,
+      "ocr_line": 43,
+      "raw_ocr_row_sha256": "66dec399fc7449881a001801ca44ca5cf6d576a56edcf12fe3018e3ba58fbca1",
+      "bbox": [
+        1021,
+        2912,
+        1065,
+        2960
+      ],
+      "ocr_confidence": 0.843,
+      "classification": "non_narrative_scan_artifact",
+      "note": "Bottom scan mark detached from prose."
+    },
+    {
+      "pdf_page": 98,
+      "ocr_line": 0,
+      "raw_ocr_row_sha256": "aa3626b2f1a6e75c39e6bb243e5977d62297f7f7acb33a15a22590b53c866a5d",
+      "bbox": [
+        958,
+        136,
+        1306,
+        181
+      ],
+      "ocr_confidence": 0.706,
+      "classification": "non_narrative_header_artifact",
+      "note": "OCR top-margin noise before running header."
+    },
+    {
+      "pdf_page": 98,
+      "ocr_line": 1,
+      "raw_ocr_row_sha256": "0e121b304328261f5fe627f0e013aafb2a3f3277929f8c24b7e39dcf0a18c500",
+      "bbox": [
+        96,
+        174,
+        1076,
+        241
+      ],
+      "ocr_confidence": 0.757,
+      "classification": "non_narrative_running_header",
+      "note": "Running header identifies Sukhavihāri; body still completes JA9. Not story boundary."
+    },
+    {
+      "pdf_page": 98,
+      "ocr_line": 2,
+      "raw_ocr_row_sha256": "a2da5568c422d67b19649d98b5f7ccaa66348dbe0e63c8d630b25f161a0a64f1",
+      "bbox": [
+        1207,
+        228,
+        1314,
+        286
+      ],
+      "ocr_confidence": 0.86,
+      "classification": "non_narrative_header_artifact",
+      "note": "Detached header/margin artefact, not opening prose."
+    },
+    {
+      "pdf_page": 98,
+      "ocr_line": 3,
+      "raw_ocr_row_sha256": "fecafc67263fece6a739a93fc1f42eeef958b765039c1d2a72b539c47c87131c",
+      "bbox": [
+        86,
+        275,
+        1671,
+        349
+      ],
+      "ocr_confidence": 0.974,
+      "classification": "provisional_lexical_support",
+      "note": "Continuation of JA9 ascetic practice and Brahmā rebirth, not the next story."
+    },
+    {
+      "pdf_page": 98,
+      "ocr_line": 4,
+      "raw_ocr_row_sha256": "edc7b41f1a0740ead239a98e3c36c3d027d8a9aab863d59851727640202e6493",
+      "bbox": [
+        96,
+        343,
+        1620,
+        412
+      ],
+      "ocr_confidence": 0.944,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print row; heavy ink, old conjuncts and OCR joins remain unresolved."
+    },
+    {
+      "pdf_page": 98,
+      "ocr_line": 5,
+      "raw_ocr_row_sha256": "dc82d5cbde69d9e8a4ef33b9a58f4c6a9d899533c92addc1eff2e995e861da9f",
+      "bbox": [
+        105,
+        409,
+        1592,
+        477
+      ],
+      "ocr_confidence": 0.971,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print row; heavy ink, old conjuncts and OCR joins remain unresolved."
+    },
+    {
+      "pdf_page": 98,
+      "ocr_line": 6,
+      "raw_ocr_row_sha256": "3c47df6cd579ed394abbb2d173cd6ce603b4123ea0399a00a757c7bde06202de",
+      "bbox": [
+        26,
+        478,
+        1610,
+        546
+      ],
+      "ocr_confidence": 0.964,
+      "classification": "provisional_lexical_support",
+      "note": "Four truths in the closing commentary."
+    },
+    {
+      "pdf_page": 98,
+      "ocr_line": 7,
+      "raw_ocr_row_sha256": "be70fde9e3511971a555a70cd174028e8ed4cd8b0127e050527c42d36c22f432",
+      "bbox": [
+        101,
+        545,
+        1605,
+        611
+      ],
+      "ocr_confidence": 0.961,
+      "classification": "uncertain_glyphs",
+      "note": "Stream-entry result reported in frame; proper transcription unresolved."
+    },
+    {
+      "pdf_page": 98,
+      "ocr_line": 8,
+      "raw_ocr_row_sha256": "ec2534090ecd296b365114853f9aeb4a5de005d83f9f00b128c37051f968d6c4",
+      "bbox": [
+        97,
+        611,
+        1610,
+        675
+      ],
+      "ocr_confidence": 0.966,
+      "classification": "provisional_lexical_support",
+      "note": "Once-returning result, traditional claim, not independently verified event."
+    },
+    {
+      "pdf_page": 98,
+      "ocr_line": 9,
+      "raw_ocr_row_sha256": "46f81371aa8591b740a10e987c147bebfd77f1b008ba3be7b1fd8c6b2ef73462",
+      "bbox": [
+        106,
+        675,
+        1605,
+        742
+      ],
+      "ocr_confidence": 0.982,
+      "classification": "provisional_lexical_support",
+      "note": "Non-returning result in commentary, not independently verified event."
+    },
+    {
+      "pdf_page": 98,
+      "ocr_line": 10,
+      "raw_ocr_row_sha256": "ff2c0e97d4223f2483583b9b37a539b7b7e59e764536a5502e479b05815b5c28",
+      "bbox": [
+        111,
+        746,
+        1614,
+        809
+      ],
+      "ocr_confidence": 0.977,
+      "classification": "uncertain_glyphs",
+      "note": "Visually compared print row; heavy ink, old conjuncts and OCR joins remain unresolved."
+    },
+    {
+      "pdf_page": 98,
+      "ocr_line": 11,
+      "raw_ocr_row_sha256": "7fab540feda1363d77c662fe60d6ffbf1483325f9ace2ab42f73a6e73e6de95d",
+      "bbox": [
+        106,
+        819,
+        1591,
+        882
+      ],
+      "ocr_confidence": 0.97,
+      "classification": "uncertain_glyphs",
+      "note": "Traditional closing begins identification of barber, not historical identity."
+    },
+    {
+      "pdf_page": 98,
+      "ocr_line": 12,
+      "raw_ocr_row_sha256": "3ac2622fa79be834fc4f19bda481a80495feb75bf06e8248e59faf094a44ea94",
+      "bbox": [
+        101,
+        882,
+        1596,
+        946
+      ],
+      "ocr_confidence": 0.973,
+      "classification": "uncertain_glyphs",
+      "note": "Traditional identification of barber and son; proper names need exact adjudication."
+    },
+    {
+      "pdf_page": 98,
+      "ocr_line": 13,
+      "raw_ocr_row_sha256": "626dde6c86d89137bb8f065177cb1afb63095c0816e24425cf90b255bdbb7f7b",
+      "bbox": [
+        101,
+        945,
+        1596,
+        1011
+      ],
+      "ocr_confidence": 0.963,
+      "classification": "uncertain_glyphs",
+      "note": "Traditional king/Bodhisatta identification, no historical equivalence."
+    },
+    {
+      "pdf_page": 98,
+      "ocr_line": 14,
+      "raw_ocr_row_sha256": "776e14b1767ef63d3eae5f1c1a6216a123e54306931a4d17682a1317c3851418",
+      "bbox": [
+        96,
+        1011,
+        1001,
+        1077
+      ],
+      "ocr_confidence": 0.955,
+      "classification": "boundary_closing",
+      "note": "Last narrative closure before next ornament."
+    }
+  ]
+}
