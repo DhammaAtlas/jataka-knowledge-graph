@@ -195,6 +195,16 @@
       "source_receipts": 3,
       "paragraph_pinned_appearances": 4,
       "review_note": "Literal USJ 013, not Sinhala 019 or 022. The verse contrasts release and bondage; the commentary supplies the vow narrative. Family excerpt omits animal harm."
+    },
+    {
+      "id": "ja20",
+      "status": "source_verified",
+      "title": "Naḷapānajātaka",
+      "sinhala_catalog_no": 22,
+      "exact_pali_segments": 4,
+      "source_receipts": 3,
+      "paragraph_pinned_appearances": 5,
+      "review_note": "USJ literal 022, canonical Ja 20. Footprint and reed stanza separated from the commentary’s animal characters and miracle. Family excerpt omits the threat."
     }
   ]
 }

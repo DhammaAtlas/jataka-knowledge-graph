@@ -152,3 +152,9 @@ The historical WisdomLib URLs, normalized fingerprints and paragraph pins remain
 - [USJ catalogue record](https://dr.lib.sjp.ac.lk/handle/123456789/2163): literal **013 Aayachitha bakktha Jathakaya**. Sinhala 019 is Kharādiya (canonical Ja 15); Sinhala 022 is Nalapāna, not Ja 19. The catalogue fixes the edition crosswalk only; the Sinhala scan is link-only.
 
 The Ja 547 English alignment checks the named Ancient Buddhist Texts HTML release first: exact title, named section, and the pre-existing scoped SHA-256 fingerprints for both stanzas 226 and 224. The independently pinned publisher PDF remains an alternate checked witness; changed bytes or passages do not count as evidence.
+
+### Naḷapāna (Ja 20 / Sinhala 022)
+
+- [Mahāsaṅgīti Pāli Ja 20](https://suttacentral.net/ja20/pli/ms) and [Sujato translation](https://suttacentral.net/ja20/en/sujato): exact stanza 1.1–1.4, excluding closing lines and the Sīlavagga summary. Tracks entering water and drinking through a reed are canonical; the animal plot is not.
+- [Chalmers I, story 20](https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja20.html): archived English markers 55–56, Pāli 170–172, thirteen paragraphs; five appearances pinned at 1, 1, 7, 4, 8. Paragraph 13 contains traditional identifications; the reed miracle is commentary, not observed history.
+- [USJ record](https://dr.lib.sjp.ac.lk/handle/123456789/2172): literal **022 Nalapana Jathakaya**. Catalogue only; modern Sinhala scan remains link-only. Original bilingual educational retellings.

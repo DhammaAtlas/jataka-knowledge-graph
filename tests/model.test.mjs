@@ -4,9 +4,9 @@ import {readFile} from 'node:fs/promises';
 import {findStories,simplify,shapeGraph,readLocator,validateCorpus} from '../web/model.mjs';
 const corpus=validateCorpus(JSON.parse(await readFile(new URL('../web/stories.json',import.meta.url),'utf8')));
 test('the reviewed stories retain distinct edition numbers',()=>{
- assert.deepEqual(corpus.stories.map(s=>[s.id,s.sinhalaNumber]),[['ja1',1],['ja3',3],['ja4',4],['ja5',5],['ja6',6],['ja7',7],['ja8',8],['ja9',9],['ja10',10],['ja11',11],['ja12',16],['ja13',17],['ja14',18],['ja15',19],['ja16',20],['ja17',12],['ja18',21],['ja19',13],['ja316',308],['ja407',396],['ja547',541]]);
+ assert.deepEqual(corpus.stories.map(s=>[s.id,s.sinhalaNumber]),[['ja1',1],['ja3',3],['ja4',4],['ja5',5],['ja6',6],['ja7',7],['ja8',8],['ja9',9],['ja10',10],['ja11',11],['ja12',16],['ja13',17],['ja14',18],['ja15',19],['ja16',20],['ja17',12],['ja18',21],['ja19',13],['ja20',22],['ja316',308],['ja407',396],['ja547',541]]);
  assert.equal(readLocator('JA12',corpus.stories).sinhalaNumber,16);
- assert.equal(readLocator('ja20',corpus.stories),null);
+ assert.equal(readLocator('ja21',corpus.stories),null);
  assert.equal(readLocator('JA407',corpus.stories).sinhalaNumber,396);
  assert.equal(readLocator('ja516',corpus.stories),null);
  assert.equal(readLocator('JA547',corpus.stories).sinhalaNumber,541);
@@ -217,4 +217,16 @@ test('Āyācitabhatta keeps Sinhala 013 distinct and makes fuller reading option
  assert.doesNotMatch(s.familyExcerpt.en,/sacrifice|\bkills?\b/);
  assert.match(s.contentNote.en,/animal sacrifice/);
  assert.match(s.caveats.en,/not the stanza/);
+});
+
+test('Naḷapāna preserves Sinhala 022, native stanza and separate commentary miracle',()=>{
+ const s=readLocator('ja20',corpus.stories);
+ assert.equal(findStories(corpus.stories,'#022')[0].id,'ja20');
+ assert.equal(findStories(corpus.stories,'Nalapana')[0].id,'ja20');
+ assert.equal(findStories(corpus.stories,'නළපාන')[0].id,'ja20');
+ assert.deepEqual(s.verse.segments.map(v=>v.ref),['ja20:1.1','ja20:1.2','ja20:1.3','ja20:1.4']);
+ assert.deepEqual(s.characters.map(c=>c.evidence.paragraph),[1,1,7,4,8]);
+ assert.doesNotMatch(s.familyExcerpt.en,/ogre|miraculously/);
+ assert.match(s.contentNote.en,/imaginary water-ogre/);
+ assert.match(s.caveats.en,/belong to the commentary/);
 });

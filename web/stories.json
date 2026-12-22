@@ -3046,6 +3046,199 @@
       }
     },
     {
+      "id": "ja20",
+      "sinhalaNumber": 22,
+      "title": {
+        "si": "නළපාන ජාතකය",
+        "pi": "Naḷapānajātaka",
+        "en": "The Reed Drink"
+      },
+      "themes": [
+        {
+          "id": "wisdom",
+          "si": "ප්‍රඥාව",
+          "en": "Wisdom"
+        },
+        {
+          "id": "care",
+          "si": "සැලකිල්ල",
+          "en": "Care for others"
+        }
+      ],
+      "familyExcerpt": {
+        "si": "වඳුරන් රැළකට පිපාසය ඇති විය. නුහුරු දිය පොකුණක් දැක ඔවුහු නායකයා එනතුරු රැඳී සිටියහ. පොකුණ වටා ඇවිද බැලූ නායකයා දියට බැස ගිය පා සටහන් තිබුණත් ගොඩට ආ සටහන් නැති බව දැක ගත්තේය. ඔහු සැමට දියට නොබැස බට දඬු මඟින් ජලය බීමට ක්‍රමයක් පෙන්වා දුන්නේය.",
+        "en": "A troop of monkeys grew thirsty. When they found an unfamiliar pool, they waited for their leader. He walked around it and noticed footprints going into the water but none coming out. He showed them a way to drink through reeds without entering the pool."
+      },
+      "summaries": {
+        "si": "අටුවා කතාවේ වඳුරු නායකයා නුහුරු පලතුරු හා ජලය ගැන පළමුව විමසන්නට රැළට උපදෙස් දෙයි. රැළ පොකුණකට පැමිණ ඔහු එනතුරු බලා සිටියි. දියට බැස ගිය පා සටහන් පමණක් දුටු නායකයා එහි දිය රකුසකු ඇතැයි සැක කරයි. දිය රකුසා ඔවුන් දියට කැඳවයි. නායකයා බට දඬු හිස් කළ බව අටුවාව ආශ්චර්යමත් සිදුවීමක් ලෙස විස්තර කරයි. සියලු වඳුරෝ ගොඩ සිට ජලය බී ආරක්ෂිතව පිටව යති.",
+        "en": "In the commentary, the monkey king asks his troop to consult him before eating unfamiliar fruit or drinking unfamiliar water. When they reach a pool, they wait. He notices tracks leading into the water but none returning and suspects a water-ogre. The ogre calls them into the pool. The tale describes the king miraculously hollowing the reeds; the monkeys drink from the bank and leave safely."
+      },
+      "question": {
+        "si": "අපට නුහුරු තැනක යම් දෙයක් කිරීමට පෙර ආරක්ෂිතදැයි දැන ගැනීමට කුමක් කළ හැකිද?",
+        "en": "What can we do to check whether something is safe before doing it in an unfamiliar place?"
+      },
+      "contentNote": {
+        "si": "සම්පූර්ණ කතාවේ දිය රකුසකුගේ තර්ජනයක් සඳහන් වේ. පවුලේ කියවීමේ කොටස එම තර්ජනය විස්තර නොකරයි.",
+        "en": "The fuller story includes a threat from an imaginary water-ogre. The family excerpt leaves it out."
+      },
+      "caveats": {
+        "si": "මෙය අටුවාව ඇසුරින් අලුතින් ලියූ සාරාංශයකි. ගාථාවේ පා සටහන් සහ බට දඬුවෙන් දිය බීම කියැවෙයි. වඳුරන්, දිය රකුසා හා බට දඬු හිස් වූ ආශ්චර්යය පිළිබඳ විස්තර අටුවාවට අයත්ය. නුහුරු ජලය බීමට සුදුසු බව මෙම කතාවෙන් තහවුරු නොවේ.",
+        "en": "These are original retellings of the commentary. The canonical stanza describes tracks and drinking through a reed. The monkeys, ogre and miraculous hollowing of the reeds belong to the commentary; the tale is not evidence that unfamiliar water is safe to drink."
+      },
+      "sources": [
+        {
+          "kind": "pali",
+          "title": "SuttaCentral · Mahāsaṅgīti edition (Bilara)",
+          "url": "https://suttacentral.net/ja20/pli/ms",
+          "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja20_root-pli-ms.json",
+          "locator": "Complete four-line stanza ja20:1.1–1.4; excludes the closing formula and vagga summary.",
+          "license": "CC0-1.0",
+          "sha256": "83e8589f20373c4422924a621d3e775f8b0c4eb236947a2c74044b085cee40f5"
+        },
+        {
+          "kind": "commentary",
+          "title": "Robert Chalmers (trans.), The Jātaka I (1895), SuttaCentral 2016 archive",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja20.html",
+          "pin_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja20.html",
+          "locator": "Chalmers I, story 20; archived English waypoints 55–56 and Pāli waypoints 170–172.",
+          "license": "1895 English translation: public domain. Archived witness linked, not reproduced.",
+          "fingerprint": "sc2016-story-content-v1",
+          "archive_title": "20. Nalapana Jātaka",
+          "archive_pali_markers": [
+            170,
+            171,
+            172
+          ],
+          "archive_english_markers": [
+            55,
+            56
+          ],
+          "archive_paragraph_count": 13,
+          "sha256": "fc5a55e1bed35047804c0742d6283d4d797e7d9d2297d0a28823299e2ad115d4"
+        },
+        {
+          "kind": "sinhala_catalog",
+          "title": "University of Sri Jayewardenepura · Pansiyapanas Jātaka index",
+          "url": "https://dr.lib.sjp.ac.lk/handle/123456789/2172",
+          "pin_url": "https://www.sjp.ac.lk/buddhism/download-buddhist-555-jathaka-katha-free-pdf/",
+          "locator": "University index no. 022, Nalapana Jathakaya",
+          "license": "Link-only: modern Sinhala edition and scan redistribution rights unverified.",
+          "sha256": "56731aca1749f4c441e0a92cb0b2079d2f65ae11d66aa9c4b13b5d4a83322aa0",
+          "fingerprint": "usj-catalogue-row-v1"
+        }
+      ],
+      "characters": [
+        {
+          "id": "monks-ja20",
+          "name": {
+            "si": "භික්ෂූහු",
+            "en": "The monks"
+          },
+          "role": {
+            "si": "බට දඬු හිස් වීම ගැන විමසති.",
+            "en": "Ask why the reeds are hollow."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 20, archived commentary paragraph 1.",
+          "evidence": {
+            "paragraph": 1,
+            "sha256": "0b95daddfef737b5fe25c18bca6ee1dafbd09330a3f67ef9c35a7970bd26bd21"
+          }
+        },
+        {
+          "id": "novices-ja20",
+          "name": {
+            "si": "සාමණේරයෝ",
+            "en": "The novices"
+          },
+          "role": {
+            "si": "භික්ෂූන් සඳහා බට දඬු ගෙනෙති.",
+            "en": "Fetch reeds for the monks."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 20, archived commentary paragraph 1.",
+          "evidence": {
+            "paragraph": 1,
+            "sha256": "0b95daddfef737b5fe25c18bca6ee1dafbd09330a3f67ef9c35a7970bd26bd21"
+          }
+        },
+        {
+          "id": "monkey-king-ja20",
+          "name": {
+            "si": "වඳුරු නායකයා",
+            "en": "The monkey king"
+          },
+          "role": {
+            "si": "පා සටහන් පරීක්ෂා කර රැළ ආරක්ෂා කරයි.",
+            "en": "Examines the tracks and warns his troop."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 20, archived commentary paragraph 7.",
+          "evidence": {
+            "paragraph": 7,
+            "sha256": "0f236b92ba977b8f40953d548d51d13dd3aac8ad37b085b953fb92bbceb06385"
+          }
+        },
+        {
+          "id": "monkey-troop-ja20",
+          "name": {
+            "si": "වඳුරන් රැළ",
+            "en": "The monkey troop"
+          },
+          "role": {
+            "si": "නායකයා පැමිණෙන තුරු රැඳී සිටිති.",
+            "en": "Wait for their leader before drinking."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 20, archived commentary paragraph 4.",
+          "evidence": {
+            "paragraph": 4,
+            "sha256": "bfbafcdba97a99e92f1d7f4f18c8642dd1a6f2e8bcc787d30cfd388c6b915d1a"
+          }
+        },
+        {
+          "id": "water-ogre-ja20",
+          "name": {
+            "si": "දිය රකුසා",
+            "en": "The water-ogre"
+          },
+          "role": {
+            "si": "වඳුරන් දියට කැඳවයි.",
+            "en": "Calls the monkeys into the pool."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 20, archived commentary paragraph 8.",
+          "evidence": {
+            "paragraph": 8,
+            "sha256": "27ad5457f8acc619b567da2c5767d782a5e450eab68271542025ffd0e8a56b09"
+          }
+        }
+      ],
+      "verse": {
+        "ref": "ja20:1.1",
+        "segments": [
+          {
+            "ref": "ja20:1.1",
+            "text": "“Disvā padamanuttiṇṇaṁ, "
+          },
+          {
+            "ref": "ja20:1.2",
+            "text": "Disvānotaritaṁ padaṁ; "
+          },
+          {
+            "ref": "ja20:1.3",
+            "text": "Naḷena vāriṁ pissāma, "
+          },
+          {
+            "ref": "ja20:1.4",
+            "text": "Neva maṁ tvaṁ vadhissasī”ti. "
+          }
+        ],
+        "text": "“Disvā padamanuttiṇṇaṁ,\nDisvānotaritaṁ padaṁ;\nNaḷena vāriṁ pissāma,\nNeva maṁ tvaṁ vadhissasī”ti.",
+        "scope": "selected_complete_stanza"
+      }
+    },
+    {
       "id": "ja316",
       "sinhalaNumber": 308,
       "title": {
