@@ -25,7 +25,7 @@ main .hero{max-width:102rem;margin:auto;padding:0;gap:0}
 .hero .featured-book-row{margin:0}
 .hero .manuscript{padding:1rem;align-self:center}
 .hero .featured-info,.hero .manuscript-actions{--surface-card:var(--paper);--text-primary:#231a14;--text-secondary:#4e3525;--btn-outline-text:var(--lacquer);--btn-outline-border:#946437;--muted:#503521;--gold:var(--lacquer);--ink:#231a14;background:var(--paper);color:#231a14;margin:0 auto;width:100%;padding:0;line-height:1.65}
-.hero .featured-info h1{font:600 .78rem/1.6 "Noto Sans Sinhala",sans-serif;margin:.5rem 0 .18rem;border-top:1px solid #c6a477;padding-top:.55rem}
+.hero .featured-info h1{max-width:none;letter-spacing:normal;font:600 .78rem/1.6 "Noto Sans Sinhala",sans-serif;margin:.5rem 0 .18rem;border-top:1px solid #c6a477;padding-top:.55rem}
 .hero .featured-info h2{display:block;font:700 clamp(1.38rem,2.1vw,1.78rem)/1.35 Abhaya,Georgia,serif}
 .hero .feature-summary-label{display:inline}
 .hero .featured-info .pali-name{display:none}
@@ -64,7 +64,7 @@ main .hero{max-width:102rem;margin:auto;padding:0;gap:0}
 .tray small{display:inline-block;padding:.08rem .48rem;margin-top:.22rem;font-size:.68rem;border-radius:.7rem;background:#f4ebd7;color:#52251a}
 @media(max-width:1100px){.mast .views{order:3;flex-basis:100%;justify-content:center}.hero .cosmos-toolbar{gap:.35rem}.hero .cosmos-toolbar button{font-size:.69rem;padding:.45rem}}
 @media(max-width:730px){.mast{gap:.45rem;padding:.5rem .75rem}.mast .options,.mast .views{width:100%;justify-content:space-between;flex-wrap:wrap;gap:.25rem;font-size:.72rem}.mast .views{justify-content:flex-start;gap:.6rem}.mast .brand{font-size:1.14rem}#totals{text-align:center;font-size:.65rem}.hero .manuscript{padding:.7rem}.hero .featured-info,.hero .manuscript-actions{width:100%}.hero .manuscript-actions{padding-top:0}.hero .astrolabe{padding:.7rem}.hero .cosmos-host{height:340px}.range{gap:.45rem;font-size:.68rem}.range input{flex:1;width:0}}
-.hero .manuscript-actions progress{order:2;width:100%;height:4px;accent-color:#7a241c}
+.hero .manuscript-actions progress{order:2;width:100%;max-width:none;flex:1 0 100%;height:4px;accent-color:#7a241c}
 .hero .cosmos-host{height:clamp(340px,31vw,465px)}
 .hero .featured-info .feature-kicker{letter-spacing:0}
 .hero .hero-book-cover:not([data-featured-story=ja28]){background-position:left 30%;background-size:130% auto}

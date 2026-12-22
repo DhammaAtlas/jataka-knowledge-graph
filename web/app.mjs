@@ -450,7 +450,10 @@ function drawSky(featured){
  const cullMap=()=>{
   if(!graph.isConnected||graph.hasAttribute('hidden'))return;
   const boxes=[],bounds=graph.getBoundingClientRect();
-  for(const el of labels.children){
+  const [center,...ringLabels]=labels.children;
+  // Distribute the visible labels around the circle before testing collisions.
+  const priority=[center,...ringLabels.filter((_,i)=>i%2===0),...ringLabels.filter((_,i)=>i%2)];
+  for(const el of priority){
    el.style.visibility='visible';
    const r=el.getBoundingClientRect();
    if(!r.width||boxes.length>=(sky.zoom===1?6:9)||r.left<bounds.left||r.right>bounds.right||
@@ -508,7 +511,9 @@ function drawSky(featured){
   if(!state){delete journey.dataset.threadActive;skyDispose?.setThread?.(null);return;}
   threadIndex=state.step;const stop=state.stop;journey.dataset.threadActive=stop.story_id;
   evidence.append(E('p',si?'සාම්ප්‍රදායික අටුවා සමෝධානය':'Traditional Commentary Appearance',{class:'eyebrow'}),E('strong',numberOf(stop.story)+' · '+s(stop.story.title)),E('p',si?'කතා චරිතය: '+s(stop.actor.name):'Story role: '+s(stop.actor.name)),E('small',(si?'පිරික්සූ අටුවා ඡේදය ':'Pinned commentary paragraph ')+stop.paragraph+' · '+state.thread.stops.length+' '+(si?'කතා':'stories'),{'data-thread-paragraph':String(stop.paragraph)}));
-  evidence.append(E('small','SHA-256 '+stop.sha256.slice(0,8)+'…',{class:'thread-digest'}),E('small',(si?'වෙනම කැනොනික ගාථාව: ':'Separate canonical stanza: ')+stop.story.verse.ref));
+  const receipt=E('details',null,{class:'thread-digest'});
+  receipt.append(E('summary',t('sources')+' · SHA-256 '+stop.sha256.slice(0,8)+'…'),E('code',stop.sha256));
+  evidence.append(receipt,E('small',(si?'වෙනම කැනොනික ගාථාව: ':'Separate canonical stanza: ')+stop.story.verse.ref));
   const link=(label,url)=>E('a',label,{href:url,target:'_blank',rel:'noopener noreferrer'});
   const links=E('div',null,{class:'thread-links'});
   links.append(link(si?'අටුවා මූලාශ්‍රය ↗':'Commentary source ↗',stop.commentary.url),link(si?'පාලි ගාථාව ↗':'Canonical Pāli ↗',stop.pali.url));

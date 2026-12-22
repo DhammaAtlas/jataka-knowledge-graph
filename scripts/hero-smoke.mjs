@@ -72,7 +72,10 @@ async function auditModes(width){
   assert.deepEqual(layout.cut,[]);
   assert.equal(layout.h,layout.en?'PANSIYA PANAS JĀTAKA · JA28':'පන්සිය පනස් ජාතක පොත · අංක 028');
   assert.ok(layout.clean&&layout.art&&layout.caption&&layout.shelf&&(width<1200||layout.single),JSON.stringify(layout));
-  contrast[width+'-'+theme]=await auditContrast();
+  const visibleBoxes=await evalJS(`[...document.querySelectorAll('.cosmos-map-label,.sky-label')].filter(e=>e.getBoundingClientRect().width&&getComputedStyle(e).visibility==='visible').map(e=>e.getBoundingClientRect().toJSON())`);
+  assert.ok(visibleBoxes.length<=6,JSON.stringify(visibleBoxes));
+  assert.ok(visibleBoxes.every((b,i)=>visibleBoxes.slice(i+1).every(t=>t.right<=b.left||t.left>=b.right||t.top>=b.bottom||t.bottom<=b.top)),JSON.stringify(visibleBoxes));
+  contrast[width+'-'+theme+'-'+(layout.en?'en':'si')]=await auditContrast();
   assert.ok(await evalJS("document.documentElement.scrollWidth<=document.documentElement.clientWidth+1"));
   assert.equal(await evalJS("document.querySelectorAll('.cosmos-toolbar').length"),1);
   assert.ok(await evalJS("[...document.querySelectorAll('.cosmos-toolbar button')].every(e=>e.getBoundingClientRect().right<=document.querySelector('.astrolabe').getBoundingClientRect().right+1)"));
@@ -183,6 +186,7 @@ await wait("document.querySelector('[data-thread-select]')");
 if(required)await wait("document.querySelector('.cosmos-host')?.dataset.engine==='webgl'");
 await evalJS("document.querySelector('[data-thread-panel]').open=true;const e=document.querySelector('[data-thread-select]');e.value='ananda';e.dispatchEvent(new Event('change'))");
 await wait("document.querySelector('[data-thread-panel]').dataset.threadActive==='ja6'");
+assert.ok(await evalJS("new Set([...document.querySelectorAll('[data-figure]')].map(e=>e.offsetTop)).size===1"));
 if(required){
  await wait("document.querySelector('.cosmos-host')?.dataset.threadActive==='ja6'");
  assert.equal(await evalJS("Number(document.querySelector('.cosmos-host').dataset.threadLinks)"),10);
