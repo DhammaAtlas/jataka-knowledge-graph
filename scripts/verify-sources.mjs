@@ -1,3 +1,4 @@
+import {auditReferenceBook} from './puskola-audit.mjs';
 import {sha256,commentaryContent,archivedCommentaryContent,archivedJa14Content,catalogueContent,attest,verifyCanonicalStanza,fixtureName,verifyAppearanceEvidence,verifyEditionAlignment,extractEnglishPdfStanza,verifyEnglishPublisherIdentity} from './source-content.mjs';
 import {retrieveChecked,mapBounded} from './source-retrieval.mjs';
 import {readFile,writeFile,mkdtemp,rm} from 'node:fs/promises';
@@ -95,6 +96,7 @@ function checkCatalogue(story,receipt){
 // Fetch and prove the shared catalogue before opening the other publisher requests.
 const firstStory=corpus.stories[0];
 await checkCatalogue(firstStory,firstStory.sources.find(r=>r.kind==='sinhala_catalog'));
+let awaitBookAudit;
 const output=await mapBounded(corpus.stories,6,async story=>{
  let appearanceReceipts=0,editionAlignment=null;
  for(const receipt of story.sources){
@@ -113,6 +115,7 @@ const output=await mapBounded(corpus.stories,6,async story=>{
     if(!archived&&!archive&&receipt.fingerprint!=='wisdomlib-story-content-v1')throw Error('Unknown commentary fingerprint');
     const core=archived?archivedJa14Content(bytes.toString('utf8')):archive?archivedCommentaryContent(bytes.toString('utf8'),story.id,receipt):commentaryContent(bytes.toString('utf8'),{canonical:Number(story.id.slice(2)),mirrorPageMarkers:receipt.mirror_page_markers});
     if(attest(core)!==receipt.sha256)throw Error('Unpinned commentary text: '+story.id);
+    if(story.id==='ja28')awaitBookAudit = core;
     return verifyAppearanceEvidence(story,core);
    }
    throw Error('Unknown source kind');
@@ -147,5 +150,6 @@ const output=await mapBounded(corpus.stories,6,async story=>{
 });
 const sum=k=>output.reduce((a,b)=>a+b[k],0);
 const report={schema_version:1,audit:'passed',verified_stories:output.length,exact_pali_segments:sum('pali_segments'),source_receipts:sum('source_receipts'),commentary_appearances:sum('commentary_appearances'),paragraph_pinned_appearances:sum('paragraph_pinned_appearances'),cross_story_historical_identifications:0,reviewed_edition_alignments:output.filter(r=>r.edition_alignment?.status==='checked').length,scope:'Exact pinned Pāli stanzas, bounded English commentary edition fingerprints, and exact Sinhala catalogue records. Paragraph pins identify the evidence for specific commentary appearances; legacy story-level locators are counted separately. Neither editorial summaries nor appearances are historical identifications.',stories:output};
+report.full_book_audit=await auditReferenceBook(corpus,awaitBookAudit);
 await writeFile(new URL('../graph/verification_report.json',import.meta.url),JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify(report,null,2));

@@ -1,0 +1,445 @@
+{
+  "schema_version": 1,
+  "id": "ja28",
+  "quality": "full_coverage_ocr_needs_review",
+  "source_si": {
+    "title": "පන්සියපණස් ජාතක පොත (1928)",
+    "url": "https://tipitaka.lk/library/1878",
+    "year": 1928,
+    "pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+    "ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+    "scope": "PDF pages 137–139; printed 71–73; heading to closing identification, checked against page images. OCR wording not fully proofread.",
+    "rights": "Underlying anonymous premodern Sinhala narrative in 1928 print; modern catalogue/annotations excluded.",
+    "facsimiles": [
+      {
+        "pdf_page": 137,
+        "print_page": 71,
+        "path": "books/facsimile/ja28/137.webp",
+        "sha256": "0ba7472d67ea534900b3888941134bc0165dcb142aff5d1d7f7c1f787d816653"
+      },
+      {
+        "pdf_page": 138,
+        "print_page": 72,
+        "path": "books/facsimile/ja28/138.webp",
+        "sha256": "554cd95012dabfb8f5e2de2fa53de66a5b0514539ae696b0674463b2694b6c14"
+      },
+      {
+        "pdf_page": 139,
+        "print_page": 73,
+        "path": "books/facsimile/ja28/139.webp",
+        "sha256": "def1ccd817e2d4163e9cfbf20ea9d8bd633a52fd95f5aec58d1fe92370ce211e"
+      }
+    ]
+  },
+  "source_en": {
+    "title": "Robert Chalmers (trans.), The Jātaka I (1895), SuttaCentral 2016 archive",
+    "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja28.html",
+    "sha256": "7fa59199f98bc5d620fd0eb516e9e4b1c2098934970df0c4c2bc8016fb282eaf",
+    "paragraphs": [
+      "“Speak only words of kindness.”—This story was told by the Master while at Jetavana, about the bitter words spoken by the Six . For, in those days the six, when they disagreed with respectable Brethren, used to taunt, revile and jeer them, and load them with the ten kinds of abuse. This the Brethren reported to the Blessed One, who sent for the Six and asked whether this charge was true. On their admitting its truth, he rebuked them, saying, “Brethren, hard words gall even animals: in bygone days an animal made a man who had used harsh language to him lose a thousand pieces.” And, so saying, he told this story of the past.",
+      "Once on a time at Takkasila in the land of Gandhara there was a king reigning there, and the Bodhisatta came to life as a bull. When he was quite a tiny calf, he was presented by his owners to a brahmin who came in—they being known to give away presents of oxen to such-like holy men. The brahmin called it Nandi-Visala (Great-Joy), and treated it like his own child, feeding the young creature on rice-gruel and rice. When the Bodhisatta grew up, he thought thus to himself, “I have been brought up by this brahmin with great pains, and all India cannot show the bull which can draw what I can. How if I were to repay the brahmin the cost of my nurture by making proof of my strength?” Accordingly, one day he said to the brahmin, “Go, brahmin, to some merchant rich in herds, and wager him a thousand pieces that your bull can draw a hundred loaded carts.”",
+      "The brahmin went his way to a merchant and got into a discussion with him as to whose oxen in. the town were the strong. “Oh, so-and-so’s, or so-and-so’s,” said the merchant. “But,” added he, “there are no oxen in the town which can compare with mine for real strength.” Said the brahmin, “I have a bull who can pull a hundred loaded carts.” “Where’s such a bull to be found?” laughed the merchant. “I’ve got him at home,” said the brahmin. “Make it a wager.” “Certainly,” said the brahmin, and staked a thousand pieces. Then he loaded a hundred carts with sand, gravel, and stones, and leashed the lot together, one behind the other, by cords from the axle-tree of the one in front to the trace-bar of its successor. This done, he bathed Nandi-Visala, gave him a measure of perfumed rice to eat, hung a garland round his neck, and harnessed him all alone to the leading cart. The brahmin in person took his seat upon the pole, and flourished his goad in the air, shouting, “Now then, you rascal! pull them along, you rascal!”",
+      "“I’m not the rascal he calls me,” thought the Bodhisatta to himself; and so he planted his four feet like so many posts, and budged not an inch.",
+      "Straightway, the merchant made the brahmin pay over the thousand pieces. His money gone, the brahmin took his bull out of the cart and went home, where he lay down on his bed in an agony of grief. When Nandi-Visala strolled in and found the brahmin a prey to such grief, he went up to him and enquired if the brahmin were taking a nap. “How should I be taking a nap, when I have had a thousand pieces won of me?” “Brahmin, all the time I have lived in your house, have I ever broken a pot, or squeezed up against anybody, or made messes about?” “Never, my child.” “Then, why did you call me a rascal? It’s you who are to blame, not I. Go and bet him two thousand this time. Only remember not to miscall me rascal again.” When he heard this, the brahmin went off to the merchant, and laid a wager of two thousand. Just as before, he leashed the hundred carts to one another and harnessed Nandi-Visala, very spruce and fine, to the leading cart. If you ask how he harnessed him, well, he did it in this way—first, he fastened the cross-yoke on to the pole; then he put the bull in on one side, and made the other fast by fastening a smooth piece of wood from the cross-yoke on to the axletree, so that the yoke was taut and could not skew round either way. Thus a single bull could draw a cart made to be drawn by two. So now seated on the pole, the brahmin stroked Nandi-Visala on the back, and called on him in this style, “Now then, my fine fellow! pull them along, my fine fellow!” With a single pull the Bodhisatta tugged along the whole string of the hundred carts till the hindermost stood where the foremost had started. The merchant, rich in herds, paid up the two thousand pieces he had lost to the brahmin. Other folks, too, gave large sums to the Bodhisatta, and the whole passed into the hands of the brahmin. Thus did he gain greatly by reason of the Bodhisatta.",
+      "Thus laying down, by way of rebuke to the Six, the rule that hard words please no one, the Master, as Buddha, uttered this stanza—",
+      "Speak only words of kindness, never words Unkind. For him who spoke him fair, he moved A heavy load, and brought him wealth, for love.",
+      "When he had thus ended his lesson as to speaking only words of kindness, the Master identified the Birth by saying, “Ananda was the brahmin of those days, and I myself Nandi-Visala.”"
+    ],
+    "markers": {
+      "pali": [
+        192,
+        193
+      ],
+      "english": [
+        72
+      ]
+    },
+    "rights": "Public-domain 1895 translation"
+  },
+  "verse": {
+    "ref": "ja28:1.1",
+    "segments": [
+      {
+        "ref": "ja28:1.1",
+        "text": "“Manuññameva bhāseyya, "
+      },
+      {
+        "ref": "ja28:1.2",
+        "text": "nāmanuññaṁ kudācanaṁ; "
+      },
+      {
+        "ref": "ja28:1.3",
+        "text": "Manuññaṁ bhāsamānassa, "
+      },
+      {
+        "ref": "ja28:1.4",
+        "text": "garuṁ bhāraṁ udaddhari; "
+      },
+      {
+        "ref": "ja28:1.5",
+        "text": "Dhanañca naṁ alābhesi, "
+      },
+      {
+        "ref": "ja28:1.6",
+        "text": "tena cattamano ahū”ti. "
+      }
+    ],
+    "text": "“Manuññameva bhāseyya,\nnāmanuññaṁ kudācanaṁ;\nManuññaṁ bhāsamānassa,\ngaruṁ bhāraṁ udaddhari;\nDhanañca naṁ alābhesi,\ntena cattamano ahū”ti.",
+    "scope": "selected_complete_stanza"
+  },
+  "scenes": [
+    {
+      "id": "frame",
+      "title": {
+        "si": "වර්තමාන කතාව",
+        "en": "The occasion at Jetavana"
+      },
+      "image": "illustrations/ja28/frame.webp",
+      "sinhala_ranges": [
+        {
+          "pdf_page": 137,
+          "print_page": 71,
+          "start_line": 20,
+          "end_line": 29,
+          "lines": [
+            "තවද එක්සමයෙක්හි අසමධුරවූ සර්වඥයන්වහන්සේ ජේතවනාරාම",
+            "යෙහි වැඩවසනසේක් ෂඩ්වර්ගික භික්ෂූන්ගේ පරුෂතෙප්ලක් අරභයා මේ ජාත",
+            "කය වදාළසේක, එසමයෙහි වනාහි ෂඩ්වර්ගික භික්ෂූහු ඩබරකරන්නාහු ප්රිය",
+            "ශීලි භික්ෂූන්ට ගර්හාකෙරෙති, ඔතිවචනශරප්රහාරදෙති, දශවිධ ආක්රොශ වස්තු",
+            "වෙන් ආක්රොශ කෙරෙති, භික්ෂූන්වහන්සේලා භාග්යවතුන්වහන්සේට දැන්වූ",
+            "වාහුය. භාග්යවතුන්වහන්සේ ෂඩ්වර්ගික භික්ෂූන් කැඳවා ගෙන්වා මහණෙනි",
+            "්ධබරකරන්නේ සැබෑදැයි විචාරා වදාරා භාග්යවතුන්වහන්ස සැබෑවයි දැන්වූ",
+            "කල්හි ගර්හාකොට මහණෙනි පරුෂවචනයනම් තිරශ්චීනගතයන්ටදඅමනොඥ",
+            "වන්නේය පූර්වයෙහිද එක් තිරශ්චීනගත. සත්වයෙක් තමාට පරුෂවචනයෙන්",
+            "කියන්නහු දසදහසකින් පරාජයකෙළේයයි වදාරා ඉකුත්වත් දක්වා වදාළසේක."
+          ]
+        }
+      ],
+      "english_paragraphs": [
+        1
+      ],
+      "sinhala_draft": "තවද එක්සමයෙක්හි අසමධුර වූ සර්වඥයන්වහන්සේ ජේතවනාරාමයෙහි වැඩවසන සේක් ෂඩ්වර්ගික භික්ෂූන්ගේ පරුෂ තෙපුලක් අරභයා මේ ජාතකය වදාළ සේක. එසමයෙහි වනාහි ෂඩ්වර්ගික භික්ෂූහු ඩබර කරන්නාහු ප්‍රියශීලී භික්ෂූන්ට ගර්හා කෙරෙති, අතිවචන ශර ප්‍රහාර දෙති, දශවිධ ආක්‍රෝශ වස්තුවෙන් ආක්‍රෝශ කෙරෙති. භික්ෂූන්වහන්සේලා භාග්‍යවතුන්වහන්සේට දැන්වූවාහුය. භාග්‍යවතුන්වහන්සේ ෂඩ්වර්ගික භික්ෂූන් කැඳවා ගෙන්වා මහණෙනි ඩබර කරන්නේ සැබෑදැයි විචාරා වදාරා භාග්‍යවතුන්වහන්ස සැබෑවයි දැන්වූ කල්හි ගර්හා කොට මහණෙනි පරුෂ වචනය නම් තිරශ්චීනගතයන්ට ද අමනෝඥ වන්නේය. පූර්වයෙහි ද එක් තිරශ්චීනගත සත්වයෙක් තමාට පරුෂ වචනයෙන් කියන්නහු දසදහසකින් පරාජය කෙළේයයි වදාරා ඉකුත්වත් දක්වා වදාළ සේක."
+    },
+    {
+      "id": "care",
+      "title": {
+        "si": "වසුපැටවා හදා වඩා ගැනීම",
+        "en": "The calf and his protector"
+      },
+      "image": "illustrations/ja28/care.webp",
+      "sinhala_ranges": [
+        {
+          "pdf_page": 137,
+          "print_page": 71,
+          "start_line": 30,
+          "end_line": 39,
+          "lines": [
+            "යටගියදවස ගන්ධාර රට තක්සලානුවර ගන්ධාරනම් රජෙක් රාජ්යය",
+            "කරණසේක, එකල්හි අප මහාබොධිස්ත්ථයන්මහන්සේ ගවජන්මයෙහි උපන්",
+            "සේක. ඉක්බිත්තෙන් බොධිසත්වයන්වහන්සේ ලදරු වසුපැටව් කාලයෙඟිම",
+            "එක් බ්රාහ්මණයෙක් ගවයන්දෙන්නා වූ දායකයන්ගේ සමීපයටගොස් ගවයෙක්",
+            "ලැබගෙණ නන්දිවිශාලයයි කියා නමක්කොට පුත්රස්ථානාන්තරයෙහි තබා",
+            "බොහෝ ඕහට ප්රියවෙමින් කැඳබත් ආදියදී පෝෂ්යකරන්නේය, අපමහබෝධි",
+            "සත්වයන්වහන්සේ වැඩිවයසට පැමිණිසේක් මම මේ බ්රාහ්මණයා විසින් දුකසේ",
+            "රක්ෂාකරණලද්දෙමි. මා හා සමග සියලු ජම්බුද්වීපයෙහි මා සදෘශවීම උසුලන",
+            "අනික් ගවයෙක් නම් නැත්තේය. එහෙයින් මම තමාගේ බලය දක්වා බ්රාශ්ම",
+            "ණයාහට මා රක්ෂාකළාට මිළදු නෙනම්වීනම් ඉතායෙහෙකැයි සිතූසේක මෙසේ"
+          ]
+        },
+        {
+          "pdf_page": 138,
+          "print_page": 72,
+          "start_line": 0,
+          "end_line": 2,
+          "lines": [
+            "සිතා බොධිසත්වයන්වහන්සේ එක්දවසක් බ්රාහ්මණයාට කියනසේක් බ්රාහ්මණය",
+            "යව ගවයන් ධනකොට ඇති එක් සිටානකෙනෙකුන් කරා එලඹ මාගේ ගව",
+            "තෙම එකට බඳනාලද ගැල්සියයක් අදනේයයි කියාදහසකින් පරදු තබවයි"
+          ]
+        }
+      ],
+      "english_paragraphs": [
+        2
+      ],
+      "sinhala_draft": "යටගිය දවස ගන්ධාර රට තක්සලානුවර ගන්ධාර නම් රජෙක් රාජ්‍යය කරණ සේක. එකල්හි අප මහාබෝධිසත්වයන්වහන්සේ ගවජන්මයෙහි උපන් සේක. ඉක්බිත්තෙන් බෝධිසත්වයන්වහන්සේ ලදරු වසුපැටව් කාලයෙහිම එක් බ්‍රාහ්මණයෙක් ගවයන් දෙන්නා වූ දායකයන්ගේ සමීපයට ගොස් ගවයෙක් ලැබගෙන නන්දිවිශාලයයි කියා නමක් කොට පුත්‍රස්ථානාන්තරයෙහි තබා බොහෝ ඕහට ප්‍රියවෙමින් කැඳබත් ආදිය දී පෝෂ්‍ය කරන්නේය. අප මහබෝධිසත්වයන්වහන්සේ වැඩිවයසට පැමිණි සේක් මම මේ බ්‍රාහ්මණයා විසින් දුකසේ රක්ෂාකරණ ලද්දෙමි. මා හා සමග සියලු ජම්බුද්වීපයෙහි මා සදෘශ වීරිය උසුලන අනික් ගවයෙක් නම් නැත්තේය. එහෙයින් මම තමාගේ බලය දක්වා බ්‍රාහ්මණයාහට මා රක්ෂා කළාට මිළ දුන්නෙම් වී නම් ඉතා යහපතැයි සිතූ සේක. මෙසේ සිතා බෝධිසත්වයන්වහන්සේ එක් දවසක් බ්‍රාහ්මණයාට කියන සේක් බ්‍රාහ්මණය යව ගවයන් ධන කොට ඇති එක් සිටාණ කෙනෙකුන් කරා එළඹ මාගේ ගවතෙම එකට බඳන ලද ගැල් සියයක් අදනේයයි කියා දහසකින් පරදු තබවයි කියේය."
+    },
+    {
+      "id": "contest",
+      "title": {
+        "si": "පළමු ඔට්ටුව හා පරාජය",
+        "en": "The first challenge"
+      },
+      "image": "illustrations/ja28/contest.webp",
+      "sinhala_ranges": [
+        {
+          "pdf_page": 138,
+          "print_page": 72,
+          "start_line": 3,
+          "end_line": 18,
+          "lines": [
+            "කියේය. ඒ බ්රාහ්මණතෙම සිටානන්ගේ සමීපයට ගොස් කථාවක් පහළ",
+            "කෙළේය, මේ නුවර කවරක්හුගේ ගවයෝ කායශක්තියෙන්යුක්තදැයි කීයේය",
+            "ඉක්බිත්තෙන් ඕහට සිටුපුත්රතෙම කියනුයේ අසවල්හුගේය අසවල්හුගේයයි",
+            "කියා සියලු නුවරෙහි අපගේ ගොන් හා සදෘශ ගවයෝ නෑත්තෝයයි කීයේය.",
+            "බ්රාහ්මණතෙම කියනුයේ මාගේ එකාබද්ධකොට බඳනාලද ගැල්සියයක් අදනට",
+            "සමර්ථ එක් ගොණෙක් ඇත්තේයයි කීයේය, සිටානෝ කියන්නෝ බ්රාම්මණය",
+            "එබඳු ගොණෙක් කොයින්දැයි කීහ. බ්රාහ්මණතෙම මාගේ ගෙයි ඇත්තේයයි",
+            "කීයේය. එසේවීනම් පරදු තබවයි කීහ. යහපත කරන්නෙම් කියා දහසකින්",
+            "පරදුකෙළේය. බ්රාහ්මණතෙම ගැල්සියයක් වැලිකැට කැබලිති ගළින්ම පුරවා",
+            "පිළිවෙළින් තබා සියල්ල අකුර බඳින යෝතින් එකට බැඳ නන්දිවිශාලනම්",
+            "ගවයා නහවා සුවඳින් පසඟුල්දී ග්රීපයෙහි මල්පලඳවා පළමුගැල් ධ්රරයෙහි හුද",
+            "කළාවම යොදා තෙමේ ගැල්හි හිඳ කැවිට ඔසවාඅෙණ අදුව කුළ උසුලව",
+            "කුළයි කීයේය. බෝධිසත්වයන්වහන්සේ මේතෙම අකුළුවු මට කුළුවචනයෙන්",
+            "කියන්නේයයි කියා සතරපය ටැඹක්මෙන් නිශ්චලකොට සිටිසේක, සිටානෝ",
+            "එකෙණෙහිම බ්රාම්මණයාගෙන් වස්තුදහස ගෙන්වාගත්තෝය. බ්රාහ්මණතෙමේ",
+            "දහසෙකින් පැරදුනේය. ගවයා මුදාහැර ගෙට ගොස් ශොකයෙන් මඩනාලදුව"
+          ]
+        }
+      ],
+      "english_paragraphs": [
+        3,
+        4
+      ],
+      "sinhala_draft": "ඒ බ්‍රාහ්මණ තෙම සිටාණන්ගේ සමීපයට ගොස් කථාවක් පහළ කෙළේය. මේ නුවර කවරක්හුගේ ගවයෝ කායශක්තියෙන් යුක්තදැයි කීයේය. ඉක්බිත්තෙන් ඕහට සිටුපුත්‍ර තෙම කියනුයේ අසවල්හුගේය අසවල්හුගේයයි කියා සියලු නුවරෙහි අපගේ ගොන් හා සදෘශ ගවයෝ නැත්තෝයයි කීයේය. බ්‍රාහ්මණ තෙම කියනුයේ මාගේ එකාබද්ධ කොට බඳන ලද ගැල් සියයක් අදනට සමර්ථ එක් ගොණෙක් ඇත්තේයයි කීයේය. සිටාණෝ කියන්නෝ බ්‍රාහ්මණය එබඳු ගොණෙක් කොයින්දැයි කීහ. බ්‍රාහ්මණ තෙම මාගේ ගෙයි ඇත්තේයයි කීයේය. එසේ වී නම් පරදු තබවයි කීහ. යහපත කරන්නෙම් කියා දහසකින් පරදු කෙළේය. බ්‍රාහ්මණ තෙම ගැල් සියයක් වැලිකැට කැබලිති ගළින්ම පුරවා පිළිවෙළින් තබා සියල්ල අකුර බඳින යොතින් එකට බැඳ නන්දිවිශාල නම් ගවයා නහවා සුවඳින් පසඟුල් දී ග්‍රීවයෙහි මල් පලඳවා පළමු ගැල් ධූරයෙහි හුදකලාවම යොදා තෙමේ ගැල්හි හිඳ කැවිට ඔසවා අරෙණ අදුව කුළ උසුලව කුළයි කීයේය. බෝධිසත්වයන්වහන්සේ මේ තෙම අකුළුවූ මට කුළුවචනයෙන් කියන්නේයයි කියා සතර පය ටැඹක් මෙන් නිශ්චල කොට සිටි සේක. සිටාණෝ එකෙණෙහිම බ්‍රාහ්මණයාගෙන් වස්තු දහස ගෙන්වා ගත්තෝය. බ්‍රාහ්මණ තෙමේ දහසෙකින් පැරදුණේය. ගවයා මුදා හැර ගෙට ගොස් ශෝකයෙන් මඩනාලදුව"
+    },
+    {
+      "id": "kindness",
+      "title": {
+        "si": "කාරුණික වචන හා ප්‍රතිඵලය",
+        "en": "The second challenge"
+      },
+      "image": "illustrations/ja28/kindness.webp",
+      "sinhala_ranges": [
+        {
+          "pdf_page": 138,
+          "print_page": 72,
+          "start_line": 19,
+          "end_line": 41,
+          "lines": [
+            "හොත්තේය, නන්දිවිශාලනම් ගොණා තණ කා ආගයේ ශෝකයෙන් මඩනාලද",
+            "බ්රාහ්මණයාදැකසමීපඨට එළඹබ්රාම්හණය කවරහෙයකින් නිද්රාවකරන්නෙහිදැයි",
+            "කීසේක. දහසකින් පැරදුනාවූ මට නිදි කොයින්දැයි කීය, බ්රාහ්මණය මෙපමණ",
+            "කලක් තොපගේ ගෙයි වසන්නාවූ මා විසින් කිසිභාජනයක් බිඳපීමක් හෝ",
+            "කිසිවක් මැඩ මිරිකීමක් හෝ නුසුදුසු තැතෙක්හි මලමුත්ර බැහීමක් හෝ කළ",
+            "විරිදෑයි කීසේක. පුත්රය එවැනිදෙයක් නැත්තේයයි කීය. එසේකල්හි මට",
+            "කවර කාරණයකින් කුළුවාදයෙන් කීයෙහිද මේ තෙම තොපගේ දෝෂ වන්",
+            "නේය මාගේ දෝෂයෙක් නැත්තේය. යව ඒසිටානන් හා සමග වස්තුදෙදහස",
+            "කින් පරදුකොට තබව හුදක් අකුළුවූ මට කුළුවාදයෙන් කථානොකරවයි",
+            "කීසේක. බ්රාහ්මණතෙම මහබොධිසත්වයන්වහන්සේගේ වචනයඅසා ගොස්වස්තු",
+            "දෙදහසකින් ඇපකොට තබා යටකියනලද ක්රමයෙන්ම ගැල්සියය එකාබඩ",
+            "කොට බැඳ නන්දිවිශාලනම් වෘෂභයා සරහා පළමු ගැල්වියෙහි යෙදුයේය,",
+            "කෙසේ යෙදුයේදයත්? විය ගැලෙහි නිශ්චලකොට බැඳ එක්කෙළවරක",
+            "නන්දිවිසාලනම් වෘෂභයා යොදා එක්කෙළවරක් ගැල්යොතින් වෙළා විය කෙළ",
+            "රඅකුරක ඇණමුල නිසා මුඩුරුක් දණ්ඩක්දී ඒ යොතින් නිශ්චලකොට බැඳ",
+            "තැබුයේය. එසේකළකල්හි විය එයට හෝ මෙයට හෝ නොවන්නේය එක",
+            "ගොණෙකු විසින් ඇදගන්නට හැකිවන්නේය, ඉක්බිත්තෙන් ඒ බ්රාහ්මණ",
+            "තෙම ගැලෙහි හිඳ නන්දිවිසාලනම් වෘෂභයාගේ පිට පිරිමැද මාගේ පුත්රවූ",
+            "යහපත් වෘෂභය මේ ගැල්යෙහෙන් අදුව උසුලව යහපතැයි කීය. බොධිසත්ව",
+            "යන්වහන්සේ එකාබද්ධ බඳනාලද ගැල්සියය ඒකවේගයෙන්ම ඇද පසුව සිටි",
+            "ගැල අභිමුඛයෙහි ගැල පිහිටිතැන තිබුය. ගවධනයකොට ඇති සිටානෝ",
+            "පැරද බ්රාහ්මණයාහට වස්තු දෙදහසක් දුන්නෝය. අනිකුත් මනුෂ්යයෝද",
+            "බෝධිසත්වයන්වහන්සේට බොහෝ වස්තු දුන්නාහුයා ඒසියළු වස්තුව බ්රාහ්මණ"
+          ]
+        },
+        {
+          "pdf_page": 139,
+          "print_page": 73,
+          "start_line": 0,
+          "end_line": 0,
+          "lines": [
+            "යාහටම වූයේය, මෙසේ බොධිසත්වයන්වහන්සේ නිසා බොහෝවස්තුවලද්දේය"
+          ]
+        }
+      ],
+      "english_paragraphs": [
+        5
+      ],
+      "sinhala_draft": "හොත්තේය. නන්දිවිශාල නම් ගොණා තණ කා ආයේ ශෝකයෙන් මඩනාලද බ්‍රාහ්මණයා දැක සමීපයට එළඹ බ්‍රාහ්මණය කවර හෙයකින් නිද්‍රා කරන්නේහිදැයි කී සේක. දහසකින් පැරදුනාවූ මට නිදි කොයින්දැයි කීය. බ්‍රාහ්මණය මෙපමණ කලක් තොපගේ ගෙයි වසන්නාවූ මා විසින් කිසි භාජනයක් බිඳපීමක් හෝ කිසිවක් මැඩ මිරිකීමක් හෝ නුසුදුසු තැනෙක්හි මලමුත්‍ර බැහීමක් හෝ කළ විරිදැයි කී සේක. පුත්‍රය එවැනි දෙයක් නැත්තේයයි කීය. එසේ කල්හි මට කවර කාරණයකින් කුළුවාදයෙන් කීයෙහිද මේ තෙම තොපගේ දෝෂ වන්නේය මාගේ දෝෂයෙක් නැත්තේය. යව ඒ සිටාණන් හා සමග වස්තු දෙදහසකින් පරදු කොට තබව හුදක් අකුළුවූ මට කුළුවාදයෙන් කථා නොකරවයි කී සේක. බ්‍රාහ්මණ තෙම මහබෝධිසත්වයන්වහන්සේගේ වචනය අසා ගොස් වස්තු දෙදහසකින් ඇප කොට තබා යට කියන ලද ක්‍රමයෙන්ම ගැල් සියය එකාබද්ධ කොට බැඳ නන්දිවිශාල නම් වෘෂභයා සරහා පළමු ගැල් වියෙහි යෙදුයේය. කෙසේ යෙදුයේදයත්? විය ගැලෙහි නිශ්චල කොට බැඳ එක් කෙළවරක නන්දිවිශාල නම් වෘෂභයා යොදා එක් කෙළවරක් ගැල් යොතින් වෙළා විය කෙළවර අකුරක ඇණ මුල නිසා මුඩුරුක් දණ්ඩක් දී ඒ යොතින් නිශ්චල කොට බැඳ තැබුයේය. එසේ කළ කල්හි විය එයට හෝ මෙයට හෝ නොවන්නේය එක ගොණෙකු විසින් ඇදගන්නට හැකි වන්නේය. ඉක්බිත්තෙන් ඒ බ්‍රාහ්මණ තෙම ගැලෙහි හිඳ නන්දිවිශාල නම් වෘෂභයාගේ පිට පිරිමැද මාගේ පුත්‍ර වූ යහපත් වෘෂභය මේ ගැල් යෙහෙන් අදුව උසුලව යහපතැයි කීය. බෝධිසත්වයන්වහන්සේ එකාබද්ධ බඳන ලද ගැල් සියය ඒකවේගයෙන්ම ඇද පසුව සිටි ගැල අභිමුඛයෙහි ගැල පිහිටි තැන තිබුය. ගවධනය කොට ඇති සිටාණෝ පැරද බ්‍රාහ්මණයාහට වස්තු දෙදහසක් දුන්නෝය. අනිකුත් මනුෂ්‍යයෝ ද බෝධිසත්වයන්වහන්සේට බොහෝ වස්තු දුන්නාහුය. ඒ සියලු වස්තුව බ්‍රාහ්මණයාහටම වූයේය. මෙසේ බෝධිසත්වයන්වහන්සේ නිසා බොහෝ වස්තු ලද්දේය."
+    },
+    {
+      "id": "teaching",
+      "title": {
+        "si": "ගාථාව හා දේශනාව",
+        "en": "The stanza and teaching"
+      },
+      "image": "illustrations/ja28/frame.webp",
+      "sinhala_ranges": [
+        {
+          "pdf_page": 139,
+          "print_page": 73,
+          "start_line": 1,
+          "end_line": 9,
+          "lines": [
+            "සර්වඥයන්වහන්සේ වදාරණසේක් මහණෙනි පරුෂ වචනය නම් කිසිවක්හටත්",
+            "මනාපනොවන්නේයයි ෂඩ්වර්ික භික්ෂූන්ට ගර්හාකොට ශික්ෂාපද පණවා",
+            "මෙසේ වදාළසේක. අන්යයා හා සමග කථාකරන්නේ චතුර්දෝෂ විරහිත වූ",
+            "මිහිරිවූ මටසිළුටුවූ මොළොක්වූ ප්රියවචනයෙන්ම බිණියයුත්තේය. කිසිකලෙක්",
+            "හිත් අමනෝඥ වචනය නොබිණිය යුත්තේය කුමක්හෙයින්දයත්? නන්දි",
+            "විශාලනම් වෘෂභතෙම අමනාප වචන කියන්නහුගේ බර නොඇද පසුව මනා",
+            "පවූ ප්රියවචනය කියන්නාවූ බ්රාහ්මණයාගේ ගරු භාරය ඇද්දේයයි මෙසේ",
+            "සර්වඥයන්වහන්සේ මනෝඥවචනය බිණියයුතුයයි මේ ධර්මදේශනාව ගෙ",
+            "හැරදක්වා වදාරා මේ නන්දිවිශාල ජාතකය නිමවා වදාළසේක."
+          ]
+        }
+      ],
+      "english_paragraphs": [
+        6,
+        7
+      ],
+      "sinhala_draft": "සර්වඥයන්වහන්සේ වදාරණ සේක් මහණෙනි පරුෂ වචනය නම් කිසිවක්හටත් මනාප නොවන්නේයයි ෂඩ්වර්ගික භික්ෂූන්ට ගර්හා කොට ශික්ෂාපද පණවා මෙසේ වදාළ සේක. අන්‍යයා හා සමග කථා කරන්නේ චතුර්දෝෂ විරහිත වූ මිහිරි වූ මටසිළුටු වූ මොළොක් වූ ප්‍රිය වචනයෙන්ම බිණිය යුත්තේය. කිසිකලෙක්හිත් අමනෝඥ වචනය නොබිණිය යුත්තේය කුමක් හෙයින්දයත්? නන්දිවිශාල නම් වෘෂභ තෙම අමනාප වචන කියන්නහුගේ බර නොඇද පසුව මනාප වූ ප්‍රිය වචනය කියන්නාවූ බ්‍රාහ්මණයාගේ ගරු භාරය ඇද්දේයයි මෙසේ සර්වඥයන්වහන්සේ මනෝඥ වචනය බිණිය යුතුයයි මේ ධර්මදේශනාව ගෙනහැර දක්වා වදාරා මේ නන්දිවිශාල ජාතකය නිමවා වදාළ සේක."
+    },
+    {
+      "id": "identification",
+      "title": {
+        "si": "සමෝධානය",
+        "en": "Traditional identification"
+      },
+      "image": "illustrations/ja28/frame.webp",
+      "sinhala_ranges": [
+        {
+          "pdf_page": 139,
+          "print_page": 73,
+          "start_line": 10,
+          "end_line": 12,
+          "lines": [
+            "එසමයෙහි බ්රාහ්මණතෙම දූන් මේ කාලයෙහි ආනන්දස්ථවිරවූසේක. නන්දි",
+            "විශාලනම් වෘෂභව උපන්නෙම් වනාහි තිලෝගුරු සම්යක් සම්බුදුරජ වූ මම්ම",
+            "වේදැයි තමන්වහන්සේ දක්වා වදාළසේක."
+          ]
+        }
+      ],
+      "english_paragraphs": [
+        8
+      ],
+      "sinhala_draft": "එසමයෙහි බ්‍රාහ්මණ තෙම දැන් මේ කාලයෙහි ආනන්ද ස්ථවිර වූ සේක. නන්දිවිශාල නම් වෘෂභව උපන්නෙම් වනාහි තිලෝගුරු සම්‍යක් සම්බුදුරජ වූ මම්ම වේදැයි තමන්වහන්සේ දක්වා වදාළ සේක."
+    }
+  ],
+  "relations": [
+    {
+      "source": "buddha-ja28",
+      "target": "six-monks-ja28",
+      "type": "teaches",
+      "label": {
+        "si": "අවවාද කරයි",
+        "en": "teaches"
+      },
+      "paragraph": 1,
+      "scene": "frame",
+      "quote": "he rebuked them",
+      "paragraph_sha256": "649cd2ce712368346e62a24d08ce43d5c1aa7b0ec9cc484606f5ce2369d2a35d",
+      "scope": "commentary_narrative"
+    },
+    {
+      "source": "brahmin-ja28",
+      "target": "ox-ja28",
+      "type": "cares_for",
+      "label": {
+        "si": "පෝෂණය කරයි",
+        "en": "cares for"
+      },
+      "paragraph": 2,
+      "scene": "care",
+      "quote": "treated it like his own child",
+      "paragraph_sha256": "262921c92bef0a82a555d13c04048a19e7026f780cf90e67523676f7718baa17",
+      "scope": "commentary_narrative"
+    },
+    {
+      "source": "brahmin-ja28",
+      "target": "merchant-ja28",
+      "type": "competes_with",
+      "label": {
+        "si": "තරග කරයි",
+        "en": "competes with"
+      },
+      "paragraph": 3,
+      "scene": "contest",
+      "quote": "staked a thousand pieces",
+      "paragraph_sha256": "c6d4fbfee832d1e88aaaa905b742035dafbc871350aba3b022cab18059dbeb8a",
+      "scope": "commentary_narrative"
+    },
+    {
+      "source": "ox-ja28",
+      "target": "brahmin-ja28",
+      "type": "corrects",
+      "label": {
+        "si": "වරද පෙන්වා දෙයි",
+        "en": "corrects"
+      },
+      "paragraph": 5,
+      "scene": "kindness",
+      "quote": "It’s you who are to blame, not I.",
+      "paragraph_sha256": "fb2b9f680702d9c8ca65ee1b2e526014ad6b9be950c0ffca251763ab53f77681",
+      "scope": "commentary_narrative"
+    },
+    {
+      "source": "ox-ja28",
+      "target": "brahmin-ja28",
+      "type": "helps",
+      "label": {
+        "si": "උපකාර කරයි",
+        "en": "helps"
+      },
+      "paragraph": 5,
+      "scene": "kindness",
+      "quote": "Thus did he gain greatly by reason of the Bodhisatta.",
+      "paragraph_sha256": "fb2b9f680702d9c8ca65ee1b2e526014ad6b9be950c0ffca251763ab53f77681",
+      "scope": "commentary_narrative"
+    }
+  ],
+  "identifications": [
+    {
+      "figure": "brahmin-ja28",
+      "identified_as": {
+        "si": "ආනන්ද ස්ථවිරයන් වහන්සේ",
+        "en": "Ānanda"
+      },
+      "paragraph": 8,
+      "scope": "traditional_commentary"
+    },
+    {
+      "figure": "ox-ja28",
+      "identified_as": {
+        "si": "බෝසතාණන් වහන්සේ",
+        "en": "Bodhisatta"
+      },
+      "paragraph": 8,
+      "scope": "traditional_commentary"
+    }
+  ],
+  "editorial": {
+    "si": "කාරුණික වචන, ඉවසීම සහ කළගුණ සැලකීම මේ කතාවේ කියවීම් තේමා ලෙස සලකන්න. පාරමිතා හා කර්මය පිළිබඳ සම්බන්ධතා සංස්කාරක අර්ථකථන මිස පාඨයේ වචන නොවේ.",
+    "en": "Kind speech, patience and gratitude are editorial reading themes. Links to virtues and kamma are interpretive, not literal claims of the source."
+  },
+  "quality_note": {
+    "si": "මුද්‍රිත පිටු 71–73 සම්පූර්ණ කතාව ආවරණය කරයි. මෙය පැරණි මුද්‍රණය අනුව සකස් කළ පිරික්සමින් පවතින යුනිකෝඩ් කියවීමකි; අක්ෂර හා පද නිවැරදි බව අවසන් වරට තහවුරු කර නැත.",
+    "en": "Complete story boundaries on printed pages 71–73 are checked. The Unicode reading is a provisional transcription of the old print, not a fully proofread edition."
+  },
+  "variant_note": {
+    "si": "මුල් රාමුවේ පැරණි සිංහල පාඨය දසදහසක් සඳහන් කරයි; Chalmers ඉංග්‍රීසි සංස්කරණය දහසක් සඳහන් කරයි. දෙකම වෙනස් නොකර දක්වා ඇත.",
+    "en": "The Sinhala opening says ten thousand; the 1895 English edition says one thousand. Edition differences are retained, not harmonised."
+  },
+  "related": [
+    {
+      "ref": "dhp133",
+      "source_pali": "https://tipitaka.lk/kn-dhp/15-5/pali",
+      "source_sinhala": "https://tipitaka.lk/kn-dhp/15-5/sinh",
+      "graph_url": "https://dhammapada-cosmos.laceypigeon64.chatgpt.site/",
+      "scope": "editorial_theme",
+      "label": {
+        "si": "පරුෂ වචන",
+        "en": "Harsh speech"
+      }
+    },
+    {
+      "ref": "dhp134",
+      "source_pali": "https://tipitaka.lk/kn-dhp/15-6/pali",
+      "source_sinhala": "https://tipitaka.lk/kn-dhp/15-6/sinh",
+      "graph_url": "https://dhammapada-cosmos.laceypigeon64.chatgpt.site/",
+      "scope": "editorial_theme",
+      "label": {
+        "si": "ප්‍රතිචාර නොදැක්වීම",
+        "en": "Not retaliating"
+      }
+    }
+  ]
+}

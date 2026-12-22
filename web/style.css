@@ -87,3 +87,43 @@
 @media(max-width:730px){.reading-lanes{grid-template-columns:1fr}}
 .sky-labels{pointer-events:none}.sky-label{fill:#f8e7bc;font-family:"Noto Sans Sinhala",system-ui,sans-serif;font-weight:600;font-size:11px;text-anchor:middle;paint-order:stroke;stroke:#10172a;stroke-width:4px;stroke-linejoin:round}.sky-label.virtue{fill:#d7e4f7}.sky-core-label{fill:#f8e7bc;font-size:13px;font-weight:700}
 @media(max-width:520px){.sky-label:not(.sky-core-label){display:none}}
+
+/* Puskola Potha: a separate, quiet reading surface, not another dashboard card. */
+.book-mount{margin:1.8rem 0 2.8rem;min-width:0}
+.puskola-book{--paper:#f2e7ce;--ink:#342719;--rule:#a9844f;background:var(--paper);color:var(--ink);border:1px solid var(--rule);border-radius:14px;box-shadow:0 16px 45px #0004;padding:clamp(.9rem,2.4vw,2rem);min-width:0;overflow:hidden}
+.puskola-book[data-paper=night]{--paper:#28231c;--ink:#f3e5c4;--rule:#ae8d58}
+.puskola-book *{min-width:0;box-sizing:border-box}
+.puskola-book h3,.puskola-book h4,.puskola-book h5,.puskola-book p,.puskola-book small,.puskola-book figcaption{color:var(--ink)}
+.puskola-mast{text-align:center;max-width:70rem;margin:0 auto}
+.puskola-ornament{width:9rem;height:9px;border-block:1px solid var(--rule);margin:0 auto 1rem}
+.puskola-title{font-size:clamp(1.2rem,2.3vw,2rem);font-weight:700;margin:.4rem 0}
+.puskola-status,.edition-note{font-size:.88rem;line-height:1.65;max-width:70ch;margin:.6rem auto}
+.puskola-status{border-inline-start:3px solid var(--rule);padding:.5rem .9rem;background:#a9844f18;text-align:start}
+.puskola-controls,.puskola-footer{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem;padding:.8rem 0}
+.puskola-controls button,.puskola-controls select,.puskola-controls input,.puskola-footer button,.puskola-results button{font:inherit;font-size:.9rem;border:1px solid var(--rule);background:var(--paper);color:var(--ink);border-radius:6px;padding:.5rem .7rem;max-width:100%}
+.puskola-controls select{max-width:100%}
+.puskola-controls input{flex:1 1 12rem;width:auto}
+.puskola-results{display:flex;gap:.4rem;flex-wrap:wrap;width:100%}.puskola-results:empty{display:none}
+.puskola-spread{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:0;border:1px solid var(--rule);border-radius:8px;overflow:hidden;min-height:510px}
+.puskola-visual{margin:0;padding:clamp(.6rem,1.8vw,1.6rem);border-inline-end:1px solid var(--rule);background:radial-gradient(ellipse at center,#b48b4d25,transparent 75%);display:flex;flex-direction:column;justify-content:center;align-items:center}
+.puskola-visual img{display:block;max-width:100%;height:auto;width:100%;object-fit:contain;box-shadow:0 2px 12px #3b2b1644;border:3px double var(--rule)}
+.puskola-visual figcaption{font-size:.78rem;line-height:1.5;margin-top:.8rem;text-align:center}
+.puskola-text{max-height:720px;overflow-y:auto;overscroll-behavior:contain;padding:clamp(1rem,2.8vw,2.5rem);font-size:var(--reading,1.05rem);line-height:1.88;overflow-wrap:anywhere;scrollbar-color:var(--rule) transparent}
+.puskola-text h4{font-size:1.4em;margin:.2em 0 .65em}.puskola-text h5{font-size:1.04em;margin:1.2em 0 .4em}
+.puskola-overline,.puskola-edition{font-size:.78em;font-weight:650;letter-spacing:.03em}
+.puskola-paragraph{text-align:start;white-space:pre-wrap}
+.puskola-verse,.puskola-ocr{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;border-left:2px solid var(--rule);padding-left:.75rem}
+.puskola-text a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.puskola-text details{margin-top:1em;border-top:1px solid var(--rule);padding-top:.5rem}
+.puskola-evidence{font-size:.88em}.puskola-footer{justify-content:space-between}.puskola-footer progress{max-width:9rem;accent-color:var(--rule)}
+.puskola-footer button:disabled{opacity:.48;cursor:not-allowed}.puskola-counter{font-size:.85rem}
+.puskola-book :focus-visible{outline:3px solid #a96219;outline-offset:3px}
+.puskola-book:fullscreen,.puskola-book.expanded{overflow:auto;border-radius:0;padding:clamp(.6rem,2vw,2rem)}
+.puskola-book.expanded{position:fixed;inset:0;z-index:100}
+.quality-tag{display:block;margin-top:.5rem}
+@media(max-width:800px){.puskola-spread{grid-template-columns:1fr;min-height:0}.puskola-visual{border-inline-end:0;border-bottom:1px solid var(--rule);padding:.65rem}.puskola-visual img{max-width:480px}.puskola-text{max-height:none;overflow-y:visible;padding:1rem}.puskola-controls{gap:.4rem}.puskola-footer progress{max-width:5rem}.puskola-footer button{font-size:.82rem}}
+@media(prefers-reduced-motion:reduce){.puskola-book *{scroll-behavior:auto!important;transition:none!important}}
+.puskola-facsimile{display:block;width:100%;height:auto;background:#faf9f4;margin:1rem 0}
+.narrative-edge{fill:none;stroke:#c79a51;stroke-width:2;stroke-opacity:.82;stroke-dasharray:6 3;pointer-events:stroke}
+.narrative-receipt{padding:.55rem 0;border-top:1px solid var(--line,#ad895b)}
+.narrative-receipt button{display:block;margin-top:.4rem}

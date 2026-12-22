@@ -5,17 +5,50 @@
     {
       "id": "ja1",
       "sinhala_catalog_no": 1,
-      "status": "verified_pilot"
+      "status": "verified_pilot",
+      "quality_flags": [
+        "summary_only",
+        "missing_translation",
+        "missing_illustrations",
+        "missing_graph_edges"
+      ],
+      "text_status": {
+        "si": "editorial_summary",
+        "en": "editorial_summary",
+        "pi": "exact_selected_stanza"
+      }
     },
     {
       "id": "ja3",
       "sinhala_catalog_no": 3,
-      "status": "verified_pilot"
+      "status": "verified_pilot",
+      "quality_flags": [
+        "summary_only",
+        "missing_translation",
+        "missing_illustrations",
+        "missing_graph_edges"
+      ],
+      "text_status": {
+        "si": "editorial_summary",
+        "en": "editorial_summary",
+        "pi": "exact_selected_stanza"
+      }
     },
     {
       "id": "ja12",
       "sinhala_catalog_no": 16,
-      "status": "verified_pilot"
+      "status": "verified_pilot",
+      "quality_flags": [
+        "summary_only",
+        "missing_translation",
+        "missing_illustrations",
+        "missing_graph_edges"
+      ],
+      "text_status": {
+        "si": "editorial_summary",
+        "en": "editorial_summary",
+        "pi": "exact_selected_stanza"
+      }
     },
     {
       "id": "ja316",
@@ -24,7 +57,18 @@
       "sinhala_catalog_no": 308,
       "exact_pali_segments": 4,
       "source_receipts": 3,
-      "paragraph_pinned_appearances": 5
+      "paragraph_pinned_appearances": 5,
+      "quality_flags": [
+        "summary_only",
+        "missing_translation",
+        "missing_illustrations",
+        "missing_graph_edges"
+      ],
+      "text_status": {
+        "si": "editorial_summary",
+        "en": "editorial_summary",
+        "pi": "exact_selected_stanza"
+      }
     },
     {
       "id": "ja407",
@@ -33,7 +77,18 @@
       "sinhala_catalog_no": 396,
       "exact_pali_segments": 4,
       "source_receipts": 3,
-      "paragraph_pinned_appearances": 3
+      "paragraph_pinned_appearances": 3,
+      "quality_flags": [
+        "summary_only",
+        "missing_translation",
+        "missing_illustrations",
+        "missing_graph_edges"
+      ],
+      "text_status": {
+        "si": "editorial_summary",
+        "en": "editorial_summary",
+        "pi": "exact_selected_stanza"
+      }
     },
     {
       "id": "ja547",
@@ -44,7 +99,18 @@
       "exact_pali_segments": 4,
       "source_receipts": 3,
       "paragraph_pinned_appearances": 6,
-      "reviewed_edition_alignments": 1
+      "reviewed_edition_alignments": 1,
+      "quality_flags": [
+        "summary_only",
+        "missing_translation",
+        "missing_illustrations",
+        "missing_graph_edges"
+      ],
+      "text_status": {
+        "si": "editorial_summary",
+        "en": "editorial_summary",
+        "pi": "exact_selected_stanza"
+      }
     },
     {
       "id": "ja4",
@@ -54,7 +120,18 @@
       "exact_pali_segments": 4,
       "source_receipts": 3,
       "paragraph_pinned_appearances": 5,
-      "review_note": "SuttaCentral MS Ja 4 and USJ 004 independently checked. Canonical flame simile kept separate from the commentary plot."
+      "review_note": "SuttaCentral MS Ja 4 and USJ 004 independently checked. Canonical flame simile kept separate from the commentary plot.",
+      "quality_flags": [
+        "summary_only",
+        "missing_translation",
+        "missing_illustrations",
+        "missing_graph_edges"
+      ],
+      "text_status": {
+        "si": "editorial_summary",
+        "en": "editorial_summary",
+        "pi": "exact_selected_stanza"
+      }
     },
     {
       "id": "ja5",
@@ -64,7 +141,18 @@
       "exact_pali_segments": 4,
       "source_receipts": 3,
       "paragraph_pinned_appearances": 4,
-      "review_note": "MS Ja 5 independently crosswalked to USJ Sinhala 005. Canonical valuation stanza distinguished from Chalmers prose, including the bribery and traditional identifications."
+      "review_note": "MS Ja 5 independently crosswalked to USJ Sinhala 005. Canonical valuation stanza distinguished from Chalmers prose, including the bribery and traditional identifications.",
+      "quality_flags": [
+        "summary_only",
+        "missing_translation",
+        "missing_illustrations",
+        "missing_graph_edges"
+      ],
+      "text_status": {
+        "si": "editorial_summary",
+        "en": "editorial_summary",
+        "pi": "exact_selected_stanza"
+      }
     },
     {
       "id": "ja6",
@@ -74,7 +162,18 @@
       "exact_pali_segments": 4,
       "source_receipts": 3,
       "paragraph_pinned_appearances": 4,
-      "review_note": "Native MS Ja 6 independently crosswalked to exact USJ row 006. The stanza’s ethical qualities and the guardian narrative belong to distinct evidence layers."
+      "review_note": "Native MS Ja 6 independently crosswalked to exact USJ row 006. The stanza’s ethical qualities and the guardian narrative belong to distinct evidence layers.",
+      "quality_flags": [
+        "summary_only",
+        "missing_translation",
+        "missing_illustrations",
+        "missing_graph_edges"
+      ],
+      "text_status": {
+        "si": "editorial_summary",
+        "en": "editorial_summary",
+        "pi": "exact_selected_stanza"
+      }
     },
     {
       "id": "ja7",
@@ -84,7 +183,18 @@
       "exact_pali_segments": 4,
       "source_receipts": 3,
       "paragraph_pinned_appearances": 3,
-      "review_note": "Literal USJ 007 and native MS Ja 7 independently checked; the canonical appeal and the commentary’s wider plot are kept separate."
+      "review_note": "Literal USJ 007 and native MS Ja 7 independently checked; the canonical appeal and the commentary’s wider plot are kept separate.",
+      "quality_flags": [
+        "summary_only",
+        "missing_translation",
+        "missing_illustrations",
+        "missing_graph_edges"
+      ],
+      "text_status": {
+        "si": "editorial_summary",
+        "en": "editorial_summary",
+        "pi": "exact_selected_stanza"
+      }
     },
     {
       "id": "ja8",
@@ -94,7 +204,18 @@
       "exact_pali_segments": 4,
       "source_receipts": 3,
       "paragraph_pinned_appearances": 3,
-      "review_note": "Literal USJ 008 and native MS Ja 8 independently checked; the five-paragraph Chalmers entry points to Ja 462 but gives a different stanza."
+      "review_note": "Literal USJ 008 and native MS Ja 8 independently checked; the five-paragraph Chalmers entry points to Ja 462 but gives a different stanza.",
+      "quality_flags": [
+        "summary_only",
+        "missing_translation",
+        "missing_illustrations",
+        "missing_graph_edges"
+      ],
+      "text_status": {
+        "si": "editorial_summary",
+        "en": "editorial_summary",
+        "pi": "exact_selected_stanza"
+      }
     },
     {
       "id": "ja9",
@@ -104,7 +225,18 @@
       "exact_pali_segments": 4,
       "source_receipts": 3,
       "paragraph_pinned_appearances": 3,
-      "review_note": "MS Maghadeva and Chalmers Makhādeva verified independently; USJ catalogue 009 is link-only. Court characters and plot come from commentary, not the canonical stanza."
+      "review_note": "MS Maghadeva and Chalmers Makhādeva verified independently; USJ catalogue 009 is link-only. Court characters and plot come from commentary, not the canonical stanza.",
+      "quality_flags": [
+        "summary_only",
+        "missing_translation",
+        "missing_illustrations",
+        "missing_graph_edges"
+      ],
+      "text_status": {
+        "si": "editorial_summary",
+        "en": "editorial_summary",
+        "pi": "exact_selected_stanza"
+      }
     },
     {
       "id": "ja10",
@@ -114,7 +246,18 @@
       "exact_pali_segments": 4,
       "source_receipts": 3,
       "paragraph_pinned_appearances": 4,
-      "review_note": "Native Ja 10 and literal USJ 010 verified independently. The stanza is separate from the commentary frame and past-life characters."
+      "review_note": "Native Ja 10 and literal USJ 010 verified independently. The stanza is separate from the commentary frame and past-life characters.",
+      "quality_flags": [
+        "summary_only",
+        "missing_translation",
+        "missing_illustrations",
+        "missing_graph_edges"
+      ],
+      "text_status": {
+        "si": "editorial_summary",
+        "en": "editorial_summary",
+        "pi": "exact_selected_stanza"
+      }
     },
     {
       "id": "ja11",
@@ -124,7 +267,18 @@
       "exact_pali_segments": 6,
       "source_receipts": 3,
       "paragraph_pinned_appearances": 5,
-      "review_note": "Native Ja 11 has a six-line stanza. USJ literal Sinhala 011 is separate from Nigrodhamiga (Ja 12/Sinhala 016); the short family reading avoids descriptions of hunting."
+      "review_note": "Native Ja 11 has a six-line stanza. USJ literal Sinhala 011 is separate from Nigrodhamiga (Ja 12/Sinhala 016); the short family reading avoids descriptions of hunting.",
+      "quality_flags": [
+        "summary_only",
+        "missing_translation",
+        "missing_illustrations",
+        "missing_graph_edges"
+      ],
+      "text_status": {
+        "si": "editorial_summary",
+        "en": "editorial_summary",
+        "pi": "exact_selected_stanza"
+      }
     },
     {
       "id": "ja13",
@@ -134,7 +288,18 @@
       "exact_pali_segments": 6,
       "source_receipts": 3,
       "paragraph_pinned_appearances": 5,
-      "review_note": "MS Ja 13 is Kaṇḍijātaka; Chalmers uses Kaṇḍina. Literal Sinhala catalogue row 017. Original family excerpt addresses listening to warnings; the verse and commentary are separate, with a content note."
+      "review_note": "MS Ja 13 is Kaṇḍijātaka; Chalmers uses Kaṇḍina. Literal Sinhala catalogue row 017. Original family excerpt addresses listening to warnings; the verse and commentary are separate, with a content note.",
+      "quality_flags": [
+        "summary_only",
+        "missing_translation",
+        "missing_illustrations",
+        "missing_graph_edges"
+      ],
+      "text_status": {
+        "si": "editorial_summary",
+        "en": "editorial_summary",
+        "pi": "exact_selected_stanza"
+      }
     },
     {
       "id": "ja14",
@@ -144,7 +309,18 @@
       "exact_pali_segments": 4,
       "source_receipts": 3,
       "paragraph_pinned_appearances": 4,
-      "review_note": "Literal USJ row 018. Chalmers I checked through the archived SuttaCentral transcription; the stanza and commentary’s release scene remain separate."
+      "review_note": "Literal USJ row 018. Chalmers I checked through the archived SuttaCentral transcription; the stanza and commentary’s release scene remain separate.",
+      "quality_flags": [
+        "summary_only",
+        "missing_translation",
+        "missing_illustrations",
+        "missing_graph_edges"
+      ],
+      "text_status": {
+        "si": "editorial_summary",
+        "en": "editorial_summary",
+        "pi": "exact_selected_stanza"
+      }
     },
     {
       "id": "ja15",
@@ -154,7 +330,18 @@
       "exact_pali_segments": 4,
       "source_receipts": 3,
       "paragraph_pinned_appearances": 4,
-      "review_note": "USJ literal 019; Chalmers and Sujato differ in rendering the line about seven. Family excerpt stops before the fatal hunting ending; no historical identifications."
+      "review_note": "USJ literal 019; Chalmers and Sujato differ in rendering the line about seven. Family excerpt stops before the fatal hunting ending; no historical identifications.",
+      "quality_flags": [
+        "summary_only",
+        "missing_translation",
+        "missing_illustrations",
+        "missing_graph_edges"
+      ],
+      "text_status": {
+        "si": "editorial_summary",
+        "en": "editorial_summary",
+        "pi": "exact_selected_stanza"
+      }
     },
     {
       "id": "ja16",
@@ -164,7 +351,18 @@
       "exact_pali_segments": 4,
       "source_receipts": 3,
       "paragraph_pinned_appearances": 5,
-      "review_note": "Literal USJ 020. The young deer escapes; do not merge the appearances or the outcome with Ja 15. Canonical stanza and commentary frame kept separate."
+      "review_note": "Literal USJ 020. The young deer escapes; do not merge the appearances or the outcome with Ja 15. Canonical stanza and commentary frame kept separate.",
+      "quality_flags": [
+        "summary_only",
+        "missing_translation",
+        "missing_illustrations",
+        "missing_graph_edges"
+      ],
+      "text_status": {
+        "si": "editorial_summary",
+        "en": "editorial_summary",
+        "pi": "exact_selected_stanza"
+      }
     },
     {
       "id": "ja17",
@@ -174,7 +372,18 @@
       "exact_pali_segments": 4,
       "source_receipts": 3,
       "paragraph_pinned_appearances": 5,
-      "review_note": "USJ literal 012; 021 is a different story. Distinguish canonical Ja 12 (USJ 016) and keep traditional identifications commentary-scoped."
+      "review_note": "USJ literal 012; 021 is a different story. Distinguish canonical Ja 12 (USJ 016) and keep traditional identifications commentary-scoped.",
+      "quality_flags": [
+        "summary_only",
+        "missing_translation",
+        "missing_illustrations",
+        "missing_graph_edges"
+      ],
+      "text_status": {
+        "si": "editorial_summary",
+        "en": "editorial_summary",
+        "pi": "exact_selected_stanza"
+      }
     },
     {
       "id": "ja18",
@@ -184,7 +393,18 @@
       "exact_pali_segments": 4,
       "source_receipts": 3,
       "paragraph_pinned_appearances": 4,
-      "review_note": "Literal USJ 021. The anti-killing stanza is separate from the commentary’s memorial rite and past-life narrative. The family excerpt omits animal harm."
+      "review_note": "Literal USJ 021. The anti-killing stanza is separate from the commentary’s memorial rite and past-life narrative. The family excerpt omits animal harm.",
+      "quality_flags": [
+        "summary_only",
+        "missing_translation",
+        "missing_illustrations",
+        "missing_graph_edges"
+      ],
+      "text_status": {
+        "si": "editorial_summary",
+        "en": "editorial_summary",
+        "pi": "exact_selected_stanza"
+      }
     },
     {
       "id": "ja19",
@@ -194,7 +414,18 @@
       "exact_pali_segments": 4,
       "source_receipts": 3,
       "paragraph_pinned_appearances": 4,
-      "review_note": "Literal USJ 013, not Sinhala 019 or 022. The verse contrasts release and bondage; the commentary supplies the vow narrative. Family excerpt omits animal harm."
+      "review_note": "Literal USJ 013, not Sinhala 019 or 022. The verse contrasts release and bondage; the commentary supplies the vow narrative. Family excerpt omits animal harm.",
+      "quality_flags": [
+        "summary_only",
+        "missing_translation",
+        "missing_illustrations",
+        "missing_graph_edges"
+      ],
+      "text_status": {
+        "si": "editorial_summary",
+        "en": "editorial_summary",
+        "pi": "exact_selected_stanza"
+      }
     },
     {
       "id": "ja20",
@@ -204,7 +435,18 @@
       "exact_pali_segments": 4,
       "source_receipts": 3,
       "paragraph_pinned_appearances": 5,
-      "review_note": "USJ literal 022, canonical Ja 20. Footprint and reed stanza separated from the commentary’s animal characters and miracle. Family excerpt omits the threat."
+      "review_note": "USJ literal 022, canonical Ja 20. Footprint and reed stanza separated from the commentary’s animal characters and miracle. Family excerpt omits the threat.",
+      "quality_flags": [
+        "summary_only",
+        "missing_translation",
+        "missing_illustrations",
+        "missing_graph_edges"
+      ],
+      "text_status": {
+        "si": "editorial_summary",
+        "en": "editorial_summary",
+        "pi": "exact_selected_stanza"
+      }
     },
     {
       "id": "ja21",
@@ -214,7 +456,18 @@
       "exact_pali_segments": 4,
       "source_receipts": 3,
       "paragraph_pinned_appearances": 5,
-      "review_note": "Literal USJ 014, canonical Ja 21; distinguish similarly named USJ 199. Exact stanza separated from the hunter narrative and traditional identities; family excerpt omits hunting."
+      "review_note": "Literal USJ 014, canonical Ja 21; distinguish similarly named USJ 199. Exact stanza separated from the hunter narrative and traditional identities; family excerpt omits hunting.",
+      "quality_flags": [
+        "summary_only",
+        "missing_translation",
+        "missing_illustrations",
+        "missing_graph_edges"
+      ],
+      "text_status": {
+        "si": "editorial_summary",
+        "en": "editorial_summary",
+        "pi": "exact_selected_stanza"
+      }
     },
     {
       "id": "ja22",
@@ -224,7 +477,18 @@
       "exact_pali_segments": 4,
       "source_receipts": 3,
       "paragraph_pinned_appearances": 5,
-      "review_note": "Literal USJ 023; canonical Ja 22. The stanza criticizes unequal punishment; the commentary’s investigation and traditional identities are separate. Family excerpt omits animal harm."
+      "review_note": "Literal USJ 023; canonical Ja 22. The stanza criticizes unequal punishment; the commentary’s investigation and traditional identities are separate. Family excerpt omits animal harm.",
+      "quality_flags": [
+        "summary_only",
+        "missing_translation",
+        "missing_illustrations",
+        "missing_graph_edges"
+      ],
+      "text_status": {
+        "si": "editorial_summary",
+        "en": "editorial_summary",
+        "pi": "exact_selected_stanza"
+      }
     },
     {
       "id": "ja23",
@@ -234,7 +498,18 @@
       "exact_pali_segments": 4,
       "source_receipts": 3,
       "paragraph_pinned_appearances": 5,
-      "review_note": "Literal USJ 024; canonical Ja 23. Canonical horse’s request and commentary’s mercy narrative distinguished. Family excerpt omits injury; no instruction to ignore medical care."
+      "review_note": "Literal USJ 024; canonical Ja 23. Canonical horse’s request and commentary’s mercy narrative distinguished. Family excerpt omits injury; no instruction to ignore medical care.",
+      "quality_flags": [
+        "summary_only",
+        "missing_translation",
+        "missing_illustrations",
+        "missing_graph_edges"
+      ],
+      "text_status": {
+        "si": "editorial_summary",
+        "en": "editorial_summary",
+        "pi": "exact_selected_stanza"
+      }
     },
     {
       "id": "ja24",
@@ -244,7 +519,18 @@
       "exact_pali_segments": 4,
       "source_receipts": 3,
       "paragraph_pinned_appearances": 5,
-      "review_note": "Literal USJ 015, not 024 or 025. Canonical Ja24 is distinct from Ja23; commentary explicitly references the preceding story. Safe excerpt avoids conflict and injury."
+      "review_note": "Literal USJ 015, not 024 or 025. Canonical Ja24 is distinct from Ja23; commentary explicitly references the preceding story. Safe excerpt avoids conflict and injury.",
+      "quality_flags": [
+        "summary_only",
+        "missing_translation",
+        "missing_illustrations",
+        "missing_graph_edges"
+      ],
+      "text_status": {
+        "si": "editorial_summary",
+        "en": "editorial_summary",
+        "pi": "exact_selected_stanza"
+      }
     },
     {
       "id": "ja25",
@@ -254,7 +540,18 @@
       "exact_pali_segments": 4,
       "source_receipts": 3,
       "paragraph_pinned_appearances": 7,
-      "review_note": "Literal USJ 025 Thirtha; canonical Ja25. Separate the ford stanza from commentary present-life meditation narrative and traditional identities. Family excerpt addresses flexible teaching, not personal meditation advice."
+      "review_note": "Literal USJ 025 Thirtha; canonical Ja25. Separate the ford stanza from commentary present-life meditation narrative and traditional identities. Family excerpt addresses flexible teaching, not personal meditation advice.",
+      "quality_flags": [
+        "summary_only",
+        "missing_translation",
+        "missing_illustrations",
+        "missing_graph_edges"
+      ],
+      "text_status": {
+        "si": "editorial_summary",
+        "en": "editorial_summary",
+        "pi": "exact_selected_stanza"
+      }
     },
     {
       "id": "ja26",
@@ -264,7 +561,18 @@
       "exact_pali_segments": 4,
       "source_receipts": 3,
       "paragraph_pinned_appearances": 9,
-      "review_note": "Literal USJ 026 Mahila muka.pdf Jathakaya; canonical Ja26. Canonical speech-and-behaviour stanza distinguished from traditional narrative. Family excerpt omits harm and is not animal handling advice."
+      "review_note": "Literal USJ 026 Mahila muka.pdf Jathakaya; canonical Ja26. Canonical speech-and-behaviour stanza distinguished from traditional narrative. Family excerpt omits harm and is not animal handling advice.",
+      "quality_flags": [
+        "summary_only",
+        "missing_translation",
+        "missing_illustrations",
+        "missing_graph_edges"
+      ],
+      "text_status": {
+        "si": "editorial_summary",
+        "en": "editorial_summary",
+        "pi": "exact_selected_stanza"
+      }
     },
     {
       "id": "ja27",
@@ -274,7 +582,18 @@
       "exact_pali_segments": 4,
       "source_receipts": 3,
       "paragraph_pinned_appearances": 9,
-      "review_note": "Literal USJ 027 Abinha Jathakaya; canonical Ja27. Separate affection stanza from commentary reunion and traditional identities. Family excerpt emphasizes friendship and is not animal health advice."
+      "review_note": "Literal USJ 027 Abinha Jathakaya; canonical Ja27. Separate affection stanza from commentary reunion and traditional identities. Family excerpt emphasizes friendship and is not animal health advice.",
+      "quality_flags": [
+        "summary_only",
+        "missing_translation",
+        "missing_illustrations",
+        "missing_graph_edges"
+      ],
+      "text_status": {
+        "si": "editorial_summary",
+        "en": "editorial_summary",
+        "pi": "exact_selected_stanza"
+      }
     },
     {
       "id": "ja28",
@@ -284,7 +603,16 @@
       "exact_pali_segments": 6,
       "source_receipts": 3,
       "paragraph_pinned_appearances": 5,
-      "review_note": "Literal USJ 028 Nani visala Jathakaya; canonical Ja28, six-line stanza. Family excerpt emphasizes respectful speech and omits wagering details; no animal-handling advice."
+      "review_note": "Literal USJ 028 Nani visala Jathakaya; canonical Ja28, six-line stanza. Family excerpt emphasizes respectful speech and omits wagering details; no animal-handling advice.",
+      "quality_flags": [
+        "partial_text",
+        "needs_manual_review"
+      ],
+      "text_status": {
+        "si": "complete_source_facsimile_provisional_unicode",
+        "en": "complete_1895_source_verified",
+        "pi": "exact_selected_complete_stanza"
+      }
     }
   ]
 }

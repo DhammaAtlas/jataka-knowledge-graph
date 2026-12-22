@@ -257,5 +257,22 @@
         "contrast_canonical_ref": "ja547:222.1"
       }
     }
-  ]
+  ],
+  "full_book_audit": {
+    "reference_story": "ja28",
+    "full_verified_stories": 0,
+    "full_english_edition": 1,
+    "complete_sinhala_facsimile": 1,
+    "sinhala_transcription_needs_manual_review": 1,
+    "summary_only_stories": 29,
+    "illustrated_scenes": 6,
+    "unique_ai_illustrations": 4,
+    "complete_english_paragraphs": 8,
+    "sinhala_source_lines": 75,
+    "canonical_pali_lines": 6,
+    "directed_commentary_links": 5,
+    "editorial_thematic_links": 2,
+    "source_scope": "Sinhala original PDF pages 137–139, printed 71–73, complete source boundaries. Unicode transcription provisional; no claim of full proofread verification.",
+    "sinhala_ocr_rows_sha256": "d980da379422806ff89adf66f63332602ffe62342c982348c0ae953fbc3a0701"
+  }
 }

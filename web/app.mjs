@@ -1,3 +1,4 @@
+import {bookIndex,validateBook,renderBook} from './puskola-book.mjs';
 import {bindVerification,filterLibrary,constellation} from './museum-model.mjs';
 import {orbitStep,projectAtlas,themesInOtherStories} from './atlas-perspective.mjs';
 import {findStories,hasFamilyReader,readLocator,shapeGraph,validateCorpus} from './model.mjs';
@@ -13,6 +14,7 @@ let lang=initial==='si'||initial==='en'?initial:(safeGet('language')==='en'?'en'
 let dark=safeGet('color','dark')!=='light', font=Number(safeGet('font','1.05'));
 if(!Number.isFinite(font)||font<.9||font>1.6)font=1.05;
 let corpus, report, verified, selected=null, character=null, theme='', fullReading=null;
+const books=new Map(); const pendingBooks=new Map();
 const familyWords={
  si:{note:'කියවීමට පෙර',partial:'පවුලේ අය සමඟ කියවීමට කෙටි කොටස',help:'මෙය කතාවේ කොටසක් පමණි. සම්පූර්ණ සාරාංශය නොවේ.',show:'සම්පූර්ණ සාරාංශය පෙන්වන්න',hide:'කෙටි කොටසට ආපසු යන්න',full:'සම්පූර්ණ සංස්කාරක සාරාංශය'},
  en:{note:'Before reading',partial:'Short excerpt for families',help:'This is only part of the story, not the complete summary.',show:'Show the full summary',hide:'Return to the short excerpt',full:'Full editorial summary'},
@@ -72,7 +74,7 @@ function catalogue(){
  const cards=result.map(story=>{
    const card=E('article',null,{class:'card'}),head=E('div');
    head.append(E('span',code(story),{class:'catalog-code'}), E('h3',(marks.has(story.id)?'★ ':'')+s(story.title)), E('p',story.title.pi,{lang:'pi-Latn',class:'quiet'}), E('p',story.themes.map(s).join(' · '),{class:'quiet'}));
-   head.append(E('span',t(verified.get(story.id).paragraph_pinned_appearances?'pinned':'storyLevel'),{class:'stamp'}));card.append(head,linkFor(story,t('read')));return card;
+   head.append(E('span',t(verified.get(story.id).paragraph_pinned_appearances?'pinned':'storyLevel'),{class:'stamp'}));head.append(E('small',story.id in bookIndex?(lang==='si'?'සම්පූර්ණ පාඨය · පිරික්සමින්':'Full text · transcription review'):(lang==='si'?'සාරාංශය පමණි':'Summary only'),{class:'quiet quality-tag'}));card.append(head,linkFor(story,t('read')));return card;
  });
  $('#cards').replaceChildren(...cards);
 }
@@ -127,6 +129,16 @@ function reader(){
  witness.append(E('p','PĀLI / SOURCES',{class:'eyebrow'}),E('h3',t('verse')),cite,E('p',t('excerptNote'),{class:'quiet'}),E('h3',t('sources')),...story.sources.map(sourceCard));
  const lanes=E('div',null,{class:'reading-lanes'});lanes.append(section,witness);
  panel.replaceChildren(heading,lanes);
+ if(bookIndex[story.id]){
+  const mount=E('div',null,{class:'book-mount'});panel.insertBefore(mount,lanes);
+  const drawBook=book=>{if(selected!==story.id||!mount.isConnected)return;mount.replaceChildren(renderBook(book,story,{lang,font,get:safeGet,set:safeSet}));atlas();};
+  if(books.has(story.id))drawBook(books.get(story.id));
+  else {
+   mount.textContent=lang==='si'?'පොත පූරණය වෙමින් පවතී…':'Loading book…';
+   if(!pendingBooks.has(story.id))pendingBooks.set(story.id,fetch('./'+bookIndex[story.id]).then(r=>{if(!r.ok)throw Error('book unavailable');return r.json();}).then(b=>{validateBook(b,story);books.set(story.id,b);return b;}).finally(()=>pendingBooks.delete(story.id)));
+   pendingBooks.get(story.id).then(drawBook).catch(()=>{if(mount.isConnected)mount.textContent=lang==='si'?'පොත ලබාගත නොහැක.':'Book unavailable; open the linked source.';});
+  }
+ }
 }
 function atlas(){
  const choice=readLocator(selected,corpus.stories)??corpus.stories[0],m=shapeGraph(choice),list=$('#graph-list');
@@ -143,6 +155,17 @@ function atlas(){
   const graph=N('svg',{viewBox:'0 0 600 370',role:'group','aria-label':t('graphTitle'),'data-atlas-view':perspective?'perspective':'flat','data-angle':String(turn)});
   if(perspective)graph.append(N('ellipse',{cx:m.origin.x,cy:m.origin.y,rx:167,ry:95,class:'atlas-orbit-ring'}));
   for(const p of display.characters){const edge=N('line',{x1:m.origin.x,y1:m.origin.y,x2:p.x,y2:p.y,class:'graph-line'+(p.id===character?' focused':'')});edge.append(N('title',{},t('appearance')));graph.append(edge);}
+  const book=books.get(choice.id);
+  if(book){
+   const defs=N('defs'),marker=N('marker',{id:'narrative-arrow',viewBox:'0 0 10 10',refX:9,refY:5,markerWidth:6,markerHeight:6,orient:'auto-start-reverse'});
+   marker.append(N('path',{d:'M 0 0 L 10 5 L 0 10 Z',fill:'#c79a51'}));defs.append(marker);graph.append(defs);
+   for(const [i,r] of book.relations.entries()){
+    const a=display.characters.find(x=>x.id===r.source),b=display.characters.find(x=>x.id===r.target);if(!a||!b)continue;
+    const dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1;
+    const edge=N('path',{d:`M ${a.x+dx/d*19} ${a.y+dy/d*19} Q ${(a.x+b.x)/2-dy/d*(17+i*3)} ${(a.y+b.y)/2+dx/d*(17+i*3)} ${b.x-dx/d*19} ${b.y-dy/d*19}`,class:'narrative-edge','marker-end':'url(#narrative-arrow)','data-narrative-relation':r.type});
+    edge.append(N('title',{},r.label[lang]+' · Chalmers ¶'+r.paragraph));graph.append(edge);
+   }
+  }
   const core=()=>graph.append(N('circle',{cx:m.origin.x,cy:m.origin.y,r:29,class:'graph-node selected'}),N('text',{x:m.origin.x,y:m.origin.y+5,class:'node-label',style:'fill:var(--deep)'},m.origin.id.toUpperCase()));
   function sceneNode(p){
    const r=Math.round(16*(p.scale??1)),focused=p.id===character;
@@ -163,6 +186,14 @@ function atlas(){
   for(const b of list.querySelectorAll('[data-character]'))b.setAttribute('aria-pressed',String(b.dataset.character===id));
   description.replaceChildren(E('p',t('appearance'),{class:'eyebrow'}),E('strong',s(c.name)),E('p',s(c.role),{class:'quiet'}),E('p',c.locator,{class:'quiet'}));
   if(c.evidence)description.append(E('p',t('pinnedParagraph')+': '+c.evidence.paragraph,{class:'quiet','data-evidence-paragraph':c.evidence.paragraph}));
+  const book=books.get(choice.id);
+  if(book){const links=E('section',null,{class:'narrative-links'});links.append(E('h4',lang==='si'?'අටුවාවේ දිශාත්මක සබැඳි':'Directed commentary links'));
+   for(const r of book.relations.filter(r=>r.source===id||r.target===id)){
+    const name=key=>s(choice.characters.find(c=>c.id===key).name);
+    const row=E('div',null,{class:'narrative-receipt'});
+    row.append(E('strong',name(r.source)+' → '+r.label[lang]+' → '+name(r.target)),E('p',r.quote,{lang:'en',class:'quiet'}),E('small','Chalmers ¶'+r.paragraph),click(lang==='si'?'කතා කොටස කියවන්න':'Read scene',()=>{safeSet(choice.id+':page',String(book.scenes.findIndex(x=>x.id===r.scene)));reader();$('#puskola-book')?.scrollIntoView({block:'start'});}));
+    links.append(row);
+   }description.append(links);}
   description.append(E('p',t('roleScope'),{class:'quiet'}),E('p',t('identityScope'),{class:'quiet'}),E('a',t('commentary')+' ↗',{href:choice.sources.find(x=>x.kind===c.source).url,target:'_blank',rel:'noopener noreferrer'}));paint();
  }
  const controls=E('div',null,{class:'buttons'});for(const p of m.characters)controls.append(click(s(p.name),()=>choose(p.id),{'aria-pressed':'false','data-character':p.id}));
@@ -195,7 +226,7 @@ function drawFilters(all){
  region.replaceChildren(toggle('pinned','onlyPinned'),toggle('animal','animals'),selectFilter('length','allLengths',[['',t('allLengths')],['short',t('short')],['long',t('long')]]),selectFilter('character','allCharacters',[['',t('allCharacters')],...chars]));
 }
 function feature(){
- const featured=readLocator('ja12',corpus.stories)??corpus.stories[0];
+ const featured=readLocator(selected,corpus.stories)??readLocator('ja12',corpus.stories)??corpus.stories[0];
  const badges=E('div',null,{class:'feature-badges'});
  for(const k of ['verifiedVerse','verifiedComment','crosswalk'])badges.append(E('span',t(k),{class:'stamp'}));
  const source=featured.sources.find(x=>x.kind==='pali');
@@ -267,7 +298,7 @@ function drawSky(featured){
 }
 function draw(){decorate();catalogue();reader();atlas();feature();}
 $('#mode').onclick=()=>{dark=!dark;safeSet('color',dark?'dark':'light');decorate();};
-$('#lang').onclick=()=>{lang=lang==='si'?'en':'si';safeSet('language',lang);const u=new URL(location.href);u.searchParams.set('lang',lang);history.replaceState({},'',u);if(corpus)draw();else decorate();};
+$('#lang').onclick=()=>{lang=lang==='si'?'en':'si';safeSet('language',lang);const u=new URL(location.href);u.searchParams.set('lang',lang);history.replaceState({},'',u);if(corpus){const y=window.scrollY;draw();requestAnimationFrame(()=>window.scrollTo(0,y));}else decorate();};
 $('#query').oninput=()=>{if(corpus)catalogue();};
 window.addEventListener('popstate',()=>{if(corpus){const v=new URL(location.href).searchParams.get('lang');if(v==='si'||v==='en')lang=v;applyUrl();draw();}});
 decorate();

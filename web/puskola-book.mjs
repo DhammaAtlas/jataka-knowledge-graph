@@ -1,0 +1,60 @@
+/** Independent source editions; narrative, canonical stanza and editorial reading remain separate. */
+export const bookIndex={ja28:'books/ja28.json'};
+export function sceneIndex(book,value){const n=Number(value);return Number.isInteger(n)&&n>=0&&n<book.scenes.length?n:0;}
+export function validateBook(book,story){
+ if(book?.schema_version!==1||book.id!==story.id||book.quality!=='full_coverage_ocr_needs_review')throw Error('Invalid reference book');
+ const en=book.scenes.flatMap(s=>s.english_paragraphs),si=book.scenes.flatMap(s=>s.sinhala_ranges.flatMap(r=>r.lines.map((_,i)=>r.pdf_page+':'+(r.start_line+i))));
+ if(en.join(',')!==Array.from({length:book.source_en.paragraphs.length},(_,i)=>i+1).join(',')||new Set(si).size!==si.length||book.verse.text!==story.verse.text)throw Error('Book scope mismatch');
+ if(book.scenes.some(s=>!s.sinhala_draft||!s.title.si||!s.title.en||!/^illustrations\/ja28\/[a-z]+\.webp$/.test(s.image)))throw Error('Incomplete scene');
+ for(const r of book.relations)if(!story.characters.some(c=>c.id===r.source)||!story.characters.some(c=>c.id===r.target)||!book.source_en.paragraphs[r.paragraph-1]?.includes(r.quote)||!book.scenes.some(s=>s.id===r.scene))throw Error('Invalid directed evidence');
+ return book;
+}
+const words={
+ si:{book:'පුස්කොළ පොත · සම්පූර්ණ කතාව',chapter:'කොටස',prev:'← පෙර පිටුව',next:'ඊළඟ පිටුව →',toc:'පටුන',bookmark:'☆ පිටු සලකුණ',marked:'★ සලකුණු කළා',day:'දිවා / රාත්‍රී',fullscreen:'පූර්ණ තිරය',source:'මුල් පිටු බලන්න ↗',original:'මුද්‍රිත පාඨයේ OCR පේළි',illustration:'AI නිර්මාණය කළ කතා දර්ශනයකි. ඓතිහාසික සාක්ෂියක් නොවේ.',canonical:'මුල් පාලි ගාථාව',meaning:'පැරණි ඉංග්‍රීසි අර්ථය (Chalmers, 1895)',note:'සංස්කාරක කියවීම',links:'සාක්ෂි සහිත දිශාත්මක සබැඳි',traditional:'අටුවාවේ සම්ප්‍රදායික සමෝධානය (ඓතිහාසික අනන්‍යතාවක් නොවේ)',find:'මේ පොත තුළ සොයන්න',translation:'1928 පැරණි සිංහල සංස්කරණය – පිරික්සමින් පවතින යුනිකෝඩ් පිටපත',english:'1895 Chalmers ඉංග්‍රීසි පරිවර්තනය',receipt:'මූලාශ්‍ර සටහන',no:'ගැළපීම් නැත',resume:'නැවත කියවීමට',scenes:'කොටස්',draft:'අක්ෂර පිරික්සීම අවශ්‍යයි'},
+ en:{book:'Puskola Potha · Full narrative',chapter:'Scene',prev:'← Previous page',next:'Next page →',toc:'Contents',bookmark:'☆ Bookmark page',marked:'★ Bookmarked',day:'Day / night',fullscreen:'Full screen',source:'Open original pages ↗',original:'Printed source OCR lines',illustration:'AI-generated narrative illustration, not historical evidence.',canonical:'Canonical Pāli stanza',meaning:'Historical English rendering (Chalmers, 1895)',note:'Editorial reading',links:'Evidence-linked directed relationships',traditional:'Traditional commentary identification (not historical identity)',find:'Search within this book',translation:'1928 Sinhala edition – provisional Unicode transcription',english:'Complete 1895 Chalmers English translation',receipt:'Source receipt',no:'No matches',resume:'Resume reading',scenes:'scenes',draft:'Proofreading required'}
+};
+export function renderBook(book,story,{lang,font,get,set,onScene}){
+ const w=words[lang],e=(tag,text,attrs={})=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;for(const [k,v]of Object.entries(attrs))n.setAttribute(k,v);return n;};
+ const button=(text,fn,attrs={})=>{const b=e('button',text,{type:'button',...attrs});b.onclick=fn;return b;};
+ const link=(text,url)=>e('a',text,{href:url,target:'_blank',rel:'noopener noreferrer'});
+ const key=book.id+':page',themeKey=book.id+':paper',markKey=book.id+':bookmark';
+ let active=sceneIndex(book,get(key,'0')),night=get(themeKey,'day')==='night';
+ const root=e('section',null,{class:'puskola-book',id:'puskola-book','aria-label':w.book,tabindex:'0'});
+ const mast=e('div',null,{class:'puskola-mast'}),nav=e('div',null,{class:'puskola-controls'}),spread=e('div',null,{class:'puskola-spread'}),footer=e('div',null,{class:'puskola-footer'}),find=e('input',null,{type:'search',placeholder:w.find,'aria-label':w.find}),results=e('div',null,{class:'puskola-results','aria-live':'polite'}),toc=e('select',null,{'aria-label':w.toc}),scroll=e('div',null,{class:'puskola-text',tabindex:'0'});
+ book.scenes.forEach((s,i)=>toc.append(e('option',(i+1)+' · '+s.title[lang],{value:i})));
+ const previous=button(w.prev,()=>go(active-1)),next=button(w.next,()=>go(active+1)),mark=button(w.bookmark,()=>{set(markKey,get(markKey,'')===String(active)?'':String(active));paintMark();}),theme=button(w.day,()=>{night=!night;set(themeKey,night?'night':'day');root.dataset.paper=night?'night':'day';theme.setAttribute('aria-pressed',String(night));},{'aria-pressed':String(night)}),full=button(w.fullscreen,async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await root.requestFullscreen();}catch{root.classList.toggle('expanded');}});
+ const counter=e('span',null,{class:'puskola-counter','aria-live':'polite'}),progress=e('progress',null,{max:book.scenes.length,'aria-label':w.resume});
+ const visual=e('figure',null,{class:'puskola-visual'});spread.append(visual,scroll);
+ mast.append(e('div',null,{class:'puskola-ornament','aria-hidden':'true'}),e('h3',w.book),e('p',story.title[lang],{class:'puskola-title'}),e('p',book.quality_note[lang],{class:'puskola-status',role:'note'}),e('p',book.variant_note[lang],{class:'edition-note'}));
+ nav.append(toc,mark,theme,full,find,results);
+ footer.append(previous,counter,progress,next);
+ root.append(mast,nav,spread,footer);
+ root.dataset.paper=night?'night':'day';
+ const scrollKey=()=>book.id+':scroll:'+active+':'+lang;
+ scroll.addEventListener('scroll',()=>set(scrollKey(),String(scroll.scrollTop)));
+ function paintMark(){const marked=get(markKey,'')===String(active);mark.textContent=marked?w.marked:w.bookmark;mark.setAttribute('aria-pressed',String(marked));}
+ function go(n){if(n<0||n>=book.scenes.length)return;active=n;set(key,String(active));paint();onScene?.(n);}
+ function paint(){
+  const scene=book.scenes[active];root.dataset.scene=scene.id;toc.value=String(active);previous.disabled=active===0;next.disabled=active===book.scenes.length-1;
+  counter.textContent=w.chapter+' '+(active+1)+' / '+book.scenes.length;progress.value=active+1;paintMark();
+  const img=e('img',null,{src:'./'+scene.image,alt:scene.title[lang],loading:active===0?'eager':'lazy',decoding:'async',width:'629',height:'615'});visual.replaceChildren(img,e('figcaption',w.illustration));
+  const title=e('h4',scene.title[lang]);scroll.replaceChildren(e('p',w.chapter+' '+(active+1),{class:'puskola-overline'}),title,e('p',lang==='si'?w.translation:w.english,{class:'puskola-edition'}));
+  const paragraphs=lang==='si'?[scene.sinhala_draft]:scene.english_paragraphs.map(n=>book.source_en.paragraphs[n-1]);
+  for(const p of paragraphs)scroll.append(e('p',p,{class:'puskola-paragraph',lang}));
+  if(scene.id==='teaching'){
+   scroll.append(e('h5',w.canonical),e('pre',book.verse.text,{lang:'pi-Latn',class:'puskola-verse'}),e('p',book.verse.ref+'–1.6',{class:'puskola-edition'}),e('h5',w.meaning),e('p',book.source_en.paragraphs[6],{lang:'en'}),link('Pāli ↗',story.sources[0].url));
+  }
+  if(scene.id==='identification'){scroll.append(e('h5',w.traditional));for(const id of book.identifications){const figure=story.characters.find(c=>c.id===id.figure);scroll.append(e('p',figure.name[lang]+' → '+id.identified_as[lang]));}scroll.append(e('h5',w.note),e('p',book.editorial[lang]));}
+  if(book.relations.some(r=>r.scene===scene.id)){const d=e('details');d.append(e('summary',w.links));for(const r of book.relations.filter(r=>r.scene===scene.id)){const name=id=>story.characters.find(c=>c.id===id).name[lang];d.append(e('p',name(r.source)+' → '+r.label[lang]+' → '+name(r.target)),e('p',r.quote,{lang:'en',class:'puskola-evidence'}),e('small','Chalmers ¶'+r.paragraph));}scroll.append(d);}
+  const source=e('details');source.append(e('summary',w.receipt),e('p','1928 · '+scene.sinhala_ranges.map(r=>'p. '+r.print_page+' / PDF '+r.pdf_page+' · '+r.start_line+'–'+r.end_line).join('; ')),link(w.source,book.source_si.url),e('p','Chalmers 1895 · ¶'+scene.english_paragraphs.join(', ')),link('Chalmers ↗',book.source_en.url),e('p',w.draft,{class:'puskola-edition'}));
+  const raw=e('details');raw.append(e('summary',w.original));for(const r of scene.sinhala_ranges)raw.append(e('pre',r.lines.join('\n'),{lang:'si',class:'puskola-ocr'}));source.append(raw);
+  const fac=e('details');fac.append(e('summary',lang==='si'?'පැරණි මුද්‍රිත පිටු':'Original printed facsimiles'));
+  for(const r of scene.sinhala_ranges){const f=book.source_si.facsimiles.find(x=>x.pdf_page===r.pdf_page);if(f){fac.append(e('p','1928 · p. '+f.print_page),e('img',null,{src:'./'+f.path,alt:'1928 · p. '+f.print_page,loading:'lazy',class:'puskola-facsimile'}));}}
+  source.append(fac);scroll.append(source);
+  if(scene.id==='teaching'){const related=e('details');related.append(e('summary',lang==='si'?'සංස්කාරක තේමා සබැඳි · ත්‍රිපිටකය':'Editorial thematic links · Tipiṭaka'));for(const rel of book.related){related.append(e('p',rel.ref+' · '+rel.label[lang]),link('Pāli ↗',rel.source_pali),document.createTextNode(' · '),link('සිංහල ↗',rel.source_sinhala));}scroll.append(related);}
+  requestAnimationFrame(()=>{scroll.scrollTop=Number(get(scrollKey(),'0'))||0;});
+ }
+ toc.onchange=()=>go(Number(toc.value));root.addEventListener('keydown',ev=>{if(['INPUT','SELECT','BUTTON','A','TEXTAREA'].includes(ev.target.tagName))return;if(ev.key==='ArrowLeft'){ev.preventDefault();go(active-1);}else if(ev.key==='ArrowRight'){ev.preventDefault();go(active+1);}});
+ find.oninput=()=>{const q=find.value.trim().toLocaleLowerCase();results.replaceChildren();if(!q)return;const matches=book.scenes.map((s,i)=>[s,i]).filter(([s])=>[s.sinhala_draft,s.title.si,s.title.en,...s.english_paragraphs.map(p=>book.source_en.paragraphs[p-1])].some(x=>x.toLocaleLowerCase().includes(q)));if(!matches.length)results.append(e('span',w.no));for(const [s,i]of matches)results.append(button(s.title[lang],()=>{go(i);find.value='';results.replaceChildren();}));};
+ paint();return root;
+}

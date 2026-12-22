@@ -1,3 +1,4 @@
+import {auditReferenceBook} from './puskola-audit.mjs';
 import {cp,readFile,rm,mkdir} from 'node:fs/promises';
 import {validateCorpus} from '../web/model.mjs';
 import {bindVerification} from '../web/museum-model.mjs';
@@ -7,6 +8,7 @@ const out=new URL('dist/',root);
 await rm(out,{recursive:true,force:true});await mkdir(out);
 await cp(new URL('web/',root),out,{recursive:true});
 const report=new URL('graph/verification_report.json',root);
-bindVerification(corpus,JSON.parse(await readFile(report,'utf8')));
+const checked=JSON.parse(await readFile(report,'utf8'));bindVerification(corpus,checked);
+const reference=await auditReferenceBook(corpus);if(JSON.stringify(reference)!==JSON.stringify(checked.full_book_audit))throw Error('Reference-book audit mismatch');
 await cp(report,new URL('verification_report.json',out));
 console.log('Verified build: '+corpus.stories.length+' stories; self-contained static assets.');
