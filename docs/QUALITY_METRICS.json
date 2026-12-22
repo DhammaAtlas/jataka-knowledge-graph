@@ -68,17 +68,21 @@
     "stages": [
       {
         "id": "verify_1_line",
-        "status": "local_prototype_next_release"
+        "status": "verified_main_and_live_release",
+        "commit": "07f8be6a774978bf2e1773814d8d033079754a82",
+        "pr": 6,
+        "site_version": 37
       },
       {
         "id": "samsara_thread",
-        "status": "local_prototype_after_stage_1"
+        "status": "local_prototype_next_eligible_release"
       },
       {
         "id": "mcp",
         "status": "pending_after_stage_2"
       }
-    ]
+    ],
+    "next_stage": "samsara_thread"
   },
   "source_review_preparation": {
     "policy": "Research-only visual comparison, separate from the generated verification report and public reader. No promotion from provisional OCR support.",
@@ -153,6 +157,53 @@
       "source_rows_inspected": 407,
       "certified_transcription_rows": 0,
       "paragraph_pinned_appearances": 134
+    }
+  },
+  "stage_1_release": {
+    "commit": "07f8be6a774978bf2e1773814d8d033079754a82",
+    "tree": "b4e32229879f3a599c6e6dab4a168d9ba0ac72de",
+    "pr": 6,
+    "tests_passed": 87,
+    "feature_ci": 51172065914,
+    "pr_ci": 51172122466,
+    "main_ci": 51172507828,
+    "pages_ci": 51172507794,
+    "pages_verified_urls": 36,
+    "site_version": 37,
+    "site_source": "566c946512fcb90d3062702c9a8e2f65246c2a2c",
+    "site_deployment": "appgdep_6b2ae9e29054819183f30e98d12a0abc",
+    "site_version_id": "appgprj_6b28e49e6fec8191976c976419363f86~appgver_f28297da11e88191aa4cdda78d6540cd",
+    "site_verified_urls": 36,
+    "site_byte_exact_urls": 34,
+    "site_html_hosting_script_normalizations": 2,
+    "static_asset_manifest_sha256": "1f8ac32509d36ccf99210750a4ea72a1705aad6be3c8a820dd01cc807fe41823",
+    "verification_report_sha256": "af2babb1fb8aaf43136959f8dfd0d661d72261286d2959b8a7309dfed47a79d0",
+    "proofreading_module_sha256": "9e21fe7db9a8581024999d4b6afeae8dc5552b83785c91f86c5b8ed772392577",
+    "published_unresolved_rows": 4,
+    "source_data_changed": false,
+    "ocr_uncertainty_changed": false,
+    "paragraph_pinned_appearances": 134,
+    "source_review_rows_preserved": 407,
+    "certified_transcription_rows": 0,
+    "native_modal_tests": {
+      "desktop_width": 1440,
+      "mobile_width": 390,
+      "minimum_day_contrast": 15.848,
+      "minimum_night_contrast": 13.429,
+      "languages": [
+        "si",
+        "en"
+      ],
+      "exact_issue_draft_metadata": true,
+      "keyboard_escape_and_focus_restore": true,
+      "issue_submitted": false
+    },
+    "live_modal_test": {
+      "story": "ja28",
+      "line_ref": "138:13",
+      "scene": 3,
+      "pinned_facsimile_and_exact_issue_metadata": true,
+      "issue_submitted": false
     }
   }
 }

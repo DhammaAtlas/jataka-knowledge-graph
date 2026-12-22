@@ -12,7 +12,7 @@ Tipiṭaka Reference (READ-ONLY — DO NOT MODIFY): https://github.com/chamarair
 
 ---
 
-## STAGE 1 (NEXT RUN) — "VERIFY 1 LINE" COMMUNITY OCR PROOFREADING MODAL
+## STAGE 1 (VERIFIED RELEASE) — "VERIFY 1 LINE" COMMUNITY OCR PROOFREADING MODAL
 Branch: `feat/verify-1-line-ocr`
 1. Inside `web/puskola-book.mjs`, add a subtle inline button on every flagged uncertain Sinhala line (`sinhala_unresolved_lines` in JA28, and upcoming JA1/JA3 OCR rows):
    - Sinhala: `මෙම පේළිය සත්‍යාපනය කරන්න` | English: `Verify this line`
@@ -24,7 +24,7 @@ Branch: `feat/verify-1-line-ocr`
 
 ---
 
-## STAGE 2 (FOLLOWING RUN) — "SAṂSĀRA THREAD" (3D FLY-THROUGH ACROSS VERIFIED LIVES)
+## STAGE 2 (NEXT ELIGIBLE HOURLY RUN) — "SAṂSĀRA THREAD" (3D FLY-THROUGH ACROSS VERIFIED LIVES)
 Branch: `feat/samsara-thread-flythrough`
 1. Upgrade `web/hero-constellation.mjs` with a **`භව චාරිකාව / Fly Across Lives`** mode:
    - Provide a character selector listing figures with multiple verified commentary appearances (e.g., Bodhisatta, Devadatta, Brahmadatta, Ānanda).
@@ -57,11 +57,11 @@ Build a public, read-only, keyless **Model Context Protocol (MCP)** server insid
 3. Open PR -> confirm CI passes -> merge to `main` -> deploy to both GitHub Pages and the ChatGPT Site -> report back with live links, test counts, and next scheduled stage.
 
 
-## Current status (22 December 2026, 20:18 UK)
-- Latest UI fixes are on main and both live sites at exact commit `41d4c4d5bd99f6dcd2a7fe384e3daa4a2c6dbaa9` (PR #4), 79 tests and full CI green. Review the [full review pack](FULL_UI_UX_REVIEW_PACK.md).
-- Stage 1 Verify 1 Line: candidate on verified source-review docs main `b3dd195`. 87 unit tests and static build passed; exact source audit and all three native Chromium suites passed against identical source/code at `d73f032`. Current next hourly stage; not merged or live. Stage 2 Saṃsāra Thread: prepared and tested locally only; must follow a fully verified Stage 1 release. Stage 3 MCP: not implemented.
-- No stage is merged or live. Existing hourly :15 schedule continues; new story ingestion remains paused until the 30-story full-book quality gate is satisfied.
-- Source-complete provisional reader: JA28 only; four unresolved Sinhala readings; all other verified story identities remain summary-only.
+## Current status (22 December 2026, 21:21 UK)
+- Latest exact release on main and both live sites: [07f8be6](https://github.com/DhammaAtlas/jataka-knowledge-graph/commit/07f8be6a774978bf2e1773814d8d033079754a82) ([PR #6](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/6)), ChatGPT Site v37 and GitHub Pages. 87 unit tests, exact source audit, static build, native Chromium and exact CI gates passed; Pages 36/36 byte-exact, Site 36/36 verified (34 byte-exact; two HTML byte-identical after removing only the observed Cloudflare hosting challenge script).
+- Stage 1 complete. Existing four JA28 uncertain rows retain their flags; user-controlled GitHub Issue draft, human and CI review mandatory. Actual live modal 138:13 and exact URL verified; no issue submitted.
+- Stage 2 Saṃsāra Thread: next eligible hourly :15 run (22:15 UK planned), locally staged only. Independent feature/PR/main CI and both live gates required. Stage 3 MCP remains subsequent.
+- Existing hourly schedule unchanged; new story ingestion paused until existing 30-story full-book quality gate. All 407 JA1/JA3 source-audit rows and 134 commentary pins preserved; JA28 only provisional source-complete reader with four unresolved lines.
 
 ## Previous roadmap (historical)
 # Scope and next priorities
