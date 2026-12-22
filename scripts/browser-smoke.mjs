@@ -72,7 +72,7 @@ assert.ok(await evalJS("document.querySelector('.atlas-themes a')?.href.includes
 await evalJS("document.querySelector('.atlas-toolbar > button').click()");
 assert.equal(await evalJS("document.querySelector('#graph svg').dataset.atlasView"),'flat');
 await evalJS("document.querySelector('#mode').click()");
-assert.equal(await evalJS("document.documentElement.dataset.color"),'dark');
+assert.equal(await evalJS("document.documentElement.dataset.color"),'light');
 await command('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});
 await command('Page.navigate',{url:new URL('?story=ja12&lang=si',origin).href});
 await wait("document.querySelector('#reader blockquote small')?.textContent==='ja12:1.1'");

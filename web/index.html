@@ -9,25 +9,24 @@
   <link rel="stylesheet" href="./style.css">
   <link rel="stylesheet" href="./hero.css">
   <script type="module" src="./app.mjs"></script>
+  <link rel="stylesheet" href="./desk.css">
 </head>
 <body>
   <a class="skip" href="#content" data-text="skip">ප්‍රධාන අන්තර්ගතයට</a>
   <header class="mast">
-    <a class="brand" href="./" aria-label="Jātaka Cosmos"><span class="seal" aria-hidden="true">❖</span><span>Jātaka Cosmos <small>පන්සිය පනස් ජාතක කතා</small></span></a>
+    <a class="brand" href="./" aria-label="Jātaka Cosmos"><span class="seal" aria-hidden="true">☸</span><span id="site-name"></span></a>
     <nav class="views" aria-label="Explore"><a href="#library" data-text="library">කතා එකතුව</a><a href="#connections" data-text="connections">චරිත සිතියම</a><a href="#virtues" data-text="virtues">පාරමී ගවේෂකය</a><a href="#astrolabe" data-text="knowledge">දත්ත ග්‍රාෆ්</a><a id="family-nav" href="#reader" data-text="familyMode">පවුලේ මාදිලිය</a></nav>
-    <div class="options"><a href="#query" data-text="searchShort">සොයන්න</a><button id="lang" type="button" lang="en">English</button><button id="view-mode" type="button" aria-pressed="false"></button><button id="mode" type="button">◐</button></div>
+    <div class="options"><a href="#query" data-text="searchShort">සොයන්න</a><button id="lang" type="button" lang="en">English</button><button id="view-mode" type="button" aria-pressed="false"></button><button id="saved" type="button">☆</button><button id="mode" type="button">◐</button></div>
   </header>
   <main id="content">
-    <section class="hero" aria-labelledby="hero-title">
+    <div id="totals"></div><section class="hero" aria-labelledby="hero-title">
       <article class="manuscript">
-        <span class="manuscript-rule" aria-hidden="true">◆ ───── ❖ ───── ◆</span>
-        <p class="eyebrow" data-text="kicker">කතා · චරිත · මූලාශ්‍ර</p>
-        <h1 id="hero-title" data-text="museumTitle">ජාතක කතා</h1>
-        <span class="wordmark" lang="en">JĀTAKA COSMOS</span>
         <div id="featured"></div>
       </article>
       <section id="astrolabe" class="astrolabe" aria-label="Astrolabe"></section>
     </section>
+    <section id="rail"></section>
+    <dialog id="volume"></dialog>
     <section id="reader" class="content-section reader" hidden tabindex="-1"></section>
     <div id="status" class="readiness" aria-live="polite"></div>
     <section id="library" class="content-section">

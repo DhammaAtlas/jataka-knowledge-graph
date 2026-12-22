@@ -25,6 +25,6 @@ test('HTML label layout prioritizes active, skips rear stars and avoids collisio
  for(const a of placed){assert.ok(a.x>=6&&a.y>=6&&a.x+a.w<=334&&a.y+a.h<=218);for(const b of placed.filter(b=>b!==a))assert.ok(a.x+a.w<=b.x||b.x+b.w<=a.x||a.y+a.h<=b.y||b.y+b.h<=a.y);}
  assert.ok(layoutLabels([{...items[0],x:900,y:-100}],340,270)[0].active);
 });
-test('projected titles use exact catalogue JA identifier and selected language',()=>{
- const story=corpus.stories[0];assert.equal(localizedStoryLabel(story,'si'),story.id.toUpperCase()+' · '+story.title.si);assert.equal(localizedStoryLabel(story,'en'),story.id.toUpperCase()+' · '+story.title.en);
+test('projected titles use edition-appropriate catalogue identifier and selected language',()=>{
+ const story=corpus.stories[0];assert.equal(localizedStoryLabel(story,'si'),'අංක 001'+' · '+story.title.si);assert.equal(localizedStoryLabel(story,'en'),story.id.toUpperCase()+' · '+story.title.en);
 });

@@ -33,15 +33,18 @@ export function layoutLabels(items,width,height,{limit=8,padding=6,reserve=52}={
  }
  return placed;
 }
-export function localizedStoryLabel(story,lang){return story.id.toUpperCase()+' · '+(story.title[lang]??story.title.en);}
-export async function mountCosmos(host,{stories,featured,lang,onOpen,onHover,onFailure,showStories=true,showVirtues=true,zoom=1,thread=null}){
+export function localizedStoryLabel(story,lang){return (lang==='si'?'අංක '+String(story.sinhalaNumber).padStart(3,'0'):story.id.toUpperCase())+' · '+(story.title[lang]??story.title.en);}
+export async function mountCosmos(host,{slots=[],onQueued,onPreview,stories,featured,lang,onOpen,onHover,onFailure,showStories=true,showVirtues=true,zoom=1,thread=null}){
  const destroyers=[];let destroyed=false,renderer,group,animation,resize,visibility,THREE,visible=true;
  const shutdown=()=>{if(destroyed)return;destroyed=true;cancelAnimationFrame(animation);resize?.disconnect();visibility?.disconnect();for(const f of destroyers)f();if(group)group.traverse(o=>{o.geometry?.dispose();if(o.material){for(const m of [].concat(o.material)){m.map?.dispose();m.dispose();}}});renderer?.dispose();renderer?.forceContextLoss();};
  const fail=()=>{shutdown();if(host.isConnected)onFailure?.();};
  try{
   THREE=await import('./vendor/three/three.module.min.js');
   if(!host.isConnected)return shutdown;
-  renderer=new THREE.WebGLRenderer({alpha:true,antialias:true,powerPreference:'low-power'});
+  const surface=document.createElement('canvas');
+  const context=surface.getContext('webgl2',{alpha:true,antialias:true,powerPreference:'low-power'});
+  if(!context){fail();return shutdown;}
+  renderer=new THREE.WebGLRenderer({canvas:surface,context,alpha:true,antialias:true});
   renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.8));renderer.setClearColor(0x201510,0);
   renderer.outputColorSpace=THREE.SRGBColorSpace;
   const canvas=renderer.domElement;canvas.className='cosmos-canvas';canvas.setAttribute('aria-hidden','true');host.prepend(canvas);
@@ -74,7 +77,7 @@ export async function mountCosmos(host,{stories,featured,lang,onOpen,onHover,onF
   if(showVirtues){
    const sets=[...themes.values()];for(let i=0;i<sets.length;i++){
     const a=2*Math.PI*i/sets.length, radius=1.55, centre=new THREE.Vector3(Math.cos(a)*radius,Math.sin(a)*radius*.62,Math.cos(a*1.7)*.72);
-    const vertex=new THREE.Mesh(new THREE.SphereGeometry(.044,12,12),new THREE.MeshBasicMaterial({color:0x7fb8a5}));vertex.position.copy(centre);group.add(vertex);addLabel(vertex,sets[i].theme.id,sets[i].theme[lang]??sets[i].theme.en,'virtue');
+    const vertex=new THREE.Mesh(new THREE.SphereGeometry(.044,12,12),new THREE.MeshBasicMaterial({color:0xcd9e56}));vertex.position.copy(centre);group.add(vertex);addLabel(vertex,sets[i].theme.id,sets[i].theme[lang]??sets[i].theme.en,'virtue');
     // Only show actual story/theme membership arcs, derived from the data.
     for(const item of sets[i].members){if(!showStories&&item.story.id!==featured.id)continue;
      const endpoint=new THREE.Vector3(item.x,item.y,item.z),mid=centre.clone().add(endpoint).multiplyScalar(.54);
@@ -88,11 +91,15 @@ export async function mountCosmos(host,{stories,featured,lang,onOpen,onHover,onF
    const ring=new THREE.Line(new THREE.BufferGeometry().setFromPoints(ringPoints),new THREE.LineBasicMaterial({color:0xb58a4c,transparent:true,opacity:.32}));
    ring.rotation.set(.36+j*1.09,-.21+j*.65,j*.33);group.add(ring);
   }
-  let seed=143;const rand=()=>((seed=Math.imul(seed,1664525)+1013904223|0)>>>0)/4294967296;
-  const background=[];for(let i=0;i<230;i++){background.push((rand()-.5)*15,(rand()-.5)*9,-3.5-rand()*6);}
-  const particles=new THREE.BufferGeometry();particles.setAttribute('position',new THREE.Float32BufferAttribute(background,3));
-  const stars=new THREE.Points(particles,new THREE.PointsMaterial({color:0xe3c492,size:.022,transparent:true,opacity:.73}));scene.add(stars);
-  destroyers.push(()=>{particles.dispose();stars.material.dispose();geometry.dispose();featuredGeometry.dispose();haloTex.dispose();haloMaterial.dispose();});
+  // Keep numbered catalogue slots separate from attested story objects.
+  const pending=slots.filter(slot=>!slot.story);
+  const cloud=storyPositions(pending.map(slot=>({id:String(slot.number)})));
+  const points=new THREE.BufferGeometry().setFromPoints(cloud.map(p=>new THREE.Vector3(-p.z,p.y,p.x)));
+  const stars=new THREE.Points(points,new THREE.PointsMaterial({color:0xe3ae65,size:.033,transparent:true,opacity:.64}));
+  group.add(stars);
+  host.dataset.queuedCount=String(pending.length);
+  host.dataset.catalogueCount=String(pending.length+positions.length);
+  destroyers.push(()=>{geometry.dispose();featuredGeometry.dispose();haloTex.dispose();haloMaterial.dispose();});
   const mq=matchMedia('(prefers-reduced-motion: reduce)');
   function setThread(state){
    activeThread=state;
@@ -112,13 +119,17 @@ export async function mountCosmos(host,{stories,featured,lang,onOpen,onHover,onF
   // Invisible enlarged hit spheres remain limited to actual story positions.
   const hitGeometry=new THREE.SphereGeometry(.15,10,10),hitMaterial=new THREE.MeshBasicMaterial({visible:false});
   const hits=storyMesh.map(mesh=>{const hit=new THREE.Mesh(hitGeometry,hitMaterial);hit.position.copy(mesh.position);hit.userData.story=mesh.userData.story;group.add(hit);return hit;});
-  const hit=(ev)=>{const rect=canvas.getBoundingClientRect();pointer.set((ev.clientX-rect.left)/rect.width*2-1,-(ev.clientY-rect.top)/rect.height*2+1);ray.setFromCamera(pointer,camera);return ray.intersectObjects(hits,false)[0]?.object.userData.story;};
+  const hit=(ev)=>{const rect=canvas.getBoundingClientRect();pointer.set((ev.clientX-rect.left)/rect.width*2-1,-(ev.clientY-rect.top)/rect.height*2+1);ray.setFromCamera(pointer,camera);const indexed=ray.intersectObjects(hits,false)[0];
+   if(indexed)return indexed.object.userData.story;
+   ray.params.Points.threshold=.068;
+   const match=ray.intersectObject(stars,false)[0];
+   return match?pending[match.index]:null;};
   function move(e){const rect=canvas.getBoundingClientRect();mouseX=(e.clientX-rect.left)/rect.width-.5;mouseY=(e.clientY-rect.top)/rect.height-.5;
    if(down&&Math.hypot(e.clientX-down.x,e.clientY-down.y)>8){dragged=true;if(!activeThread){group.rotation.y+=(e.clientX-down.lastX)*.007;group.rotation.x+=(e.clientY-down.lastY)*.007;}down.lastX=e.clientX;down.lastY=e.clientY;}
-   const story=hit(e);canvas.style.cursor=story?'pointer':down?'grabbing':'grab';onHover?.(story??null);
+   const story=hit(e);canvas.style.cursor=story?'pointer':down?'grabbing':'grab';if(story?.metadata)onPreview?.(story);else onHover?.(story??null);
   }
   function press(e){down={x:e.clientX,y:e.clientY,lastX:e.clientX,lastY:e.clientY};dragged=false;canvas.setPointerCapture?.(e.pointerId);}
-  function up(e){const story=!dragged&&hit(e);down=null;if(story)onOpen(story.id);}
+  function up(e){const story=!dragged&&hit(e);down=null;if(story?.metadata)onQueued?.(story);else if(story)onOpen(story.id);}
   function leave(){mouseX=mouseY=0;onHover?.(null);}
   function lost(e){e.preventDefault();fail();}
   canvas.addEventListener('pointermove',move);canvas.addEventListener('pointerdown',press);canvas.addEventListener('pointerup',up);canvas.addEventListener('pointercancel',leave);canvas.addEventListener('pointerleave',leave);canvas.addEventListener('webglcontextlost',lost,{once:true});
@@ -130,7 +141,7 @@ export async function mountCosmos(host,{stories,featured,lang,onOpen,onHover,onF
    const reserve=Math.max(44,host.querySelector('.cosmos-hover')?.offsetHeight+22||44);
    group.updateMatrixWorld(true);camera.updateMatrixWorld(true);
    const candidates=labelEntries.map(q=>{q.object.getWorldPosition(world);projected.copy(world).project(camera);const measured=q.el.getBoundingClientRect();return {...q,x:(projected.x+1)*width/2,y:(1-projected.y)*height/2,depth:activeThread?world.dot(camera.position.clone().normalize()):world.z,width:Math.ceil(measured.width),height:Math.ceil(measured.height)};});
-   const placed=layoutLabels(candidates,width,height,{limit:zoom>1?10:8,padding:6,reserve}),byId=new Map(placed.map(p=>[p.id,p]));
+   const placed=layoutLabels(candidates,width,height,{limit:8,padding:6,reserve}),byId=new Map(placed.map(p=>[p.id,p]));
    for(const q of labelEntries){const p=byId.get(q.id);q.el.style.visibility=p?'visible':'hidden';q.el.tabIndex=p&&q.kind==='story'?0:-1;if(p){q.el.style.left=p.x+'px';q.el.style.top=p.y+'px';q.el.style.opacity=String(q.active?1:Math.max(.78,Math.min(1,.84+p.depth*.065)));}}
    // Browsers may wrap a fallback font differently while webfonts load. Read
    // the actual post-placement DOM boxes in priority order, and fail closed

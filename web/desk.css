@@ -1,0 +1,72 @@
+@font-face{font-family:Abhaya;src:url(fonts/abhaya.woff2) format('woff2');font-weight:700;font-display:swap}
+:root[data-color=dark]{--deep:#1b130e;--ground:#241a13;--surface-card:#302016;--text-primary:#f5ecd8;--text-secondary:#e2cba9}
+:root{--lacquer:#7a241c;--ochre:#c89b4b;--paper:#f4ebd7;--palm:#e8d7b7;--carbon:#231a14}
+.mast{max-width:100%;padding:.65rem 2%;gap:1rem;background:var(--ground);align-items:center;justify-content:space-between}
+.mast .brand,.mast .views a,.mast .options a{color:var(--ink)}
+.mast .brand{font:700 1.28rem/1.3 Abhaya,Georgia,serif}
+.mast .brand small{font:400 .68rem/1.55 "Noto Sans Sinhala",sans-serif}
+.mast .seal{font:2.6rem/1 serif;background:none;border:none;box-shadow:none;color:var(--gold)}
+.mast .views{gap:1.12rem;font-size:.84rem}
+.mast .options{gap:.5rem;font-size:.8rem}
+.mast button{background:var(--panel);color:var(--ink);padding:.55rem .65rem}
+#totals{padding:.36rem 2%;text-align:right;background:var(--ground);color:var(--gold);font-size:.74rem;border-bottom:1px solid var(--line)}
+main .hero{max-width:102rem;margin:auto;padding:0;gap:0}
+.hero .manuscript,.hero .astrolabe{border:0;border-radius:0;padding:0;box-shadow:none}
+.hero .manuscript{background:var(--ground);align-self:stretch}
+.hero .featured-book-row{display:block}
+.hero .book-cover-shell{display:block;width:100%;max-width:none;position:relative;margin:0;perspective:none;padding:0}
+.hero .hero-book-cover{width:100%;aspect-ratio:2;max-width:none;display:block;background:#402415 url(kamba.webp) center/cover;transform:none!important;box-shadow:none;padding:0;border:0;border-radius:0;container-type:inline-size}
+.hero .book-cover-pages,.hero .book-cover-spine,.hero .book-cover-corner,.hero .cover-art,.hero .cover-ornament{display:none}
+.hero .book-cover-front,.hero .hero-book-cover:hover .book-cover-front{position:absolute;inset:54% auto auto 6%;width:43%;height:18%;padding:0;display:flex;flex-flow:row wrap;justify-content:center;align-content:center;gap:0 1cqw;color:#24150b;background:none;border:none;box-shadow:none;transform:rotate(-6deg)!important}
+.hero .book-cover-front :is(small,strong){font:700 2.1cqw/1.42 Abhaya,Georgia,serif;letter-spacing:0;color:#23150b;background-color:#e8bc7f;margin:0;padding:0 .16em}
+.hero .book-cover-front strong{font-size:2.6cqw;max-width:100%;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.hero .hero-cover-note{position:absolute;bottom:3%;right:2%;background:#241a13;color:#f5ecd8;font-size:.66rem;padding:.15rem .45rem;margin:0;pointer-events:none}
+.hero #featured{padding-bottom:1.05rem}
+.hero .featured-info,.hero .manuscript-actions{--surface-card:var(--paper);--text-primary:#231a14;--text-secondary:#4e3525;--btn-outline-text:var(--lacquer);--btn-outline-border:#946437;--muted:#503521;--gold:var(--lacquer);--ink:#231a14;background:var(--paper);color:#231a14;margin:0 auto;width:90%;padding:.85rem 1.35rem 0;border-radius:9px 9px 0 0;line-height:1.65}
+.hero .featured-info h1{font:700 1.36rem/1.25 Abhaya,Georgia,serif;margin:0 0 .28rem}
+.hero .featured-info .feature-kicker,.hero .featured-info h2{display:inline;font:700 1.18rem/1.4 Abhaya,Georgia,serif}
+.hero .featured-info h2:before{content:' — '}
+.hero .featured-info .pali-name{display:none}
+.hero .feature-badges{margin:.36rem 0}
+.hero .featured-info .stamp{background:#e8d7b7;color:#472414;font-size:.7rem;border:none;border-radius:1rem;padding:.18rem .5rem}
+.hero .featured-info .feature-summary-label{font:600 .69rem/1.6 "Noto Sans Sinhala",sans-serif}
+.hero .featured-info .featured-summary{display:inline;font-size:.84rem;color:#231a14;line-height:1.8}
+.hero .featured-summary:before{content:' · '}
+.hero .verse-sample{font:italic 1rem/1.45 Georgia,serif;color:#542919;margin:.4rem 0 0}
+.hero .manuscript-actions{border-radius:0 0 9px 9px;padding:.5rem 1.35rem;gap:.45rem;font-size:.8rem}
+.hero .manuscript-actions .primary{background:#7a241c;color:#fff8ef}
+.hero .hero-preview-nav{border-top:1px solid #c6a477;padding-top:.35rem;margin:0}
+.hero .hero-preview-nav button{border:0!important;padding:.3rem .1rem}
+.hero .astrolabe{background:#241a13;padding:1rem;min-width:0}
+.hero .cosmos-host{height:clamp(350px,35vw,540px);border:0;background:radial-gradient(ellipse at center,#594128,#241a13 72%)}
+.hero .cosmos-map-label.virtue{background:#422916;border-color:#dda55a;color:#fff2d3}
+.hero .cosmos-toolbar{flex-wrap:wrap}
+.hero .cosmos-toolbar button{font-size:.75rem}
+.hero .cosmos-view-controls{flex-wrap:wrap}
+.hero .sky-evidence{line-height:1.6}
+#volume{background:var(--paper);color:var(--carbon);max-width:min(92vw,34rem);border:2px solid var(--ochre);border-radius:8px;padding:1.6rem}
+#volume a{color:var(--lacquer)}
+#volume button:first-child{float:right}
+#volume::backdrop{background:#120a05b8}
+#rail{background:var(--ground);color:var(--ink);border-block:1px solid var(--line)}
+.range{display:flex;align-items:center;gap:1rem;justify-content:center;padding:.42rem 2%;font-size:.78rem}
+.range input{accent-color:var(--gold);width:42%;min-width:0}
+.range button{padding:.36rem .6rem}
+.tray{display:flex;overflow-x:auto;position:relative;background:#402519;scrollbar-width:thin;border-block:6px double #91623e}
+.tray button{flex:1 0 max(14.285%,150px);min-width:0;background:#291910;color:#f5ecd8;border:0;border-radius:0;border-inline:4px ridge #72482f;box-shadow:inset 0 8px 15px #120a06;padding:.8rem .4rem .45rem;font-size:.71rem}
+.tray button[aria-current=true],.tray button:hover{background:#583019;color:#fff2c8}
+.tray button:focus-visible{outline-offset:-4px}
+.tray i{display:block;width:83%;height:25px;margin:.25rem auto .5rem;border-radius:3px;box-shadow:0 5px 5px #120a06;background:linear-gradient(90deg,transparent 19%,#77351c 19% 20%,#dfb56f 20% 21%,transparent 21% 79%,#743315 79% 80%,#dfb56f 80% 81%,transparent 81%),repeating-linear-gradient(#c39b60 0 1px,#845532 2px 3px);border-top:6px solid #bc9059}
+.tray .ready i{border-color:#922f1d;outline:1px solid #bf8c42;background-image:url(kamba.webp);background-size:110% auto;background-position:50% 37%}
+.tray span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tray small{font-size:.65rem;color:#ffdc92}
+@media(max-width:1100px){.mast .views{order:3;flex-basis:100%;justify-content:center}.hero .cosmos-toolbar{gap:.35rem}.hero .cosmos-toolbar button{font-size:.69rem;padding:.45rem}}
+@media(max-width:730px){.mast{gap:.45rem;padding:.5rem .75rem}.mast .options,.mast .views{width:100%;justify-content:space-between;flex-wrap:wrap;gap:.25rem;font-size:.72rem}.mast .views{justify-content:flex-start;gap:.6rem}.mast .brand{font-size:1.14rem}#totals{text-align:center;font-size:.65rem}.hero .featured-info,.hero .manuscript-actions{width:96%;padding:.68rem .8rem}.hero .manuscript-actions{padding-top:0}.hero .astrolabe{padding:.7rem}.hero .cosmos-host{height:340px}.range{gap:.45rem;font-size:.68rem}.range input{flex:1;width:0}.hero .hero-cover-note{font-size:.57rem}}
+.hero .manuscript-actions progress{order:2;width:100%;height:4px;accent-color:#7a241c}
+.hero .cosmos-host{height:clamp(340px,32vw,495px)}
+.hero .featured-info .feature-kicker{letter-spacing:0}
+.hero .hero-book-cover:not([data-featured-story=ja28]){background-position:left 30%;background-size:130% auto}
+.hero .hero-book-cover:not([data-featured-story=ja28]) .book-cover-front{top:63%}
+.hero .featured-info .featured-summary{max-width:65ch}
+.hero .cosmos-toolbar{gap:.4rem}
+.hero .cosmos-toolbar button{padding:.45rem .55rem}
