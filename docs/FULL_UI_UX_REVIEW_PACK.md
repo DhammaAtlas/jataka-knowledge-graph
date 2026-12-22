@@ -1,0 +1,312 @@
+# Jātaka Cosmos: complete design, architecture & release review pack
+
+**Snapshot: 22 December 2026, 20:18 UK.** For external AI/UX review. Review current live versions independently; candidate work is not production until all exact CI and live checks pass.
+
+## Quick status
+- Official repository: https://github.com/DhammaAtlas/jataka-knowledge-graph
+- Production: https://jataka-cosmos.laceypigeon64.chatgpt.site/ and https://dhammaatlas.github.io/jataka-knowledge-graph/
+- Current verified main and live UI: [41d4c4d](https://github.com/DhammaAtlas/jataka-knowledge-graph/commit/41d4c4d5bd99f6dcd2a7fe384e3daa4a2c6dbaa9), [PR #4](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/4), ChatGPT Site v35 and GitHub Pages. 79 unit tests, source audit, full native Chromium test suite and all exact CI pass. Pages 35/35 byte-exact; Site 35/35 URLs verified (33 exact bytes; two HTML pages byte-identical after removing only the observed Cloudflare hosting-injected challenge script). See the final release entry below for details.
+- Previous release: 4c79f7b, Site v34; historical docs-only main 778d539 and its exact Verify/Pages CI green (51151683914 and 51151683853). The failing 680c617 candidate was never merged.
+- Stage 1 Verify 1 Line prototype locally tested: 78 unit tests, build and desktop/mobile Chromium checks; exact JA28 unresolved-line receipt, pinned facsimile, public issue draft only. Not merged or live.
+- Stage 2 Saṃsāra Thread prototype locally tested: explicit traditional identification registry anchored to 21 already-pinned paragraphs, 4 threads; 81 tests/build, native WebGL & 2D initial checks passed. Not merged or live; source additions must remain clearly scoped and independently reviewed. Stage 3 public read-only MCP not yet implemented.
+- Existing hourly schedule resumed at :15 UK. One stage per PR/run, gated releases, new story ingestion paused until 30 existing source-complete quality gate. No Tipiṭaka changes.
+
+## Reviewer tasks
+Please first test production, then inspect the released PR and next staged roadmap separately. The local prototypes are not yet public source or production. Score design, readability, accessibility, localisation, performance, onboarding, provenance transparency, and mobile reading. Prioritize 5–10 improvements; give actual locations/screenshots, technical approach and acceptance criteria. No generic design templates. Do not invent missing translation, identification, full-book proofread status or historical claims. Consider additional value from collaborative proofreading and traditionally attributed threads while preserving evidence. The ongoing schedule and code state will change; rely on latest GitHub CI and production receipts when reviewing.
+
+---
+# Jātaka Cosmos — full UI/UX engineering log
+22 December 2026 | Released on main and both public websites
+
+## Project and scope
+An interactive, Sinhala-first heritage library and citation-linked knowledge graph for the Jātaka tales. The goal is a warm, scholarly and family-friendly Sri Lankan storybook, not a generic AI dashboard.
+
+- Repository: https://github.com/DhammaAtlas/jataka-knowledge-graph
+- Live ChatGPT Site: https://jataka-cosmos.laceypigeon64.chatgpt.site/
+- GitHub Pages: https://dhammaatlas.github.io/jataka-knowledge-graph/
+- Full-text provisional reader (Sinhala): https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja28&lang=si#reader
+- Full-text provisional reader (English): https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja28&lang=en#reader
+- Summary-only example: https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja3&lang=si#reader
+- Report: https://github.com/DhammaAtlas/jataka-knowledge-graph/blob/main/graph/verification_report.json
+
+## Released UI/UX changes
+| Previous problem | Implemented | Validation |
+|---|---|---|
+| Reader misaligned to right, empty left | Centered responsive physical book stage, balanced margins, desktop spreads and mobile single pages | Native desktop/mobile viewport checks |
+| Cramped internal scrolling | Measured auto-pagination preserving text, splitting at whitespace or complete Unicode graphemes | All paginated leaves fit at 1280,1920,390px |
+| Static scene swap | StPageFlip 2.0.7 MIT, real corner-drag curl, paper/spine shading, covers, keyboard and touch controls | Native Chrome CDP actual corner drag and keyboard turn passed |
+| Navigation trap | Back to Library, Prev/Next Book, language switch, deep link and reading-position continuity | Reader navigation, family and source regression tests |
+| Dark brown stripes | Warm ivory/sand #FAF6EE/#F3ECE0, cream pages, terracotta, ochre, rich espresso text; optional candlelit night mode | Default day, saved theme, responsive layout |
+| Flat hero | Interactive illustrated cover and featured-book carousel; true Three.js WebGL story sphere, gold nodes and theme orbits | Actual WebGL star clicked in headless Chromium; 2D and keyboard fallback verified |
+| Intrusive provenance notes | Compact unresolved-reading badge and expandable Source & Evidence area; separate canonical Pāli, commentary and catalogue lanes | All source evidence and four JA28 review flags preserved |
+| 550 titles difficult to navigate | Searchable source-backed catalogue; 30 indexed identities, 520 explicitly queued | No unverified story opens as invented narrative |
+
+## Architecture
+- Browser-native HTML/CSS/JavaScript ES modules, free static hosting; no paid inference runtime.
+- web/app.mjs: language/selection state, homepage, shelf, reading and evidence controls.
+- web/physical-book.mjs: StPageFlip, measured pagination, reduced-motion fallback, resize, keyboard.
+- web/puskola-book.mjs: source-bounded full reader, scenes, facsimiles, line-review records and uncertainty details.
+- web/reader.css: centered spreads, page sizing, typography and navigation.
+- web/hero-constellation.mjs: Three.js scene, verified story/theme membership, raycasting, fallback.
+- web/hero.css: heritage palette, raised illustrated cover, hero composition.
+- web/heritage-model.mjs: catalogue, search, adjacent indexed stories.
+- web/stories.json, packs/catalogue/catalogue.json, graph/verification_report.json: explicit coverage/evidence status.
+- Vendored MIT StPageFlip 2.0.7 and Three.js 0.180.0, licences included.
+- scripts/browser-smoke.mjs and scripts/hero-smoke.mjs: actual Chromium regression tests. npm test and npm run build.
+
+## Release verification
+- Main commit: 9303e86e5fb503e26178e8ab2f4f8c1c0941c6be
+- Merged PR: https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/2
+- Feature CI https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51144383173 — passed.
+- PR CI https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51144399695 — passed.
+- Main CI https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51144733760 — passed.
+- Pages deploy https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51144733796 — passed.
+- 75 automated unit tests, source audit, build and native browser smoke at 1440/390 desktop/mobile passed; extra reader checks at 1280/1920.
+- 35/35 GitHub Pages URLs matched tested files exactly. ChatGPT Site: 33 exact responses plus 2 HTML responses exact after accounting for Cloudflare hosting-script injection.
+- Live JA28 Sinhala desktop reader advanced from page 8 to 10 of 22. Cloud preview used 2D fallback; actual WebGL/raycasting verified in real native Chromium.
+
+## Source scope and unfinished work
+- 550 numbered catalogue slots; 30 source-linked story identities; 520 queued. 126 canonical lines, 90 source references, 131 paragraph-linked commentary appearances.
+- JA28 Nandivisāla full-text provisional reader: 75 original Sinhala lines visually reviewed, four uncertain readings remain. Not a fully certified Sinhala edition.
+- 29 existing summary-only stories need upgrades. JA1 and JA3 source preparation: 52 English paragraphs, 8 canonical Pāli lines, 407 raw Sinhala OCR rows requiring proofreading. Do not present those public summaries as complete books.
+- New story bulk ingestion paused until the source quality gate. Illustrations are editorial AI story images, not historical evidence.
+
+## External AI review prompt
+Act as a world-class senior product designer, interaction designer, accessibility specialist and frontend architect. Review the actual Jātaka Cosmos live website, both desktop and mobile, and the repository against this release log. Aim for a bespoke, warm, accessible Sri Lankan illustrated heritage library. Avoid generic AI dashboards or proposals that change the source data.
+
+Inspect: (1) hero hierarchy, tactile cover and carousel, WebGL visual quality and accessible 2D fallback; (2) centered book and spread layout, natural pagination, Sinhala typography, text line lengths, page lighting, navigation, gestures and zoom; (3) shelf search, indexed/queued status and 550-title discovery; (4) warm palette, illustrations, mobile responsiveness and visual coherence; (5) source panel, historical vs editorial evidence and OCR uncertainty; (6) keyboard/focus, contrast, reduced motion, touch performance, language and reading-position continuity.
+
+Return a 1–10 score for design, readability, navigation, mobile, accessibility and performance; top 5–10 prioritized improvements with site observations/screenshots if available; proposed layout/interactions, technical approach, affected files, measurable acceptance criteria for each; actionable staged roadmap. Clearly distinguish defects from aesthetic preferences. Do not invent text, hide uncertainty, or modify live repositories. Provide a review I can give to Baba to implement next.
+
+## 7. Ongoing release-log policy
+Append a dated entry after each verified release with changed features/data, exact commit and PR, test results, deployment status for both live sites, current coverage and any remaining review limitations. Refresh the external-review brief when the UI changes. Keep old entries as history; do not label a candidate as live until verified. This file complements the machine-readable verification report and existing run history.
+
+### 22 December 2026, 19:38 UTC — Day/Night contrast and focused reader (verified release)
+- Replaced fixed hero colors with semantic Day/Night palette tokens and verified 54 visible text surfaces in each of four theme/viewport combinations. Lowest measured hero contrast 6.918:1 (AA target 4.5:1).
+- Reader day/night toolbar and pagination controls use explicit opaque themed surfaces and ink; 14 controls per test combination. Minimum Day 16.804:1, Night 13.429:1. Disabled pagination buttons retain themed surface and 0.45 opacity.
+- Active book hides the hero and centers a viewport-constrained stage; 1440×844 stage 506px and pagination ends at y813.8; 390px has appropriate outer page scrolling. No inner page scroll or horizontal overflow. Back restores hero, Prev/Next and language still work.
+- Combined Cosmos filters/view controls and collapsible story-picker/legend; retained real WebGL star click, 2D fallback and keyboard access.
+- Verified 75 unit tests, static build and full native Chromium browser/reader theme/hero regression suites. No source records, provenance, coverage flags or queue changed. Candidate status only until exact GitHub main CI and both live deployments are checked.
+
+
+**Verified release record (22 December 2026, 19:38 UTC):**
+- Exact tested UI commit and production source: [4c79f7be5903849cb15bc9fff7022cec4e9ad80a](https://github.com/DhammaAtlas/jataka-knowledge-graph/commit/4c79f7be5903849cb15bc9fff7022cec4e9ad80a), tree `1ee8ae7d133fb023b834d4dd7a9b28420796482c`. [PR #3](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/3) merged by a non-force compare-and-swap to the exact checked commit.
+- Feature CI [51149356039](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51149356039) and PR CI [51149373840](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51149373840) passed. Main CI [51149753147](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51149753147) and Pages deployment [51149752986](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51149752986) passed on the second attempt. Both first attempts failed closed because the existing JA547 publisher briefly returned a mismatched HTML title and unpinned PDF bytes; the independent retrieval subsequently matched the exact registered title and PDF SHA-256. No source pin, gate or test was weakened.
+- 75 automated tests, exact source audit, unchanged verification report, production build and all native Chromium regression suites passed. Day reader controls measured minimum 16.804:1; Night 13.429:1; hero minimum 6.918:1 across Day/Night and 1440/390 widths. Actual corner drag, keyboard page turns, WebGL star selection, accessible 2D fallback, Back/Prev/Next and language navigation retained.
+- [GitHub Pages](https://dhammaatlas.github.io/jataka-knowledge-graph/): all 34 files and root homepage alias returned HTTP 200 and exactly matched the tested SHA-256 bytes (35/35).
+- [ChatGPT Site](https://jataka-cosmos.laceypigeon64.chatgpt.site/) native publication v34 at 19:34:57 UTC, source `ef2077908bd6eab29ed73802168c6087681f0b3d`: all 35 HTTP URLs verified. 33 were byte-identical, and the two HTML responses matched exactly after removing only the observed Cloudflare hosting-injected script from the byte comparison.
+- Scope unchanged: 30 indexed story identities, 520 queued, 126 canonical lines, 90 source references, 131 paragraph-linked commentary appearances. JA28 still has four unresolved readings and is provisional. JA1/JA3 full-book source preparation remains unpublished; no new story, data upgrade, queue change or scheduling change. `graph/verification_report.json` remains SHA-256 `0eb419947a36a88ee0abf4a0590db42dd410c9ee8b9202161bf6c54cff952ac3`.
+
+### 22 December 2026 — Localized 3D constellation labels (candidate)
+- Project measured HTML labels from real verified story-star and editorial virtue world coordinates into CSS pixel positions. The featured JA-number/title gets priority and a gold border. Other front-facing stories are depth-ranked; rectangle collision/gutter checks and a reserved hover region keep the overlay readable, including mobile. Zoom raises the story-label cap from eight to ten; available screen space controls the actual count.
+- English/Sinhala titles use the exact catalogue label; virtue labels use the existing editorial theme labels. Pointer and keyboard activation opens the same indexed story. The star hover card includes the first editorial virtue; the accessible 2D map and source model are unchanged.
+- Local unit suite: 78 passed; production build passed. Restored Chromium native hero test: desktop 8 story + 3 virtue labels in both languages, zoom 10 + 3; mobile English 7 + 1, Sinhala 6 + 3; exact active titles, zero label overlap, viewport bounds, 6.918:1 minimum sampled hero contrast, native star click and fallback passed. CI remains the release gate. No corpus, source pin, report or queue changes.
+- JA26 Character Atlas links the existing English commentary and the pinned Sinhala story-level catalogue separately; the exact Chalmers locator is displayed in Sinhala only when the verified paragraph matches, and remains verbatim in English. No Sinhala passage or new PDF URL is invented.
+- Shared cover identity formatting distinguishes Sinhala catalogue numbers from canonical JA IDs on featured covers, carousel, all numbered shelf slots, indexed cards and both physical reader editions. Sinhala displays `පන්සිය පනස් ජාතක පොත`, `අංක NNN` and the sourced Sinhala title. English displays `THE JĀTAKA TALES`; unknown queued identities remain Catalogue NNN, not JA. New native regression checks JA1, JA28 and queued 550 in both languages. Local unit suite now 79 passed.
+
+- Cross-browser CI caught a renderer-font wrapping difference after first projection; intrinsic max-content width, fractional measured rectangle bounds, actual post-placement collision guard and font-ready redraw fix it, retaining strict no-overlap assertions. The failed candidate was not merged.
+
+
+---
+# Current data coverage (verified main)
+# Jātaka Cosmos — data coverage and ongoing release log
+
+**Verified baseline: 22 December 2026.** This is the public Jātaka Cosmos project, not Tipiṭaka Cosmos. These counts come from the actual generated [verification report](../graph/verification_report.json), [catalogue](../packs/catalogue/catalogue.json), [quality metrics](QUALITY_METRICS.json) and [source register](SOURCE_REGISTER.md). A count of source records is not a count of fully verified books.
+
+## Corpus dashboard
+
+| Metric | Verified state |
+|---|---:|
+| Numbered catalogue slots (USJ witness) | 550 |
+| Separate Sinhala-script titles (temple index; one alternative source title) | 549 + 1 |
+| Independent Pāli catalogue titles | 547 |
+| Source-verified indexed story identities | 30 (5.45% of 550) |
+| Awaiting verified crosswalk/ingestion | 520 |
+| Strict title-match candidates, research-only | 84 |
+| Exact canonical Pāli segments | 126 |
+| Pinned primary source receipts | 90 |
+| Commentary-scoped character appearances | 142 |
+| Appearances linked to pinned commentary paragraphs | 131 |
+| Historical identity equivalences claimed | 0 |
+| Explicitly reviewed edition alignment | 1 |
+| Fully verified complete books | 0 |
+| Source-complete provisional full reader | 1 (JA28; four unresolved Sinhala readings) |
+| Indexed summary-only stories awaiting full reader upgrade | 29 |
+| Original JA28 Sinhala lines visually compared | 75/75 |
+| Source preparation awaiting proofreading | JA1 + JA3: 407 Sinhala OCR lines, 52 English paragraphs, 8 canonical Pāli lines |
+
+All 550 catalogue rows are discoverable, but only 30 can open a source-linked story. Catalogue titles are not interchangeable identity proof. The 84 strict title candidates are unverified and not published as verified crosswalks.
+
+## Per-story verified counts
+| Pāli story ID | Sinhala catalogue number | Pāli segments | Source receipts | Commentary appearances | Paragraph-pinned appearances |
+|---|---:|---:|---:|---:|---:|
+| ja1 | 001 | 4 | 3 | 3 | 0 |
+| ja3 | 003 | 4 | 3 | 4 | 0 |
+| ja4 | 004 | 4 | 3 | 5 | 5 |
+| ja5 | 005 | 4 | 3 | 4 | 4 |
+| ja6 | 006 | 4 | 3 | 4 | 4 |
+| ja7 | 007 | 4 | 3 | 3 | 3 |
+| ja8 | 008 | 4 | 3 | 3 | 3 |
+| ja9 | 009 | 4 | 3 | 3 | 3 |
+| ja10 | 010 | 4 | 3 | 4 | 4 |
+| ja11 | 011 | 6 | 3 | 5 | 5 |
+| ja12 | 016 | 4 | 3 | 4 | 0 |
+| ja13 | 017 | 6 | 3 | 5 | 5 |
+| ja14 | 018 | 4 | 3 | 4 | 4 |
+| ja15 | 019 | 4 | 3 | 4 | 4 |
+| ja16 | 020 | 4 | 3 | 5 | 5 |
+| ja17 | 012 | 4 | 3 | 5 | 5 |
+| ja18 | 021 | 4 | 3 | 4 | 4 |
+| ja19 | 013 | 4 | 3 | 4 | 4 |
+| ja20 | 022 | 4 | 3 | 5 | 5 |
+| ja21 | 014 | 4 | 3 | 5 | 5 |
+| ja22 | 023 | 4 | 3 | 5 | 5 |
+| ja23 | 024 | 4 | 3 | 5 | 5 |
+| ja24 | 015 | 4 | 3 | 5 | 5 |
+| ja25 | 025 | 4 | 3 | 7 | 7 |
+| ja26 | 026 | 4 | 3 | 9 | 9 |
+| ja27 | 027 | 4 | 3 | 9 | 9 |
+| ja28 | 028 | 6 | 3 | 5 | 5 |
+| ja316 | 308 | 4 | 3 | 5 | 5 |
+| ja407 | 396 | 4 | 3 | 3 | 3 |
+| ja547 | 541 | 4 | 3 | 6 | 6 |
+
+## Provenance and design review
+
+- Sources: pinned canonical Pāli stanza references, bounded public-domain English commentary, the explicitly registered Sinhala catalogue, the 1928 facsimile and source-located review lines. See [Source register](SOURCE_REGISTER.md), [catalogue scope](CATALOGUE_SCOPE.md), [gold standard](PUSKOLA_GOLD_STANDARD.md), and [full-book preparation](FULL_BOOK_PREPARATION.md).
+- Source evidence, commentary identifications, editorial summaries, illustrations and theme links are separate. No claims of actual historic identities or historical evidence from AI art.
+- UI: [UI/UX review log](UI_UX_REVIEW_LOG.md), [heritage reader](HERITAGE_READER.md), [architecture](ARCHITECTURE.md), [ontology](ONTOLOGY.md).
+- Live UI release: [PR #2](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/2), [main CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51144733760), [Pages CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51144733796). 75 automated tests and real native browser checks; both live sites verified.
+- Remaining source work: finish the existing 29 source-text upgrades before adding new stories. Preserve source rights, exact passages, edition boundaries and any uncertainty; do not invent missing material.
+
+## How to update this log
+
+After every verified release, update the dashboard and per-story counts directly from the generated report and catalogue, reconcile QUALITY_METRICS.json, append a dated release entry (exact commit/PR, tests, deployment links, new story data or UX changes), and refresh README's snapshot. Only report source-complete or fully verified when the full_book_audit supports that claim; never equate a candidate build with deployed coverage. Keep historical entries in RUN_HISTORY.md and UI_UX_REVIEW_LOG.md. The [living UI/UX review log](UI_UX_REVIEW_LOG.md) contains the external AI review prompt.
+
+### Release history
+- 2026-12-22: 550-slot catalogue and heritage reader, 30 indexed stories and 520 queued; no corpus expansion.
+- 2026-12-22: actual StPageFlip reader physics, warm day/night palette, Three.js hero and responsive navigation shipped. Source counts and evidence unchanged. Main 9303e86e5fb503e26178e8ab2f4f8c1c0941c6be, 75 tests, CI and both production endpoints verified.
+
+
+---
+# User-approved staged roadmap (20:07 UK)
+# ROADMAP & SCHEDULE UPDATE FOR BABA — STAGED EXECUTION (VERIFY 1 LINE, SAṂSĀRA THREAD & DHAMMAATLAS MCP SERVER)
+
+Repository: https://github.com/DhammaAtlas/jataka-knowledge-graph
+Live Sites: https://jataka-cosmos.laceypigeon64.chatgpt.site/ | https://dhammaatlas.github.io/jataka-knowledge-graph/
+Tipiṭaka Reference (READ-ONLY — DO NOT MODIFY): https://github.com/chamarairesh1982/tipitaka-knowledge-grap
+
+## SCHEDULING & EXECUTION RULES
+- Continue running on the existing **hourly schedule at `:15` past the hour** (staggered with the 30-minute Tipiṭaka task; never modify or interfere with Tipiṭaka).
+- Keep bulk new-story ingestion paused until the existing 30 stories meet the full-book quality gate.
+- Execute the 3 breakthrough stages below **sequentially (one stage per PR / run)** so every release stays clean, tested, and green on `main`.
+- Use **100% free, open-source tools and free-tier hosting only**. Preserve all provenance receipts, SHA-256 hashes, OCR uncertainty flags, and strict separation between canonical Pāli, commentary, and editorial layers.
+
+---
+
+## STAGE 1 (NEXT RUN) — "VERIFY 1 LINE" COMMUNITY OCR PROOFREADING MODAL
+Branch: `feat/verify-1-line-ocr`
+1. Inside `web/puskola-book.mjs`, add a subtle inline button on every flagged uncertain Sinhala line (`sinhala_unresolved_lines` in JA28, and upcoming JA1/JA3 OCR rows):
+   - Sinhala: `මෙම පේළිය සත්‍යාපනය කරන්න` | English: `Verify this line`
+2. Clicking it opens a clean, accessible modal displaying:
+   - The 280-DPI printed line crop (or exact page region) directly above the current OCR text.
+   - An editable Sinhala text input pre-filled with the current OCR reading + optional note.
+   - A `Submit Correction` button that opens a pre-populated GitHub Issue URL (`https://github.com/DhammaAtlas/jataka-knowledge-graph/issues/new?...`) containing structured JSON/YAML: `story_id`, `line_ref`, `original_ocr`, `proposed_sinhala`, and `source_sha256`.
+3. Pure client-side URL generation (zero backend, zero tracking). Add a Chromium smoke test verifying the modal and generated GitHub Issue URL on `JA28`.
+
+---
+
+## STAGE 2 (FOLLOWING RUN) — "SAṂSĀRA THREAD" (3D FLY-THROUGH ACROSS VERIFIED LIVES)
+Branch: `feat/samsara-thread-flythrough`
+1. Upgrade `web/hero-constellation.mjs` with a **`භව චාරිකාව / Fly Across Lives`** mode:
+   - Provide a character selector listing figures with multiple verified commentary appearances (e.g., Bodhisatta, Devadatta, Brahmadatta, Ānanda).
+   - When selected, draw a glowing golden thread connecting that character's verified story stars in 3D space.
+   - Smoothly animate the Three.js camera from star to star (with `Next Life →` / `Play` controls).
+   - At each stop, show a floating **Evidence Card** with: Story Title, Role in that life, Pāli Gāthā ref, exact paragraph-pinned commentary receipt (explicitly labeled *Traditional Commentary Appearance*, never historical fact), and a direct `Open Book` button.
+2. Provide the exact same step-by-step timeline in the **2D fallback** and for `prefers-reduced-motion`.
+3. Add a Chromium smoke test verifying the thread renders and steps cleanly in both `si` and `en`.
+
+---
+
+## STAGE 3 (AFTER STAGE 2 MERGES) — KEYLESS, READ-ONLY "DHAMMAATLAS MCP SERVER"
+Branch: `feat/dhammaatlas-mcp-server`
+Build a public, read-only, keyless **Model Context Protocol (MCP)** server inside `mcp/` (deployable on free-tier Cloudflare Workers or GitHub Pages-backed static edge worker) that reads directly from our verified static JSON shards (`web/stories.json`, `packs/catalogue/catalogue.json`, `graph/verification_report.json`):
+1. **Supported Read-Only MCP Tools:**
+   - `search_jatakas(query, lang, virtue, character)` — searches the 550 catalogue and verified stories, returning Sinhala & Pāli numbers, titles, and verification status.
+   - `get_jataka_story(id)` — returns verified Pāli gāthā, full-text status, source receipts, SHA-256 hashes, and unresolved OCR flags (never fabricated text).
+   - `trace_character_appearances(character)` — returns all verified commentary appearances with exact paragraph-pinned locators.
+   - `get_verification_report()` — returns live audit counts and source provenance scope.
+2. **Documentation & Discovery:**
+   - Add a compact **"Connect Your AI (MCP)"** section in the website footer/about drawer and `README.md` with one-line copyable setup commands for Claude Code, Codex, and MCP-compatible clients (read-only, no API key required), plus a clear note to always inspect the cited verse/receipt.
+3. **Tests:**
+   - Add automated unit/integration tests for every MCP tool endpoint verifying schema validity, receipt inclusion, and zero hallucinated records.
+
+---
+
+## QUALITY GATES FOR EVERY STAGE
+1. Sync `main` -> create feature branch -> implement -> update `docs/ROADMAP.md` and `docs/RUN_HISTORY.md`.
+2. Run `npm test`, `npm run build`, and headless Chromium smoke tests (desktop 1440px + mobile 390px, Day + Night contrast checks).
+3. Open PR -> confirm CI passes -> merge to `main` -> deploy to both GitHub Pages and the ChatGPT Site -> report back with live links, test counts, and next scheduled stage.
+
+---
+# Full verified/candidate run history from main
+# Jātaka Cosmos run history
+
+- 21 December 2026: Built a three-story, Sinhala-first pilot. Preserved Ja 1 and Ja 3 and the distinct Sinhala 016/Pāli 012 numbering of Nigrodhamiga. Logged nine source receipts and 12 exact Pāli segments.
+- 21 December 2026, first expansion: added two source-verified readings (Ja 316 and Ja 407), eight individually pinned character appearances and a manually controlled 3D perspective. Preserved separate original, canonical and commentary layers.
+- 21 December 2026, second expansion: pinned Vessantara as Ja 547 / Sinhala 541. Added a reviewed native-MS 224 ↔ Cowell/Rouse 226 alignment with a wrong-224 counterexample; six extra paragraph-bound appearances and a bilingual family excerpt.
+- 21 December 2026, third expansion: added Cūḷaseṭṭhi (Ja 4 / Sinhala 004), one complete MS stanza and five paragraph-bound appearances. The flame simile is canonical; the trading episodes are commentary.
+- 21 December 2026, fourth expansion: added Taṇḍulanāḷi (Ja 5 / Sinhala 005), one complete MS stanza and four paragraph-bound appearances. Wealth, appointment and bribery details stay outside the canonical stanza.
+- 21 December 2026, fifth expansion: added Devadhamma (Ja 6 / Sinhala 006), one complete MS stanza and four paragraph-bound appearances. The qualities named in the verse are separate from the narrator’s story about the princes and the pool.
+- Next: independently verify the next catalogue crosswalks before extending the eligible queue.
+
+- 2026-12-21: Verified Ja 7 / Sinhala 007, four native Pāli segments, three source receipts and three commentary appearance pins. Added an optional fuller reading with a child-safe default excerpt and bilingual content note.
+
+- 2026-12-21: Verified Ja 8 / Sinhala 008, four native Pāli segments, three source receipts and three scoped narrative appearances. Added a fail-closed exact exception for the genuinely short Chalmers entry.
+
+- 2026-12-21: Verified Ja 9 / Sinhala 009, four canonical Pāli segments, three source receipts and three paragraph-pinned appearances. Preserved the edition-specific spelling and canonical/commentary distinction.
+
+- 2026-12-21: Verified Ja 10 / Sinhala 010 with four exact canonical lines, three source receipts and four paragraph-pinned appearances. Kept the commentary frame and past-life plot separate from the canonical stanza.
+
+- 2026-12-21: Verified Ja 11 / Sinhala 011 with six exact verse lines, three source receipts and five paragraph-pinned character appearances. The default family excerpt omits descriptions of hunting; the fuller reader carries a bilingual content note.
+
+- 2026-12-21: Verified Ja 13 / Sinhala 017 with six exact Pāli segments, three source citations and five paragraph-pinned commentary appearances. Added an original bilingual family excerpt about listening to warnings, with a content note separating the historical stanza's gender prejudice from the reader's teaching prompt.
+
+- 2026-12-21: Vātamiga (Ja 14 / Sinhala 018) adds four native Pāli segments, three source citations and four scoped commentary appearances. The independently hosted Chalmers witness is tested by exact archive boundaries. The default family reading ends with the deer being let go.
+- 2026-12-21: Reviewed and pinned an independent archival witness for the fifteen prior commentary readings after intermittent upstream HTTP 403. Preserved prior witness fingerprints and audited character anchors separately from the canonical and Sinhala catalogue checks.
+- 2026-12-22: Kharādiya (Ja 15 / Sinhala 019) adds four exact Pāli segments, three source citations and four paragraph-pinned appearances. The family excerpt stops before the hunting outcome. The source note keeps Chalmers and Sujato’s differing readings separate.
+- 2026-12-22: Tipallatthamiga (Ja 16 / Sinhala 020) adds four exact Pāli lines, three source citations and five scoped appearance pins. The commentary’s successful escape is not combined with Ja 15’s outcome. The family excerpt omits hunting details.
+- 2026-12-22: Māluta (Ja 17 / Sinhala 012) adds four exact Pāli lines, three source receipts and five paragraph-pinned appearances. The reader distinguishes canonical Ja 12 from Sinhala 012 and frames the disagreement as an exercise in listening.
+- 2026-12-22: Matakabhatta (Ja 18 / Sinhala 021) adds four exact native Pāli lines, three source receipts and four paragraph-pinned appearances. A gentle family excerpt and bilingual note separate the omitted animal harm from the optional fuller reading.
+- 2026-12-22: Āyācitabhatta (Ja 19 / Sinhala 013) adds four exact Pāli lines, three source receipts and four commentary appearance pins. The original family excerpt introduces the monks’ question without describing animal harm.
+- 2026-12-22: Naḷapāna (Ja 20 / Sinhala 022) adds four exact canonical lines, three source receipts and five paragraph-pinned appearances. The commentary miracle and water-ogre stay separate from the canonical stanza; the family excerpt omits the threat.
+
+- 2026-12-22: Kuruṅgamiga (Ja 21 / Sinhala 014) adds four exact Pāli lines, three source receipts and five paragraph-pinned appearances. The family excerpt focuses on noticing unusual fruit and choosing another tree; the hunter narrative and traditional identities remain commentary.
+- 2026-12-22: Repeated university catalogue timeouts blocked Ja21 PR CI while the same exact feature build passed. Retrieval now proves the one shared catalogue before other sources, bounds parallel story verification to six, and uses a bounded alternative HTTPS client on the same pinned publisher URL for a retry. Original hashes, locator rules and fail-closed checks are unchanged. No source HTML is bundled or committed.
+
+- 2026-12-22: Manuscript/astrolabe redesign candidate: ivory reading card, localized interactive labelled graph, accessible flat view, receipt drawer, story/virtue/character filters and report-driven provenance. No new stories or inferred historical identities; exact report/corpus consistency enforced at build. 46 tests and 1440/390 Chromium smoke passed locally.
+
+- 2026-12-22: Bhojājānīya (Ja 23 / Sinhala 024) adds four exact Pāli lines, three pinned sources and five commentary-paragraph appearances. Family excerpt focuses on mercy and fair government; injury and death stay in the clearly marked fuller retelling. The verse does not establish the other narrative events.
+
+- 2026-12-22: Ājañña (Ja 24 / Sinhala 015) adds four exact Pāli lines, three pinned sources and five paragraph-scoped appearances. Commentary explicitly refers to Ja23, not a duplicate identity; family excerpt focuses on cooperation and proper governance.
+
+- 2026-12-22: Tittha (Ja 25 / Sinhala 025) adds four complete canonical Pāli lines, three source receipts and seven paragraph-pinned character appearances. Family clip focuses on patient investigation and adapting an approach; the commentary’s meditation and attainment narrative remains a separate traditional layer.
+
+- 2026-12-22: Mahiḷāmukha (Ja 26 / Sinhala 026) adds four exact Pāli lines, three source receipts and nine paragraph-scoped appearances. The original family excerpt emphasizes kind speech, good company and patient inquiry; the optional fuller summary mentions harm non-graphically.
+
+- 2026-12-22: Abhiṇha (Ja 27 / Sinhala 027) adds four exact Pāli lines, three source receipts and nine paragraph-pinned character appearances. Family excerpt emphasizes close friendship and compassionate attention; fuller commentary includes the separation, reunion and traditional identities.
+
+- 2026-12-22: Nandivisāla (Ja 28 / Sinhala 028) adds the complete six-line canonical stanza, three pinned sources and five paragraph-scoped character appearances. Family excerpt emphasizes respectful speech without wagering details.
+
+
+- 2026-12-22 19:38 UTC: Day/Night contrast and focused physical reader released on both public sites at exact tested UI commit `4c79f7be5903849cb15bc9fff7022cec4e9ad80a` ([PR #3](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/3)). Feature/PR/main CI and Pages deployment green; 75 tests and native reader/theme/hero suites passed. All 35 GitHub Pages URLs and all 35 ChatGPT Site v34 URLs matched the tested build (two ChatGPT HTML responses allowed only the observed hosting script). Reader contrast Day 16.804:1, Night 13.429:1; hero minimum 6.918:1. Publisher transient recovered without changing strict source pins. No corpus or queue changes; record details in [UI/UX review log](UI_UX_REVIEW_LOG.md).
+
+
+---
+### 22 December 2026, 20:18 UTC — Projected 3D labels, bilingual cover identities and character sources (verified release)
+- Exact tested [main commit](https://github.com/DhammaAtlas/jataka-knowledge-graph/commit/41d4c4d5bd99f6dcd2a7fe384e3daa4a2c6dbaa9), tree `a31e771c5ee2d72a17e173ce6502d0d233abf6ea`, [PR #4](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/4). Non-force compare-and-swap retained the exact code tested.
+- [Feature CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51158278587), [PR CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51158295938), [main CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51158917820) and [Pages deployment](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51158917707) all green. Earlier candidate 680c617 caught actual cross-font label overlap on CI and was not merged; corrected intrinsic-width, fractional measurement, font-ready redraw and post-placement DOM collision guard. A transient Ubuntu package repository error on PR CI recovered on exact retry without changing gates.
+- All 79 automated unit tests, exact source audit, unchanged verification report, static build and real native Chromium browser/reader/hero suites passed. At 1440 px both languages show eight front-ranked story labels (including active title) plus three virtue labels, zoom ten plus three. At 390 px both languages show six story plus three virtue labels in GitHub Chromium. No overlapping or out-of-bounds label rectangles; localized titles and actual star clicks, keyboard/2D fallback, JA26 source links, JA1/JA28 physical covers and queued 550 catalogue labels pass. Minimum sampled Day/Night hero contrast 6.918:1; reader Day 16.804:1, Night 13.429:1.
+- [GitHub Pages](https://dhammaatlas.github.io/jataka-knowledge-graph/): 35/35 URLs returned HTTP 200 and matched exact SHA-256 bytes, including homepage alias. [ChatGPT Site](https://jataka-cosmos.laceypigeon64.chatgpt.site/) v35 (published source `d898879c5600e51d4733af054a8a23db84269ef3`): 35/35 URLs verified (33 exact bytes; two HTML pages byte-identical after removing only the observed Cloudflare hosting-injected challenge script). Tested 34-file deployment manifest SHA-256 `74d289501e8a7660a13ac8669fcf82b5f0a8071c42deff2ffe20282ee7094d66`.
+- Coverage unchanged: 30 source-linked story identities, 520 queued catalogue slots, 126 exact Pāli lines, 90 source receipts, 142 scoped character appearances (131 paragraph-pinned), zero confirmed historical identifications. JA28 four unresolved Sinhala lines; zero fully proofread complete books. Verification report SHA-256 `0eb419947a36a88ee0abf4a0590db42dd410c9ee8b9202161bf6c54cff952ac3`. No new corpus/source/queue changes.
+- Next: existing hourly :15 UK staged roadmap, Verify 1 Line → Saṃsāra Thread → public read-only MCP. Stage 1 and Stage 2 are local prototypes only; no release or source-ingestion claim.

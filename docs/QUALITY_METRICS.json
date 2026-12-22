@@ -32,5 +32,52 @@
     "editorial_thematic_links": 2,
     "source_scope": "Sinhala original PDF pages 137–139, printed 71–73, complete source boundaries. All 75 narrative rows visually compared at 280 DPI; four source readings unresolved. No claim of full proofread verification.",
     "sinhala_ocr_rows_sha256": "d980da379422806ff89adf66f63332602ffe62342c982348c0ae953fbc3a0701"
+  },
+  "ui_release": {
+    "commit": "41d4c4d5bd99f6dcd2a7fe384e3daa4a2c6dbaa9",
+    "tree": "a31e771c5ee2d72a17e173ce6502d0d233abf6ea",
+    "pr": 4,
+    "tests_passed": 79,
+    "feature_ci": 51158278587,
+    "pr_ci": 51158295938,
+    "main_ci": 51158917820,
+    "pages_ci": 51158917707,
+    "pages_verified_urls": 35,
+    "site_version": 35,
+    "site_verified_urls": 35,
+    "site_html_hosting_script_normalizations": 2,
+    "static_asset_manifest_sha256": "74d289501e8a7660a13ac8669fcf82b5f0a8071c42deff2ffe20282ee7094d66",
+    "verification_report_sha256": "0eb419947a36a88ee0abf4a0590db42dd410c9ee8b9202161bf6c54cff952ac3",
+    "native_hero": {
+      "desktop_story_labels": 8,
+      "desktop_virtue_labels": 3,
+      "zoom_story_labels": 10,
+      "zoom_virtue_labels": 3,
+      "mobile_story_labels": 6,
+      "mobile_virtue_labels": 3,
+      "minimum_sampled_hero_contrast": 6.918,
+      "minimum_reader_day_contrast": 16.804,
+      "minimum_reader_night_contrast": 13.429,
+      "overlapping_labels": 0
+    },
+    "source_data_changed": false
+  },
+  "staged_roadmap": {
+    "scheduled_hourly_minute": 15,
+    "new_story_ingestion_paused": true,
+    "stages": [
+      {
+        "id": "verify_1_line",
+        "status": "local_prototype_next_release"
+      },
+      {
+        "id": "samsara_thread",
+        "status": "local_prototype_after_stage_1"
+      },
+      {
+        "id": "mcp",
+        "status": "pending_after_stage_2"
+      }
+    ]
   }
 }
