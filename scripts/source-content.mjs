@@ -141,6 +141,11 @@ export function verifyAppearanceEvidence(story, commentary){
  return checked;
 }
 
+export function verifyEnglishPublisherIdentity(html,expectedTitle){
+ const row=exact([...html.matchAll(/<title\b[^>]*>([\s\S]*?)<\/title>/gi)],'English publisher story title');
+ if(visible(row[1])!==expectedTitle)throw Error('Incorrect English publisher edition title');
+}
+
 /** A manually aligned numbered stanza. Scope the extraction to its edition's named section. */
 export function extractEnglishWitnessStanza(html,section,number){
  if(!Number.isSafeInteger(number)||number<1||typeof section!=='string'||!section.trim())

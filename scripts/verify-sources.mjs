@@ -1,4 +1,4 @@
-import {sha256,commentaryContent,archivedCommentaryContent,archivedJa14Content,catalogueContent,attest,verifyCanonicalStanza,fixtureName,verifyAppearanceEvidence,verifyEditionAlignment,extractEnglishPdfStanza} from './source-content.mjs';
+import {sha256,commentaryContent,archivedCommentaryContent,archivedJa14Content,catalogueContent,attest,verifyCanonicalStanza,fixtureName,verifyAppearanceEvidence,verifyEditionAlignment,extractEnglishPdfStanza,verifyEnglishPublisherIdentity} from './source-content.mjs';
 import {retrieveChecked} from './source-retrieval.mjs';
 import {readFile,writeFile,mkdtemp,rm} from 'node:fs/promises';
 import {execFile} from 'node:child_process';
@@ -13,6 +13,7 @@ const alignmentRegistry=JSON.parse(await readFile(new URL('../packs/verse-alignm
 if(alignmentRegistry.schema_version!==1||!Array.isArray(alignmentRegistry.alignments)||
   new Set(alignmentRegistry.alignments.map(a=>a.story)).size!==alignmentRegistry.alignments.length||
   alignmentRegistry.alignments.some(a=>a.story!=='ja547'||a.englishUrl!=='https://ancient-buddhist-texts.net/English-Texts/Jataka/547.htm'||
+   a.englishTitle!=='Ja 547 The Birth Story about (the Great King) Vessantara (Mahānipāta)'||
    !corpus.stories.some(s=>s.id===a.story)||
    a.publisherPdf?.url!=='https://ancient-buddhist-texts.net/English-Texts/Jataka/The-Jataka.pdf'||
    !/^[a-f0-9]{64}$/.test(a.publisherPdf?.sha256)||a.publisherPdf?.firstPage!==3179||a.publisherPdf?.lastPage!==3180||
@@ -21,21 +22,27 @@ const alignments=new Map(alignmentRegistry.alignments.map(a=>[a.story,a]));
 const options=snapshotsDir?{attempts:1}:undefined;
 async function loadEnglishAlignment(alignment){
  if(snapshotsDir)return readFile(snapshotsDir+'/cowell-rouse-ja547.html','utf8');
- const pin=alignment.publisherPdf;
- const res=await fetch(pin.url,{signal:AbortSignal.timeout(75000),redirect:'error'});
- if(!res.ok)throw Error('English publisher PDF HTTP '+res.status);
- const max=28*1024*1024;
- const reader=res.body.getReader();
- const chunks=[];
+ const res=await fetch(alignment.englishUrl,{signal:AbortSignal.timeout(18000),redirect:'error'});
+ if(!res.ok)throw Error('English publisher HTML HTTP '+res.status);
+ return (await boundedBody(res,2*1024*1024,'English publisher HTML')).toString('utf8');
+}
+async function boundedBody(res,max,label){
+ const reader=res.body.getReader(),chunks=[];
  let size=0;
  for(;;){
   const {value,done}=await reader.read();
   if(done)break;
   size+=value.byteLength;
-  if(size>max){await reader.cancel();throw Error('English publisher PDF exceeded size limit');}
+  if(size>max){await reader.cancel();throw Error(label+' exceeded size limit');}
   chunks.push(value);
  }
- const bytes=Buffer.concat(chunks);
+ return Buffer.concat(chunks);
+}
+async function loadEnglishPdf(alignment){
+ const pin=alignment.publisherPdf;
+ const res=await fetch(pin.url,{signal:AbortSignal.timeout(75000),redirect:'error'});
+ if(!res.ok)throw Error('English publisher PDF HTTP '+res.status);
+ const bytes=await boundedBody(res,28*1024*1024,'English publisher PDF');
  if(sha256(bytes)!==pin.sha256)throw Error('Unpinned English publisher PDF bytes');
  const dir=await mkdtemp(join(tmpdir(),'jataka-witness-'));
  try {
@@ -92,9 +99,26 @@ const output=await Promise.all(corpus.stories.map(async story=>{
   if(receipt.kind==='commentary')appearanceReceipts=result;
   if(receipt.kind==='pali'){
    const alignment=alignments.get(story.id);
-   if(alignment)editionAlignment=await retrieveChecked(story.id+' English edition witness',
-      ()=>loadEnglishAlignment(alignment),text=>verifyEditionAlignment(story,result,text,alignment,
-       snapshotsDir?undefined:(pages,section,number)=>extractEnglishPdfStanza(pages,alignment.publisherPdf,section,number)),options);
+   if(alignment){
+    // Both editions must independently match the existing stanza and negative-control pins.
+    // Changed HTML content or PDF bytes are never promoted to evidence.
+    editionAlignment=await retrieveChecked(story.id+' English edition witness',async()=>{
+     try {
+      const html=await loadEnglishAlignment(alignment);
+      if(!snapshotsDir)verifyEnglishPublisherIdentity(html,alignment.englishTitle);
+      return verifyEditionAlignment(story,result,html,alignment);
+     } catch(htmlError){
+      if(snapshotsDir)throw htmlError;
+      try{
+       const pages=await loadEnglishPdf(alignment);
+       return verifyEditionAlignment(story,result,pages,alignment,
+        (text,section,number)=>extractEnglishPdfStanza(text,alignment.publisherPdf,section,number));
+      }catch(pdfError){
+       throw new AggregateError([htmlError,pdfError],'Neither exact English edition witness passed');
+      }
+     }
+    },result=>result,options);
+   }
   }
 
  }

@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {commentaryContent,archivedJa14Content,catalogueContent,attest,fixtureName,verifyCanonicalStanza,verifyAppearanceEvidence,sha256,extractEnglishWitnessStanza,extractEnglishPdfStanza,verifyEditionAlignment} from '../scripts/source-content.mjs';
+import {commentaryContent,archivedJa14Content,catalogueContent,attest,fixtureName,verifyCanonicalStanza,verifyAppearanceEvidence,sha256,extractEnglishWitnessStanza,extractEnglishPdfStanza,verifyEditionAlignment,verifyEnglishPublisherIdentity} from '../scripts/source-content.mjs';
 const p='<p>The merchant found the bowl.</p><p>The house was small.</p><p>The girl asked a question.</p><p>The second merchant made an offer.</p><p>The owner agreed.</p><p>The story ends here.</p>';
 const fixture='<header>changed advertising</header><h1 id="title">Jataka 3: Example</h1><div id="scontent"><a name="page-12"></a>'+p+'<a name="page-13"></a><section class="footnotes">outside the story</section>';
 const args={canonical:3,mirrorPageMarkers:[12,13]};
@@ -133,4 +133,11 @@ test('general archived commentary gate binds title, source identity and both pag
  assert.equal(fixtureName('ja407',pin),'sc2016-ja407.html');
  assert.throws(()=>fixtureName('ja516',pin),/Unexpected source/);
  assert.throws(()=>fixtureName('ja407',{...pin,pin_url:pin.pin_url.replace('www.dhammatalks.net','example.org')}),/Unexpected source/);
+});
+
+test('publisher HTML witness binds an exact story title without trusting web chrome',()=>{
+ const title='Ja 547 The Birth Story about (the Great King) Vessantara (Mahānipāta)';
+ assert.doesNotThrow(()=>verifyEnglishPublisherIdentity('<title>'+title+'</title><footer>anything</footer>',title));
+ assert.throws(()=>verifyEnglishPublisherIdentity('<title>'+title.replace('547','546')+'</title>',title),/publisher edition title/);
+ assert.throws(()=>verifyEnglishPublisherIdentity('<title>'+title+'</title><title>'+title+'</title>',title),/one checked/);
 });
