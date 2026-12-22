@@ -23,6 +23,39 @@ await wait("document.querySelector('.hero-book-cover')?.dataset.featuredStory===
 assert.equal(await evalJS("document.documentElement.dataset.color"),'light');
 assert.ok(await evalJS("document.querySelector('#library').getBoundingClientRect().top>=document.querySelector('.hero').getBoundingClientRect().bottom"));
 assert.ok(await evalJS("document.documentElement.scrollWidth<=document.documentElement.clientWidth+1"));
+// Computed foreground/background contrast, including the actual inherited
+// variables and transparent descendants. Cover gradient checked against both ends.
+async function auditContrast(){
+ const rows=await evalJS(`(()=>{
+  const colors=c=>{const m=c.match(/[0-9.]+/g);return m?m.map(Number):null;};
+  const lum=c=>c.slice(0,3).map(v=>{v/=255;return v<=.04045?v/12.92:((v+.055)/1.055)**2.4;}).reduce((a,v,i)=>a+v*[.2126,.7152,.0722][i],0);
+  const ratio=(a,b)=>{let x=lum(a),y=lum(b);return (Math.max(x,y)+.05)/(Math.min(x,y)+.05);};
+  const isVisible=e=>e.getClientRects().length&&getComputedStyle(e).visibility!=='hidden';
+  const bg=e=>{for(let n=e;n;n=n.parentElement){const st=getComputedStyle(n),c=colors(st.backgroundColor);if(st.backgroundImage.includes('gradient'))return st.backgroundImage.includes('rgb(138, 59, 44)')?[[138,59,44],[100,36,28]]:null;if(c&&((c[3]??1)===1))return [c];}return null;};
+  return [...document.querySelectorAll('.hero p,.hero h1,.hero h2,.hero small,.hero strong,.hero .stamp,.hero button,.hero a,.hero summary,.hero select,.hero .sky-legend li,.hero .cosmos-hover,.hero .wordmark,.hero .manuscript-rule,.hero .quiet')]
+   .filter(e=>e instanceof HTMLElement&&isVisible(e)&&e.textContent.trim()&&!e.matches('.hero-book-cover'))
+   .map(e=>{let c=colors(getComputedStyle(e).color),b=bg(e);return {label:e.textContent.trim().slice(0,70),class:e.className,foreground:getComputedStyle(e).color,background:b,ratio:b?Math.min(...b.map(x=>ratio(c,x))):null};});
+ })()`);
+ assert.ok(rows.length>=18,'too few visible hero text surfaces');
+ for(const r of rows){assert.notEqual(r.ratio,null,JSON.stringify(r));assert.ok(r.ratio>=4.5,JSON.stringify(r));}
+ return {count:rows.length,min:Math.min(...rows.map(r=>r.ratio))};
+}
+const contrast={};
+async function auditModes(width){
+ for(const theme of ['light','dark']){
+  if(await evalJS("document.documentElement.dataset.color")!==theme)await evalJS("document.querySelector('#mode').click()");
+  await evalJS("document.querySelector('.cosmos-footer').open=true;document.querySelector('.sky-list').open=true");
+  contrast[width+'-'+theme]=await auditContrast();
+  assert.ok(await evalJS("document.documentElement.scrollWidth<=document.documentElement.clientWidth+1"));
+  assert.equal(await evalJS("document.querySelectorAll('.cosmos-toolbar').length"),1);
+  assert.ok(await evalJS("[...document.querySelectorAll('.cosmos-toolbar button')].every(e=>e.getBoundingClientRect().right<=document.querySelector('.astrolabe').getBoundingClientRect().right+1)"));
+  await evalJS("document.querySelector('.cosmos-footer').open=false");
+ }
+ if(await evalJS("document.documentElement.dataset.color")!=='light')await evalJS("document.querySelector('#mode').click()");
+}
+await auditModes(1440);
+assert.equal(await evalJS("getComputedStyle(document.querySelector('.hero .manuscript')).backgroundColor"),'rgb(255, 253, 248)');
+assert.ok(await evalJS("!document.querySelector('.cosmos-footer').open"));
 const required=process.env.JATAKA_ALLOW_WEBGL_FALLBACK!=='1';
 if(required){
  await wait("document.querySelector('.cosmos-host')?.dataset.engine==='webgl'");
@@ -43,6 +76,10 @@ if(required){
 }
 await command('Page.navigate',{url:new URL('?cosmos=2d',origin).href});
 await wait("document.querySelector('.sky-wheel')&&!document.querySelector('.sky-wheel').hasAttribute('hidden')");
+await evalJS("document.querySelector('[data-sky-control=characters]').click()");
+assert.equal(await evalJS("document.querySelectorAll('.sky-node.character').length"),0);
+await evalJS("document.querySelector('[data-sky-control=characters]').click()");
+assert.ok(await evalJS("document.querySelectorAll('.sky-node.character').length>0"));
 await evalJS("document.querySelector('.sky-node.character').focus()");
 await command('Input.dispatchKeyEvent',{type:'keyDown',key:'Enter',code:'Enter',windowsVirtualKeyCode:13});
 await command('Input.dispatchKeyEvent',{type:'keyUp',key:'Enter',code:'Enter',windowsVirtualKeyCode:13});
@@ -61,12 +98,13 @@ await wait("document.querySelectorAll('.card').length>1");
 assert.ok(await evalJS("document.documentElement.scrollWidth<=document.documentElement.clientWidth+1"));
 assert.ok(await evalJS("document.querySelector('.astrolabe').getBoundingClientRect().top>=document.querySelector('.manuscript').getBoundingClientRect().bottom"));
 assert.ok(await evalJS("document.querySelector('[data-hero-nav=next]').textContent.includes('Next book')"));
-await evalJS("document.querySelector('[data-cosmos-picker]').value='ja1';document.querySelector('[data-cosmos-open]').click()");
+await auditModes(390);
+await evalJS("document.querySelector('.cosmos-footer').open=true;document.querySelector('[data-cosmos-picker]').value='ja1';document.querySelector('[data-cosmos-open]').click()");
 await wait("location.search.includes('story=ja1')");
 assert.ok(await evalJS("document.documentElement.scrollWidth<=document.documentElement.clientWidth+1"));
 const injection=await command('Page.addScriptToEvaluateOnNewDocument',{source:"(()=>{globalThis.__heroSmokeWebGLDisabled=true;const c=HTMLCanvasElement.prototype.getContext;HTMLCanvasElement.prototype.getContext=function(n,...a){if(n==='webgl'||n==='webgl2'||n==='experimental-webgl')return null;return c.call(this,n,...a);};})();"});
 await command('Page.navigate',{url:new URL('?test=fallback',origin).href});await wait("globalThis.__heroSmokeWebGLDisabled===true");await wait("document.querySelector('.sky-wheel')&&!document.querySelector('.sky-wheel').hasAttribute('hidden')");
 assert.ok(await evalJS("document.querySelector('[data-cosmos-mode=\\'2d\\']').getAttribute('aria-pressed')==='true'"));
 await command('Page.removeScriptToEvaluateOnNewDocument',{identifier:injection.identifier});
-console.log(JSON.stringify({desktop:1440,mobile:390,actualWebGLStarClick:required,forcedFallback:true,coverOpen:true,bookCarousel:true,defaultDay:true,keyboardMap:true,noHorizontalOverflow:true,verifiedStoryPicker:true}));
+console.log(JSON.stringify({desktop:1440,mobile:390,actualWebGLStarClick:required,forcedFallback:true,coverOpen:true,bookCarousel:true,defaultDay:true,keyboardMap:true,noHorizontalOverflow:true,verifiedStoryPicker:true,characterFilter:true,contrast}));
 socket.close();

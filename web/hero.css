@@ -1,6 +1,6 @@
 /* Sunlit Sri Lankan heritage library: flat parchment, warm gold and temple maroon. */
-:root,:root[data-color=light]{color-scheme:light;--ink:#231a14;--muted:#685449;--gold:#7a2e22;--deep:#faf6ee;--panel:#fffdf8;--line:#c2a580;--ground:#f3ece0}
-:root[data-color=dark]{color-scheme:dark;--ink:#f6ebd9;--muted:#d6c3ad;--gold:#e5b879;--deep:#1d1814;--panel:#2c241e;--line:#99764f;--ground:#282019}
+:root,:root[data-color=light]{color-scheme:light;--surface-card:#fffdf8;--text-primary:#231a14;--text-secondary:#685449;--badge-bg:#f2e4c4;--badge-text:#543416;--btn-outline-text:#7a2e22;--btn-outline-border:#9e683f;--ink:var(--text-primary);--muted:var(--text-secondary);--gold:var(--btn-outline-text);--deep:#faf6ee;--panel:var(--surface-card);--line:#c2a580;--ground:#f3ece0}
+:root[data-color=dark]{color-scheme:dark;--surface-card:#2E241C;--text-primary:#F5ECD8;--text-secondary:#C8B9A2;--badge-bg:#E8C988;--badge-text:#2E241C;--btn-outline-text:#E8C988;--btn-outline-border:#E8C988;--ink:var(--text-primary);--muted:var(--text-secondary);--gold:var(--btn-outline-text);--deep:#1d1814;--panel:var(--surface-card);--line:#99764f;--ground:#282019}
 body{background-image:none;background:var(--deep)}.mast{border-bottom:1px solid var(--line)}.seal{background:#7a2e22;color:#fff4d9;border:2px solid #c68b3c}.brand{color:var(--ink)}
 .hero{width:100%;max-width:96rem;min-width:0;padding:clamp(1rem,3vw,3rem) clamp(1rem,4vw,4rem);gap:clamp(1rem,3vw,3rem);background:transparent;align-items:stretch}
 .manuscript{border:0;background:transparent;box-shadow:none;padding:0;min-width:0;align-self:start;color:var(--ink)}.manuscript::after{display:none}.manuscript-rule{color:#c68b3c}.hero h1{font-size:clamp(2.1rem,3.2vw,3.65rem);line-height:1.17;color:var(--gold);margin:.15rem 0}.wordmark{color:var(--muted);margin-bottom:.65rem}
@@ -32,3 +32,25 @@ body{background-image:none;background:var(--deep)}.mast{border-bottom:1px solid 
 @media(max-width:730px){.hero{grid-template-columns:1fr;padding:.9rem .85rem;gap:1rem}.featured-book-row{grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr)}.book-cover-shell{padding:.3rem .7rem .8rem .25rem}.hero-book-cover{max-width:190px}.cover-art{height:48%}.featured-info h2{font-size:1.13rem}.featured-summary{font-size:.82rem}.cosmos-host{height:310px}.astrolabe{padding:.65rem}.hero h1{font-size:2rem}}
 @media(max-width:390px){.hero{padding:.7rem}.book-cover-front{padding:.25rem}.book-cover-front small{font-size:.5rem}.book-cover-front strong{font-size:.71rem}.cosmos-host{height:280px}}
 @media(prefers-reduced-motion:reduce){.hero-book-cover,.book-cover-front{transition:none!important;transform:none!important}}
+
+/* Explicit component tokens avoid the old manuscript's paper-only colors
+   inheriting into Night. Text-bearing surfaces are opaque for reliable contrast. */
+.hero .manuscript{--ink:var(--text-primary);--muted:var(--text-secondary);--gold:var(--btn-outline-text);--panel:var(--surface-card);--line:var(--btn-outline-border);color:var(--text-primary);background:var(--surface-card);border-radius:12px;padding:clamp(.8rem,2vw,1.5rem)}
+.hero .manuscript::before{display:none}
+.hero .manuscript .feature-kicker,.hero .manuscript .manuscript-rule,.hero .manuscript .featured-info h2,.hero .manuscript h1{color:var(--btn-outline-text)}
+.hero .manuscript .stamp{background:var(--badge-bg);color:var(--badge-text);border-color:var(--btn-outline-border)}
+.hero .manuscript-actions .primary,.hero .manuscript-actions .primary:hover{background:var(--btn-outline-text);color:var(--surface-card);border:1px solid var(--btn-outline-border)}
+.hero .manuscript-actions button:not(.hero-book-cover){background:var(--surface-card);color:var(--btn-outline-text);border:1px solid var(--btn-outline-border)}
+.hero .astrolabe{--surface-card:#2E241C;--text-primary:#F5ECD8;--text-secondary:#C8B9A2;--badge-bg:#E8C988;--badge-text:#2E241C;--btn-outline-text:#E8C988;--btn-outline-border:#E8C988;--ink:var(--text-primary);--muted:var(--text-secondary);--gold:var(--btn-outline-text);--panel:var(--surface-card);--deep:#241912;color:var(--text-primary);background:var(--surface-card)}
+.cosmos-toolbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.45rem;margin-bottom:.6rem;min-width:0}
+.cosmos-toolbar .sky-controls,.cosmos-view-controls{display:flex;gap:.3rem;flex-wrap:wrap;justify-content:flex-start}
+.cosmos-toolbar button,.cosmos-footer button,.cosmos-story-picker select{color:var(--btn-outline-text);background:var(--surface-card);border:1px solid var(--btn-outline-border);padding:.35rem .55rem;min-height:36px}
+.cosmos-toolbar [aria-pressed=true]{background:var(--badge-bg);color:var(--badge-text)}
+.cosmos-footer{border-top:1px solid var(--line);padding:.45rem 0 0;font-size:.82rem}
+.cosmos-footer summary{color:var(--btn-outline-text);cursor:pointer;padding:.35rem 0}
+.cosmos-footer .sky-legend{justify-content:flex-start;margin-top:.65rem}
+.cosmos-footer .sky-list{margin:.45rem 0;overflow-wrap:anywhere}
+.hero .sky-evidence{background:var(--surface-card);color:var(--text-primary)}
+.hero .sky-evidence a{color:var(--btn-outline-text)}
+.cosmos-hover{background:#241912;color:#F5ECD8}
+@media(max-width:730px){.cosmos-toolbar button{padding:.35rem .48rem}.hero-preview-nav button{font-size:.76rem}.hero .manuscript{padding:.75rem}.cosmos-view-controls button{font-size:.72rem}}

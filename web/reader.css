@@ -36,4 +36,66 @@ main>#reader:not([hidden]){width:min(calc(100% - 2rem),76rem);max-width:76rem;mi
 .puskola-proof-alert{color:#7a2e22;border-left:3px solid #c68b3c;background:#fff4db;padding:.7rem}
 @media(max-width:700px){main>#reader:not([hidden]){width:calc(100% - .75rem);padding:.5rem}.reader-navigation{position:static;gap:.3rem}.reader-navigation a,.reader-navigation button{font-size:.75rem;padding:.33rem}.physical-book-host{margin:.75rem auto}.physical-text{padding:1rem;padding-bottom:2rem}.puskola-controls{gap:.3rem}}
 .physical-book-stage .stf__wrapper{height:100%}
-@media(min-width:701px){.physical-book-host[data-page="0"] .physical-book-stage .stf__block{transform:translateX(-25%)}}
+
+
+/* Reader chrome is independent of physical paper and of the surrounding hero.
+   Explicit semantic surfaces prevent pale app ink from leaking onto ivory controls. */
+#reader{
+ --reader-surface:#FAF6EE;--reader-ink:#231A14;--reader-muted:#634F3C;
+ --reader-button:#FFFDF8;--reader-border:#C68B3C;--reader-accent:#7A2E22;
+}
+:root[data-color=dark] #reader,#reader .puskola-book[data-paper=night]{
+ --reader-surface:#241C16;--reader-ink:#F5ECD8;--reader-muted:#D9CBB5;
+ --reader-button:#2A211A;--reader-border:#B88A44;--reader-accent:#E8C988;
+}
+main>#reader:not([hidden]){background:var(--reader-surface);color:var(--reader-ink);border-color:var(--reader-border);margin:1rem auto 2rem;padding:clamp(.75rem,1.5vw,1.2rem);scroll-margin-block-start:.5rem}
+:root[data-color=dark] main>#reader:not([hidden]){background:var(--reader-surface);color:var(--reader-ink)}
+#reader .reader-navigation,#reader .puskola-controls,#reader .puskola-footer{background:var(--reader-surface);color:var(--reader-ink);border-color:var(--reader-border)}
+#reader .reader-navigation{padding:.4rem;margin-bottom:.35rem;gap:.35rem}
+#reader .reader-navigation a,#reader .reader-navigation button,#reader .section-title button,#reader .puskola-controls button,#reader .puskola-controls input,#reader .puskola-controls select,#reader .puskola-footer button,#reader .puskola-results button,#reader .reading button,#reader .adjacent-books a{
+ background:var(--reader-button);color:var(--reader-ink);border:1px solid var(--reader-border);border-radius:.35rem;opacity:1;line-height:1.4;
+}
+#reader .reader-navigation a:hover,#reader button:not(:disabled):hover,#reader .adjacent-books a:hover{border-color:var(--reader-accent)}
+#reader button:disabled,#reader select:disabled{opacity:.45;cursor:not-allowed;background:var(--reader-button);color:var(--reader-ink)}
+#reader button[aria-pressed=true]{box-shadow:inset 0 0 0 1px var(--reader-border)}
+#reader .puskola-controls input::placeholder{color:var(--reader-muted);opacity:1}
+#reader .puskola-controls select option{color:var(--reader-ink);background:var(--reader-button)}
+#reader .puskola-counter,#reader .puskola-status,#reader .edition-note,#reader .quiet,#reader .catalog-code,#reader .puskola-source-margin p,#reader .puskola-source-margin h5,#reader .puskola-source-margin small,#reader .puskola-source-margin a{color:var(--reader-ink)}
+#reader .quiet,#reader .edition-note{color:var(--reader-muted)}
+#reader .section-title h2,#reader .reading h3,#reader .witness h3{color:var(--reader-accent)}
+#reader .puskola-book,#reader .summary-book,#reader .witness,#reader .puskola-source-panel,#reader .puskola-source-margin{background:var(--reader-surface);color:var(--reader-ink);border-color:var(--reader-border)}
+#reader .puskola-book{--ink:var(--reader-ink);--paper:var(--reader-surface);--rule:var(--reader-border)}
+#reader .puskola-proof-alert{background:var(--reader-button);color:var(--reader-ink);border-color:var(--reader-border)}
+#reader .puskola-proof-alert strong,#reader .puskola-proof-alert p{color:var(--reader-ink)}
+#reader .puskola-source-panel{border-top:1px solid var(--reader-border)}
+#reader .puskola-source-panel summary,#reader .witness summary,#reader .witness a{color:var(--reader-ink)}
+#reader .puskola-controls,#reader .puskola-footer{padding:.35rem 0;gap:.35rem}
+#reader .puskola-footer progress{accent-color:var(--reader-border)}
+#reader .puskola-mast{margin:.1rem auto;max-width:none}
+#reader .puskola-mast .puskola-status{max-width:100%;font-size:.78rem;line-height:1.4;display:inline-block;padding:.25rem .6rem;margin:.15rem auto;border-color:var(--reader-border);background:var(--reader-surface)}
+#reader .puskola-mast .puskola-ornament,#reader .puskola-mast h3,#reader .puskola-mast .puskola-title{display:none}
+#reader .section-title{gap:.35rem;margin-bottom:.35rem;align-items:center}
+#reader .section-title h2{font-size:clamp(1.15rem,2.2vw,1.65rem);line-height:1.3;margin:.08rem 0}
+#reader .section-title .catalog-code,#reader .section-title .quiet{margin:0;font-size:.72rem;line-height:1.35}
+#reader .book-mount{margin:.35rem auto 1rem}
+#reader .puskola-book,#reader .summary-book{padding:.25rem .45rem}
+#reader .physical-book-host{margin:.45rem auto .35rem}
+#reader .physical-text{padding:clamp(.8rem,2.2vw,1.5rem);padding-bottom:1.85rem}
+#reader .physical-book-stage{filter:drop-shadow(0 12px 12px #4f321c25)}
+/* The top reader title and controls occupy the first screen.  The hero returns
+   when the reader closes or Cosmos mode is intentionally selected. */
+:root[data-view=book] main:has(#reader:not([hidden]))>.hero{display:none}
+@media(max-width:700px){
+ main>#reader:not([hidden]){width:calc(100% - .75rem);margin:.65rem auto 1.25rem;padding:.5rem}
+ #reader .reader-navigation{justify-content:center}
+ #reader .section-title{justify-content:space-between}
+ #reader .puskola-controls{gap:.25rem}
+ #reader .puskola-controls select{max-width:100%}
+ #reader .physical-text{padding:.8rem;padding-bottom:1.7rem}
+}
+.physical-book-host[data-orientation="landscape"][data-page="0"] .physical-book-stage .stf__block{transform:translateX(calc(var(--leaf-width) / -2))}
+#reader .family-reader{background:var(--reader-surface);color:var(--reader-ink);border-color:var(--reader-border)}
+#reader .adjacent-books{border-color:var(--reader-border)}
+#reader .physical-cover h3{margin:.3rem 0}
+#reader .physical-art .physical-caption,#reader .physical-art h3,#reader .physical-art small{color:#453421}
+#reader .puskola-book[data-paper=night] .physical-art .physical-caption,#reader .puskola-book[data-paper=night] .physical-art h3,#reader .puskola-book[data-paper=night] .physical-art small{color:#F5ECD8}

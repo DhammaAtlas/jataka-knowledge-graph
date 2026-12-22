@@ -19,9 +19,9 @@ export function splitMeasuredText(text,fits,locale='en'){
 }
 export function physicalBook({title,subtitle,lang,chapters,coverImage=null,start={scene:-1,part:0},onChange=()=>{}}){
  const host=e('div',null,{class:'physical-book-host',tabindex:'0','aria-label':lang==='si'?'පිටු පෙරළන පොත':'Page-turning book'});
- let disposed=false,engine=null,leafs=[],pageMap=[],current=0,stage=null,ro=null,frame=0,lastWidth=0,lastFont='',fallback=false;
+ let disposed=false,engine=null,leafs=[],pageMap=[],current=0,stage=null,ro=null,frame=0,lastWidth=0,lastHeight=0,lastFont='',fallback=false;
  const motion=matchMedia('(prefers-reduced-motion: reduce)');
- const metrics=()=>{const width=Math.min(1040,Math.max(240,host.clientWidth||Math.min(1040,window.innerWidth-36))),mobile=width<700;const leaf=Math.floor(mobile?Math.min(510,width):width/2);return{leaf,height:Math.max(420,Math.round(leaf*1.19)),mobile,width};};
+ const metrics=()=>{const width=Math.min(1040,Math.max(240,host.clientWidth||Math.min(1040,window.innerWidth-36))),mobile=width<700;const naturalLeaf=Math.floor(mobile?Math.min(510,width):width/2);const height=mobile?Math.max(360,Math.round(naturalLeaf*1.19)):Math.max(300,Math.min(640,Math.floor(window.innerHeight*.60),Math.floor(window.innerHeight-230),Math.round(naturalLeaf*1.19)));const leaf=mobile?naturalLeaf:Math.min(naturalLeaf,Math.floor(height/1.08));return{leaf,height,mobile,width};};
  const anchor=()=>pageMap[current]??start;
  function report(index){
   current=Math.max(0,Math.min(pageMap.length-1,index));host.dataset.page=String(current);host.dataset.count=String(pageMap.length);
@@ -62,11 +62,11 @@ export function physicalBook({title,subtitle,lang,chapters,coverImage=null,start
  function rebuild(){
   if(disposed||!host.isConnected||host.clientWidth<100)return;
   const m=metrics(),fontStyle=getComputedStyle(host).getPropertyValue('--reading').trim(),at=anchor();
-  if(stage&&lastWidth===m.width&&lastFont===fontStyle&&fallback===motion.matches)return;
-  lastWidth=m.width;lastFont=fontStyle;fallback=motion.matches;
+  if(stage&&lastWidth===m.width&&lastHeight===m.height&&lastFont===fontStyle&&fallback===motion.matches)return;
+  lastWidth=m.width;lastHeight=m.height;lastFont=fontStyle;fallback=motion.matches;
   if(engine){engine.destroy();engine=null;}
   host.replaceChildren();leafs=[];pageMap=[];
-  host.style.setProperty('--leaf-width',m.leaf+'px');host.style.setProperty('--leaf-height',m.height+'px');
+  host.dataset.orientation=m.mobile?'portrait':'landscape';host.style.setProperty('--leaf-width',m.leaf+'px');host.style.setProperty('--leaf-height',m.height+'px');
   const probe=e('article',null,{class:'physical-leaf physical-text physical-probe','aria-hidden':'true'});host.append(probe);
   cover();chapters.forEach((chapter,i)=>paginate(chapter,i,probe));cover(true);probe.remove();
   const locate=pageMap.findIndex(p=>p.scene===at.scene&&p.part===at.part&&Boolean(p.cover)===Boolean(at.cover));
@@ -84,7 +84,7 @@ export function physicalBook({title,subtitle,lang,chapters,coverImage=null,start
  function goScene(scene){const index=pageMap.findIndex(p=>p.scene===scene&&p.part===-1);if(index>=0)go(index);}
  function schedule(){cancelAnimationFrame(frame);frame=requestAnimationFrame(rebuild);}
  host.addEventListener('keydown',ev=>{if(ev.key==='ArrowLeft'||ev.key==='ArrowRight'){ev.preventDefault();turn(ev.key==='ArrowLeft'?-1:1);}});
- function mount(){if(disposed)return;ro=new ResizeObserver(schedule);ro.observe(host);motion.addEventListener('change',schedule);document.fonts.ready.then(schedule);schedule();}
- function dispose(){disposed=true;cancelAnimationFrame(frame);ro?.disconnect();motion.removeEventListener('change',schedule);engine?.destroy();engine=null;}
+ function mount(){if(disposed)return;ro=new ResizeObserver(schedule);ro.observe(host);motion.addEventListener('change',schedule);window.addEventListener('resize',schedule);document.fonts.ready.then(schedule);schedule();}
+ function dispose(){disposed=true;cancelAnimationFrame(frame);ro?.disconnect();motion.removeEventListener('change',schedule);window.removeEventListener('resize',schedule);engine?.destroy();engine=null;}
  return {host,mount,dispose,goScene,turn,go,relayout:()=>{lastFont='';schedule();}};
 }

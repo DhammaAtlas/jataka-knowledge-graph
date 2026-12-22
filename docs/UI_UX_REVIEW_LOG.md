@@ -63,3 +63,10 @@ Return a 1–10 score for design, readability, navigation, mobile, accessibility
 
 ## 7. Ongoing release-log policy
 Append a dated entry after each verified release with changed features/data, exact commit and PR, test results, deployment status for both live sites, current coverage and any remaining review limitations. Refresh the external-review brief when the UI changes. Keep old entries as history; do not label a candidate as live until verified. This file complements the machine-readable verification report and existing run history.
+
+### 22 December — Day/Night contrast and focused reader (tested candidate)
+- Replaced fixed hero colors with semantic Day/Night palette tokens and verified 54 visible text surfaces in each of four theme/viewport combinations. Lowest measured hero contrast 6.918:1 (AA target 4.5:1).
+- Reader day/night toolbar and pagination controls use explicit opaque themed surfaces and ink; 14 controls per test combination. Minimum Day 16.804:1, Night 13.429:1. Disabled pagination buttons retain themed surface and 0.45 opacity.
+- Active book hides the hero and centers a viewport-constrained stage; 1440×844 stage 506px and pagination ends at y813.8; 390px has appropriate outer page scrolling. No inner page scroll or horizontal overflow. Back restores hero, Prev/Next and language still work.
+- Combined Cosmos filters/view controls and collapsible story-picker/legend; retained real WebGL star click, 2D fallback and keyboard access.
+- Verified 75 unit tests, static build and full native Chromium browser/reader theme/hero regression suites. No source records, provenance, coverage flags or queue changed. Candidate status only until exact GitHub main CI and both live deployments are checked.
