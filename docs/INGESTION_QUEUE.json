@@ -265,6 +265,16 @@
       "source_receipts": 3,
       "paragraph_pinned_appearances": 9,
       "review_note": "Literal USJ 026 Mahila muka.pdf Jathakaya; canonical Ja26. Canonical speech-and-behaviour stanza distinguished from traditional narrative. Family excerpt omits harm and is not animal handling advice."
+    },
+    {
+      "id": "ja27",
+      "status": "source_verified",
+      "title": "Abhiṇhajātaka",
+      "sinhala_catalog_no": 27,
+      "exact_pali_segments": 4,
+      "source_receipts": 3,
+      "paragraph_pinned_appearances": 9,
+      "review_note": "Literal USJ 027 Abinha Jathakaya; canonical Ja27. Separate affection stanza from commentary reunion and traditional identities. Family excerpt emphasizes friendship and is not animal health advice."
     }
   ]
 }

@@ -189,3 +189,8 @@ The Ja 547 English alignment checks the named Ancient Buddhist Texts HTML releas
 - [Mahāsaṅgīti Pāli](https://suttacentral.net/ja26/pli/ms) and [Sujato translation](https://suttacentral.net/ja26/en/sujato): complete four-line stanza 1.1–1.4, about the influence of harmful and restrained speech. Closing formula excluded.
 - [Chalmers I, story 26](https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja26.html): archive Pāli markers 186–188, English 68–69, 13 paragraphs. Present frame ¶1–4, past narrative ¶5–12, traditional identifications ¶13. Actor pins 8,5,7,8,6,3,2,4,1. No historical identity or animal-behaviour claim.
 - [USJ item 2176](https://dr.lib.sjp.ac.lk/handle/123456789/2176): literal catalogue row 026 Mahila muka.pdf Jathakaya; modern Sinhala scan link-only.
+
+### Abhiṇha Jātaka (Ja 27 / Sinhala 027)
+- [Mahāsaṅgīti Pāli](https://suttacentral.net/ja27/pli/ms) and [Sujato translation](https://suttacentral.net/ja27/en/sujato): complete four-line stanza 1.1–1.4 on the elephant’s affection for a dog and lack of appetite; closing formula excluded.
+- [Chalmers I, story 27](https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja27.html): archive Pāli markers 189–191, English marker 70, ten paragraphs. Present-life frame ¶1–4, past narrative ¶5–9, traditional identifications ¶10; actor paragraph pins 6,5,8,8,5,5,2,2,4. Narrative and historical or medical claims kept separate.
+- [USJ item 2177](https://dr.lib.sjp.ac.lk/handle/123456789/2177): literal catalogue row 027 Abinha Jathakaya; modern Sinhala scan link-only.

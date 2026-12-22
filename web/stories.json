@@ -4521,6 +4521,271 @@
       }
     },
     {
+      "id": "ja27",
+      "sinhalaNumber": 27,
+      "title": {
+        "si": "අභිණ්හ ජාතකය",
+        "pi": "Abhiṇhajātaka",
+        "en": "The Elephant and the Dog"
+      },
+      "themes": [
+        {
+          "id": "friendship",
+          "si": "මිත්‍රත්වය",
+          "en": "Friendship"
+        },
+        {
+          "id": "care",
+          "si": "සැලකිල්ල",
+          "en": "Care for others"
+        },
+        {
+          "id": "wisdom",
+          "si": "ප්‍රඥාව",
+          "en": "Wisdom"
+        }
+      ],
+      "familyExcerpt": {
+        "si": "රජුගේ ඇතා හා කුඩා බල්ලෙක් දිනපතා එකට සිට හොඳ මිතුරන් බවට පත් වූහ. බල්ලා වෙනත් තැනකට ගෙන ගිය පසු ඇතා දුකින් සිටියේය. නුවණැති ඇමැතිවරයා ඇතාගේ වෙනසට හේතුව සොයා බැලීය. මිතුරන් දෙදෙනා නැවත එක් වූ විට ඇතා සතුටු වී නැවත ආහාර ගත් බව කතාව කියයි. අපේ මිතුරන්ගේ හැඟීම් ගැන සැලකිලිමත් වීම වැදගත්ය.",
+        "en": "An elephant and a dog became close friends by spending time together every day. When the dog was taken away, the elephant became sad. A wise minister investigated what had changed. In the story the two friends were reunited and the elephant happily ate again. We can learn to notice how our friends are feeling."
+      },
+      "summaries": {
+        "si": "අටුවාවේ වර්තමාන කතාවෙහි සැවැත්නුවර ගිහි උපාසකයකු හා වයෝවෘද්ධ තෙරනමක අතර දිගු මිත්‍රත්වයක් විස්තර වේ. බුදුන් වහන්සේ ඔවුන්ගේ පෙර ඇසුර ගැන අතීත කතාවක් කියූ බව සඳහන් වේ. බ්‍රහ්මදත්ත රජුගේ ඇතා හා එහි ආහාර ගැනීමට පැමිණි බල්ලෙක් සමීප මිතුරන් වූහ. ගැමියකු බල්ලා මිලදී ගෙන ගිය පසු ඇතා ආහාර හා ජලය ප්‍රතික්ෂේප කළේය. රජුගේ ඇමැතිවරයා ඇතා මිතුරා අහිමි වීමෙන් දුක්ව සිටින බව හඳුනා ගත්තේය. රජුගේ නියෝගයක් හේතුවෙන් බල්ලා මුදා හැර නැවත ඇතා වෙත පැමිණියේය. අවසානයේ අටුවාව උපාසකයා බල්ලා ලෙසත්, තෙරුන් ඇතා ලෙසත්, ඇමැතිවරයා බෝසතාණන් ලෙසත් සම්ප්‍රදායිකව හඳුන්වයි.",
+        "en": "The commentary’s present-day frame describes the close friendship of a lay disciple and an elderly monk at Sāvatthī. The Buddha is said to tell an earlier story about them. In the past narrative of King Brahmadatta, a dog visits the royal elephant for food and the two become inseparable. When a villager buys and removes the dog, the elephant stops eating, drinking and bathing. A wise minister investigates and suggests that separation from his friend explains the change. A royal proclamation prompts the villager to release the dog. The reunited elephant eats again. The commentary traditionally identifies the dog with the lay disciple, the elephant with the elder, and the minister with the Bodhisatta."
+      },
+      "question": {
+        "si": "ඔබේ මිතුරකු දුකින් සිටින බව දුටුවහොත් ඔහුට හෝ ඇයට උපකාර කිරීමට ඔබ කුමක් කරයිද?",
+        "en": "If you notice a friend is sad, what kind thing could you do to help?"
+      },
+      "contentNote": {
+        "si": "අටුවාවේ සතකු ආහාර හා ජලය ප්‍රතික්ෂේප කිරීම සහ රජුගේ දඬුවම් නියෝගය සඳහන් වේ. පවුලේ කියවීම මිත්‍රත්වය හා සැලකිල්ලට අවධානය දෙයි. මෙය සැබෑ සතුන්ට ප්‍රතිකාර කිරීමේ උපදෙසක් නොවේ.",
+        "en": "The fuller commentary describes an animal refusing food and water and a royal penalty. The family excerpt focuses on friendship and care. This is not animal health or handling advice."
+      },
+      "caveats": {
+        "si": "පාලි ගාථාව ඇතා බල්ලා සමඟ නිතර ඇසුරු කිරීමෙන් ඇති වූ සෙනෙහස හා ආහාර ගැනීමේ වෙනස ගැනයි. නගරය, රජු, ඇමැතිවරයා හා සම්ප්‍රදායික අනන්‍යතා අටුවාවට අයත් වේ. මෙය අලුතින් ලියූ අධ්‍යාපනික සාරාංශයකි; ඉතිහාසික අනන්‍යතාවක් හෝ සත්ත්ව සෞඛ්‍ය තහවුරු කිරීමක් නොවේ.",
+        "en": "The canonical stanza concerns the elephant’s lack of appetite and affection formed through frequently seeing the dog. The city, ruler, minister, fuller events and traditional identities belong to the commentary. These original educational summaries establish neither historical identity nor an animal health diagnosis."
+      },
+      "sources": [
+        {
+          "kind": "pali",
+          "title": "SuttaCentral · Mahāsaṅgīti edition (Bilara)",
+          "url": "https://suttacentral.net/ja27/pli/ms",
+          "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja27_root-pli-ms.json",
+          "locator": "Complete four-line stanza ja27:1.1–1.4; excludes closing formula.",
+          "license": "CC0-1.0",
+          "sha256": "e77445b278bb44ef01ffb9b82307836fac12b64c6a77c9dfe88f7aef0e074279"
+        },
+        {
+          "kind": "commentary",
+          "title": "Robert Chalmers (trans.), The Jātaka I (1895), SuttaCentral 2016 archive",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja27.html",
+          "pin_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja27.html",
+          "locator": "Chalmers I, story 27; archive Pāli markers 189–191, English marker 70; present-life frame ¶1–4, past narrative ¶5–9, traditional identifications ¶10.",
+          "license": "1895 English translation: public domain. Archived witness linked, not reproduced.",
+          "fingerprint": "sc2016-story-content-v1",
+          "archive_title": "27. Abhinha Jātaka",
+          "archive_pali_markers": [
+            189,
+            190,
+            191
+          ],
+          "archive_english_markers": [
+            70
+          ],
+          "archive_paragraph_count": 10,
+          "sha256": "8f3e3029ee1e4cb3b86c3318f7b8493ad6512e2c528254f619cd7282345265ac"
+        },
+        {
+          "kind": "sinhala_catalog",
+          "title": "University of Sri Jayewardenepura · Pansiyapanas Jātaka index",
+          "url": "https://dr.lib.sjp.ac.lk/handle/123456789/2177",
+          "pin_url": "https://www.sjp.ac.lk/buddhism/download-buddhist-555-jathaka-katha-free-pdf/",
+          "locator": "University index no. 027, Abinha Jathakaya",
+          "license": "Link-only: modern Sinhala edition and scan redistribution rights unverified.",
+          "sha256": "6fd7414ac217e224765f8fdda3f20a7202ffe75710223d8d1f1be3b786dcec61",
+          "fingerprint": "usj-catalogue-row-v1"
+        }
+      ],
+      "characters": [
+        {
+          "id": "minister-ja27",
+          "name": {
+            "si": "නුවණැති ඇමැතිවරයා",
+            "en": "Wise minister"
+          },
+          "role": {
+            "si": "ඇතාගේ වෙනස් හැසිරීම මිතුරා අහිමි වීමට සම්බන්ධ බව රජුට පැහැදිලි කරයි.",
+            "en": "Suggests that missing the dog explains the elephant’s changed behaviour."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 27, archived commentary paragraph 6.",
+          "evidence": {
+            "paragraph": 6,
+            "sha256": "2eb9064aa309241dcc471c9ad1644264721ad0ac6d6f1a01586f2782c8cb7472"
+          }
+        },
+        {
+          "id": "elephant-ja27",
+          "name": {
+            "si": "රජුගේ ඇතා",
+            "en": "Royal elephant"
+          },
+          "role": {
+            "si": "බල්ලා සමඟ සමීප මිත්‍රත්වයක් ඇති කර ගනී.",
+            "en": "Forms a close friendship with the dog."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 27, archived commentary paragraph 5.",
+          "evidence": {
+            "paragraph": 5,
+            "sha256": "1a3a332bd92e4c14f5fb5804354811298546763ec82e67a4ddc6c7c60881a499"
+          }
+        },
+        {
+          "id": "dog-ja27",
+          "name": {
+            "si": "බල්ලා",
+            "en": "Dog"
+          },
+          "role": {
+            "si": "ඇතා සමඟ මිතුරු වී නැවත ඇතා වෙත යයි.",
+            "en": "Returns to his elephant companion after being released."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 27, archived commentary paragraph 8.",
+          "evidence": {
+            "paragraph": 8,
+            "sha256": "7180cbe8c415ec9b07ce29410c4f9ac1abfd23107e242822226e2c3d0bc25022"
+          }
+        },
+        {
+          "id": "king-ja27",
+          "name": {
+            "si": "බ්‍රහ්මදත්ත රජු",
+            "en": "King Brahmadatta"
+          },
+          "role": {
+            "si": "ඇමැතිගේ උපදෙස් අනුව නියෝගයක් නිකුත් කරයි.",
+            "en": "Acts on the minister’s advice to recover the dog."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 27, archived commentary paragraph 8.",
+          "evidence": {
+            "paragraph": 8,
+            "sha256": "7180cbe8c415ec9b07ce29410c4f9ac1abfd23107e242822226e2c3d0bc25022"
+          }
+        },
+        {
+          "id": "villager-ja27",
+          "name": {
+            "si": "ගැමියා",
+            "en": "Villager"
+          },
+          "role": {
+            "si": "බල්ලා මිලදී ගෙන නිවසට ගෙන යයි.",
+            "en": "Buys the dog and takes it home."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 27, archived commentary paragraph 5.",
+          "evidence": {
+            "paragraph": 5,
+            "sha256": "1a3a332bd92e4c14f5fb5804354811298546763ec82e67a4ddc6c7c60881a499"
+          }
+        },
+        {
+          "id": "mahout-ja27",
+          "name": {
+            "si": "ඇත්ගොව්වා",
+            "en": "Elephant keeper"
+          },
+          "role": {
+            "si": "ගැමියාට බල්ලා විකුණයි.",
+            "en": "Sells the dog to the villager."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 27, archived commentary paragraph 5.",
+          "evidence": {
+            "paragraph": 5,
+            "sha256": "1a3a332bd92e4c14f5fb5804354811298546763ec82e67a4ddc6c7c60881a499"
+          }
+        },
+        {
+          "id": "lay-disciple-ja27",
+          "name": {
+            "si": "ගිහි උපාසකයා",
+            "en": "Lay disciple"
+          },
+          "role": {
+            "si": "තෙරුන්ට ආහාර දී දිනපතා ඔහු සමඟ කාලය ගත කරයි.",
+            "en": "Offers food to his monastic friend and spends time with him."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 27, archived commentary paragraph 2.",
+          "evidence": {
+            "paragraph": 2,
+            "sha256": "2fd1fdbec2ccb1eeb5d0dc9495d3f7b3f18a61eec05bb1144df58baa0f2e3f1b"
+          }
+        },
+        {
+          "id": "elder-ja27",
+          "name": {
+            "si": "වයෝවෘද්ධ තෙරුන්",
+            "en": "Elder monk"
+          },
+          "role": {
+            "si": "ගිහි මිතුරා සමඟ නිතර ඇසුරු කරයි.",
+            "en": "Spends time regularly with his lay friend."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 27, archived commentary paragraph 2.",
+          "evidence": {
+            "paragraph": 2,
+            "sha256": "2fd1fdbec2ccb1eeb5d0dc9495d3f7b3f18a61eec05bb1144df58baa0f2e3f1b"
+          }
+        },
+        {
+          "id": "buddha-ja27",
+          "name": {
+            "si": "බුදුන් වහන්සේ",
+            "en": "Buddha"
+          },
+          "role": {
+            "si": "දෙදෙනාගේ මිත්‍රත්වය ගැන අතීත කතාව කියයි.",
+            "en": "Tells the past story about the two companions."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 27, archived commentary paragraph 4.",
+          "evidence": {
+            "paragraph": 4,
+            "sha256": "f6e35b3c536ed954d19150d6dcc5f1a27d17cee9703cdf2499a46bbcbf2bb4c8"
+          }
+        }
+      ],
+      "verse": {
+        "ref": "ja27:1.1",
+        "segments": [
+          {
+            "ref": "ja27:1.1",
+            "text": "“Nālaṁ kabaḷaṁ padātave, "
+          },
+          {
+            "ref": "ja27:1.2",
+            "text": "Na ca piṇḍaṁ na kuse na ghaṁsituṁ; "
+          },
+          {
+            "ref": "ja27:1.3",
+            "text": "Maññāmi abhiṇhadassanā, "
+          },
+          {
+            "ref": "ja27:1.4",
+            "text": "Nāgo snehamakāsi kukkure”ti. "
+          }
+        ],
+        "text": "“Nālaṁ kabaḷaṁ padātave,\nNa ca piṇḍaṁ na kuse na ghaṁsituṁ;\nMaññāmi abhiṇhadassanā,\nNāgo snehamakāsi kukkure”ti.",
+        "scope": "selected_complete_stanza"
+      }
+    },
+    {
       "id": "ja316",
       "sinhalaNumber": 308,
       "title": {
