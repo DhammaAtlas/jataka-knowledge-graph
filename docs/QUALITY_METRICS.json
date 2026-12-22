@@ -421,8 +421,8 @@
       "issue_submitted": false
     }
   },
-  "stage_2_candidate": {
-    "status": "local_candidate_pending_exact_ci_and_live_verification",
+  "stage_2_release": {
+    "status": "verified_main_and_both_hosts",
     "traditional_threads": 4,
     "traditional_identification_stops": 48,
     "distinct_stories": 28,
@@ -438,6 +438,27 @@
     "existing_source_report_unchanged": true,
     "stage_1_unchanged": true,
     "new_story_ingestion_paused": true,
-    "full_reader_direct_scene_count": 1
+    "full_reader_direct_scene_count": 1,
+    "commit": "066c19079a8e27cb6ee96f3309f16780a4dae3a6",
+    "tree": "0876185530eb6979b2cfad6f085983d3a7464467",
+    "pr": 9,
+    "tests_passed": 97,
+    "feature_ci": 51185407158,
+    "pr_ci": 51185422613,
+    "pr_ci_attempt": 3,
+    "main_ci": 51186499222,
+    "pages_ci": 51186500125,
+    "pages_verified_urls": 38,
+    "site_version": 39,
+    "site_source": "363923acc194d31c9197aaf0a9f489e0734f1f08",
+    "site_version_id": "appgprj_6b28e49e6fec8191976c976419363f86~appgver_74f20605eba481918f5db25a0c9fe4bb",
+    "site_deployment": "appgdep_6b2afa5bacc0819180ec6cbbfe38e12e",
+    "site_verified_urls": 38,
+    "site_html_hosting_script_normalizations": 2,
+    "registry_sha256": "ae60b5bdd330ad461e605536e738ada023948400dffcfb9af2445e7eca1a1fbe",
+    "static_manifest_sha256": "92630752159f3a6563350b4f2de1f6114ecc765677121a1814f57b005c6f2f5e",
+    "source_review_rows_preserved": 1166,
+    "certified_transcription_rows": 0,
+    "verification_report_sha256": "af2babb1fb8aaf43136959f8dfd0d661d72261286d2959b8a7309dfed47a79d0"
   }
 }

@@ -24,7 +24,7 @@ Branch: `feat/verify-1-line-ocr`
 
 ---
 
-## STAGE 2 (NEXT ELIGIBLE HOURLY RUN) — "SAṂSĀRA THREAD" (3D FLY-THROUGH ACROSS VERIFIED LIVES)
+## STAGE 2 (VERIFIED RELEASE) — "SAṂSĀRA THREAD" (3D FLY-THROUGH ACROSS VERIFIED LIVES)
 Branch: `feat/samsara-thread-flythrough`
 1. Upgrade `web/hero-constellation.mjs` with a **`භව චාරිකාව / Fly Across Lives`** mode:
    - Provide a character selector listing figures with multiple verified commentary appearances (e.g., Bodhisatta, Devadatta, Brahmadatta, Ānanda).
@@ -36,7 +36,7 @@ Branch: `feat/samsara-thread-flythrough`
 
 ---
 
-## STAGE 3 (AFTER STAGE 2 MERGES) — KEYLESS, READ-ONLY "DHAMMAATLAS MCP SERVER"
+## STAGE 3 (NEXT ELIGIBLE HOURLY RUN) — KEYLESS, READ-ONLY "DHAMMAATLAS MCP SERVER"
 Branch: `feat/dhammaatlas-mcp-server`
 Build a public, read-only, keyless **Model Context Protocol (MCP)** server inside `mcp/` (deployable on free-tier Cloudflare Workers or GitHub Pages-backed static edge worker) that reads directly from our verified static JSON shards (`web/stories.json`, `packs/catalogue/catalogue.json`, `graph/verification_report.json`):
 1. **Supported Read-Only MCP Tools:**
@@ -57,11 +57,11 @@ Build a public, read-only, keyless **Model Context Protocol (MCP)** server insid
 3. Open PR -> confirm CI passes -> merge to `main` -> deploy to both GitHub Pages and the ChatGPT Site -> report back with live links, test counts, and next scheduled stage.
 
 
-## Current status (22 December 2026, 21:21 UK)
-- Latest exact release on main and both live sites: [07f8be6](https://github.com/DhammaAtlas/jataka-knowledge-graph/commit/07f8be6a774978bf2e1773814d8d033079754a82) ([PR #6](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/6)), ChatGPT Site v37 and GitHub Pages. 87 unit tests, exact source audit, static build, native Chromium and exact CI gates passed; Pages 36/36 byte-exact, Site 36/36 verified (34 byte-exact; two HTML byte-identical after removing only the observed Cloudflare hosting challenge script).
-- Stage 1 complete. Existing four JA28 uncertain rows retain their flags; user-controlled GitHub Issue draft, human and CI review mandatory. Actual live modal 138:13 and exact URL verified; no issue submitted.
-- Stage 2 Saṃsāra Thread: next eligible hourly :15 run (22:15 UK planned), locally staged only. Independent feature/PR/main CI and both live gates required. Stage 3 MCP remains subsequent.
-- Existing hourly schedule unchanged; new story ingestion paused until existing 30-story full-book quality gate. All 407 JA1/JA3 source-audit rows and 134 commentary pins preserved; JA28 only provisional source-complete reader with four unresolved lines.
+## Current status (22 December 2026, Stage 2 verified release)
+- Latest exact release on main and both live sites: [066c1907](https://github.com/DhammaAtlas/jataka-knowledge-graph/commit/066c19079a8e27cb6ee96f3309f16780a4dae3a6) ([PR #9](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/9)), ChatGPT Site v39 and GitHub Pages; 97 tests, strict source audit, exact CI, native Chromium and build passed. Both hosts verified 38/38 URLs.
+- Stage 1 complete, four unresolved flags preserved; public issue draft only, none submitted.
+- Stage 2 complete: 48 traditional commentary stops, 28 stories, four character threads. No historical or chronological claims.
+- Stage 3 read-only MCP next eligible 23:15 UK run, separate PR. Hourly schedule unchanged; bulk ingestion paused. 1,166 audited source rows, zero certified complete books, 134 existing pins, JA28 provisional only.
 
 ## Previous roadmap (historical)
 # Scope and next priorities
