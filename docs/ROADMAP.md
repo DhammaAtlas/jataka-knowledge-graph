@@ -59,7 +59,7 @@ Build a public, read-only, keyless **Model Context Protocol (MCP)** server insid
 
 ## Current status (22 December 2026, 20:18 UK)
 - Latest UI fixes are on main and both live sites at exact commit `41d4c4d5bd99f6dcd2a7fe384e3daa4a2c6dbaa9` (PR #4), 79 tests and full CI green. Review the [full review pack](FULL_UI_UX_REVIEW_PACK.md).
-- Stage 1 Verify 1 Line: prepared and tested locally only; next release stage. Stage 2 Saṃsāra Thread: prepared and tested locally only; must follow a fully verified Stage 1 release. Stage 3 MCP: not implemented.
+- Stage 1 Verify 1 Line: candidate on verified source-review docs main `b3dd195`. 87 unit tests and static build passed; exact source audit and all three native Chromium suites passed against identical source/code at `d73f032`. Current next hourly stage; not merged or live. Stage 2 Saṃsāra Thread: prepared and tested locally only; must follow a fully verified Stage 1 release. Stage 3 MCP: not implemented.
 - No stage is merged or live. Existing hourly :15 schedule continues; new story ingestion remains paused until the 30-story full-book quality gate is satisfied.
 - Source-complete provisional reader: JA28 only; four unresolved Sinhala readings; all other verified story identities remain summary-only.
 

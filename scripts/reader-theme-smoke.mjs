@@ -42,5 +42,40 @@ for(const width of [1440,390]){
 }
 await ev("document.querySelector('[data-reader-back]').click()");
 assert.ok(await ev("document.querySelector('#reader').hidden&&getComputedStyle(document.querySelector('.hero')).display!=='none'"));
-console.log(JSON.stringify({results,backRestoresHero:true}));
+
+// The proofreading modal is part of the real focused reader and must also
+// meet AA in both themes, not just the pre-existing navigation.
+const correctionResults=[];
+for(const width of [1440,390]){
+ await cmd('Emulation.setDeviceMetricsOverride',{width,height:844,deviceScaleFactor:1,mobile:width===390});
+ await cmd('Page.navigate',{url:new URL('?story=ja28&lang='+ (width===390?'si':'en')+'#reader',base).href});
+ await wait("document.querySelector('#puskola-book .physical-book-host[data-engine=stpageflip]')");
+ await ev("if(document.querySelector('#puskola-book').dataset.paper==='night')document.querySelectorAll('#puskola-book .puskola-controls button')[1].click()");
+ await ev("(()=>{const toc=document.querySelector('#puskola-book select');toc.value='0';toc.dispatchEvent(new Event('change'));document.querySelector('.puskola-source-panel').open=true})()");
+ for(const mode of ['light','dark']){
+  await ev(`if(document.documentElement.dataset.color!==${JSON.stringify(mode)})document.querySelector('#mode').click()`);
+  await wait(`document.documentElement.dataset.color===${JSON.stringify(mode)}`);
+  await wait("document.querySelector('.puskola-proof-alert .puskola-verify-line[data-line-ref=\"137:21\"]')");
+  const selector='.puskola-proof-alert .puskola-verify-line[data-line-ref="137:21"]';
+  await ev('document.querySelector('+JSON.stringify(selector)+').click()');
+  await wait("document.querySelector('.puskola-correction-dialog[open]')");
+  const audit=await ev(`(()=>{
+   const number=s=>s.match(/[0-9.]+/g).map(Number).slice(0,3);
+   const lum=rgb=>rgb.map(v=>v/255).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4).reduce((a,v,i)=>a+v*[.2126,.7152,.0722][i],0);
+   const contrast=(a,b)=>(Math.max(lum(a),lum(b))+.05)/(Math.min(lum(a),lum(b))+.05);
+   const dialog=document.querySelector('.puskola-correction-dialog'),r=dialog.getBoundingClientRect();
+   const selector='.puskola-verify-line,.puskola-correction-close,.puskola-correction-submit,.puskola-correction-dialog textarea,.puskola-correction-dialog';
+   const ratios=[...document.querySelectorAll(selector)].map(el=>{const c=getComputedStyle(el);return contrast(number(c.backgroundColor),number(c.color))});
+   return {ratios,contained:r.left>=0&&r.right<=innerWidth&&r.top>=0&&r.bottom<=innerHeight+1,overflow:dialog.scrollWidth>dialog.clientWidth+1,documentOverflow:document.documentElement.scrollWidth>document.documentElement.clientWidth+1};
+  })()`);
+  assert.ok(audit.ratios.length>=6&&audit.ratios.every(x=>x>=4.5),'Proofreading contrast: '+JSON.stringify(audit));
+  assert.equal(audit.contained,true);assert.equal(audit.overflow,false);assert.equal(audit.documentOverflow,false);
+  correctionResults.push({width,mode,minContrast:Math.min(...audit.ratios)});
+  await ev("document.querySelector('.puskola-correction-close').click()");
+  await wait("!document.querySelector('.puskola-correction-dialog')");
+  assert.equal(await ev("document.activeElement.dataset.lineRef"),'137:21');
+ }
+}
+
+console.log(JSON.stringify({results,correctionResults,backRestoresHero:true}));
 }finally{ws.close();}

@@ -438,6 +438,37 @@ await evalJS("document.querySelector('#puskola-book .puskola-footer button:last-
 assert.ok(await evalJS("document.querySelector('.physical-text .puskola-paragraph')?.textContent.includes('ගව')"));
 assert.equal(await evalJS("document.querySelectorAll('[data-proof-status=uncertain]').length"),1);
 assert.ok(await evalJS("document.querySelector('.puskola-proof-alert').textContent.includes('137')"));
+// A correction is only a pre-filled GitHub draft; no issue is submitted by this smoke.
+const ja28Book=await(await fetch(new URL('books/ja28.json',origin))).json();
+const receiptLine=ja28Book.proofreading.reviewed_lines.find(r=>r.pdf_page===137&&r.ocr_line===21);
+const rawOCR=ja28Book.scenes[0].sinhala_ranges[0].lines[1];
+for(const lang of ['si','en']){
+ if(await evalJS("document.documentElement.lang")!==lang)await evalJS("document.querySelector('#lang').click()");
+ await wait("document.querySelector('#puskola-book select')");
+ await evalJS("(()=>{const toc=document.querySelector('#puskola-book select');toc.value='0';toc.dispatchEvent(new Event('change'));document.querySelector('.puskola-source-panel').open=true})()");
+ await wait("document.querySelector('.puskola-proof-alert .puskola-verify-line[data-line-ref=\"137:21\"]')");
+ assert.match(await evalJS("document.querySelector('.puskola-proof-alert .puskola-verify-line[data-line-ref=\"137:21\"]').textContent"),lang==='si'?/පේළිය සත්‍යාපනය/:/Verify this line/);
+ await evalJS("document.querySelector('.puskola-proof-alert .puskola-verify-line[data-line-ref=\"137:21\"]').click()");
+ await wait("document.querySelector('.puskola-correction-dialog[open] .puskola-correction-facsimile')?.naturalWidth>0");
+ assert.equal(await evalJS("document.activeElement.id"),'puskola-proposed-sinhala');
+ assert.equal(await evalJS("document.querySelector('#puskola-proposed-sinhala').value"),receiptLine.reading);
+ assert.equal(await evalJS("document.querySelector('.puskola-correction-facsimile').getAttribute('src')"),'./books/facsimile/ja28/137.webp');
+ await evalJS("(()=>{const f=document.querySelector('#puskola-proposed-sinhala');f.value='යෝජිත කියවීම';f.dispatchEvent(new Event('input'))})()");
+ const proposal=new URL(await evalJS("document.querySelector('.puskola-correction-submit').href"));
+ assert.equal(proposal.origin+proposal.pathname,'https://github.com/DhammaAtlas/jataka-knowledge-graph/issues/new');
+ const body=proposal.searchParams.get('body'),metadata=JSON.parse(body.split('```json\n')[1].split('\n```')[0]);
+ assert.deepEqual([metadata.story_id,metadata.line_ref,metadata.original_ocr,metadata.proposed_sinhala,metadata.source_sha256],['ja28','137:21',rawOCR,'යෝජිත කියවීම',ja28Book.source_si.pdf_sha256]);
+ assert.ok(await evalJS("(()=>{const r=document.querySelector('.puskola-correction-dialog').getBoundingClientRect();return r.left>=0&&r.right<=innerWidth&&r.bottom<=innerHeight+1})()"));
+ await command('Input.dispatchKeyEvent',{type:'keyDown',key:'Escape',code:'Escape',windowsVirtualKeyCode:27,nativeVirtualKeyCode:27});
+ await command('Input.dispatchKeyEvent',{type:'keyUp',key:'Escape',code:'Escape',windowsVirtualKeyCode:27,nativeVirtualKeyCode:27});
+ await wait("!document.querySelector('.puskola-correction-dialog')");
+ assert.equal(await evalJS("document.activeElement.dataset.lineRef"),'137:21');
+ if(lang==='si')await command('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
+}
+await evalJS("document.querySelector('#lang').click()");
+await wait("document.querySelector('#puskola-book select')&&document.documentElement.lang==='si'");
+console.log('JA28 proof proposal: exact receipt, native dialog keyboard/focus, Sinhala/mobile and English/desktop checked');
+
 await evalJS("(()=>{const toc=document.querySelector('#puskola-book select');toc.value='4';toc.dispatchEvent(new Event('change'))})()");
 assert.ok(await evalJS("document.querySelector('#reader blockquote').textContent.includes('Manuññameva')"));
 assert.ok(await evalJS('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));

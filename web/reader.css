@@ -99,3 +99,19 @@ main>#reader:not([hidden]){background:var(--reader-surface);color:var(--reader-i
 #reader .physical-cover h3{margin:.3rem 0}
 #reader .physical-art .physical-caption,#reader .physical-art h3,#reader .physical-art small{color:#453421}
 #reader .puskola-book[data-paper=night] .physical-art .physical-caption,#reader .puskola-book[data-paper=night] .physical-art h3,#reader .puskola-book[data-paper=night] .physical-art small{color:#F5ECD8}
+/* Proofreading is a draft-only contribution; retain paper-theme contrast. */
+#reader .puskola-verify-line,#reader .puskola-correction-close,#reader .puskola-correction-submit{
+ border:1px solid var(--reader-border);border-radius:.35rem;background:var(--reader-button);color:var(--reader-ink);padding:.4rem .7rem;font:inherit;cursor:pointer;display:inline-block;text-decoration:none;max-width:100%;white-space:normal
+}
+#reader .puskola-verify-line:focus-visible,#reader .puskola-correction-dialog :focus-visible{outline:2px solid var(--reader-ink);outline-offset:3px}
+#reader .puskola-correction-dialog{box-sizing:border-box;width:min(94vw,44rem);max-height:88dvh;overflow:auto;overscroll-behavior:contain;color:var(--reader-ink);background:var(--reader-surface);border:1px solid var(--reader-border);border-radius:.65rem;padding:clamp(.75rem,3vw,1.5rem);line-height:1.5}
+#reader .puskola-correction-dialog::backdrop{background:rgba(15,11,8,.75)}
+#reader .puskola-correction-dialog header{display:flex;gap:.6rem;align-items:start;justify-content:space-between}
+#reader .puskola-correction-dialog h3,#reader .puskola-correction-dialog h4{margin:.25rem 0;color:var(--reader-ink)}
+#reader .puskola-correction-dialog figure{margin:.5rem 0;color:var(--reader-ink)}
+#reader .puskola-correction-facsimile{display:block;max-width:100%;max-height:35dvh;object-fit:contain;margin:.5rem auto;background:#f5ecd8}
+#reader .puskola-correction-dialog p,#reader .puskola-correction-dialog a{color:var(--reader-ink);overflow-wrap:anywhere}
+#reader .puskola-correction-dialog label{display:block;margin-top:.6rem;font-weight:650}
+#reader .puskola-correction-dialog textarea{box-sizing:border-box;width:100%;max-width:100%;padding:.5rem;resize:vertical;font:inherit;background:var(--reader-button);color:var(--reader-ink);border:1px solid var(--reader-border);border-radius:.25rem}
+#reader .puskola-correction-original{white-space:pre-wrap}
+#reader .puskola-correction-submit[aria-disabled=true]{opacity:.6;cursor:not-allowed}

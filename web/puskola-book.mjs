@@ -1,4 +1,5 @@
 import {physicalBook} from './physical-book.mjs';
+import {makeCorrectionButton} from './proofreading.mjs';
 /** Independent source editions; narrative, canonical stanza and editorial reading remain separate. */
 export const bookIndex={ja28:'books/ja28.json'};
 export function sceneIndex(book,value){const n=Number(value);return Number.isInteger(n)&&n>=0&&n<book.scenes.length?n:0;}
@@ -66,13 +67,13 @@ export function renderBook(book,story,{lang,font,get,set,onScene}){
   if(!scene)return;
   const sceneRows=book.proofreading.reviewed_lines.filter(row=>scene.sinhala_ranges.some(r=>r.pdf_page===row.pdf_page&&row.ocr_line>=r.start_line&&row.ocr_line<=r.end_line));
   const uncertain=sceneRows.filter(r=>r.status==='uncertain');
-  if(uncertain.length){const note=e('aside',null,{class:'puskola-proof-alert',role:'note'});note.append(e('strong',lang==='si'?'අවිනිශ්චිත පාඨ කියවීම්':'Unresolved source readings'));for(const row of uncertain)note.append(e('p','PDF '+row.pdf_page+' · '+row.ocr_line+' — '+row.uncertainty[lang]));margin.append(note);}
+  if(uncertain.length){const note=e('aside',null,{class:'puskola-proof-alert',role:'note'});note.append(e('strong',lang==='si'?'අවිනිශ්චිත පාඨ කියවීම්':'Unresolved source readings'));for(const row of uncertain){note.append(e('p','PDF '+row.pdf_page+' · '+row.ocr_line+' — '+row.uncertainty[lang]));const verify=makeCorrectionButton(book,row,lang,root);if(verify)note.append(verify);}margin.append(note);}
   if(scene.id==='identification'){margin.append(e('h5',w.traditional));for(const id of book.identifications){const figure=story.characters.find(c=>c.id===id.figure);margin.append(e('p',figure.name[lang]+' → '+id.identified_as[lang]));}margin.append(e('h5',w.note),e('p',book.editorial[lang]));}
   if(book.relations.some(r=>r.scene===scene.id)){const d=e('details');d.append(e('summary',w.links));for(const r of book.relations.filter(r=>r.scene===scene.id)){const name=id=>story.characters.find(c=>c.id===id).name[lang];d.append(e('p',name(r.source)+' → '+r.label[lang]+' → '+name(r.target)),e('p',r.quote,{lang:'en',class:'puskola-evidence'}),e('small','Chalmers ¶'+r.paragraph));}margin.append(d);}
   const source=e('details');source.append(e('summary',w.receipt),e('p','1928 · '+scene.sinhala_ranges.map(r=>'p. '+r.print_page+' / PDF '+r.pdf_page+' · '+r.start_line+'–'+r.end_line).join('; ')),link(w.source,book.source_si.url),e('p','Chalmers 1895 · ¶'+scene.english_paragraphs.join(', ')),link('Chalmers ↗',book.source_en.url),e('p',w.draft,{class:'puskola-edition'}));
   const raw=e('details');raw.append(e('summary',w.original));for(const r of scene.sinhala_ranges)raw.append(e('pre',r.lines.join('\n'),{lang:'si',class:'puskola-ocr'}));source.append(raw);
   const reviewed=e('details');reviewed.append(e('summary',lang==='si'?'පේළියෙන් පේළියට මුල් පිටු සසඳීම':'Line-by-line visual review'));
-  for(const row of sceneRows){const item=e('div',null,{class:'puskola-proof-row','data-proof-status':row.status});item.append(e('small','PDF '+row.pdf_page+' · '+row.ocr_line+(row.status==='uncertain'?' ⚠':'')),e('p',row.reading,{lang:'si'}));if(row.uncertainty)item.append(e('p',row.uncertainty[lang]));reviewed.append(item);}source.append(reviewed);
+  for(const row of sceneRows){const item=e('div',null,{class:'puskola-proof-row','data-proof-status':row.status});item.append(e('small','PDF '+row.pdf_page+' · '+row.ocr_line+(row.status==='uncertain'?' ⚠':'')),e('p',row.reading,{lang:'si'}));if(row.uncertainty){item.append(e('p',row.uncertainty[lang]));const verify=makeCorrectionButton(book,row,lang,root);if(verify)item.append(verify);}reviewed.append(item);}source.append(reviewed);
   const fac=e('details');fac.append(e('summary',lang==='si'?'පැරණි මුද්‍රිත පිටු':'Original printed facsimiles'));
   for(const r of scene.sinhala_ranges){const f=book.source_si.facsimiles.find(x=>x.pdf_page===r.pdf_page);if(f){fac.append(e('p','1928 · p. '+f.print_page),link(lang==='si'?'විශාල මුල් පිටුව ↗':'Open high-resolution facsimile ↗','./'+f.path),e('img',null,{src:'./'+f.path,alt:'1928 · p. '+f.print_page,loading:'lazy',class:'puskola-facsimile'}));}}
   source.append(fac);margin.append(source);
