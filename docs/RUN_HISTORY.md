@@ -45,3 +45,6 @@
 - 2026-12-22: Abhiṇha (Ja 27 / Sinhala 027) adds four exact Pāli lines, three source receipts and nine paragraph-pinned character appearances. Family excerpt emphasizes close friendship and compassionate attention; fuller commentary includes the separation, reunion and traditional identities.
 
 - 2026-12-22: Nandivisāla (Ja 28 / Sinhala 028) adds the complete six-line canonical stanza, three pinned sources and five paragraph-scoped character appearances. Family excerpt emphasizes respectful speech without wagering details.
+
+
+- 2026-12-22 19:38 UTC: Day/Night contrast and focused physical reader released on both public sites at exact tested UI commit `4c79f7be5903849cb15bc9fff7022cec4e9ad80a` ([PR #3](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/3)). Feature/PR/main CI and Pages deployment green; 75 tests and native reader/theme/hero suites passed. All 35 GitHub Pages URLs and all 35 ChatGPT Site v34 URLs matched the tested build (two ChatGPT HTML responses allowed only the observed hosting script). Reader contrast Day 16.804:1, Night 13.429:1; hero minimum 6.918:1. Publisher transient recovered without changing strict source pins. No corpus or queue changes; record details in [UI/UX review log](UI_UX_REVIEW_LOG.md).
