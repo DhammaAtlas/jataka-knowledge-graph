@@ -179,3 +179,8 @@ The Ja 547 English alignment checks the named Ancient Buddhist Texts HTML releas
 - [Mahāsaṅgīti Pāli](https://suttacentral.net/ja24/pli/ms) and [Sujato translation](https://suttacentral.net/ja24/en/sujato): complete stanza 1.1–1.4 (closing formula excluded).
 - [Chalmers I, story 24](https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja24.html): archived Pāli marker 182 and English 64, six paragraphs. Paragraphs 2, 3 and 5 refer to preceding Ja23; no merging of identities. Actor pins 3, 3, 3, 5, 2.
 - [USJ item 2165](https://dr.lib.sjp.ac.lk/handle/123456789/2165): literal catalogue row 015 Aajanna Jathakaya. Contemporary Sinhala edition link-only.
+
+### Tittha Jātaka (Ja 25 / Sinhala 025)
+- [Mahāsaṅgīti Pāli](https://suttacentral.net/ja25/pli/ms) and [Sujato translation](https://suttacentral.net/ja25/en/sujato): complete four-line stanza 1.1–1.4 concerning changing fords and the milk-rice comparison; title and closing formula excluded.
+- [Chalmers I, story 25](https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja25.html): archive Pāli markers 183–185, English 65–66; 21 paragraphs. Present-life meditation frame ¶1–15, past horse narrative ¶16–20, traditional identities ¶21. Actor pins 18,17,18,17,2,2,4. Neither the narrative’s miracle nor attainment is independently historically asserted.
+- [USJ item 2175](https://dr.lib.sjp.ac.lk/handle/123456789/2175) is literally indexed as 025 Thirtha Jathakaya; modern Sinhala scan link-only.

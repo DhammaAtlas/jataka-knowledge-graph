@@ -245,6 +245,16 @@
       "source_receipts": 3,
       "paragraph_pinned_appearances": 5,
       "review_note": "Literal USJ 015, not 024 or 025. Canonical Ja24 is distinct from Ja23; commentary explicitly references the preceding story. Safe excerpt avoids conflict and injury."
+    },
+    {
+      "id": "ja25",
+      "status": "source_verified",
+      "title": "Titthajātaka",
+      "sinhala_catalog_no": 25,
+      "exact_pali_segments": 4,
+      "source_receipts": 3,
+      "paragraph_pinned_appearances": 7,
+      "review_note": "Literal USJ 025 Thirtha; canonical Ja25. Separate the ford stanza from commentary present-life meditation narrative and traditional identities. Family excerpt addresses flexible teaching, not personal meditation advice."
     }
   ]
 }

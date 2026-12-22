@@ -4023,6 +4023,238 @@
       }
     },
     {
+      "id": "ja25",
+      "sinhalaNumber": 25,
+      "title": {
+        "si": "තිත්ථ ජාතකය",
+        "pi": "Titthajātaka",
+        "en": "The Horse at the Ford"
+      },
+      "themes": [
+        {
+          "id": "wisdom",
+          "si": "ප්‍රඥාව",
+          "en": "Wisdom"
+        },
+        {
+          "id": "compassion",
+          "si": "කරුණාව",
+          "en": "Compassion"
+        },
+        {
+          "id": "patience",
+          "si": "ඉවසීම",
+          "en": "Patience"
+        }
+      ],
+      "familyExcerpt": {
+        "si": "රජුගේ අශ්වයා හුරුපුරුදු තොටුපළට යන්නට අකමැති විය. නුවණැති ඇමැතිවරයා අශ්වයාට බල නොකර හේතුව සොයා බැලීය. වෙනත් තොටුපළකින් ජලය බීමටත් නෑමටත් අවස්ථාව දුන් විට අශ්වයා කැමැත්තෙන් ගියේය. කෙනෙකුට ගැළපෙන ක්‍රමයක් සොයා ගැනීමට ඉවසීමත් නුවණත් අවශ්‍ය වේ.",
+        "en": "The king’s horse would not enter its usual bathing place. A wise minister investigated rather than forcing the animal. He suggested another place to drink and bathe, and the horse willingly went there. Sometimes a different approach helps us understand and care for others."
+      },
+      "summaries": {
+        "si": "අටුවාවේ වර්තමාන කතාවේ රන් වැඩ කළ පසු පැවිදි වූ භික්ෂුවකට සැරියුත් තෙරුන් දුන් භාවනා අරමුණ ප්‍රයෝජනවත් නොවීය. බුදුන් වහන්සේ මැලවී යන නෙළුමක් ඇසුරින් අනිත්‍යය අවබෝධ කරවූ බවත් එම භික්ෂුව රහත් වූ බවත් සම්ප්‍රදායික කතාව කියයි. අතීත කතාවේ බ්‍රහ්මදත්ත රජුගේ අශ්වයා වෙනත් අශ්වයකු නෑවූ තොටුපළට අකමැති විය. නුවණැති ඇමැතිවරයා අශ්වයා රෝගී නොවන බව සොයා, වෙනත් තොටුපළකට ගෙන යන ලෙස උපදෙස් දුනි. අශ්වයා එහි නෑවේත් ජලය බීවේත් කැමැත්තෙනි. රජු ඇමැතිවරයාගේ විමසීම අගය කළේය. අවසානයේ අශ්වයා එම භික්ෂුව ලෙසත්, රජු ආනන්ද තෙරුන් ලෙසත්, ඇමැතිවරයා බෝසතාණන් ලෙසත් සම්ප්‍රදායිකව හඳුන්වයි.",
+        "en": "The commentary’s present-life frame concerns a former goldsmith who becomes a monk and finds the meditation subject given by Sāriputta unhelpful. The tradition describes the Buddha showing him a fading lotus, insight into impermanence, and his attainment of arahantship. In the past-life story, King Brahmadatta’s horse refuses the bathing place used by another horse. The wise minister checks that the horse is not ill, investigates the reason, and recommends another ford. The horse drinks and bathes there, and the king honours the minister. The closing commentary traditionally identifies the horse with the monk, the king with Ānanda, and the minister with the Bodhisatta."
+      },
+      "question": {
+        "si": "යහළුවකුට ඉගෙන ගැනීමට එක් ක්‍රමයක් අපහසු නම්, ඔහුට හෝ ඇයට ගැළපෙන වෙනත් ක්‍රමයක් ඉවසීමෙන් සොයා ගන්නේ කෙසේද?",
+        "en": "If a friend finds one way of learning difficult, how could we patiently find another way that suits them?"
+      },
+      "contentNote": {
+        "si": "සම්පූර්ණ කතාවේ භාවනා අරමුණු, ප්‍රාතිහාර්ය පිළිබඳ සම්ප්‍රදායික විස්තර සහ රහත්භාවය සඳහන් වේ. මෙහි පවුල් කියවීම ඉවසීම හා වෙනත් ක්‍රමයක් සොයා ගැනීම ගැනයි; මෙය පුද්ගලික භාවනා උපදේශයක් නොවේ.",
+        "en": "The fuller commentary contains traditional accounts of meditation, miraculous events and attainment. The family reading focuses on patience and trying a different approach; it is not individual meditation advice."
+      },
+      "caveats": {
+        "si": "පාලි ගාථාව වෙනත් තොටුපළෙන් අශ්වයාට ජලය දීමටත් අධිකව ආහාර ගැනීමේ උපමාවටත් සීමා වේ. නෙළුම, භික්ෂුවගේ අවබෝධය හා අතීත චරිත අටුවාවේ සඳහන් වේ. මෙය අලුතින් ලියූ අධ්‍යාපනික සාරාංශයකි; ප්‍රාතිහාර්ය හෝ සම්ප්‍රදායික අනන්‍යතා තහවුරු වූ ඉතිහාසයක් ලෙස නොදක්වයි.",
+        "en": "The canonical stanza concerns watering a horse at different fords and the simile of overindulgence in milk-rice. The lotus, meditation and named characters belong to the commentary. These original educational summaries do not establish historical identity, miracles or attainment as independently verified facts."
+      },
+      "sources": [
+        {
+          "kind": "pali",
+          "title": "SuttaCentral · Mahāsaṅgīti edition (Bilara)",
+          "url": "https://suttacentral.net/ja25/pli/ms",
+          "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja25_root-pli-ms.json",
+          "locator": "Complete four-line stanza ja25:1.1–1.4; excludes the closing formula.",
+          "license": "CC0-1.0",
+          "sha256": "41db81d4f69ab2a1b7031bae364058359398a011ec022b7b7ddbc397c62e8e57"
+        },
+        {
+          "kind": "commentary",
+          "title": "Robert Chalmers (trans.), The Jātaka I (1895), SuttaCentral 2016 archive",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja25.html",
+          "pin_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja25.html",
+          "locator": "Chalmers I, story 25; Pāli archive waypoints 183–185, English 65–66; present-life frame ¶1–15, past narrative ¶16–20, traditional identifications ¶21.",
+          "license": "1895 English translation: public domain. Archived witness linked, not reproduced.",
+          "fingerprint": "sc2016-story-content-v1",
+          "archive_title": "25. Tittha Jātaka",
+          "archive_pali_markers": [
+            183,
+            184,
+            185
+          ],
+          "archive_english_markers": [
+            65,
+            66
+          ],
+          "archive_paragraph_count": 21,
+          "sha256": "2ae7da86e22a0f79dd8df0082c5354d4930a4b6f1f66a6eb5ef85b0661fb72b9"
+        },
+        {
+          "kind": "sinhala_catalog",
+          "title": "University of Sri Jayewardenepura · Pansiyapanas Jātaka index",
+          "url": "https://dr.lib.sjp.ac.lk/handle/123456789/2175",
+          "pin_url": "https://www.sjp.ac.lk/buddhism/download-buddhist-555-jathaka-katha-free-pdf/",
+          "locator": "University index no. 025, Thirtha Jathakaya",
+          "license": "Link-only: modern Sinhala edition and scan redistribution rights unverified.",
+          "sha256": "3dbd45d43b49910074bac5b9b80f9708cdd1d134d602bc5a57ac37a93dfa10b2",
+          "fingerprint": "usj-catalogue-row-v1"
+        }
+      ],
+      "characters": [
+        {
+          "id": "minister-ja25",
+          "name": {
+            "si": "නුවණැති ඇමැතිවරයා",
+            "en": "Wise minister"
+          },
+          "role": {
+            "si": "අශ්වයාගේ අකමැත්තට හේතුව විමසා වෙනත් තොටුපළක් යෝජනා කරයි.",
+            "en": "Investigates why the horse refuses and suggests another ford."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 25, archived commentary paragraph 18.",
+          "evidence": {
+            "paragraph": 18,
+            "sha256": "ebf29ffd489487438956bb4e42dc4553ef1f7e665aad32d238a779727b40b34b"
+          }
+        },
+        {
+          "id": "horse-ja25",
+          "name": {
+            "si": "රජුගේ අශ්වයා",
+            "en": "Royal horse"
+          },
+          "role": {
+            "si": "හුරුපුරුදු තොටුපළට ඇතුළු වීම ප්‍රතික්ෂේප කරයි.",
+            "en": "Refuses to enter the usual bathing place."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 25, archived commentary paragraph 17.",
+          "evidence": {
+            "paragraph": 17,
+            "sha256": "89003ef6694372a143e4219113dffc13d6e4a2c409ce86f9c947da842daae9a5"
+          }
+        },
+        {
+          "id": "king-ja25",
+          "name": {
+            "si": "බ්‍රහ්මදත්ත රජු",
+            "en": "King Brahmadatta"
+          },
+          "role": {
+            "si": "අශ්වයා ගැන ඇමැතිවරයාගෙන් විමසයි.",
+            "en": "Asks the minister to investigate the horse."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 25, archived commentary paragraph 18.",
+          "evidence": {
+            "paragraph": 18,
+            "sha256": "ebf29ffd489487438956bb4e42dc4553ef1f7e665aad32d238a779727b40b34b"
+          }
+        },
+        {
+          "id": "groom-ja25",
+          "name": {
+            "si": "අශ්ව පාලකයා",
+            "en": "Groom"
+          },
+          "role": {
+            "si": "අශ්වයා නාන්නට අකමැති බව රජුට කියයි.",
+            "en": "Reports the horse’s refusal to bathe."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 25, archived commentary paragraph 17.",
+          "evidence": {
+            "paragraph": 17,
+            "sha256": "89003ef6694372a143e4219113dffc13d6e4a2c409ce86f9c947da842daae9a5"
+          }
+        },
+        {
+          "id": "monk-ja25",
+          "name": {
+            "si": "පැවිදි වූ රන්කරුවා",
+            "en": "Former goldsmith monk"
+          },
+          "role": {
+            "si": "සැරියුත් තෙරුන් වෙතින් ලද භාවනා අරමුණෙන් දියුණුවක් නොලබන බව කතාව කියයි.",
+            "en": "The commentary describes his difficulty with the assigned meditation subject."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 25, archived commentary paragraph 2.",
+          "evidence": {
+            "paragraph": 2,
+            "sha256": "ec19ccc8e9f52652dfbdb4b2054278bb7840cd21cce3eac59f28c4cdd12f8fe3"
+          }
+        },
+        {
+          "id": "sariputta-ja25",
+          "name": {
+            "si": "සැරියුත් තෙරුන්",
+            "en": "Sāriputta"
+          },
+          "role": {
+            "si": "භික්ෂුව බුදුන් වහන්සේ වෙත කැඳවාගෙන යයි.",
+            "en": "Brings the monk to the Buddha."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 25, archived commentary paragraph 2.",
+          "evidence": {
+            "paragraph": 2,
+            "sha256": "ec19ccc8e9f52652dfbdb4b2054278bb7840cd21cce3eac59f28c4cdd12f8fe3"
+          }
+        },
+        {
+          "id": "buddha-ja25",
+          "name": {
+            "si": "බුදුන් වහන්සේ",
+            "en": "Buddha"
+          },
+          "role": {
+            "si": "නෙළුමක් බලා සිටින්නට භික්ෂුවට කියන බව කතාවේ සඳහන් වේ.",
+            "en": "In the traditional account, asks the monk to observe a lotus."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 25, archived commentary paragraph 4.",
+          "evidence": {
+            "paragraph": 4,
+            "sha256": "e152b554556b53e26b2e9350893a639cc749aeea954be6aaf1325c21ed40ecff"
+          }
+        }
+      ],
+      "verse": {
+        "ref": "ja25:1.1",
+        "segments": [
+          {
+            "ref": "ja25:1.1",
+            "text": "“Aññamaññehi titthehi, "
+          },
+          {
+            "ref": "ja25:1.2",
+            "text": "assaṁ pāyehi sārathi; "
+          },
+          {
+            "ref": "ja25:1.3",
+            "text": "Accāsanassa puriso, "
+          },
+          {
+            "ref": "ja25:1.4",
+            "text": "pāyāsassapi tappatī”ti. "
+          }
+        ],
+        "text": "“Aññamaññehi titthehi,\nassaṁ pāyehi sārathi;\nAccāsanassa puriso,\npāyāsassapi tappatī”ti.",
+        "scope": "selected_complete_stanza"
+      }
+    },
+    {
       "id": "ja316",
       "sinhalaNumber": 308,
       "title": {

@@ -369,4 +369,17 @@ assert.ok(await evalJS("document.querySelector('#family-story-text').textContent
 await evalJS("document.querySelector('[aria-controls=family-story-text]').click()");
 assert.equal(await evalJS("document.querySelector('#family-story-text').dataset.reading"),'full');
 console.log('Ja24: Sinhala 015, distinct preceding story, family-safe excerpt and native stanza checked');
+
+await command('Page.navigate',{url:new URL('?story=ja25&lang=si',origin).href});
+await wait("document.querySelector('#reader blockquote small')?.textContent==='ja25:1.1'");
+assert.ok(await evalJS("document.querySelector('#reader .catalog-code').textContent.includes('025')"));
+assert.equal(await evalJS("document.querySelector('#family-story-text').dataset.reading"),'excerpt');
+assert.ok(await evalJS('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));
+await evalJS("document.querySelector('[data-character]').click()");
+assert.equal(await evalJS("document.querySelector('[data-evidence-paragraph]')?.dataset.evidenceParagraph"),'18');
+await evalJS("document.querySelector('#lang').click()");
+assert.ok(await evalJS("document.querySelector('#family-story-text').textContent.includes('different approach')"));
+await evalJS("document.querySelector('[aria-controls=family-story-text]').click()");
+assert.equal(await evalJS("document.querySelector('#family-story-text').dataset.reading"),'full');
+console.log('Ja25: Sinhala 025, canonical ford stanza and family-safe flexible approach checked');
 socket.close();
