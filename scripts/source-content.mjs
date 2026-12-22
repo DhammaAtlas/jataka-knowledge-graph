@@ -142,7 +142,8 @@ export function verifyAppearanceEvidence(story, commentary){
 }
 
 export function verifyEnglishPublisherIdentity(html,expectedTitle){
- const row=exact([...html.matchAll(/<title\b[^>]*>([\s\S]*?)<\/title>/gi)],'English publisher story title');
+ const head=exact([...html.matchAll(/<head\b[^>]*>([\s\S]*?)<\/head>/gi)],'English publisher document head');
+ const row=exact([...head[1].matchAll(/<title\b[^>]*>([\s\S]*?)<\/title>/gi)],'English publisher story title');
  if(visible(row[1])!==expectedTitle)throw Error('Incorrect English publisher edition title');
 }
 

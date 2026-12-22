@@ -137,7 +137,7 @@ test('general archived commentary gate binds title, source identity and both pag
 
 test('publisher HTML witness binds an exact story title without trusting web chrome',()=>{
  const title='Ja 547 The Birth Story about (the Great King) Vessantara (Mahānipāta)';
- assert.doesNotThrow(()=>verifyEnglishPublisherIdentity('<title>'+title+'</title><footer>anything</footer>',title));
- assert.throws(()=>verifyEnglishPublisherIdentity('<title>'+title.replace('547','546')+'</title>',title),/publisher edition title/);
- assert.throws(()=>verifyEnglishPublisherIdentity('<title>'+title+'</title><title>'+title+'</title>',title),/one checked/);
+ assert.doesNotThrow(()=>verifyEnglishPublisherIdentity('<head><title>'+title+'</title></head><svg><title>Illustration</title></svg>',title));
+ assert.throws(()=>verifyEnglishPublisherIdentity('<head><title>'+title.replace('547','546')+'</title></head>',title),/publisher edition title/);
+ assert.throws(()=>verifyEnglishPublisherIdentity('<head><title>'+title+'</title><title>'+title+'</title></head>',title),/one checked/);
 });
