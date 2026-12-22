@@ -235,6 +235,16 @@
       "source_receipts": 3,
       "paragraph_pinned_appearances": 5,
       "review_note": "Literal USJ 024; canonical Ja 23. Canonical horse’s request and commentary’s mercy narrative distinguished. Family excerpt omits injury; no instruction to ignore medical care."
+    },
+    {
+      "id": "ja24",
+      "status": "source_verified",
+      "title": "Ājaññajātaka",
+      "sinhala_catalog_no": 15,
+      "exact_pali_segments": 4,
+      "source_receipts": 3,
+      "paragraph_pinned_appearances": 5,
+      "review_note": "Literal USJ 015, not 024 or 025. Canonical Ja24 is distinct from Ja23; commentary explicitly references the preceding story. Safe excerpt avoids conflict and injury."
     }
   ]
 }

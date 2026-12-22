@@ -174,3 +174,8 @@ The Ja 547 English alignment checks the named Ancient Buddhist Texts HTML releas
 - [Mahāsaṅgīti Pāli](https://suttacentral.net/ja23/pli/ms) and [Sujato translation](https://suttacentral.net/ja23/en/sujato): exact stanza 1.1–1.4, not closing formula. The horse asks to be harnessed again.
 - [Chalmers I, story 23](https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja23.html): archive Pāli markers 179–181, English 62–63, 8 paragraphs; characters pinned at paragraphs 6, 7, 4, 3 and 3. The mercy narrative and traditional identities are commentary, not the verse or historical claims.
 - [USJ item 2174](https://dr.lib.sjp.ac.lk/handle/123456789/2174): literal catalogue row 024 Boja janeeya Jathakaya; not canonical Ja 24. Modern edition link-only.
+
+### Ājañña Jātaka (Ja 24 / Sinhala 015)
+- [Mahāsaṅgīti Pāli](https://suttacentral.net/ja24/pli/ms) and [Sujato translation](https://suttacentral.net/ja24/en/sujato): complete stanza 1.1–1.4 (closing formula excluded).
+- [Chalmers I, story 24](https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja24.html): archived Pāli marker 182 and English 64, six paragraphs. Paragraphs 2, 3 and 5 refer to preceding Ja23; no merging of identities. Actor pins 3, 3, 3, 5, 2.
+- [USJ item 2165](https://dr.lib.sjp.ac.lk/handle/123456789/2165): literal catalogue row 015 Aajanna Jathakaya. Contemporary Sinhala edition link-only.

@@ -35,3 +35,5 @@
 - 2026-12-22: Manuscript/astrolabe redesign candidate: ivory reading card, localized interactive labelled graph, accessible flat view, receipt drawer, story/virtue/character filters and report-driven provenance. No new stories or inferred historical identities; exact report/corpus consistency enforced at build. 46 tests and 1440/390 Chromium smoke passed locally.
 
 - 2026-12-22: Bhojājānīya (Ja 23 / Sinhala 024) adds four exact Pāli lines, three pinned sources and five commentary-paragraph appearances. Family excerpt focuses on mercy and fair government; injury and death stay in the clearly marked fuller retelling. The verse does not establish the other narrative events.
+
+- 2026-12-22: Ājañña (Ja 24 / Sinhala 015) adds four exact Pāli lines, three pinned sources and five paragraph-scoped appearances. Commentary explicitly refers to Ja23, not a duplicate identity; family excerpt focuses on cooperation and proper governance.

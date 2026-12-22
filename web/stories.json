@@ -3828,6 +3828,201 @@
       }
     },
     {
+      "id": "ja24",
+      "sinhalaNumber": 15,
+      "title": {
+        "si": "ආජඤ්ඤ ජාතකය",
+        "pi": "Ājaññajātaka",
+        "en": "The Two Thoroughbred Brothers"
+      },
+      "themes": [
+        {
+          "id": "responsibility",
+          "si": "වගකීම",
+          "en": "Responsibility"
+        },
+        {
+          "id": "compassion",
+          "si": "කරුණාව",
+          "en": "Compassion"
+        },
+        {
+          "id": "non-harming",
+          "si": "අහිංසාව",
+          "en": "Non-harming"
+        }
+      ],
+      "familyExcerpt": {
+        "si": "මේ කතාවේ රථයකට යොදන ලද සින්ධව අශ්ව සොහොයුරෝ දෙදෙනෙක් සිටිති. වැඩිමහල් අශ්වයා දුන් උපදෙස් පිළිගෙන රජු රථාචාර්යයාගේ සේවය අගය කර ධාර්මිකව රට පාලනය කළ බව අටුවාවේ කියයි.",
+        "en": "The tale tells of two Sindh horses who are brothers and pull a chariot together. At the end, the king follows the elder horse’s counsel, honours the charioteer’s service, and governs justly."
+      },
+      "summaries": {
+        "si": "බ්‍රහ්මදත්ත රජුගේ බරණැස් නුවර රජවරු සත්දෙනෙක් වට කළ බව අටුවාව කියයි. රථාචාර්යයා සින්ධව අශ්ව සොහොයුරන් දෙදෙනකු රථයට යොදාගෙන රජවරු හයදෙනකු අල්ලා ගනියි. වැඩිමහල් අශ්වයා තුවාල ලැබූ විට ඔහු වෙනුවට වෙනත් අශ්වයකු යොදන්නට රථාචාර්යයා උත්සාහ කරයි. වැඩිමහල් අශ්වයා නැවත තමා රථයට යොදන ලෙස ඉල්ලයි. සත්වැනි රජු ද අල්ලා ගත් පසු ඔහු පෙර භෝජාජානීය ජාතකයේ උපදෙස්ම රජුට දී මිය යයි. රජු රථාචාර්යයාට ගෞරව කර දැහැමින් පාලනය කළ බව කතාව කියයි. අවසානයේ රජු ආනන්ද තෙරුන් ලෙසත් අශ්වයා බෝසතාණන් ලෙසත් සම්ප්‍රදායිකව හඳුන්වයි.",
+        "en": "In the commentary, seven kings surround Benares during Brahmadatta’s reign. A charioteer harnesses two Sindh horses who are brothers, and captures six kings. When the elder horse is hurt, the charioteer prepares a replacement, but the elder asks to be harnessed again. After the seventh king is captured, the elder horse gives the same counsel as in the preceding Bhojājānīya story and dies. The king honours the charioteer and governs justly. The conclusion traditionally identifies the king as Ānanda and the horse as the Bodhisatta."
+      },
+      "question": {
+        "si": "අපට අපහසු වැඩක් කරන විට එකිනෙකාට සහය වීමත් විවේකය හා ආරක්ෂාව ගැන සැලකිලිමත් වීමත් වැදගත් වන්නේ ඇයි?",
+        "en": "When we are doing something difficult together, why is it important to help each other and also look after our safety and rest?"
+      },
+      "contentNote": {
+        "si": "සම්පූර්ණ කතාවේ යුද්ධය, සතකුට තුවාල වීම හා මරණය සඳහන් වේ. පවුලේ කියවීම සහයෝගය හා සාධාරණ පාලනය ගැනයි. තුවාල වූ විට ප්‍රතිකාර හෝ විවේකය අත්හැරීමට මේ කතාව උපදෙස් නොදෙයි.",
+        "en": "The fuller story contains conflict, animal injury and death. The family excerpt focuses on cooperation and fair government. The tale’s portrayal of perseverance is not advice to ignore injury, rest or medical care."
+      },
+      "caveats": {
+        "si": "මෙය අටුවාව ඇසුරින් අලුතින් ලියූ සාරාංශයකි. පාලි ගාථාව විවිධ අවස්ථාවල උතුම් අශ්වයාගේ උත්සාහය විස්තර කරයි. අශ්ව සොහොයුරන් දෙදෙනා හා රජුගේ උපදෙස් අටුවාවේ විස්තරය; ඡේදය 5 පෙර ජාතකය (Ja 23) වෙත යොමු වේ. මෙය එකම ජාතක අංකයක් හෝ තහවුරු වූ ඉතිහාසයක් නොවේ.",
+        "en": "These are original retellings of the commentary. The canonical stanza describes the thoroughbred’s persistence in different circumstances. The horse brothers and royal counsel belong to the commentary; paragraph 5 explicitly refers to the preceding Ja 23. These are distinct canonical stories, not established historical identities."
+      },
+      "sources": [
+        {
+          "kind": "pali",
+          "title": "SuttaCentral · Mahāsaṅgīti edition (Bilara)",
+          "url": "https://suttacentral.net/ja24/pli/ms",
+          "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja24_root-pli-ms.json",
+          "locator": "Complete four-line stanza ja24:1.1–1.4; excludes the closing formula.",
+          "license": "CC0-1.0",
+          "sha256": "8692757c230328e41541fb84a4dc486f66467591c1bb20ffb1a7152d8a66d7e3"
+        },
+        {
+          "kind": "commentary",
+          "title": "Robert Chalmers (trans.), The Jātaka I (1895), SuttaCentral 2016 archive",
+          "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja24.html",
+          "pin_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja24.html",
+          "locator": "Chalmers I, story 24; archived English waypoint 64 and Pāli waypoint 182; paragraphs 2–5 refer to Ja 23.",
+          "license": "1895 English translation: public domain. Archived witness linked, not reproduced.",
+          "fingerprint": "sc2016-story-content-v1",
+          "archive_title": "24. Ajanna Jātaka",
+          "archive_pali_markers": [
+            182
+          ],
+          "archive_english_markers": [
+            64
+          ],
+          "archive_paragraph_count": 6,
+          "sha256": "897fe24f1d0a80b387d7d25edf2f0d4c78169454e90e40970634d713b381ffbf"
+        },
+        {
+          "kind": "sinhala_catalog",
+          "title": "University of Sri Jayewardenepura · Pansiyapanas Jātaka index",
+          "url": "https://dr.lib.sjp.ac.lk/handle/123456789/2165",
+          "pin_url": "https://www.sjp.ac.lk/buddhism/download-buddhist-555-jathaka-katha-free-pdf/",
+          "locator": "University index no. 015, Aajanna Jathakaya",
+          "license": "Link-only: modern Sinhala edition and scan redistribution rights unverified.",
+          "sha256": "f4c8e0c99c6f971c295bce6b12d8e2c6fe0d49c5d085a909daeea9631cfa97c4",
+          "fingerprint": "usj-catalogue-row-v1"
+        }
+      ],
+      "characters": [
+        {
+          "id": "elder-horse-ja24",
+          "name": {
+            "si": "වැඩිමහල් අශ්වයා",
+            "en": "Elder horse"
+          },
+          "role": {
+            "si": "සින්ධව අශ්ව සොහොයුරන්ගෙන් වැඩිමහල් තැනැත්තා යළි රථයට යොදන ලෙස ඉල්ලයි.",
+            "en": "The elder of the two Sindh horses asks to be harnessed again."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 24, archived commentary paragraph 3.",
+          "evidence": {
+            "paragraph": 3,
+            "sha256": "664e9c7eab427b57e869c688034ac47b50570e5031658b6bfb33f134ebcf8043"
+          }
+        },
+        {
+          "id": "younger-horse-ja24",
+          "name": {
+            "si": "බාල අශ්වයා",
+            "en": "Younger horse"
+          },
+          "role": {
+            "si": "රථයට යොදන ලද සින්ධව අශ්ව සොහොයුරන් දෙදෙනාගෙන් අනෙකායි.",
+            "en": "The other of the pair of Sindh horse brothers harnessed together."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 24, archived commentary paragraph 3.",
+          "evidence": {
+            "paragraph": 3,
+            "sha256": "664e9c7eab427b57e869c688034ac47b50570e5031658b6bfb33f134ebcf8043"
+          }
+        },
+        {
+          "id": "charioteer-ja24",
+          "name": {
+            "si": "රථාචාර්යයා",
+            "en": "Charioteer"
+          },
+          "role": {
+            "si": "අශ්ව සොහොයුරන් දෙදෙනා රථයට යොදවා ගමනට පිටත් වෙයි.",
+            "en": "Harnesses the two horses and drives out of the city."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 24, archived commentary paragraph 3.",
+          "evidence": {
+            "paragraph": 3,
+            "sha256": "664e9c7eab427b57e869c688034ac47b50570e5031658b6bfb33f134ebcf8043"
+          }
+        },
+        {
+          "id": "king-ja24",
+          "name": {
+            "si": "බ්‍රහ්මදත්ත රජු",
+            "en": "King Brahmadatta"
+          },
+          "role": {
+            "si": "රථාචාර්යයාගේ සේවය අගය කොට දැහැමින් පාලනය කරයි.",
+            "en": "Honours the charioteer and governs righteously."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 24, archived commentary paragraph 5.",
+          "evidence": {
+            "paragraph": 5,
+            "sha256": "e5d8e338fe7d05006f306ee6093a88fce07215c8cc1bc7e24288170816581acf"
+          }
+        },
+        {
+          "id": "seven-kings-ja24",
+          "name": {
+            "si": "රජවරු සත්දෙනා",
+            "en": "Seven kings"
+          },
+          "role": {
+            "si": "බරණැස් නුවර වට කරති.",
+            "en": "Surround the city of Benares."
+          },
+          "source": "commentary",
+          "locator": "Chalmers I, story 24, archived commentary paragraph 2.",
+          "evidence": {
+            "paragraph": 2,
+            "sha256": "7e0e3a9b5eb58d0064c7b2cd9f5d78ef139920dc745528cfd1d1dfa1b5233744"
+          }
+        }
+      ],
+      "verse": {
+        "ref": "ja24:1.1",
+        "segments": [
+          {
+            "ref": "ja24:1.1",
+            "text": "“Yadā yadā yattha yadā, "
+          },
+          {
+            "ref": "ja24:1.2",
+            "text": "yattha yattha yadā yadā; "
+          },
+          {
+            "ref": "ja24:1.3",
+            "text": "Ājañño kurute vegaṁ, "
+          },
+          {
+            "ref": "ja24:1.4",
+            "text": "hāyanti tattha vāḷavā”ti. "
+          }
+        ],
+        "text": "“Yadā yadā yattha yadā,\nyattha yattha yadā yadā;\nĀjañño kurute vegaṁ,\nhāyanti tattha vāḷavā”ti.",
+        "scope": "selected_complete_stanza"
+      }
+    },
+    {
       "id": "ja316",
       "sinhalaNumber": 308,
       "title": {

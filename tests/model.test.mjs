@@ -4,9 +4,9 @@ import {readFile} from 'node:fs/promises';
 import {findStories,simplify,shapeGraph,readLocator,validateCorpus} from '../web/model.mjs';
 const corpus=validateCorpus(JSON.parse(await readFile(new URL('../web/stories.json',import.meta.url),'utf8')));
 test('the reviewed stories retain distinct edition numbers',()=>{
- assert.deepEqual(corpus.stories.map(s=>[s.id,s.sinhalaNumber]),[['ja1',1],['ja3',3],['ja4',4],['ja5',5],['ja6',6],['ja7',7],['ja8',8],['ja9',9],['ja10',10],['ja11',11],['ja12',16],['ja13',17],['ja14',18],['ja15',19],['ja16',20],['ja17',12],['ja18',21],['ja19',13],['ja20',22],['ja21',14],['ja22',23],['ja23',24],['ja316',308],['ja407',396],['ja547',541]]);
+ assert.deepEqual(corpus.stories.map(s=>[s.id,s.sinhalaNumber]),[['ja1',1],['ja3',3],['ja4',4],['ja5',5],['ja6',6],['ja7',7],['ja8',8],['ja9',9],['ja10',10],['ja11',11],['ja12',16],['ja13',17],['ja14',18],['ja15',19],['ja16',20],['ja17',12],['ja18',21],['ja19',13],['ja20',22],['ja21',14],['ja22',23],['ja23',24],['ja24',15],['ja316',308],['ja407',396],['ja547',541]]);
  assert.equal(readLocator('JA12',corpus.stories).sinhalaNumber,16);
- assert.equal(readLocator('ja24',corpus.stories),null);
+ assert.equal(readLocator('ja25',corpus.stories),null);
  assert.equal(readLocator('JA407',corpus.stories).sinhalaNumber,396);
  assert.equal(readLocator('ja516',corpus.stories),null);
  assert.equal(readLocator('JA547',corpus.stories).sinhalaNumber,541);
@@ -265,4 +265,17 @@ test('Bhojājānīya preserves Sinhala 024 and family-safe mercy excerpt',()=>{
  assert.doesNotMatch(s.familyExcerpt.en,/injur|death|battle|kill/i);
  assert.match(s.contentNote.en,/not advice to ignore injury/);
  assert.match(s.caveats.en,/belong to the commentary/);
+});
+
+test('Ājañña independently preserves Sinhala 015 and distinction from Ja23',()=>{
+ const s=readLocator('ja24',corpus.stories);
+ assert.equal(findStories(corpus.stories,'#015')[0].id,'ja24');
+ assert.equal(findStories(corpus.stories,'Ājañña')[0].id,'ja24');
+ assert.equal(findStories(corpus.stories,'ආජඤ්ඤ')[0].id,'ja24');
+ assert.deepEqual(s.verse.segments.map(v=>v.ref),['ja24:1.1','ja24:1.2','ja24:1.3','ja24:1.4']);
+ assert.deepEqual(s.characters.map(c=>c.evidence.paragraph),[3,3,3,5,2]);
+ assert.doesNotMatch(s.familyExcerpt.en,/injur|death|battle|kill/i);
+ assert.match(s.contentNote.en,/not advice to ignore injury/);
+ assert.match(s.caveats.en,/preceding Ja 23/);
+ assert.notEqual(s.sources[0].sha256,readLocator('ja23',corpus.stories).sources[0].sha256);
 });

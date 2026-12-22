@@ -357,4 +357,16 @@ assert.ok(await evalJS("document.querySelector('#family-story-text').textContent
 await evalJS("document.querySelector('[aria-controls=family-story-text]').click()");
 assert.equal(await evalJS("document.querySelector('#family-story-text').dataset.reading"),'full');
 console.log('Ja23: Sinhala 024, canonical stanza and family-safe mercy excerpt checked');
+await command('Page.navigate',{url:new URL('?story=ja24&lang=si',origin).href});
+await wait("document.querySelector('#reader blockquote small')?.textContent==='ja24:1.1'");
+assert.ok(await evalJS("document.querySelector('#reader .catalog-code').textContent.includes('015')"));
+assert.equal(await evalJS("document.querySelector('#family-story-text').dataset.reading"),'excerpt');
+assert.ok(await evalJS('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));
+await evalJS("document.querySelector('[data-character]').click()");
+assert.equal(await evalJS("document.querySelector('[data-evidence-paragraph]')?.dataset.evidenceParagraph"),'3');
+await evalJS("document.querySelector('#lang').click()");
+assert.ok(await evalJS("document.querySelector('#family-story-text').textContent.includes('brothers')"));
+await evalJS("document.querySelector('[aria-controls=family-story-text]').click()");
+assert.equal(await evalJS("document.querySelector('#family-story-text').dataset.reading"),'full');
+console.log('Ja24: Sinhala 015, distinct preceding story, family-safe excerpt and native stanza checked');
 socket.close();
