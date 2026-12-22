@@ -1,5 +1,6 @@
+import {publicCatalogue} from './export-catalogue.mjs';
 import {auditReferenceBook} from './puskola-audit.mjs';
-import {cp,readFile,rm,mkdir} from 'node:fs/promises';
+import {cp,readFile,rm,mkdir,writeFile} from 'node:fs/promises';
 import {validateCorpus} from '../web/model.mjs';
 import {bindVerification} from '../web/museum-model.mjs';
 const root=new URL('../',import.meta.url);
@@ -11,4 +12,7 @@ const report=new URL('graph/verification_report.json',root);
 const checked=JSON.parse(await readFile(report,'utf8'));bindVerification(corpus,checked);
 const reference=await auditReferenceBook(corpus);if(JSON.stringify(reference)!==JSON.stringify(checked.full_book_audit))throw Error('Reference-book audit mismatch');
 await cp(report,new URL('verification_report.json',out));
+const catalogue=publicCatalogue(JSON.parse(await readFile(new URL('packs/catalogue/catalogue.json',root),'utf8')),corpus.stories);
+await writeFile(new URL('catalogue.json',out),JSON.stringify(catalogue)+'\n');
+console.log('Published catalogue metadata: '+catalogue.metrics.slots+' slots; '+catalogue.metrics.indexed+' indexed; '+catalogue.metrics.queued+' queued.');
 console.log('Verified build: '+corpus.stories.length+' stories; self-contained static assets.');

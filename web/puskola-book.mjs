@@ -1,3 +1,4 @@
+import {swipeDirection} from './heritage-model.mjs';
 /** Independent source editions; narrative, canonical stanza and editorial reading remain separate. */
 export const bookIndex={ja28:'books/ja28.json'};
 export function sceneIndex(book,value){const n=Number(value);return Number.isInteger(n)&&n>=0&&n<book.scenes.length?n:0;}
@@ -46,17 +47,27 @@ export function renderBook(book,story,{lang,font,get,set,onScene}){
  const previous=button(w.prev,()=>go(active-1)),next=button(w.next,()=>go(active+1)),mark=button(w.bookmark,()=>{set(markKey,get(markKey,'')===String(active)?'':String(active));paintMark();}),theme=button(w.day,()=>{night=!night;set(themeKey,night?'night':'day');root.dataset.paper=night?'night':'day';theme.setAttribute('aria-pressed',String(night));},{'aria-pressed':String(night)}),full=button(w.fullscreen,async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await root.requestFullscreen();}catch{root.classList.toggle('expanded');}});
  const counter=e('span',null,{class:'puskola-counter','aria-live':'polite'}),progress=e('progress',null,{max:book.scenes.length,'aria-label':w.resume});
  const visual=e('figure',null,{class:'puskola-visual'});spread.append(visual,scroll);
+ const si=lang==='si',mobileSwitch=button(si?'දර්ශනය බලන්න':'Show illustration',()=>{const art=root.dataset.single==='art';root.dataset.single=art?'text':'art';set(book.id+':single',root.dataset.single);mobileSwitch.textContent=art?(si?'දර්ශනය බලන්න':'Show illustration'):(si?'පාඨය බලන්න':'Read page');},{class:'single-page-toggle'});
+ root.dataset.single=get(book.id+':single','text')==='art'?'art':'text';if(root.dataset.single==='art')mobileSwitch.textContent=si?'පාඨය බලන්න':'Read page';
+ const edgePrev=button('‹',()=>go(active-1),{class:'page-edge prev','aria-label':w.prev,title:w.prev}),edgeNext=button('›',()=>go(active+1),{class:'page-edge next','aria-label':w.next,title:w.next});
+ spread.append(edgePrev,edgeNext);
+ let pointer=null;
+ spread.addEventListener('pointerdown',ev=>{if(ev.target.closest('button,a,input,select,summary,details')||ev.button!==0)return;const b=spread.getBoundingClientRect(),near=ev.clientX-b.left<36||b.right-ev.clientX<36;if(ev.pointerType==='touch'||near||ev.target.closest('.puskola-visual'))pointer={id:ev.pointerId,x:ev.clientX,y:ev.clientY};});
+ spread.addEventListener('pointercancel',()=>pointer=null);
+ spread.addEventListener('pointerup',ev=>{if(!pointer||pointer.id!==ev.pointerId)return;const d=swipeDirection(ev.clientX-pointer.x,ev.clientY-pointer.y);pointer=null;if(d)go(active+d);});
+ spread.addEventListener('pointerleave',()=>pointer=null);
+
  mast.append(e('div',null,{class:'puskola-ornament','aria-hidden':'true'}),e('h3',w.book),e('p',story.title[lang],{class:'puskola-title'}),e('p',book.quality_note[lang],{class:'puskola-status',role:'note'}),e('p',book.variant_note[lang],{class:'edition-note'}));
- nav.append(toc,mark,theme,full,find,results);
+ nav.append(toc,mark,theme,full,mobileSwitch,find,results);
  footer.append(previous,counter,progress,next);
  root.append(mast,nav,spread,footer);
  root.dataset.paper=night?'night':'day';
  const scrollKey=()=>book.id+':scroll:'+active+':'+lang;
  scroll.addEventListener('scroll',()=>set(scrollKey(),String(scroll.scrollTop)));
  function paintMark(){const marked=get(markKey,'')===String(active);mark.textContent=marked?w.marked:w.bookmark;mark.setAttribute('aria-pressed',String(marked));}
- function go(n){if(n<0||n>=book.scenes.length)return;active=n;set(key,String(active));paint();onScene?.(n);}
+ function go(n){if(n<0||n>=book.scenes.length)return;const direction=n>active?'forward':'back';active=n;set(key,String(active));paint();spread.dataset.turn=direction;spread.getAnimations().forEach(a=>a.cancel());if(!matchMedia('(prefers-reduced-motion: reduce)').matches)spread.animate([{transform:'perspective(1500px) rotateY('+(direction==='forward'?'-3':'3')+'deg)',filter:'brightness(.90)'},{transform:'perspective(1500px) rotateY(0deg)',filter:'brightness(1)'}],{duration:300,easing:'ease-out'});onScene?.(n);}
  function paint(){
-  const scene=book.scenes[active];root.dataset.scene=scene.id;toc.value=String(active);previous.disabled=active===0;next.disabled=active===book.scenes.length-1;
+  const scene=book.scenes[active];root.dataset.scene=scene.id;toc.value=String(active);previous.disabled=active===0;next.disabled=active===book.scenes.length-1;edgePrev.disabled=previous.disabled;edgeNext.disabled=next.disabled;
   counter.textContent=w.chapter+' '+(active+1)+' / '+book.scenes.length;progress.value=active+1;paintMark();
   const img=e('img',null,{src:'./'+scene.image,alt:scene.title[lang],loading:active===0?'eager':'lazy',decoding:'async',width:'629',height:'615'});visual.replaceChildren(img,e('figcaption',w.illustration));
   const title=e('h4',scene.title[lang]);scroll.replaceChildren(e('p',w.chapter+' '+(active+1),{class:'puskola-overline'}),title,e('p',lang==='si'?w.translation:w.english,{class:'puskola-edition'}));

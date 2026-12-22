@@ -1,6 +1,6 @@
 export const LAYERS = new Set(['pali','commentary','sinhala_catalog']);
 export const simplify = value => String(value ?? '').normalize('NFD').replace(/[\u0300-\u036f\u200c\u200d]/g,'').toLowerCase().replace(/[^\p{L}\p{M}\p{N}]+/gu,' ').trim();
-const original = story => [story.id,story.sinhalaNumber,String(story.sinhalaNumber).padStart(3,'0'),story.id.slice(2), ...Object.values(story.title),...story.themes.flatMap(Object.values),...story.characters.flatMap(c=>[...Object.values(c.name),...Object.values(c.role)])].map(simplify).join(' ');
+const original = story => [story.id,story.sinhalaNumber,String(story.sinhalaNumber).padStart(3,'0'),story.id.slice(2), ...Object.values(story.title),...Object.values(story.summaries??{}),...story.themes.flatMap(Object.values),...story.characters.flatMap(c=>[...Object.values(c.name),...Object.values(c.role)])].map(simplify).join(' ');
 export function findStories(stories,query='',theme='') {
   const terms=simplify(query).split(' ').filter(Boolean);
   return stories.filter(s=>(!theme||s.themes.some(t=>t.id===theme))&&terms.every(t=>original(s).includes(t)));

@@ -436,4 +436,41 @@ assert.ok(await evalJS('document.documentElement.scrollWidth<=document.documentE
 await command('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
 assert.ok(await evalJS('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));
 console.log('Ja28: source-complete reference, bilingual scene persistence, directed graph, mobile and desktop layouts checked');
+// Heritage: source-aware shelf, accessible page turns, mode/scene continuity.
+await command('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
+await command('Page.navigate',{url:new URL('?story=ja28&lang=en',origin).href});
+await wait("document.querySelector('#puskola-book')");
+await evalJS("document.querySelector('.shelf-toggle').click()");
+assert.equal(await evalJS("document.querySelectorAll('.heritage-shelf li').length"),50);
+assert.ok(await evalJS("document.querySelector('.heritage-shelf .shelf-pending').textContent.includes('Queued')"));
+await evalJS("document.querySelector('.shelf-controls input').value=10;document.querySelector('.shelf-controls input').dispatchEvent(new Event('change'))");
+assert.ok(await evalJS("document.querySelector('.heritage-shelf li:last-child').textContent.includes('550')"));
+await evalJS("document.querySelector('#query').value='550';document.querySelector('#query').dispatchEvent(new Event('input'))");
+assert.equal(await evalJS("document.querySelectorAll('.heritage-shelf li[data-status=queued]').length"),1);
+assert.equal(await evalJS("document.querySelector('.heritage-shelf li').dataset.catalogueNumber"),'550');
+assert.equal(await evalJS("document.querySelectorAll('.heritage-shelf li[data-status=queued] a[href*=story]').length"),0);
+assert.ok(await evalJS("document.querySelector('.heritage-shelf .shelf-title').textContent.length>4"));
+await evalJS("document.querySelector('.heritage-shelf details').open=true");
+assert.equal(await evalJS("document.querySelectorAll('.heritage-shelf .shelf-witness').length"),2);
+assert.ok(await evalJS("document.querySelector('.heritage-shelf .shelf-witness code').textContent.length===64"));
+await evalJS("document.querySelector('#query').value='';document.querySelector('#query').dispatchEvent(new Event('input'))");
+
+const sceneBefore=await evalJS("document.querySelector('#puskola-book').dataset.scene");
+await evalJS("document.querySelector('#view-mode').click()");
+assert.ok(await evalJS("location.search.includes('view=cosmos')&&getComputedStyle(document.querySelector('#reader')).display==='none'"));
+await evalJS("document.querySelector('#view-mode').click()");
+assert.equal(await evalJS("document.querySelector('#puskola-book').dataset.scene"),sceneBefore);
+await evalJS("const toc=document.querySelector('#puskola-book select');toc.value='0';toc.dispatchEvent(new Event('change'));document.querySelector('.page-edge.next').click()");
+assert.equal(await evalJS("document.querySelector('#puskola-book').dataset.scene"),'care');
+await evalJS("document.querySelector('#puskola-book').focus()");
+await command('Input.dispatchKeyEvent',{type:'keyDown',key:'ArrowLeft',code:'ArrowLeft',windowsVirtualKeyCode:37,nativeVirtualKeyCode:37});
+assert.equal(await evalJS("document.querySelector('#puskola-book').dataset.scene"),'frame');
+for(const width of [1280,1920,390]){
+ await command('Emulation.setDeviceMetricsOverride',{width,height:844,deviceScaleFactor:1,mobile:width===390});
+ assert.ok(await evalJS('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));
+}
+assert.equal(await evalJS("getComputedStyle(document.querySelector('.puskola-visual')).display"),'none');
+await evalJS("document.querySelector('.single-page-toggle').click()");
+assert.equal(await evalJS("getComputedStyle(document.querySelector('.puskola-text')).display"),'none');
+
 socket.close();

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#14192c">
+  <meta name="theme-color" content="#312015">
   <meta name="description" content="ජාතක කතා, චරිත හා ගුණධර්ම මූලාශ්‍ර සමඟ ගවේෂණය කරන්න. Explore source-documented Jātaka stories and their characters.">
   <title>Jātaka Cosmos · පන්සිය පනස් ජාතක කතා</title>
   <link rel="stylesheet" href="./style.css">
@@ -14,7 +14,7 @@
   <header class="mast">
     <a class="brand" href="./" aria-label="Jātaka Cosmos"><span class="seal" aria-hidden="true">❖</span><span>Jātaka Cosmos <small>පන්සිය පනස් ජාතක කතා</small></span></a>
     <nav class="views" aria-label="Explore"><a href="#library" data-text="library">කතා එකතුව</a><a href="#connections" data-text="connections">චරිත සිතියම</a><a href="#virtues" data-text="virtues">පාරමී ගවේෂකය</a><a href="#astrolabe" data-text="knowledge">දත්ත ග්‍රාෆ්</a><a id="family-nav" href="#reader" data-text="familyMode">පවුලේ මාදිලිය</a></nav>
-    <div class="options"><a href="#query" data-text="searchShort">සොයන්න</a><button id="lang" type="button" lang="en">English</button><button id="mode" type="button">◐</button></div>
+    <div class="options"><a href="#query" data-text="searchShort">සොයන්න</a><button id="lang" type="button" lang="en">English</button><button id="view-mode" type="button" aria-pressed="false"></button><button id="mode" type="button">◐</button></div>
   </header>
   <main id="content">
     <section class="hero" aria-labelledby="hero-title">
@@ -27,14 +27,15 @@
       </article>
       <section id="astrolabe" class="astrolabe" aria-label="Astrolabe"></section>
     </section>
+    <section id="reader" class="content-section reader" hidden tabindex="-1"></section>
     <div id="status" class="readiness" aria-live="polite"></div>
     <section id="library" class="content-section">
       <div class="section-title"><div><p class="eyebrow">01 / JĀTAKA</p><h2 data-text="library">කතා එකතුව</h2></div><div class="search"><label for="query" data-text="search">කතාවක් හෝ චරිතයක් සොයන්න</label><input id="query" type="search" autocomplete="off" aria-controls="cards"></div></div>
+      <div id="heritage-catalogue"></div>
       <div id="filters" class="chips"></div><div id="themes" class="chips"></div><p id="search-status" class="quiet" role="status"></p>
       <div id="cards" class="cards"></div>
     </section>
     <section id="virtues" class="content-section"><div class="section-title"><div><p class="eyebrow">02 / PĀRAMĪ</p><h2 data-text="virtues">පාරමී ගවේෂකය</h2></div></div><p class="quiet" data-text="themeNote"></p><div id="virtue-grid" class="chips"></div></section>
-    <section id="reader" class="content-section reader" hidden tabindex="-1"></section>
     <section id="connections" class="content-section">
       <div class="section-title"><div><p class="eyebrow">02 / ATLAS</p><h2 data-text="connections">චරිත සිතියම</h2></div></div>
       <p class="quiet" data-text="graphNote">කතාවක් තෝරා එහි චරිත බලන්න. ඉරි දක්වන්නේ කතාවක චරිතයක් පෙනී සිටීමයි.</p>

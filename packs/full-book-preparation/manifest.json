@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "policy": "Preparation only: materialize exact source witnesses; never mark OCR proofread or reader-ready automatically.",
+  "sinhala_witness": {
+    "title": "බුද්ධවංශ සහිත පන්සිය පණස් ජාතක පොත - 1928",
+    "url": "https://tipitaka.lk/library/1878",
+    "year": 1928,
+    "pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+    "ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+    "ocr_header_bytes": 4180,
+    "pdf_pages": 914,
+    "rights": "Underlying anonymous premodern Sinhala narrative in the 1928 printing; no modern publisher annotations or USJ text copied."
+  },
+  "stories": [
+    {
+      "id": "ja1",
+      "start": {"page": 67, "line": 6, "text": "අපණ්ණක ජාතකය"},
+      "end": {"page": 74, "line": 13, "text": "සේ දක්වා වදාළසේකි."},
+      "next_heading": {"page": 74, "line": 14, "text": "වණ්ණපථ ජාතකය"},
+      "visual_boundary_review": {"status": "boundaries_visually_checked", "dpi": 155, "pages": [67, 74], "note": "Opening decorated title and first printed paragraph; closing identification directly above decorated next-story title. This is boundary review, not line-by-line proofreading."},
+      "nonverse_refs": ["ja1:0.1","ja1:0.2","ja1:0.3","ja1:0.4","ja1:1.1","ja1:3.1"]
+    },
+    {
+      "id": "ja3",
+      "start": {"page": 77, "line": 16, "text": "සෙරිවාණජ ජාතකය."},
+      "end": {"page": 79, "line": 30, "text": "ගුරු සම්යක්සම්බුදුරජවූ මම්මවේදැයි තමන්වහන්සේ දක්වා වදාළසේක."},
+      "next_heading": {"page": 79, "line": 32, "text": "අචූඡ චුල්ලසෙට්ඨි ජාතත්ය.ි"},
+      "visual_boundary_review": {"status": "boundaries_visually_checked", "dpi": 155, "pages": [77, 79], "note": "Decorated Serivāṇija title begins after preceding story; closing identification precedes decorated Cūḷaseṭṭhi title. OCR includes ornamental artifacts. Boundary review only."},
+      "nonverse_refs": ["ja3:0.1","ja3:0.2","ja3:0.3","ja3:0.4","ja3:2.1"]
+    }
+  ]
+}

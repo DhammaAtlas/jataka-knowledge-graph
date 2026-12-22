@@ -129,3 +129,58 @@
 .narrative-receipt button{display:block;margin-top:.4rem}
 
 .puskola-proof-alert{border-inline-start:3px solid var(--rule);background:#a9844f18;padding:.7rem 1rem;margin:1rem 0;font-size:.86em;line-height:1.65}.puskola-proof-alert p{margin:.4rem 0}.puskola-proof-row{padding:.45rem 0;border-bottom:1px solid var(--rule);font-size:.88em}.puskola-proof-row p{margin:.25rem 0}.puskola-proof-row[data-proof-status=uncertain]{border-inline-start:3px solid var(--rule);padding-inline-start:.5rem}
+
+/* Heritage reading room: teak cabinet, palm-leaf binding and cinnabar cloth. */
+:root{--ink:#fbefd7;--muted:#dac3a4;--gold:#e8bc71;--deep:#24170f;--panel:#3a261a;--line:#aa8050;--ground:#2b1c12}
+:root[data-color=light]{--ink:#382317;--muted:#6f5038;--gold:#873b25;--deep:#f0e3c9;--panel:#f9efd8;--line:#a78355;--ground:#e7d2a9}
+body{background-image:repeating-linear-gradient(89deg,transparent 0 27px,#b28a4520 29px,transparent 32px 84px),radial-gradient(ellipse at 48% 0,#91602c32,transparent 65%)}
+.mast{border-bottom:4px double var(--line)} .seal{border:3px double var(--line);background:#8b3220;color:#f4dab0}
+.hero{background:transparent;gap:clamp(1rem,3vw,3rem)}
+.manuscript{position:relative;border:8px solid #773422;border-image:repeating-linear-gradient(90deg,#72311f 0 4px,#ac7544 5px,#773422 6px 12px) 8;box-shadow:8px 14px 0 -3px #7c4e28, 10px 18px 0 -3px #ba9b6b,0 16px 35px #0005;color:#332416}
+.manuscript::after{content:"";pointer-events:none;position:absolute;inset:8px;border:1px solid #b6945c}
+.manuscript-rule{color:#9e3523}
+.astrolabe{background:radial-gradient(circle at 50% 42%,#51402b,#261a12 73%);border:4px double #a58150}
+.sky-evidence,.sky-node circle{background:#332218;fill:#332218}.sky-label{stroke:#2a1a12}
+.heritage-open{display:block;margin:.45rem 0;font-weight:750;color:#8e3223}
+.options{flex-wrap:wrap;min-width:0}.options button{white-space:nowrap}
+.reader{background:color-mix(in srgb,var(--panel) 90%,#7e4126);max-width:88rem;border:4px double var(--line);margin:2rem auto;scroll-margin-top:1rem}
+.adjacent-books{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.75rem;border-top:1px solid var(--line);padding:1rem 0}
+#heritage-catalogue{padding:1.15rem;margin:0 0 1.3rem;border:4px double var(--line);background:var(--ground)}
+.shelf-head,.shelf-controls{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+.shelf-controls input{width:auto;min-width:4rem;flex:1 1 7rem;padding:0;accent-color:#ad633a}
+.shelf-note{font-size:.87rem;max-width:80ch}
+.heritage-shelf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,8rem),1fr));gap:.28rem;padding:0;list-style:none;margin:.8rem 0 0}
+.heritage-shelf li{display:flex;flex-direction:column;min-width:0;overflow-wrap:anywhere;gap:.24em;padding:.7rem .55rem;border:1px solid #a783554f;border-left:5px solid #a78355;background:var(--panel);font-size:.82rem}
+.heritage-shelf .shelf-ready{border-left-color:#b94f36}.heritage-shelf small{font-size:.7rem;color:var(--muted)}.heritage-shelf .shelf-pending{opacity:.8}
+.puskola-book{--paper:#f5e5bb;--rule:#a8783b;border:8px double #7f3525;border-radius:4px;box-shadow:0 10px 0 -3px #af9057,0 14px 0 -4px #6e4c2a,0 22px 34px #0004;background-image:repeating-linear-gradient(0deg,#a97c3b08 0 1px,transparent 1px 6px)}
+.puskola-book[data-paper=night]{--paper:#39281b;--ink:#f4e1bf;--rule:#bc955b}
+.puskola-ornament{border-block:3px double #913b24;height:12px;position:relative}.puskola-ornament::after{content:"◆";color:#913b24;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--paper)}
+.puskola-spread{position:relative;border-radius:3px;box-shadow:inset 0 0 24px #8a592623;touch-action:pan-y;isolation:isolate;perspective:1800px}
+.puskola-visual{background:linear-gradient(90deg,transparent 96%,#67421b23),radial-gradient(ellipse at center,#b48b4d20,transparent 75%);padding:clamp(.8rem,2.6vw,2.5rem)}
+.puskola-text{background:linear-gradient(90deg,#5b361d12,transparent 5%);padding-inline:clamp(2rem,4vw,4rem)}
+.page-edge{position:absolute;top:47%;z-index:3;min-width:2rem;min-height:3rem;padding:.22rem;background:var(--paper);color:var(--ink);border-color:var(--rule);border-radius:0;font:700 1.5rem Georgia,serif}
+.page-edge.prev{left:0}.page-edge.next{right:0}.page-edge:disabled{opacity:.4;cursor:default}
+.single-page-toggle{display:none}
+@media(max-width:800px){
+ .puskola-book[data-single=text] .puskola-visual{display:none}
+ .puskola-book[data-single=art] .puskola-text{display:none}
+ .single-page-toggle{display:inline-block}
+ .puskola-text{padding-inline:2rem}
+ .page-edge{min-width:1.6rem}
+ .reader{margin:1rem .5rem;padding:.85rem}
+ .shelf-controls{gap:.35rem}
+}
+@media(prefers-reduced-motion:reduce){.puskola-spread{animation:none!important;transition:none!important}}
+main{display:flex;flex-direction:column;align-items:stretch}
+:root[data-view=book] main:has(#reader:not([hidden])) #reader{order:-1}
+:root[data-view=cosmos] #reader{display:none}
+:root[data-view=cosmos] .hero{min-height:70vh}
+main>.content-section, main>.readiness{width:100%;min-width:0}
+@media(max-width:800px){main>#reader{width:calc(100% - 1rem)}}
+.heritage-open{grid-column:1/-1}
+.astrolabe{--panel:#332218;--deep:#23170e}
+.heritage-shelf{grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr))}
+.shelf-title{font-weight:650;line-height:1.45}.queue-label{color:var(--gold)}.queue-scope{font-size:.72rem}
+.shelf-witnesses{font-size:.76rem;margin-top:.25rem}.shelf-witnesses summary{cursor:pointer;color:var(--gold)}
+.shelf-witness{display:grid;gap:.15rem;border-top:1px solid var(--line);padding:.4rem 0;overflow-wrap:anywhere}
+.shelf-witness code{font-size:.63rem;word-break:break-all;color:var(--muted)}
