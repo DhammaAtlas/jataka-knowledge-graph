@@ -41,8 +41,8 @@ async function auditContrast(){
   const lum=c=>c.slice(0,3).map(v=>{v/=255;return v<=.04045?v/12.92:((v+.055)/1.055)**2.4;}).reduce((a,v,i)=>a+v*[.2126,.7152,.0722][i],0);
   const ratio=(a,b)=>{let x=lum(a),y=lum(b);return (Math.max(x,y)+.05)/(Math.min(x,y)+.05);};
   const isVisible=e=>e.getClientRects().length&&getComputedStyle(e).visibility!=='hidden';
-  const bg=e=>{for(let n=e;n;n=n.parentElement){const st=getComputedStyle(n),c=colors(st.backgroundColor);if(st.backgroundImage.includes('gradient'))return st.backgroundImage.includes('rgb(138, 59, 44)')?[[138,59,44],[100,36,28]]:null;if(c&&((c[3]??1)===1))return [c];}return null;};
-  return [...document.querySelectorAll('.mast a,.mast button,#totals,#rail button,#rail output,.hero p,.hero h1,.hero h2,.hero small,.hero strong,.hero .stamp,.hero button,.hero a,.hero summary,.hero select,.hero .sky-legend li,.hero .cosmos-hover,.hero .wordmark,.hero .manuscript-rule,.hero .quiet,.hero .cosmos-map-label')]
+  const bg=e=>{for(let n=e;n;n=n.parentElement){const st=getComputedStyle(n),c=colors(st.backgroundColor);if(st.backgroundImage.includes('gradient')&&n.matches('.cosmos-host'))return [...st.backgroundImage.matchAll(/rgb[(]([0-9, ]+)[)]/g)].map(m=>colors(m[1]));if(st.backgroundImage.includes('gradient'))return st.backgroundImage.includes('rgb(138, 59, 44)')?[[138,59,44],[100,36,28]]:null;if(c&&((c[3]??1)===1))return [c];}return null;};
+  return [...document.querySelectorAll('.mast a,.mast button,.mast small,#rail button small,#totals,#rail button,#rail output,.hero p,.hero h1,.hero h2,.hero small,.hero strong,.hero .stamp,.hero button,.hero a,.hero summary,.hero select,.hero .sky-legend li,.hero .cosmos-hover,.hero .wordmark,.hero .manuscript-rule,.hero .quiet,.hero .cosmos-map-label')]
    .filter(e=>e instanceof HTMLElement&&isVisible(e)&&e.textContent.trim()&&!e.matches('.hero-book-cover'))
    .map(e=>{let c=colors(getComputedStyle(e).color),b=bg(e);return {label:e.textContent.trim().slice(0,70),class:e.className,foreground:getComputedStyle(e).color,background:b,ratio:b?Math.min(...b.map(x=>ratio(c,x))):null};});
  })()`);
@@ -55,7 +55,27 @@ async function auditModes(width){
  for(const theme of ['light','dark']){
   if(await evalJS("document.documentElement.dataset.color")!==theme)await evalJS("document.querySelector('#mode').click()");
   await evalJS("document.querySelector('.cosmos-footer').open=true;document.querySelector('.sky-list').open=true");
-  contrast[width+'-'+theme]=await auditContrast();
+  await evalJS('document.fonts.ready.then(()=>true)');
+  const layout=await evalJS(`(()=>{
+   const q=s=>document.querySelector(s), box=e=>e.getBoundingClientRect();
+   const en=document.documentElement.lang==='en', h=q('#hero-title').textContent;
+   const cover=box(q('.hero-book-cover')), rail=box(q('.tray'));
+   const header=[...document.querySelectorAll('.mast a,.mast button,.mast nav,.mast .options,#totals')];
+   const cut=header.filter(e=>box(e).left<-.5||box(e).right>document.documentElement.clientWidth+.5||e.scrollWidth>e.clientWidth+1&&e.clientWidth>0).map(e=>e.outerHTML.slice(0,90));
+   const cards=[...q('.tray').children].map(box).filter(r=>r.right>rail.left+1&&r.left<rail.right-1);
+   return {cut,h,en,single:Math.max(...[...q('.mast').children].map(e=>box(e).top))<Math.min(...[...q('.mast').children].map(e=>box(e).bottom)),
+    art:cover.height<=260.1&&Math.abs(cover.width/cover.height-16/9)<.02,
+    caption:box(q('.hero-cover-note')).top>=cover.bottom-1,
+    clean:!/LESCBE|SADDA POTHA/i.test(document.body.textContent)&&!/[a-f0-9]{64}/i.test(q('#featured').textContent),
+    shelf:cards.length>0&&cards.every(r=>r.left>=rail.left-1&&r.right<=rail.right+1)};
+  })()`);
+  assert.deepEqual(layout.cut,[]);
+  assert.equal(layout.h,layout.en?'PANSIYA PANAS JĀTAKA · JA28':'පන්සිය පනස් ජාතක පොත · අංක 028');
+  assert.ok(layout.clean&&layout.art&&layout.caption&&layout.shelf&&(width<1200||layout.single),JSON.stringify(layout));
+  const visibleBoxes=await evalJS(`[...document.querySelectorAll('.cosmos-map-label,.sky-label')].filter(e=>e.getBoundingClientRect().width&&getComputedStyle(e).visibility==='visible').map(e=>e.getBoundingClientRect().toJSON())`);
+  assert.ok(visibleBoxes.length<=6,JSON.stringify(visibleBoxes));
+  assert.ok(visibleBoxes.every((b,i)=>visibleBoxes.slice(i+1).every(t=>t.right<=b.left||t.left>=b.right||t.top>=b.bottom||t.bottom<=b.top)),JSON.stringify(visibleBoxes));
+  contrast[width+'-'+theme+'-'+(layout.en?'en':'si')]=await auditContrast();
   assert.ok(await evalJS("document.documentElement.scrollWidth<=document.documentElement.clientWidth+1"));
   assert.equal(await evalJS("document.querySelectorAll('.cosmos-toolbar').length"),1);
   assert.ok(await evalJS("[...document.querySelectorAll('.cosmos-toolbar button')].every(e=>e.getBoundingClientRect().right<=document.querySelector('.astrolabe').getBoundingClientRect().right+1)"));
@@ -63,20 +83,21 @@ async function auditModes(width){
  }
  if(await evalJS("document.documentElement.dataset.color")!=='light')await evalJS("document.querySelector('#mode').click()");
 }
+assert.equal(await evalJS("document.querySelector('[data-thread-panel]').open"),false);
 await auditModes(1440);
 assert.equal(await evalJS("getComputedStyle(document.querySelector('.featured-info')).backgroundColor"),'rgb(244, 235, 215)');
 assert.equal(await evalJS("getComputedStyle(document.querySelector('.hero .manuscript')).backgroundColor"),'rgb(243, 236, 224)');
 assert.ok(await evalJS("!document.querySelector('.cosmos-footer').open"));
-async function auditProjectedLabels(lang,width){
+async function auditProjectedLabels(lang,width,zoom=false){
  await evalJS('document.fonts.ready.then(()=>true)');
  await wait("Number(document.querySelector('.cosmos-host')?.dataset.visibleLabels)>=5");
  const result=await evalJS(`(async()=>{const storyData=(await(await fetch('./stories.json')).json()).stories;
  const host=document.querySelector('.cosmos-host'),bounds=host.getBoundingClientRect(), featured=document.querySelector('.hero-book-cover').dataset.featuredStory,lang=${JSON.stringify(lang)};
  const visible=[...host.querySelectorAll('.cosmos-map-label')].filter(e=>getComputedStyle(e).visibility==='visible');
- const labels=visible.map(e=>{const r=e.getBoundingClientRect();return {id:e.dataset.labelId,kind:e.dataset.labelKind,text:e.textContent,active:e.classList.contains('active'),x:r.x,y:r.y,right:r.right,bottom:r.bottom};});
- const active=labels.find(p=>p.active),exact=labels.every(p=>p.kind==='story'?p.text===(lang==='si'?'අංක '+String(storyData.find(s=>s.id===p.id).sinhalaNumber).padStart(3,'0'):p.id.toUpperCase())+' · '+storyData.find(s=>s.id===p.id).title[lang]:storyData.flatMap(s=>s.themes).some(t=>t.id===p.id&&t[lang]===p.text));
- return {count:labels.length,storyCount:labels.filter(p=>p.kind==='story').length,virtues:labels.filter(p=>p.kind==='virtue').length,active:active?.id,featured,exact,within:labels.every(p=>p.x>=bounds.x&&p.y>=bounds.y&&p.right<=bounds.right&&p.bottom<=bounds.bottom),overlap:labels.some((p,i)=>labels.slice(i+1).some(q=>p.x<q.right&&p.right>q.x&&p.y<q.bottom&&p.bottom>q.y))};})()`);
- assert.ok(result.count>=5,JSON.stringify(result));assert.ok(result.storyCount>=5,JSON.stringify(result));assert.equal(result.active,result.featured);assert.ok(result.exact,JSON.stringify(result));assert.ok(result.within,JSON.stringify(result));assert.ok(!result.overlap,JSON.stringify(result));assert.ok(result.virtues>=1,JSON.stringify(result));
+ const labels=visible.map(e=>{const r=e.getBoundingClientRect();return {id:e.dataset.labelId,kind:e.dataset.labelKind,text:e.textContent,title:e.title,border:getComputedStyle(e).borderTopWidth,active:e.classList.contains('active'),x:r.x,y:r.y,right:r.right,bottom:r.bottom};});
+ const active=labels.find(p=>p.active),exact=labels.every(p=>p.kind==='story'?p.title===(lang==='si'?'අංක '+String(storyData.find(s=>s.id===p.id).sinhalaNumber).padStart(3,'0'):p.id.toUpperCase())+' · '+storyData.find(s=>s.id===p.id).title[lang]:storyData.flatMap(s=>s.themes).some(t=>t.id===p.id&&t[lang]===p.text));
+ return {compact:labels.every(p=>p.border==='0px'&&p.text===(${JSON.stringify(zoom)}?p.title:p.title.split(' · ')[0])),count:labels.length,storyCount:labels.filter(p=>p.kind==='story').length,virtues:labels.filter(p=>p.kind==='virtue').length,active:active?.id,featured,exact,within:labels.every(p=>p.x>=bounds.x&&p.y>=bounds.y&&p.right<=bounds.right&&p.bottom<=bounds.bottom),overlap:labels.some((p,i)=>labels.slice(i+1).some(q=>p.x<q.right&&p.right>q.x&&p.y<q.bottom&&p.bottom>q.y))};})()`);
+ assert.ok(result.compact&&result.count<=(zoom?9:6)&&result.count>=5,JSON.stringify(result));assert.ok(result.storyCount>=5,JSON.stringify(result));assert.equal(result.active,result.featured);assert.ok(result.exact,JSON.stringify(result));assert.ok(result.within,JSON.stringify(result));assert.ok(!result.overlap,JSON.stringify(result));assert.ok(result.virtues>=1,JSON.stringify(result));
  const contrast=await auditContrast();
  return {...result,width,lang,contrast};
 }
@@ -87,9 +108,10 @@ if(required){
  projectedLabels.push(await auditProjectedLabels('si',1440));
  await evalJS("document.querySelector('#lang').click()");
  projectedLabels.push(await auditProjectedLabels('en',1440));
+ await auditModes(1440);
  await evalJS("document.querySelector('[data-sky-control=zoom]').click()");
  await wait("document.querySelector('.cosmos-host')?.dataset.engine==='webgl'");
- projectedLabels.push({...await auditProjectedLabels('en',1440),zoom:true});
+ projectedLabels.push({...await auditProjectedLabels('en',1440,true),zoom:true});
  await evalJS("document.querySelector('[data-sky-control=zoom]').click()");
  await evalJS("document.querySelector('#lang').click()");
  await wait("document.querySelector('.cosmos-host')?.dataset.engine==='webgl'");
@@ -105,7 +127,7 @@ if(required){
  // send native pointer events; assert that the reader opens that exact story.
  const point=await evalJS(`(async()=>{const THREE=await import('./vendor/three/three.module.min.js'), {storyPositions}=await import('./hero-constellation.mjs'), stories=(await(await fetch('./stories.json')).json()).stories;
  const c=document.querySelector('.cosmos-canvas'),r=c.getBoundingClientRect(),camera=new THREE.PerspectiveCamera(39,r.width/r.height,.1,40);camera.position.z=r.width/r.height<1?11.5:9.5;camera.updateMatrixWorld();
- const rot=new THREE.Euler(.22,-.25,-.04),pts=storyPositions(stories).map(p=>({id:p.story.id,v:new THREE.Vector3(p.x,p.y,p.z).applyEuler(rot)})).sort((a,b)=>b.v.z-a.v.z);
+ const rot=new THREE.Euler(-.65,-1.55,-.04),pts=storyPositions(stories).map(p=>({id:p.story.id,v:new THREE.Vector3(p.x,p.y,p.z).applyEuler(rot)})).sort((a,b)=>b.v.z-a.v.z);
  for(const p of pts){const v=p.v.clone().project(camera), x=r.left+(v.x+1)*r.width/2,y=r.top+(1-v.y)*r.height/2;if(x>r.left+10&&x<r.right-10&&y>r.top+10&&y<r.bottom-45&&document.elementFromPoint(x,y)===c)return {id:p.id,number:stories.find(s=>s.id===p.id).sinhalaNumber,x,y};}throw Error('No visible star');})()`);
  await command('Input.dispatchMouseEvent',{type:'mouseMoved',x:point.x,y:point.y});
  await wait("document.querySelector('.cosmos-hover')?.textContent.startsWith("+JSON.stringify('අංක '+String(point.number).padStart(3,'0'))+")");
@@ -138,6 +160,7 @@ if(required){
  await command('Page.navigate',{url:new URL('?lang=en',origin).href});
  await wait("document.querySelector('.cosmos-host')?.dataset.engine==='webgl'");
  projectedLabels.push(await auditProjectedLabels('en',390));
+ await auditModes(390);
  await evalJS("document.querySelector('#lang').click()");
  projectedLabels.push(await auditProjectedLabels('si',390));
  await auditModes(390);
@@ -163,6 +186,7 @@ await wait("document.querySelector('[data-thread-select]')");
 if(required)await wait("document.querySelector('.cosmos-host')?.dataset.engine==='webgl'");
 await evalJS("document.querySelector('[data-thread-panel]').open=true;const e=document.querySelector('[data-thread-select]');e.value='ananda';e.dispatchEvent(new Event('change'))");
 await wait("document.querySelector('[data-thread-panel]').dataset.threadActive==='ja6'");
+assert.ok(await evalJS("new Set([...document.querySelectorAll('[data-figure]')].map(e=>e.offsetTop)).size===1"));
 if(required){
  await wait("document.querySelector('.cosmos-host')?.dataset.threadActive==='ja6'");
  assert.equal(await evalJS("Number(document.querySelector('.cosmos-host').dataset.threadLinks)"),10);

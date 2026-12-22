@@ -14,11 +14,14 @@ export function navigateFeatured(stories,id,delta){
  return sorted[((idx<0?0:idx)+delta+sorted.length)%sorted.length]??null;
 }
 // Place measured label rectangles in CSS pixels; active story wins every collision.
-export function layoutLabels(items,width,height,{limit=8,padding=6,reserve=52}={}){
+export function layoutLabels(items,width,height,{limit=6,padding=6,reserve=52}={}){
  const boxes=[],placed=[];
  const sorted=[...items].sort((a,b)=>Number(b.active)-Number(a.active)||b.depth-a.depth||a.id.localeCompare(b.id));
  for(const item of sorted){
-  if(!item.active&&(item.depth<0||placed.filter(x=>x.kind===item.kind).length>=(item.kind==='virtue'?3:limit)))continue;
+  if(placed.length>=limit)break;
+  if(item.depth<0)continue;
+  if(item.kind==='virtue'&&placed.some(x=>x.kind==='virtue'))continue;
+  if(item.kind==='story'&&placed.length===limit-1&&!placed.some(x=>x.kind==='virtue')&&sorted.some(x=>x.kind==='virtue'&&x.depth>=0))continue;
   const w=Math.min(item.width,width-padding*2),h=item.height,gap=7;
   if(!item.active&&(item.x<0||item.x>width||item.y<0||item.y>height-reserve))continue;
   const offsets=[[gap,-h/2],[-w-gap,-h/2],[-w/2,gap],[-w/2,-h-gap],[gap,-h-gap],[-w-gap,gap]];
@@ -49,13 +52,14 @@ export async function mountCosmos(host,{slots=[],onQueued,onPreview,stories,feat
   renderer.outputColorSpace=THREE.SRGBColorSpace;
   const canvas=renderer.domElement;canvas.className='cosmos-canvas';canvas.setAttribute('aria-hidden','true');host.prepend(canvas);
   const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(39,1,.1,40);camera.position.set(0,0,9.5/zoom);
-  group=new THREE.Group();scene.add(group);group.rotation.set(.22,-.25,-.04);
+  group=new THREE.Group();scene.add(group);group.rotation.set(-.65,-1.55,-.04);
   scene.add(new THREE.AmbientLight(0xffeed2,1.6));
   const sun=new THREE.DirectionalLight(0xffdaa0,2.5);sun.position.set(-4,5,7);scene.add(sun);
   const storyMesh=[],positions=storyPositions(stories),labelEntries=[];let activeThread=null,threadLinks=null,flightTarget=null,lookTarget=new THREE.Vector3(),nextLook=new THREE.Vector3();
   const overlay=document.createElement('div');overlay.className='cosmos-label-layer';overlay.setAttribute('aria-label',lang==='si'?'කතා සහ ගුණාංග නම්':'Story and virtue labels');host.append(overlay);destroyers.push(()=>overlay.remove());
   function addLabel(object,id,text,kind,active=false,story=null){
-   const el=document.createElement(story?'button':'span');if(story)el.type='button';el.className='cosmos-map-label '+kind+(active?' active':'');el.dataset.labelId=id;el.dataset.labelKind=kind;el.textContent=text;el.title=text;el.style.visibility='hidden';
+   const el=document.createElement(story?'button':'span');if(story)el.type='button';el.className='cosmos-map-label '+kind+(active?' active':'');el.dataset.labelId=id;el.dataset.labelKind=kind;el.textContent=story&&zoom<=1?text.split(' · ')[0]:text;
+   el.title=text;el.setAttribute('aria-label',text);el.style.visibility='hidden';
    if(story){el.addEventListener('click',()=>onOpen(story.id));el.addEventListener('pointerenter',()=>onHover?.(story));el.addEventListener('pointerleave',()=>onHover?.(null));el.addEventListener('focus',()=>onHover?.(story));el.addEventListener('blur',()=>onHover?.(null));}
    overlay.append(el);labelEntries.push({object,id,kind,active,el});
   }
@@ -141,8 +145,8 @@ export async function mountCosmos(host,{slots=[],onQueued,onPreview,stories,feat
    const reserve=Math.max(44,host.querySelector('.cosmos-hover')?.offsetHeight+22||44);
    group.updateMatrixWorld(true);camera.updateMatrixWorld(true);
    const candidates=labelEntries.map(q=>{q.object.getWorldPosition(world);projected.copy(world).project(camera);const measured=q.el.getBoundingClientRect();return {...q,x:(projected.x+1)*width/2,y:(1-projected.y)*height/2,depth:activeThread?world.dot(camera.position.clone().normalize()):world.z,width:Math.ceil(measured.width),height:Math.ceil(measured.height)};});
-   const placed=layoutLabels(candidates,width,height,{limit:8,padding:6,reserve}),byId=new Map(placed.map(p=>[p.id,p]));
-   for(const q of labelEntries){const p=byId.get(q.id);q.el.style.visibility=p?'visible':'hidden';q.el.tabIndex=p&&q.kind==='story'?0:-1;if(p){q.el.style.left=p.x+'px';q.el.style.top=p.y+'px';q.el.style.opacity=String(q.active?1:Math.max(.78,Math.min(1,.84+p.depth*.065)));}}
+   const placed=layoutLabels(candidates,width,height,{limit:zoom>1?9:6,padding:6,reserve}),byId=new Map(placed.map(p=>[p.id,p]));
+   for(const q of labelEntries){const p=byId.get(q.id);q.el.style.visibility=p?'visible':'hidden';q.el.tabIndex=p&&q.kind==='story'?0:-1;if(p){q.el.style.left=p.x+'px';q.el.style.top=p.y+'px';q.el.style.opacity='1';}}
    // Browsers may wrap a fallback font differently while webfonts load. Read
    // the actual post-placement DOM boxes in priority order, and fail closed
    // for any unexpected overlap until the next projection pass.
