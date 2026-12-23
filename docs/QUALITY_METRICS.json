@@ -6,7 +6,7 @@
   "commentary_scoped_character_appearances": 142,
   "claimed_historical_identifications": 0,
   "release_notes": "See current verification_report.json. Source and browser checks do not establish historical identity.",
-  "paragraph_pinned_appearances": 134,
+  "paragraph_pinned_appearances": 138,
   "reviewed_edition_alignments": 1,
   "full_book_audit": {
     "reference_story": "ja28",
@@ -35,42 +35,39 @@
   },
   "ui_release": {
     "status": "verified_main_and_both_hosts",
-    "scope": "JA407 and JA547 independent original source-grounded editorial illustrations, preserve Scholar Desk",
-    "commit": "0c88e52d90de56c70493e10baa4b8b09d90f4eef",
-    "tree": "0cee5cffa061d0465b1a5feb0bb4c28366f9d579",
-    "pr": 29,
-    "feature_ci": 51393748498,
-    "pr_ci": 51393765137,
-    "main_ci": 51398495022,
-    "pages_ci": 51398495173,
-    "tests_passed": 125,
+    "scope": "JA12 traditional-commentary actor-receipt metadata only, no art or full text",
+    "commit": "6a6f11f3339a029b94ab2fd6b3cf8d3741abece2",
+    "tree": "99c5d948cb36023e08f407dd447916a87a02eabc",
+    "pr": 30,
+    "feature_ci": 51404494011,
+    "pr_ci": 51404531369,
+    "main_ci": 51406237907,
+    "pages_ci": 51406237677,
+    "tests_passed": 127,
     "native_suites_passed": 7,
     "native_artwork_cases": 112,
-    "illustrated_new_stories": [
-      "ja407",
-      "ja547"
-    ],
+    "illustrated_new_stories": [],
     "artwork_registry_entries": 34,
-    "new_art_released": 2,
+    "new_art_released": 0,
     "new_archival_alternatives_released": 0,
-    "new_art_bytes": 299168,
+    "new_art_bytes": 0,
     "pages_verified_urls": 77,
     "pages_exact_urls": 77,
-    "site_version": 57,
-    "site_version_id": "appgprj_6b28e49e6fec8191976c976419363f86~appgver_65dc4bcbef3c8191acef816d40c59caa",
-    "site_source": "ede5054c0a19fb3a3c022667fc7f5eeedc524230",
-    "site_deployment": "appgdep_6b2c0ab9c1d88191b56dda6448fffedc",
-    "deployed_at": "2026-12-23T17:54:14.109962+00:00",
+    "site_version": 58,
+    "site_version_id": "appgprj_6b28e49e6fec8191976c976419363f86~appgver_e83c1eab801c8191ab1a9ba162cb8bf5",
+    "site_source": "801420820bb18f0ab371c5371909c93ba78ec706",
+    "site_deployment": "appgdep_6b2c16f4494481919929a02e564c4c42",
+    "deployed_at": "2026-12-23T18:46:24.517759Z",
     "site_verified_urls": 77,
     "site_exact_urls": 75,
     "site_html_hosting_script_normalizations": 2,
-    "site_archive_sha256": "f3921b0511c1ba96f22f7a93a1a989bf3bc9f4aab0b031a54945518494361968",
-    "site_archive_storage_sha256": "58d11e21705071046144fcf3d70b89363b9e97ec7ea2ee918429fdc8b71eb30c",
-    "static_asset_manifest_sha256": "7ee9911c5f6a56937d5158c5ac95c86c8402552bbf79ffa1dbef2b14cb010626",
-    "live_route_report_sha256": "97d871c85c7076d506e00d6cb932e7c6f51303f053e196af7330dabfbfdac4a8",
-    "verification_report_sha256": "af2babb1fb8aaf43136959f8dfd0d661d72261286d2959b8a7309dfed47a79d0",
+    "site_archive_sha256": "f51d15122cfecf6ac5f1c64019b62c03b26586e0032d397175adda196b22f11c",
+    "site_archive_storage_sha256": "279c10227ebe1dc7bdcfee8fbcfeda6434df3f094efe6337169306282e43b0b5",
+    "static_asset_manifest_sha256": "adca9148f23afd2a0c895f0a2dce87d1588714ab3f1b81de5f7ad44700582c39",
+    "live_route_report_sha256": "932fc0f1fedc0cbda9fa0f0d14296c776d218a9cd72a80f853e6e2ba23d4308d",
+    "verification_report_sha256": "24b098ff0809a7e242126270a030fd2262fcbe78d3c74288d027fdcbe76ac3b0",
     "illustration_index_sha256": "c3f4296d4380a767249a52cfc9b35cd0657773d417f282ca94face7c0025c3e2",
-    "source_data_changed": false,
+    "source_data_changed": true,
     "ocr_uncertainty_changed": false,
     "indexed": 30,
     "queued": 520,
@@ -81,44 +78,67 @@
     "remaining_story_art_gaps": 1,
     "live_browser": {
       "stories": [
-        "ja407",
-        "ja547"
+        "ja12"
       ],
       "sinhala_catalogue": [
-        396,
-        541
+        16
       ],
       "locale": "si",
-      "viewport_width": 1348,
-      "document_scroll_width": 1348,
-      "visible": true,
-      "summary_only": true,
-      "overflow": false,
-      "dimensions": [
-        960,
-        640
+      "viewport_width": 1363,
+      "client_width": 1348,
+      "scroll_width": 1348,
+      "page_turn": "1→2/4",
+      "decorative_lotus_size": "257×257",
+      "reader_story_images": 0,
+      "historical_identity_established": false,
+      "frames_verified": false,
+      "paragraph_pinned_appearances": 138,
+      "indexed_stories": 30,
+      "exact_pali_segments": 126,
+      "pinned_source_receipts": 90,
+      "cards": [
+        {
+          "name": "නිග්‍රෝධ මුවා",
+          "paragraph": 23
+        },
+        {
+          "name": "සාඛ මුවා",
+          "paragraph": 23
+        },
+        {
+          "name": "ගැබිනි මුව දෙන",
+          "paragraph": 23
+        },
+        {
+          "name": "බ්‍රහ්මදත්ත රජු",
+          "paragraph": 26
+        }
       ],
-      "source_urls": [
-        "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja407.html",
-        "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja547.html"
-      ],
-      "summary": "Actual live Sinhala managed browser: canonical JA407 USJ396 මහා කපි ජාතකය page 1→2/4 displayed loaded 960×640 ja407-king-cares-for-monkey-mural.webp, exact commentary ¶2 archive, AI art distinguished from history and modern summary. Next-story UI selected JA547 USJ541 වෙස්සන්තර ජාතකය page 1→2/4, visible 960×640 ja547-compassionate-shortened-journey-mural.webp, ¶302 alternate symbolic shortened journey by yakkhas only, no family or later events depicted, AI art label and family-sensitive disclosure. Both actual page turns, width/scrollWidth 1348, zero horizontal overflow. Initial cloud tab startup timed out then recovered in same tab; both actual observations completed."
+      "english_archive": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja12.html",
+      "sinhala_catalogue_source": "https://dr.lib.sjp.ac.lk/handle/123456789/2166",
+      "summary": "JA12 SI USJ016 නිග්‍රෝධමිග ජාතකය opened page 1→2/4. Actual decorative lotus 257×257 visible, zero reader story images or borrowed art, localized warning not a historical image or story scene, modern summary label. Client/scroll width 1348, no horizontal overflow. HUD 138 paragraph pins, 30 stories, 126 Pāli segments, 90 source receipts. Clicked all four named character cards: නිග්‍රෝධ මුවා, සාඛ මුවා and ගැබිනි මුව දෙන each showed Chalmers I story 12 paragraph 23; බ්‍රහ්මදත්ත රජු showed paragraph 26. All four displayed localized exact paragraph citation, archived English receipt https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja12.html, Sinhala catalogue https://dr.lib.sjp.ac.lk/handle/123456789/2166 and the explicit historical identity not established / frames unverified notices."
     },
-    "native_checks": "112 actual artwork cases (28 summary stories × 1440/390 × EN/SI), exact same-story asset and receipt, true uncovered JA12 USJ016 negative fallback, all prior baseline suites and 8 Scholar cases unchanged.",
+    "native_checks": "112 existing artwork cases + actual JA12 USJ016 decorative summary fallback, 8 Scholar cases; focused receipt tests and no art promotion.",
     "native_scholar_cases": 8,
-    "feature_job": 158794820241,
-    "pr_job": 158794879291,
-    "main_job": 158811311769,
-    "pages_job": 158811312156,
+    "feature_job": 158832202011,
+    "pr_job": 158834010323,
+    "main_job": 158838289858,
+    "pages_job": 158838289840,
     "site_font_mime_note": "Both hosts delivered byte-exact fonts; 4 Site WOFF2 MIME values: application/octet-stream; Pages: font/woff2.",
-    "site_archive_bytes": 7300493,
+    "site_archive_bytes": 7300637,
     "site_archive_storage_bytes": 8919040,
     "static_asset_files": 76,
-    "static_asset_bytes": 8853221,
+    "static_asset_bytes": 8854161,
     "previous_v49_native_scholar_minimum_contrast": {
       "dark": 8.138057652610945,
       "light": 7.693375143589208
-    }
+    },
+    "candidate_static_map_sha256": "aaa4ef40b0d41089929dfe353e2677cb474b4a8b0fbadc642f962ec20bec1293",
+    "stories_json_sha256": "a316d57095c66e6c49eb6336dfe911b778e50a07e013a4852dc1c8f759814839",
+    "source_data_change_scope": "Only four existing JA12 locator/evidence objects and regenerated pinned count; source witness bytes, hashes and URLs unchanged",
+    "paragraph_pinned_appearances": 138,
+    "paragraph_pinned_delta": 4,
+    "ci_retry_note": "PR exact rerun job 158834010323 succeeded; no gate weakening."
   },
   "staged_roadmap": {
     "new_story_ingestion_paused": true,
@@ -1148,11 +1168,13 @@
       "next_original_art_batch": [
         "ja12"
       ],
-      "ja12_requires_separate_character_receipt_release": true,
+      "ja12_requires_separate_character_receipt_release": false,
       "integration_required": true,
       "private_conditional_artwork_stories_if_ja12_receipts_approved": 30,
       "unconditional_private_candidate_stories": 29,
-      "live_story_specific_artwork_stories": 29
+      "live_story_specific_artwork_stories": 29,
+      "ja12_character_receipts_released_v58": true,
+      "artwork_release_required": true
     },
     "live_art_registry_entries": 34,
     "archival_alternatives_released": 2
@@ -2511,5 +2533,112 @@
       "dark": 8.138057652610945,
       "light": 7.693375143589208
     }
+  },
+  "ja12_metadata_release": {
+    "status": "verified_main_and_both_hosts",
+    "scope": "JA12 traditional-commentary actor-receipt metadata only, no art or full text",
+    "commit": "6a6f11f3339a029b94ab2fd6b3cf8d3741abece2",
+    "tree": "99c5d948cb36023e08f407dd447916a87a02eabc",
+    "pr": 30,
+    "feature_ci": 51404494011,
+    "pr_ci": 51404531369,
+    "main_ci": 51406237907,
+    "pages_ci": 51406237677,
+    "tests_passed": 127,
+    "native_suites_passed": 7,
+    "native_artwork_cases": 112,
+    "illustrated_new_stories": [],
+    "artwork_registry_entries": 34,
+    "new_art_released": 0,
+    "new_archival_alternatives_released": 0,
+    "new_art_bytes": 0,
+    "pages_verified_urls": 77,
+    "pages_exact_urls": 77,
+    "site_version": 58,
+    "site_version_id": "appgprj_6b28e49e6fec8191976c976419363f86~appgver_e83c1eab801c8191ab1a9ba162cb8bf5",
+    "site_source": "801420820bb18f0ab371c5371909c93ba78ec706",
+    "site_deployment": "appgdep_6b2c16f4494481919929a02e564c4c42",
+    "deployed_at": "2026-12-23T18:46:24.517759Z",
+    "site_verified_urls": 77,
+    "site_exact_urls": 75,
+    "site_html_hosting_script_normalizations": 2,
+    "site_archive_sha256": "f51d15122cfecf6ac5f1c64019b62c03b26586e0032d397175adda196b22f11c",
+    "site_archive_storage_sha256": "279c10227ebe1dc7bdcfee8fbcfeda6434df3f094efe6337169306282e43b0b5",
+    "static_asset_manifest_sha256": "adca9148f23afd2a0c895f0a2dce87d1588714ab3f1b81de5f7ad44700582c39",
+    "live_route_report_sha256": "932fc0f1fedc0cbda9fa0f0d14296c776d218a9cd72a80f853e6e2ba23d4308d",
+    "verification_report_sha256": "24b098ff0809a7e242126270a030fd2262fcbe78d3c74288d027fdcbe76ac3b0",
+    "illustration_index_sha256": "c3f4296d4380a767249a52cfc9b35cd0657773d417f282ca94face7c0025c3e2",
+    "source_data_changed": true,
+    "ocr_uncertainty_changed": false,
+    "indexed": 30,
+    "queued": 520,
+    "provisional_full_readers": 1,
+    "fully_certified_full_books": 0,
+    "summary_only": 29,
+    "live_story_artwork": 29,
+    "remaining_story_art_gaps": 1,
+    "live_browser": {
+      "stories": [
+        "ja12"
+      ],
+      "sinhala_catalogue": [
+        16
+      ],
+      "locale": "si",
+      "viewport_width": 1363,
+      "client_width": 1348,
+      "scroll_width": 1348,
+      "page_turn": "1→2/4",
+      "decorative_lotus_size": "257×257",
+      "reader_story_images": 0,
+      "historical_identity_established": false,
+      "frames_verified": false,
+      "paragraph_pinned_appearances": 138,
+      "indexed_stories": 30,
+      "exact_pali_segments": 126,
+      "pinned_source_receipts": 90,
+      "cards": [
+        {
+          "name": "නිග්‍රෝධ මුවා",
+          "paragraph": 23
+        },
+        {
+          "name": "සාඛ මුවා",
+          "paragraph": 23
+        },
+        {
+          "name": "ගැබිනි මුව දෙන",
+          "paragraph": 23
+        },
+        {
+          "name": "බ්‍රහ්මදත්ත රජු",
+          "paragraph": 26
+        }
+      ],
+      "english_archive": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja12.html",
+      "sinhala_catalogue_source": "https://dr.lib.sjp.ac.lk/handle/123456789/2166",
+      "summary": "JA12 SI USJ016 නිග්‍රෝධමිග ජාතකය opened page 1→2/4. Actual decorative lotus 257×257 visible, zero reader story images or borrowed art, localized warning not a historical image or story scene, modern summary label. Client/scroll width 1348, no horizontal overflow. HUD 138 paragraph pins, 30 stories, 126 Pāli segments, 90 source receipts. Clicked all four named character cards: නිග්‍රෝධ මුවා, සාඛ මුවා and ගැබිනි මුව දෙන each showed Chalmers I story 12 paragraph 23; බ්‍රහ්මදත්ත රජු showed paragraph 26. All four displayed localized exact paragraph citation, archived English receipt https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja12.html, Sinhala catalogue https://dr.lib.sjp.ac.lk/handle/123456789/2166 and the explicit historical identity not established / frames unverified notices."
+    },
+    "native_checks": "112 existing artwork cases + actual JA12 USJ016 decorative summary fallback, 8 Scholar cases; focused receipt tests and no art promotion.",
+    "native_scholar_cases": 8,
+    "feature_job": 158832202011,
+    "pr_job": 158834010323,
+    "main_job": 158838289858,
+    "pages_job": 158838289840,
+    "site_font_mime_note": "Both hosts delivered byte-exact fonts; 4 Site WOFF2 MIME values: application/octet-stream; Pages: font/woff2.",
+    "site_archive_bytes": 7300637,
+    "site_archive_storage_bytes": 8919040,
+    "static_asset_files": 76,
+    "static_asset_bytes": 8854161,
+    "previous_v49_native_scholar_minimum_contrast": {
+      "dark": 8.138057652610945,
+      "light": 7.693375143589208
+    },
+    "candidate_static_map_sha256": "aaa4ef40b0d41089929dfe353e2677cb474b4a8b0fbadc642f962ec20bec1293",
+    "stories_json_sha256": "a316d57095c66e6c49eb6336dfe911b778e50a07e013a4852dc1c8f759814839",
+    "source_data_change_scope": "Only four existing JA12 locator/evidence objects and regenerated pinned count; source witness bytes, hashes and URLs unchanged",
+    "paragraph_pinned_appearances": 138,
+    "paragraph_pinned_delta": 4,
+    "ci_retry_note": "PR exact rerun job 158834010323 succeeded; no gate weakening."
   }
 }

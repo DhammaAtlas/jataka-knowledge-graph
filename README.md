@@ -12,7 +12,7 @@ A Sinhala-first explorer for discovering Jātaka stories, exploring story charac
 | Verified story identities | 30 (5.45%) |
 | Queued catalogue slots | 520 |
 | Exact Pāli segments / pinned source receipts | 126 / 90 |
-| Story-scoped commentary appearances / paragraph pinned | 142 / 134 |
+| Story-scoped commentary appearances / paragraph pinned | 142 / 138 |
 | Fully verified complete books | 0 |
 | Source-complete provisional reader / summary-only | 1 / 29 |
 
@@ -49,7 +49,7 @@ The separate [JA3 visual source audit](docs/JA3_VISUAL_AUDIT.md) reproduces its 
 
 ## UI/UX and release review log
 
-**Latest verified release (23 December 2026):** [0c88e52](https://github.com/DhammaAtlas/jataka-knowledge-graph/commit/0c88e52d90de56c70493e10baa4b8b09d90f4eef) ([PR #29](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/29)), Site v57 and GitHub Pages. Two independently source-grounded original illustrations for JA407 and JA547; 29/30 indexed stories have their own editorial artwork. 125 tests, 112 native illustration cases, all eight Scholar Desk cases and both hosts 77/77 URLs verified. Source and OCR flags, 29 summary-only books and JA28 provisional full reader unchanged. [Artwork registry](docs/EDITORIAL_ARTWORK.md) · [Scholar Desk](docs/SCHOLAR_DESK.md) · [UI/UX review pack](docs/FULL_UI_UX_REVIEW_PACK.md) · [Run history](docs/RUN_HISTORY.md).
+**Latest verified release (23 December 2026):** [6a6f11f](https://github.com/DhammaAtlas/jataka-knowledge-graph/commit/6a6f11f3339a029b94ab2fd6b3cf8d3741abece2) ([PR #30](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/30)), Site v58 and GitHub Pages. JA12 USJ016 now has four exact existing traditional-commentary actor receipts (134→138 total paragraph-pinned appearances), with no new art or full text. 29/30 indexed stories illustrated; JA12 genuine decorative fallback remains. 127 tests, 112 native illustration cases, all eight Scholar Desk cases and both hosts 77/77 URLs verified. Source witness hashes, OCR flags, 29 summary-only stories and JA28 provisional reader unchanged. [Artwork registry](docs/EDITORIAL_ARTWORK.md) · [Scholar Desk](docs/SCHOLAR_DESK.md) · [UI/UX review pack](docs/FULL_UI_UX_REVIEW_PACK.md) · [Run history](docs/RUN_HISTORY.md).
 
 See the [living UI/UX engineering and release log](docs/UI_UX_REVIEW_LOG.md) for verified changes, architecture, test and deployment links, source limitations and a reusable external design-review prompt. Future verified releases update this log with dated changes, coverage and review status.
 

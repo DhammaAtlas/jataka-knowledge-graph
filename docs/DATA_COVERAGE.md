@@ -15,13 +15,13 @@
 | Exact canonical Pāli segments | 126 |
 | Pinned primary source receipts | 90 |
 | Commentary-scoped character appearances | 142 |
-| Appearances linked to pinned commentary paragraphs | 134 |
+| Appearances linked to pinned commentary paragraphs | 138 |
 | Historical identity equivalences claimed | 0 |
 | Explicitly reviewed edition alignment | 1 |
 | Fully verified complete books | 0 |
 | Source-complete provisional full reader | 1 (JA28; four unresolved Sinhala readings) |
 | Indexed summary-only stories awaiting full reader upgrade | 29 |
-| Indexed stories with independent editorial art (Site v57) | 29/30 (1 gap) |
+| Indexed stories with independent editorial art (Site v58; unchanged) | 29/30 (1 gap) |
 | Original JA28 Sinhala lines visually compared | 75/75 |
 | Released source preparation awaiting proofreading | JA1 + JA3: 407 Sinhala OCR rows, 52 English paragraphs, 8 canonical Pāli lines |
 | Released source-audit batch coverage (not reader-ready) | JA4 + JA5 + JA6: 588 further Sinhala OCR rows, 87 English paragraphs, 12 canonical Pāli lines, 15 nonverse keys |
@@ -51,7 +51,7 @@ All 550 catalogue rows are discoverable, but only 30 can open a source-linked st
 | ja9 | 009 | 4 | 3 | 3 | 3 |
 | ja10 | 010 | 4 | 3 | 4 | 4 |
 | ja11 | 011 | 6 | 3 | 5 | 5 |
-| ja12 | 016 | 4 | 3 | 4 | 0 |
+| ja12 | 016 | 4 | 3 | 4 | 4 |
 | ja13 | 017 | 6 | 3 | 5 | 5 |
 | ja14 | 018 | 4 | 3 | 4 | 4 |
 | ja15 | 019 | 4 | 3 | 4 | 4 |
@@ -123,3 +123,5 @@ After every verified release, update the dashboard and per-story counts directly
 **Art v56:** JA27/316 released, 27/30 illustrated, three gaps. Both hosts verified 75/75 URLs; 124 tests, 104 native artwork cases and 8 Scholar cases. Source/graph/OCR unchanged, 29 summary-only retained.
 
 **Art v57:** JA407/547 released, 29/30 illustrated, sole JA12 gap. Both hosts verified 77/77 URLs; 125 tests, 112 native artwork cases and 8 Scholar cases. Source/graph/OCR unchanged, 29 summary-only retained.
+
+**Metadata v58:** JA12 four existing actor paragraph receipts now live, total pinned 138/142; artwork 29/30 unchanged. No OCR, full-book, queue, new story or traditional thread changes.

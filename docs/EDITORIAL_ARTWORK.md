@@ -184,3 +184,5 @@ passed, exact feature/PR/main/Pages CI green; both hosts 77/77 URLs verified.
 JA407 is Sinhala catalogue 396; JA547 is 541. JA547 image is symbolic
 compassion at ¶302, not full-text evidence. JA12 remains the sole held gap.
 No source files, OCR uncertainty flags, queue or reading status changed.
+
+**Verified v58 metadata prerequisite (no artwork):** four existing JA12 USJ016 traditional-commentary actor receipts now publicly verified at ¶23/¶26. 29/30 independent art coverage and 34 registry entries unchanged; genuine JA12 summary-only decorative fallback remains. The separate JA12 art candidate may be tested only against these released exact receipts. No full-text certification, OCR edits or new historical claims.
