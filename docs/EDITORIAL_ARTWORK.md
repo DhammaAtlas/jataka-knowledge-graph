@@ -96,11 +96,11 @@ character anchor checks remain unchanged. No source or OCR flag edits.
 
 **Verified v49 release:** 13/30 story-specific artwork, 17 live gaps. 117 tests, 48 native art cases and all eight Scholar cases, both hosts61/61 verified.
 
-**JA15/JA16 release candidate (not yet live):** 15/30 story-specific artwork, 15
-remaining gaps. The two new 960×640 editorial WebPs add 340,728 bytes.
+**Verified v50 JA15/JA16 release:** 15/30 story-specific artwork, 15
+remaining gaps. Both new 960×640 editorial WebPs total 340,728 bytes.
 Prior 13 story records are unchanged. JA15 uses exact paragraph 4; JA16
 uses paragraphs 11 and 15. The full registry audits 20 entries, and the
-responsive bilingual native art matrix now has 56 cases plus the JA12
-Sinhala catalogue 016 fallback. Existing Scholar Desk tests are retained.
-Publication requires exact feature, PR, main and both live-host gates.
+responsive bilingual native art matrix passed 56 cases plus JA12 Sinhala
+catalogue 016 fallback. All eight Scholar Desk cases and 118 unit tests
+passed, exact feature/PR/main/Pages CI green; both hosts 63/63 URLs verified.
 No source files, OCR uncertainty flags, queue or reading status changed.

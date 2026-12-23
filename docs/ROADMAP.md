@@ -101,3 +101,5 @@ Current verified Run 3 UI release: [9c2e942](https://github.com/DhammaAtlas/jata
 **Verified v48:** JA10/JA11 artwork complete; next JA13/JA14, then independent JA12 metadata and art gate; preserve Scholar Desk and ingestion pause.
 
 **Verified v49:** JA13/JA14 artwork complete; next JA15/JA16, then independent JA12 metadata and art gate; preserve Scholar Desk and ingestion pause.
+
+**Verified v50:** JA15/JA16 artwork complete; 15/30 source-grounded illustration coverage. Next separate source-pinned JA12 gate or next reviewed art pair only after exact CI and live readback. Keep all four JA28 OCR flags, Scholar Desk and ingestion pause.
