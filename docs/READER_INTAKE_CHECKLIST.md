@@ -23,3 +23,5 @@ The same physical-book component is used for the source-complete provisional nar
 This counts only actual local story artwork, not a decorative title page, cover, facsimile, catalogue title or generated placeholder. New image metadata should be validated in the story/reader intake manifest before incorporation; no historical imagery claim is implied.
 
 **Current readiness, Site v45:** story-specific illustration 7/30 (JA1, JA3–7, JA28), 23 gaps; 29 summary-only and one provisional full reader still unchanged. Six new original editorial images and two archival alternatives passed independent source-link, registry, contrast/layout, native 24-case illustration and live gates. Subsequent artwork is not full-book source certification.
+
+**Current readiness, Site v46:** story-specific illustration 9/30 (JA1, JA3–9, JA28), 21 gaps, 29 summary-only and one provisional full reader unchanged. Native 32-case illustration and live 55/55 gates passed; artwork is not source certification.

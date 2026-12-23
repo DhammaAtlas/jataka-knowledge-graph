@@ -93,3 +93,5 @@ Current verified Run 3 UI release: [9c2e942](https://github.com/DhammaAtlas/jata
 - Next: rebase story-specific artwork registry on exact v44; test independent artwork release before promotion. Scholar reading desk and separate MCP PR #11 remain later gated tasks. Preserve regular :15/:45 stagger, no bulk ingestion while the existing book gate is open.
 
 **Verified editorial artwork v45:** seven of 30 indexed stories now have their own source-grounded editorial artwork. Next JA8/JA9 independently tested candidate, further source QA, scholar desk and separate MCP; no bulk intake or source-certification changes.
+
+**Verified editorial artwork v46:** nine of 30 indexed stories now have source-grounded editorial art. Separate scholar desk Run4 next; JA10/JA11 private art and JA12 source-pin candidate are not live.

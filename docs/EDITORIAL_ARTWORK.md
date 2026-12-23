@@ -43,11 +43,10 @@ paragraph link. JA28's existing full-reader page/scene artwork is unchanged.
 Uncovered stories display the explicitly non-narrative decorative plate,
 never a different story's image. All 29 summary-only stories remain so.
 
-Verified live Site v45 and GitHub Pages have 7/30 story-specific art, 23 gaps, and passed 108 tests, 24 native illustration cases and 53/53 URLs each. The next JA8/JA9 artwork is a separate unverified candidate, not a live claim.
+Verified live Site v45 and GitHub Pages have 7/30 story-specific art, 23 gaps, and passed 108 tests, 24 native illustration cases and 53/53 URLs each. JA8/JA9 were separately tested and released on Site v46.
 
-Candidate registry coverage: 9 of 30 indexed stories, with 21 original-art
-gaps still to fill; both public sites must be checked before claiming these
-new assets are released. Eight generated artworks and the archival alternatives
+Verified live registry coverage: 9 of 30 indexed stories, with 21 original-art
+gaps still to fill. Both sites were verified at 55/55 URLs. Eight generated artworks and the archival alternatives
 are kept as an independent editorial layer for future expansion, not source
 ingestion.
 
@@ -57,5 +56,4 @@ native Chromium for desktop/mobile and English/Sinhala. The smoke requires
 real StPageFlip rendering, actual cover/page turns, matching story images,
 closed-cover ornament, exact bilingual alt/credit/source note, unchanged
 summary status, and decorative fallback for uncovered JA10. Existing tests
-are retained. No production claim is made until the complete CI and live
-release checks pass.
+are retained. Complete feature, PR, main, Pages and live gates passed for v46 (109 tests, 32 native illustration cases, 55/55 URLs on both hosts).

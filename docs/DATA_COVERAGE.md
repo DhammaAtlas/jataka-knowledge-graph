@@ -98,3 +98,5 @@ After every verified release, update the dashboard and per-story counts directly
 **Living hardcover v44 verified release ([PR #16](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/16)):** native animated homepage book in both desktop/mobile, upright covers and compact universe. No source, report, uncertainty, receipt or artwork changes. 30 indexed, 520 waiting, 29 summary-only, one provisional full reader. Both hosts 43/43 URLs verified. Private source triage is not certification. Art remains 1/30 in production.
 
 **Editorial artwork v45 (PR #17):** 7/30 actual story-specific art, six new images and two archival alternatives; 23 still lack individual artwork. All source and graph metrics unchanged, 29 summary-only, JA28 provisional full reader and four uncertainty flags retained. Both hosts 53/53 verified.
+
+**Editorial artwork v46 (PR #18):** JA8 and JA9 two further images; 9/30 actual story-specific art, 21 gaps. All source and graph metrics unchanged, 29 summary-only, JA28 provisional full reader and four uncertainty flags retained. Both hosts 55/55 verified.
