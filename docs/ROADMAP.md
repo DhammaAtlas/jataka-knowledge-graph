@@ -83,3 +83,7 @@ Current verified Run 2 UI release: [fc4771a](https://github.com/DhammaAtlas/jata
 5. Add sharded retrieval, virtue comparison, offline-friendly reading and compatible read-only MCP only after real coverage.
 
 **Run 3 candidate (01:15 UK slot):** 550-title library shelf/list and full-window Saṃsāra view staged locally. Conservative ten-heading editorial Pāramī navigation uses only four exact pre-existing bilingual theme correspondences, with receipts and six explicitly empty mappings; no invented doctrinal or story relation. Run 3 remains candidate until exact CI and verified both-host deployments. Run 4 scholar reading desk remains next after Run 3 releases. Separate art registry and private source review do not change current production scope.
+
+## Current status (23 December 2026, Run 3 verified release)
+Current verified Run 3 UI release: [9c2e942](https://github.com/DhammaAtlas/jataka-knowledge-graph/commit/9c2e9427d80657ba890e6f8c879d3b387f9366f7) ([PR #15](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/15)), ChatGPT Site v43 and GitHub Pages. All 100 tests, strict source verifier, static build, five native Chromium suites and exact feature/PR/main CI gates passed. Both public hosts matched 43/43 bare URLs (42 static assets plus homepage).
+- Next: Run 4 scholar reading desk and exact OCR review improvements. Separate MCP PR #11 and art registry candidate remain unreleased, each needs independent validation. No schedule or ingestion-gate changes.
