@@ -175,9 +175,17 @@ async function auditNativeHeroCover(width){
  await command('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'no-preference'}]});
  await wait("document.querySelector('.living-book-host[data-engine=stpageflip]')?.dataset.page==='0'");
  await evalJS("document.querySelector('.living-book-host').scrollIntoView({block:'center',behavior:'instant'})");
- await wait("document.querySelector('.living-corner-control:not([hidden])')?.getBoundingClientRect().width>=20");
- const corner=await evalJS("(()=>{const c=document.querySelector('.living-corner-control'),r=c.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2;return {x,y,width:document.querySelector('.hero-book-cover').getBoundingClientRect().width,hit:document.elementFromPoint(x,y)===c};})()");
- assert.ok(corner.hit,JSON.stringify(corner));
+ // StPageFlip settles the centered closed cover after switching from its
+ // reduced-motion static layout. Use the final physical coordinates, not
+ // the pre-layout corner (which may move by a whole page width).
+ const readCorner=()=>evalJS("(()=>{const h=document.querySelector('.living-book-host'),c=h.querySelector('.living-corner-control'),p=h.querySelector('.hero-book-cover'),r=c.getBoundingClientRect(),b=p.getBoundingClientRect(),a=h.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2;return {x,y,width:b.width,hit:!c.hidden&&document.elementFromPoint(x,y)===c,centered:Math.abs((a.left+a.right-b.left-b.right)/2)<4,aligned:Math.abs(r.right-b.right)<3&&Math.abs(r.bottom-b.bottom)<3};})()");
+ let corner=null,stable=0;
+ for(let i=0;i<30;i++){
+  const next=await readCorner();
+  stable=next.hit&&next.centered&&next.aligned&&corner&&Math.abs(next.x-corner.x)<1&&Math.abs(next.y-corner.y)<1?stable+1:0;
+  corner=next;if(stable>=3)break;await new Promise(r=>setTimeout(r,100));
+ }
+ assert.ok(stable>=3&&corner.hit&&corner.centered&&corner.aligned,'Cover corner never settled: '+JSON.stringify(corner));
  const left=Math.max(2,corner.x-corner.width*1.15);
  if(width===390){
   await command('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x:corner.x,y:corner.y}]});
