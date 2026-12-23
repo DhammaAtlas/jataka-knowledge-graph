@@ -44,7 +44,11 @@ await evalJS("document.querySelector('#query').value='Apannaka';document.querySe
 await wait("document.querySelectorAll('.card').length===1");
 await evalJS("document.querySelector('.card a').click()");
 await wait("!document.querySelector('#reader').hidden && location.search.includes('story=ja1')");
-assert.equal(await evalJS("document.querySelectorAll('#reader details').length"),3);
+// The new editorial-art disclosure is separate from the original three source evidence layers.
+assert.equal(await evalJS("document.querySelectorAll('#reader details:not(.artwork-notes)').length"),3);
+assert.equal(await evalJS("document.querySelectorAll('#reader details.artwork-notes[data-artwork-story=ja1]').length"),1);
+assert.equal(await evalJS("document.querySelector('#reader .artwork-notes a')?.href"),'https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja1.html');
+
 assert.ok(await evalJS("document.querySelector('#reader blockquote small').textContent.includes('ja1:2.1')"));
 await evalJS("document.querySelector('[data-character]').click()");
 assert.ok(await evalJS("document.querySelector('#graph-list .read-section a')?.href.includes('/sc2016/sc/en/ja1.html')"));
