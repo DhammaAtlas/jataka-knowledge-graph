@@ -3,7 +3,7 @@
 import assert from 'node:assert/strict';
 const base=process.env.JATAKA_URL??'http://127.0.0.1:4198/';
 const debug=process.env.JATAKA_CDP??'http://127.0.0.1:4199/';
-const [registry,stories]=await Promise.all(['illustration-index.json','stories.json'].map(async path=>(await fetch(new URL(path,base))).json()));
+const [registry,stories,catalogue]=await Promise.all(['illustration-index.json','stories.json','catalogue.json'].map(async path=>(await fetch(new URL(path,base))).json()));
 const tab=(await(await fetch(new URL('json',debug))).json()).find(t=>t.type==='page');
 const ws=new WebSocket(tab.webSocketDebuggerUrl);await new Promise(r=>ws.addEventListener('open',r,{once:true}));let seq=0;
 const cmd=(method,params={})=>new Promise((res,rej)=>{let id=++seq;const cb=e=>{const m=JSON.parse(e.data);if(m.id!==id)return;ws.removeEventListener('message',cb);m.error?rej(Error(m.error.message)):res(m.result);};ws.addEventListener('message',cb);ws.send(JSON.stringify({id,method,params}));});
@@ -11,8 +11,15 @@ const ev=async expression=>{const r=await cmd('Runtime.evaluate',{expression,ret
 async function wait(p){for(let i=0;i<120;i++){try{if(await ev(p))return;}catch(e){if(!/Execution context was destroyed|Cannot find context with specified id|Inspected target navigated|Cannot read properties of null|Cannot access 'document'/.test(e.message))throw e;}await new Promise(r=>setTimeout(r,100));}throw Error('Timeout: '+p);}
 const errors=[];ws.addEventListener('message',e=>{const m=JSON.parse(e.data);if(m.method==='Runtime.exceptionThrown')errors.push(m.params.exceptionDetails.text);});
 await cmd('Runtime.enable');await cmd('Page.enable');const results=[];
-const ids=['ja1','ja3','ja4','ja5','ja6','ja7','ja8','ja9'];
+const ids=['ja1','ja3','ja4','ja5','ja6','ja7','ja8','ja9','ja10','ja11'];
 const selector=(s)=>JSON.stringify(s);
+let navigation=0;
+async function navigateFresh(path,ready){
+ const previous=await ev('performance.timeOrigin'),url=new URL(path,base);
+ url.searchParams.set('_art_smoke',String(++navigation));
+ await cmd('Page.navigate',{url:url.href});
+ await wait(`performance.timeOrigin!==${selector(previous)}&&location.href===${selector(url.href)}&&document.readyState==='complete'&&(${ready})`);
+}
 async function inspect(host,story,lang,entry){
  const sel=selector(host);
  // StPageFlip reports the new page index before its curl finishes and
@@ -36,8 +43,7 @@ try{
   await cmd('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'no-preference'}]});
   for(const id of ids){
    const story=stories.stories.find(s=>s.id===id),record=registry.stories[id],entry=record.entries[record.cover];
-   await cmd('Page.navigate',{url:new URL('?lang='+lang+'&cosmos=2d',base).href});
-   await wait(`document.documentElement.lang===${selector(lang)}&&document.querySelector('#rail input[type=range]')&&document.querySelector('.living-book-host')?.dataset.engine==='stpageflip'&&document.fonts.status==='loaded'`);
+   await navigateFresh('?lang='+lang+'&cosmos=2d',`document.documentElement.lang===${selector(lang)}&&document.querySelector('#rail input[type=range]')&&document.querySelector('.living-book-host')?.dataset.engine==='stpageflip'&&document.fonts.status==='loaded'`);
    // Use the public shelf control to set the featured story; direct reader
    // URLs intentionally hide/collapse the home stage.
    await ev(`(()=>{const r=document.querySelector('#rail input[type=range]');r.value=${selector(String(story.sinhalaNumber))};r.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#rail .range button').click();})()`);
@@ -59,14 +65,21 @@ try{
    results.push({id,width,lang,hero:true,summary:true,exactImage:true,summaryOnly:true,disclosures:true});
   }
  }
- // Uncovered story must never borrow a different story's art.
- await cmd('Page.navigate',{url:new URL('?lang=si&cosmos=2d',base).href});
- await wait("document.querySelector('#rail input[type=range]')&&document.querySelector('.living-book-host')?.dataset.engine==='stpageflip'");
- await ev("(()=>{const r=document.querySelector('#rail input[type=range]');r.value='10';r.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#rail .range button').click();})()");
- await wait("document.querySelector('.hero-book-cover')?.dataset.featuredStory==='ja10'&&document.querySelector('.living-book-host')?.dataset.engine==='stpageflip'");
+ // Uncovered story must never borrow a different story's art. The
+ // rail is Sinhala catalogue order, NOT the numeric part of a Pāli ID.
+ // JA12 is USJ 016; assert the exact generated crosswalk before selecting it.
+ const fallback=stories.stories.find(s=>s.id==='ja12');
+ assert.ok(fallback&&!registry.stories[fallback.id]&&fallback.sinhalaNumber===16);
+ const slot=catalogue.rows.find(r=>r.number===fallback.sinhalaNumber);
+ assert.equal(slot.story_id,fallback.id);assert.equal(slot.status,'indexed');
+ await navigateFresh('?lang=si&cosmos=2d',"document.querySelector('#rail input[type=range]')&&document.querySelector('.living-book-host')?.dataset.engine==='stpageflip'");
+ await ev(`(()=>{const r=document.querySelector('#rail input[type=range]');r.value=${selector(String(fallback.sinhalaNumber))};r.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#rail .range button').click();})()`);
+ await wait(`document.querySelector('.hero-book-cover')?.dataset.featuredStory===${selector(fallback.id)}&&document.querySelector('.living-book-host')?.dataset.engine==='stpageflip'`);
+ assert.equal(await ev("document.querySelector('.hero-book-cover [data-cover-number]').textContent"),'අංක 016');
  assert.ok(await ev("!document.querySelector('#featured .artwork-notes,.living-book-host figure[data-artwork-story]')&&document.querySelector('.living-book-host .decorative-lotus')"));
  await ev("document.querySelector('[data-hero-full-book]').click()");
- await wait("document.querySelector('#reader .summary-book .physical-book-host')?.dataset.engine==='stpageflip'");
+ await wait(`location.search.includes('story='+${selector(fallback.id)})&&document.querySelector('#reader .summary-book .physical-book-host')?.dataset.engine==='stpageflip'`);
  assert.ok(await ev("!document.querySelector('#reader .summary-book .artwork-notes,#reader .summary-book figure[data-artwork-story]')&&document.querySelector('#reader .summary-book .decorative-lotus')"));
- assert.deepEqual(errors,[]);console.log(JSON.stringify({cases:results.length,results,uncoveredStoryRejected:true,errors}));
+ assert.equal(results.length,40);for(const id of ids)assert.equal(results.filter(r=>r.id===id).length,4);
+ assert.deepEqual(errors,[]);console.log(JSON.stringify({cases:results.length,results,uncoveredStoryRejected:true,fallback:{paliId:fallback.id,sinhalaCatalogue:fallback.sinhalaNumber},errors}));
 }finally{ws.close();}

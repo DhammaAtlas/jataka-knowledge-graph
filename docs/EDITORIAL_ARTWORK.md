@@ -16,10 +16,14 @@ remain unchanged.
 | JA7 | King accepts his son, safe concluding scene | 9, 13 |
 | JA8 | King remembers his teacher beneath a white canopy; abridged account | 2 |
 | JA9 | King contemplates first grey hair in his palm | 5 |
+| JA10 (candidate) | Ascetic rests on mat; teacher explains happiness to visiting king | 8, 10, 11 |
+| JA11 (candidate) | Lakkhaṇa guides herd safely through forest by night | 10 |
 | JA28 | Existing illustrated care scene / full reader scenes | Existing pinned scenes |
 
-The eight new 960×640 WebPs total 1,284,748 bytes, and the two archival
-storybook alternatives (JA1 and JA3) add 22,708 bytes. No artwork is
+The eight previously released 960×640 WebPs total 1,284,748 bytes; the
+two JA10/JA11 candidate assets add 293,022 bytes (ten originals total
+1,577,770 bytes), and the two archival storybook alternatives (JA1 and
+JA3) add 22,708 bytes. No artwork is
 reused for another story. The registry carries source URLs, archive
 SHA-256 and exact paragraph SHA-256, asset SHA-256, dimensions and byte
 length, original-image metadata, bilingual story title, accessible alt
@@ -45,15 +49,27 @@ never a different story's image. All 29 summary-only stories remain so.
 
 Verified live Site v45 and GitHub Pages have 7/30 story-specific art, 23 gaps, and passed 108 tests, 24 native illustration cases and 53/53 URLs each. JA8/JA9 were separately tested and released on Site v46.
 
-Verified live registry coverage: 9 of 30 indexed stories, with 21 original-art
-gaps still to fill. Both sites were verified at 55/55 URLs. Eight generated artworks and the archival alternatives
-are kept as an independent editorial layer for future expansion, not source
-ingestion.
+Verified live registry coverage after v46: 9 of 30 indexed stories, with 21
+original-art gaps still to fill. Both sites were verified at 55/55 URLs.
+Site v47 separately delivered the JA28 Scholar Desk, retaining all nine
+artwork stories, source data, and four uncertainty flags; 113 unit tests,
+eight responsive native Scholar Desk cases plus the six prior smoke suites,
+and both hosts 57/57 URLs verified. JA10/JA11 are a separate candidate
+with 11/30 story-specific artwork coverage and 19 gaps, not yet live.
+Generated artworks and archival alternatives remain an independent editorial
+layer, not source ingestion.
 
-Validation: `npm test`, `npm run build` (which audits all 14 artwork
+Candidate validation: `npm test`, `npm run build` (sixteen artwork
 entries), exact source verifier, and `scripts/illustration-smoke.mjs` via
 native Chromium for desktop/mobile and English/Sinhala. The smoke requires
 real StPageFlip rendering, actual cover/page turns, matching story images,
 closed-cover ornament, exact bilingual alt/credit/source note, unchanged
-summary status, and decorative fallback for uncovered JA10. Existing tests
-are retained. Complete feature, PR, main, Pages and live gates passed for v46 (109 tests, 32 native illustration cases, 55/55 URLs on both hosts).
+summary status, and decorative fallback for a genuinely uncovered story:
+JA12 is verified Sinhala catalogue slot 016, not canonical index 012.
+The native test reads this crosswalk instead of assuming the number.
+All existing tests are retained. Complete feature, PR, main, Pages and
+live gates passed for v46 (109 tests, 32 native illustration cases,
+55/55 URLs on both hosts). The candidate expands the illustration matrix
+to 40 native cases plus the verified decorative fallback while retaining
+the separate eight-case Scholar Desk suite. CI and both public-host checks
+remain mandatory before reporting the candidate live.

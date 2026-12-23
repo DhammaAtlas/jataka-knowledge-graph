@@ -914,6 +914,172 @@
           }
         }
       }
+    },
+    "ja10": {
+      "cover": "mural",
+      "entries": {
+        "mural": {
+          "kind": "ai_editorial_illustration",
+          "path": "illustrations/ja10/ja10-ascetic-peace-mural.webp",
+          "asset": {
+            "sha256": "546acd729fbdea11f644a183e3451c119d05a80911cdf9fc6fa0f90b67125a42",
+            "bytes": 144370,
+            "width": 960,
+            "height": 640
+          },
+          "title": {
+            "si": "පැවිදි දිවියේ සැනසීම",
+            "en": "Peace in the ascetic life"
+          },
+          "alt": {
+            "si": "වනයේ පැදුරක සැහැල්ලුවෙන් වැතිර සිටින තාපස ශිෂ්‍යයා අසල හිඳගත් ගුරුවරයා රජුට යමක් පහදයි.",
+            "en": "An ascetic reclines comfortably on a woven mat in a grove as his seated teacher explains his happiness to a visiting king."
+          },
+          "caption": {
+            "si": "රජකම අත්හළ ශිෂ්‍යයා ගුරුවරයා අසල පැදුරක සැනසිල්ලේ වැතිර සිටියි. එම සතුටට හේතුව ගුරුවරයා පැමිණි රජුට පහදයි.",
+            "en": "The disciple who renounced a kingdom rests happily beside his teacher, who explains his happiness to a visiting king."
+          },
+          "label": {
+            "en": "AI illustration · not historical evidence",
+            "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+            "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+          },
+          "disclaimer": {
+            "en": "Modern editorial illustration of the commentary narrative; not an ancient image, historical evidence, or a facsimile of the Sinhala text. Visual details are artistic interpretation. This scene depicts the ascetic and teacher in the past-life tale, not the framing narrative.",
+            "si": "අටුවා කතාව පදනම් කරගත් නූතන චිත්‍රයකි. පුරාණ සිතුවමක්, ඓතිහාසික සාක්ෂියක් හෝ සිංහල පාඨයේ ඡායා පිටපතක් නොවේ. රූපමය විස්තර කලාත්මක අර්ථකථනයකි. මෙහි දැක්වෙන්නේ අතීත කතාවේ තාපසයා සහ ගුරුවරයා ය."
+          },
+          "attribution": {
+            "origin": "Built-in OpenAI ImageGen, original editorial art, generated 2026-12-23 UTC; no source image copied",
+            "baseline_commit": "dc2fde50d63c62475b725e45b9e67353083a6065",
+            "generated_png": {
+              "sha256": "81cea01f3290e33d99978585d16ee1e461fe035b383fe087289ad108a319be8e",
+              "bytes": 3709626,
+              "width": 1536,
+              "height": 1024
+            },
+            "optimization": "Pillow RGB, Lanczos 960x640, WebP quality 75 / method 6",
+            "prompt": "Use case: illustration-story. Original family-friendly Jātaka Cosmos book illustration for JA10 Sukhavihārijātaka, Chalmers 1895 commentary archived paragraphs 8, 10, 11. A disciple who formerly relinquished his kingdom now rests peacefully beside his ascetic teacher on a simple woven mat. The seated teacher calmly explains the disciple's happiness to an attentive visiting king. Show exactly that scene, three distinct adult people: modestly robed contented ascetic reclining on mat, peaceful seated teacher explaining, visiting king listening respectfully. Shaded simple grove, no armed guards, no palace or past-life collage, no Buddha portrait or imagined ritual; quiet warmth and calm. Original Sri Lankan Kandyan temple mural-inspired craftsmanship, layered hand-painted mineral pigments, graceful lines and flattened perspective, antique terracotta, soft jade, warm ivory, decorative liyawela floral border. Landscape 3:2 frame, readable at 960px, no text or watermark. Modern editorial interpretation of traditional commentary, not historical evidence and not a copy of a real ancient fresco."
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja10.html",
+            "source_sha256": "8b474877b1c87029448fdc4c6b769552a862e763b7b2d3b920dcabe93723e678",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 8,
+                "sha256": "2f805cf60d42b6347e7a886d5e6b0c813fa3bc5028e24e6aade4404aa55f0b79"
+              },
+              {
+                "ordinal": 10,
+                "sha256": "280b187d392d4041d63141025527f07fa7f2945c73031ae856c9c3c482f5073c"
+              },
+              {
+                "ordinal": 11,
+                "sha256": "8760ad8ae98e79c4fbd44e1ad4a5906e853fa235cecb0dbdbb1875707c87ca47"
+              }
+            ],
+            "crosscheck": {
+              "kind": "existing_character_evidence",
+              "anchors": [
+                {
+                  "paragraph": 8,
+                  "character_ids": [
+                    "former-king-disciple"
+                  ]
+                },
+                {
+                  "paragraph": 10,
+                  "character_ids": [
+                    "visiting-king"
+                  ]
+                },
+                {
+                  "paragraph": 11,
+                  "character_ids": [
+                    "ascetic-teacher"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "ja11": {
+      "cover": "mural",
+      "entries": {
+        "mural": {
+          "kind": "ai_editorial_illustration",
+          "path": "illustrations/ja11/ja11-night-herd-mural.webp",
+          "asset": {
+            "sha256": "5fba0ebf2375b102584a9f4ca347474e197dc69c827de600873dd0af2df5c0c1",
+            "bytes": 148652,
+            "width": 960,
+            "height": 640
+          },
+          "title": {
+            "si": "ලක්ඛණ මුවා රංචුව ආරක්ෂිතව ගෙන යයි",
+            "en": "Lakkhaṇa guides his herd to safety"
+          },
+          "alt": {
+            "si": "තරු සහ හඳ ඇති රාත්‍රියේ ලක්ඛණ මුවා වනාන්තර මඟක මුව රංචුවකට මඟ පෙන්වයි.",
+            "en": "Lakkhaṇa leads a group of deer through a leafy forest path beneath the moon and stars."
+          },
+          "caption": {
+            "si": "අටුවාව අනුව ලක්ඛණ මුවා රාත්‍රියේ ගම්මාන මඟහැර ගමන් කළ නිසා එකදු මුවෙකු හෝ අහිමි නොවී තම රංචුව වනයට ගෙන යයි.",
+            "en": "By travelling only at night and keeping clear of the villages, Lakkhaṇa leads the herd to the forest without loss."
+          },
+          "label": {
+            "en": "AI illustration · not historical evidence",
+            "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+            "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+          },
+          "disclaimer": {
+            "en": "Modern editorial illustration of the commentary narrative; not an ancient image, historical evidence, or a facsimile of the Sinhala text. Visual details are artistic interpretation. A small stylized group represents the much larger herd; it is not a literal count.",
+            "si": "අටුවා කතාව පදනම් කරගත් නූතන චිත්‍රයකි. පුරාණ සිතුවමක්, ඓතිහාසික සාක්ෂියක් හෝ සිංහල පාඨයේ ඡායා පිටපතක් නොවේ. රූපමය විස්තර කලාත්මක අර්ථකථනයකි. මුවන් කිහිපදෙනෙකු මගින් විශාල රංචුව සංකේතවත් කර ඇත."
+          },
+          "attribution": {
+            "origin": "Built-in OpenAI ImageGen, original editorial art, generated 2026-12-23 UTC; no source image copied",
+            "baseline_commit": "dc2fde50d63c62475b725e45b9e67353083a6065",
+            "generated_png": {
+              "sha256": "583d59c53aa6f7e8a44d897db3d0378c64c3d0386a1aa2b7ef4016f04150ff2c",
+              "bytes": 3731946,
+              "width": 1536,
+              "height": 1024
+            },
+            "optimization": "Pillow RGB, Lanczos 960x640, WebP quality 75 / method 6",
+            "prompt": "Use case: illustration-story. Original Jātaka Cosmos family storybook illustration for JA11 Lakkhaṇamigajātaka, based only on Chalmers 1895 commentary archived paragraph 10: wise Lakkhaṇa avoids all villages and travels ONLY during the dead of night, leading his herd safely into the forest without loss. Show a wise adult lead stag guiding a peaceful group of deer along a leafy forest path at night. Make nocturnal setting unmistakable: deep indigo starry sky, small moonlight glow, warm silhouettes and quiet movement; no villages, no houses, no people, no weapons or hunting, no wounded animals. A relatively small symbolic group stands for the much larger herd, not a literal animal count. Original Sri Lankan Kandyan temple mural-inspired style, fine ochre contours, graceful stylized deer, flattened perspective, muted jade foliage, antique terracotta and parchment ivory details, hand-painted mineral texture, refined decorative liyawela floral border. Landscape 3:2 image, readable at 960 pixels, no text, no watermark. This is a modern editorial interpretation of the traditional commentary, not a historical document, not an exact species or geographic claim and not a copied ancient fresco."
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja11.html",
+            "source_sha256": "6ea336a680063cd5c2414948fce81d9c710552186052264ce497c3745526b880",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 10,
+                "sha256": "c11bee1bf1fa8edb27f20d933cfaaa70ff04f49bd6e4909a9793a76f20e0a336"
+              }
+            ],
+            "crosscheck": {
+              "kind": "existing_character_evidence",
+              "anchors": [
+                {
+                  "paragraph": 10,
+                  "character_ids": [
+                    "lakkhana-deer"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
     }
   }
 }

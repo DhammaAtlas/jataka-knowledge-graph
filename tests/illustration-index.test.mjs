@@ -9,13 +9,13 @@ const corpus=await read('web/stories.json'),index=await read('web/illustration-i
 test('source and art byte receipts match independently pinned source content',async()=>{assert.ok(await auditIllustrations(corpus,index));});
 test('strict story ownership, localized alt, and explicit archival credit; no corpus status promotion',()=>{
  const original=structuredClone(corpus);validateIllustrationIndex(index,corpus.stories);
- for(const id of ['ja1','ja3','ja4','ja5','ja6','ja7','ja8','ja9','ja28'])for(const lang of ['si','en']){
+ for(const id of ['ja1','ja3','ja4','ja5','ja6','ja7','ja8','ja9','ja10','ja11','ja28'])for(const lang of ['si','en']){
   const art=resolveIllustration(index,id,lang);assert.ok(art.path.startsWith('./illustrations/'+id+'/'));assert.ok(art.alt);assert.ok(art.caption);assert.ok(art.credit);
   assert.equal(art.kind,'ai_editorial_illustration');
   if(['ja1','ja3'].includes(id)){const archive=resolveIllustration(index,id,lang,{variant:'archival'});assert.equal(archive.kind,'archival_editorial_illustration');assert.ok(archive.source.includes('gutenberg.org'));assert.ok(art.sceneCaption);}
   assert.notEqual(art.alt,resolveIllustration(index,id,lang==='si'?'en':'si').alt);
  }
- for(const story of corpus.stories.filter(s=>!['ja1','ja3','ja4','ja5','ja6','ja7','ja8','ja9','ja28'].includes(s.id)))assert.equal(resolveIllustration(index,story.id,'si'),null);
+ for(const story of corpus.stories.filter(s=>!['ja1','ja3','ja4','ja5','ja6','ja7','ja8','ja9','ja10','ja11','ja28'].includes(s.id)))assert.equal(resolveIllustration(index,story.id,'si'),null);
  assert.equal(resolveIllustration(index,'ja1','en',{variant:'missing'}),null);assert.equal(resolveIllustration(index,'ja1','en',{scene:'care'}),null);assert.equal(resolveIllustration(index,'ja28','en',{scene:'teaching'}).path,'./illustrations/ja28/frame.webp');
  assert.equal(Object.keys(bookIndex).join(','),'ja28');assert.equal(report.full_book_audit.full_verified_stories,0);assert.equal(report.full_book_audit.summary_only_stories,corpus.stories.length-1);assert.deepEqual(corpus,original);
 });
@@ -89,4 +89,26 @@ test('JA8 abridged commentary and JA9 grey hair illustrations match their precis
  const wrong=structuredClone(index);
  wrong.stories.ja8.entries.mural.grounding.crosscheck.character_ids=['discouraged-monk'];
  await assert.rejects(auditIllustrations(corpus,wrong),/locator differs|missing verified character anchor/);
+});
+
+test('JA10 peace and JA11 nocturnal safe passage retain every existing pinned paragraph',async()=>{
+ for(const [id,refs] of [['ja10',[[8,'former-king-disciple'],[10,'visiting-king'],[11,'ascetic-teacher']]],['ja11',[[10,'lakkhana-deer']]]]){
+  const e=index.stories[id].entries.mural,s=corpus.stories.find(s=>s.id===id);
+  assert.deepEqual(e.grounding.paragraphs.map(p=>p.ordinal),refs.map(r=>r[0]));
+  for(const [ordinal,actor] of refs){
+   assert.ok(e.grounding.crosscheck.anchors.find(a=>a.paragraph===ordinal).character_ids.includes(actor));
+   assert.equal(e.grounding.paragraphs.find(p=>p.ordinal===ordinal).sha256,s.characters.find(c=>c.id===actor).evidence.sha256);
+  }
+  assert.equal(e.asset.width,960);assert.equal(e.asset.height,640);assert.ok(e.asset.bytes<180000);assert.ok(e.caption.si&&e.caption.en);
+ }
+ const wrong=structuredClone(index);wrong.stories.ja10.entries.mural.grounding.crosscheck.anchors.pop();
+ await assert.rejects(auditIllustrations(corpus,wrong),/locator differs|missing verified character anchor/);
+});
+
+test('uncovered decorative fallback uses the verified Sinhala catalogue slot, never the canonical number',async()=>{
+ const fallback=corpus.stories.find(s=>s.id==='ja12'),catalogue=await read('packs/catalogue/catalogue.json');
+ assert.equal(fallback.sinhalaNumber,16);assert.equal(catalogue.sinhala_catalogue[15].crosswalk.status,'existing_verified');
+ assert.equal(catalogue.sinhala_catalogue[15].crosswalk.pali_id,'ja12');
+ assert.equal(resolveIllustration(index,fallback.id,'si'),null);assert.equal(resolveIllustration(index,fallback.id,'en'),null);
+ assert.ok(index.stories.ja10&&index.stories.ja11);
 });
