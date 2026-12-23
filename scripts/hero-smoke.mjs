@@ -175,7 +175,8 @@ async function auditNativeHeroCover(width){
  await command('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'no-preference'}]});
  await wait("document.querySelector('.living-book-host[data-engine=stpageflip]')?.dataset.page==='0'");
  await evalJS("document.querySelector('.living-book-host').scrollIntoView({block:'center',behavior:'instant'})");
- const corner=await evalJS("(()=>{const r=document.querySelector('.hero-book-cover').getBoundingClientRect();return {x:r.right-6,y:r.bottom-8,width:r.width};})()");
+ const corner=await evalJS("(()=>{const c=document.querySelector('.hero-book-cover .living-corner'),r=c.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2;return {x,y,width:c.closest('.hero-book-cover').getBoundingClientRect().width,hit:document.elementFromPoint(x,y)===c};})()");
+ assert.ok(corner.hit,JSON.stringify(corner));
  const left=Math.max(2,corner.x-corner.width*1.15);
  if(width===390){
   await command('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x:corner.x,y:corner.y}]});

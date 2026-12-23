@@ -41,7 +41,20 @@ export function physicalBook({title,subtitle,lang,chapters,story=null,coverImage
    const identity=coverIdentity(story,lang),front=e('div',null,{class:'physical-cover-identity'+(preview?' book-cover-front living-book-front':'')});
    front.append(e('small',identity.heading,{'data-cover-heading':''}),e('small',identity.number,{'data-cover-number':''}),e('h3',identity.title,{'data-cover-title':''}));
    p.append(front);
-   if(preview){p.classList.add('hero-book-cover');p.dataset.featuredStory=story.id;p.setAttribute('aria-label',identity.title);p.append(e('span',null,{class:'living-corner','aria-hidden':'true'}));}
+   if(preview){
+    p.classList.add('hero-book-cover');p.dataset.featuredStory=story.id;p.setAttribute('aria-label',identity.title);
+    // The visible corner is a direct, captured pointer gesture. Release calls
+    // the very same StPageFlip animation as the accessible turn button;
+    // this avoids transformed miniature-cover coordinates reaching the vendor
+    // mouse handler in the wrong book frame.
+    const corner=e('span',null,{class:'living-corner','aria-hidden':'true'});
+    let grab=null;
+    corner.addEventListener('pointerdown',ev=>{if(current!==0||ev.button!==0)return;grab={id:ev.pointerId,x:ev.clientX,y:ev.clientY};ev.preventDefault();ev.stopPropagation();corner.setPointerCapture(ev.pointerId);});
+    corner.addEventListener('pointerup',ev=>{if(!grab||grab.id!==ev.pointerId)return;const dx=ev.clientX-grab.x,dy=ev.clientY-grab.y;grab=null;ev.preventDefault();ev.stopPropagation();if(Math.hypot(dx,dy)<12||(dx<-25&&Math.abs(dx)>Math.abs(dy)))turn(1);});
+    corner.addEventListener('pointercancel',()=>{grab=null;});
+    corner.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();});
+    p.append(corner);
+   }
   }
   else p.append(e('small',lang==='si'?'පන්සිය පනස් ජාතක පොත':'THE JĀTAKA TALES'),e('h3',title),e('p',subtitle));
   if(coverImage&&!ending)p.append(e('img',null,{src:coverImage,alt:'',class:'cover-art'}));

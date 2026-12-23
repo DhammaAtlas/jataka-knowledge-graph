@@ -213,7 +213,7 @@ main>#reader:not([hidden]){background:var(--reader-surface);color:var(--reader-i
 .hero .living-book-host .physical-cover-identity{gap:.25rem}
 .hero .living-book-host .physical-cover-identity small{font-size:.72rem}
 .hero .living-book-host .physical-cover h3{font:700 clamp(1.05rem,2.5vw,1.65rem)/1.4 Abhaya,Georgia,serif;margin:.3rem}
-.hero .living-book-host .living-corner{position:absolute;bottom:0;right:0;width:20px;height:20px;border-radius:3px 0 5px 0;background:linear-gradient(135deg,#6E1F1A 49%,#E8C988 50%);pointer-events:none}
+.hero .living-book-host .living-corner{position:absolute;bottom:0;right:0;width:38px;height:38px;border-radius:3px 0 5px 0;background:linear-gradient(135deg,#6E1F1A 49%,#E8C988 50%);pointer-events:auto;touch-action:none;cursor:grab;z-index:8}.hero .living-book-host .living-corner:active{cursor:grabbing}
 .hero .living-book-host .physical-art{background:#F5ECD8;color:#231a14;padding:.5rem}
 .hero .living-book-host .physical-illustration{display:flex;flex-direction:column;justify-content:center;align-items:center;width:100%;min-height:0;flex:1;margin:0}
 .hero .living-book-host .physical-illustration img{display:block;width:100%;max-height:calc(var(--leaf-height) - 105px);height:auto;object-fit:contain;border:2px double #A97A40}
