@@ -49,7 +49,7 @@ The separate [JA3 visual source audit](docs/JA3_VISUAL_AUDIT.md) reproduces its 
 
 ## UI/UX and release review log
 
-Current verified Run 3 UI release: [9c2e942](https://github.com/DhammaAtlas/jataka-knowledge-graph/commit/9c2e9427d80657ba890e6f8c879d3b387f9366f7) ([PR #15](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/15)), ChatGPT Site v43 and GitHub Pages. All 100 tests, strict source verifier, static build, five native Chromium suites and exact feature/PR/main CI gates passed. Both public hosts matched 43/43 bare URLs (42 static assets plus homepage). See the [full review pack](docs/FULL_UI_UX_REVIEW_PACK.md), [UI/UX log](docs/UI_UX_REVIEW_LOG.md) and [reader intake checklist](docs/READER_INTAKE_CHECKLIST.md). Bulk new-story ingestion remains gated.
+**Latest verified living-book release (23 December 2026):** [dbf5fb7](https://github.com/DhammaAtlas/jataka-knowledge-graph/commit/dbf5fb7548e745ec54c9ac05512664042a00977e) ([PR #16](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/16)), ChatGPT Site v44 and GitHub Pages. All 100 tests, strict source verifier, five native Chromium suites and feature/PR/main/Pages CI passed. Both hosts verified 43/43 URLs. See the [full review pack](docs/FULL_UI_UX_REVIEW_PACK.md), [UI/UX log](docs/UI_UX_REVIEW_LOG.md) and [reader intake checklist](docs/READER_INTAKE_CHECKLIST.md). Bulk new-story ingestion remains gated.
 
 See the [living UI/UX engineering and release log](docs/UI_UX_REVIEW_LOG.md) for verified changes, architecture, test and deployment links, source limitations and a reusable external design-review prompt. Future verified releases update this log with dated changes, coverage and review status.
 

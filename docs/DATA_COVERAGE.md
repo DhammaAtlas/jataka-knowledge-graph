@@ -1,6 +1,6 @@
 # Jātaka Cosmos — data coverage and ongoing release log
 
-**Verified baseline: 22 December 2026.** This is the public Jātaka Cosmos project, not Tipiṭaka Cosmos. These counts come from the actual generated [verification report](../graph/verification_report.json), [catalogue](../packs/catalogue/catalogue.json), [quality metrics](QUALITY_METRICS.json) and [source register](SOURCE_REGISTER.md). A count of source records is not a count of fully verified books.
+**Verified baseline: 23 December 2026.** This is the public Jātaka Cosmos project, not Tipiṭaka Cosmos. These counts come from the actual generated [verification report](../graph/verification_report.json), [catalogue](../packs/catalogue/catalogue.json), [quality metrics](QUALITY_METRICS.json) and [source register](SOURCE_REGISTER.md). A count of source records is not a count of fully verified books.
 
 ## Corpus dashboard
 
@@ -94,3 +94,5 @@ After every verified release, update the dashboard and per-story counts directly
 **Run 2 verified UI release ([PR #14](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/14)):** no source, corpus or receipt changes. Story-specific illustration readiness is 1/30 (JA28, four existing artwork assets across six reading scenes); other 29 summary-only stories remain explicitly neutral-decorative, not source-complete or illustrated narratives. Future release readiness: [reader intake checklist](READER_INTAKE_CHECKLIST.md).
 
 **Run 3 verified UI release ([PR #15](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/15)):** full 550 metadata rows in the new shelf/list and universe; 30 indexed, 520 queued, four exact bilingual editorial theme correspondences only across 12 stories, six headings unmapped, no source or receipt changes. 48 traditional-commentary stops across 28 stories, all existing source pins unchanged. Story-specific illustration readiness remains 1/30, not the separate unreleased 3/30 registry candidate.
+
+**Living hardcover v44 verified release ([PR #16](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/16)):** native animated homepage book in both desktop/mobile, upright covers and compact universe. No source, report, uncertainty, receipt or artwork changes. 30 indexed, 520 waiting, 29 summary-only, one provisional full reader. Both hosts 43/43 URLs verified. Private source triage is not certification. Art remains 1/30 in production.

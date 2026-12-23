@@ -87,3 +87,7 @@ Current verified Run 2 UI release: [fc4771a](https://github.com/DhammaAtlas/jata
 ## Current status (23 December 2026, Run 3 verified release)
 Current verified Run 3 UI release: [9c2e942](https://github.com/DhammaAtlas/jataka-knowledge-graph/commit/9c2e9427d80657ba890e6f8c879d3b387f9366f7) ([PR #15](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/15)), ChatGPT Site v43 and GitHub Pages. All 100 tests, strict source verifier, static build, five native Chromium suites and exact feature/PR/main CI gates passed. Both public hosts matched 43/43 bare URLs (42 static assets plus homepage).
 - Next: Run 4 scholar reading desk and exact OCR review improvements. Separate MCP PR #11 and art registry candidate remain unreleased, each needs independent validation. No schedule or ingestion-gate changes.
+
+## Current status (23 December 2026, living hardcover verified)
+**Latest verified living-book release (23 December 2026):** [dbf5fb7](https://github.com/DhammaAtlas/jataka-knowledge-graph/commit/dbf5fb7548e745ec54c9ac05512664042a00977e) ([PR #16](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/16)), ChatGPT Site v44 and GitHub Pages. All 100 tests, strict source verifier, five native Chromium suites and feature/PR/main/Pages CI passed. Both hosts verified 43/43 URLs.
+- Next: rebase story-specific artwork registry on exact v44; test independent artwork release before promotion. Scholar reading desk and separate MCP PR #11 remain later gated tasks. Preserve regular :15/:45 stagger, no bulk ingestion while the existing book gate is open.

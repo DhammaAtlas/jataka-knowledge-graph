@@ -35,101 +35,78 @@
   },
   "ui_release": {
     "status": "verified_main_and_both_hosts",
-    "base_commit": "6ee204b20e35ac62b985511f02922b992f146195",
-    "catalogue_slots": 550,
-    "indexed": 30,
-    "queued": 520,
-    "parami_navigation_terms": 10,
-    "mapped_headings": 4,
-    "unmapped_headings": 6,
-    "existing_editorial_correspondences": {
-      "dana": 1,
-      "nekkhamma": 2,
-      "panna": 8,
-      "khanti": 4
-    },
-    "scope": "Existing exact bilingual editorial themes with existing story source receipts; not a canonical perfection classification or new graph relation.",
-    "traditional_threads": 4,
-    "traditional_stops": 48,
-    "source_data_changed": false,
-    "new_art_released": 0,
-    "private_source_review_candidate": {
-      "ja13_rows_screened": 66,
-      "ja13_tentative_corrections": 10,
-      "ja13_certified": 0,
-      "public_release": false
-    },
-    "local_gates": {
-      "unit_tests_passed": 100,
-      "exact_source_report_sha256": "af2babb1fb8aaf43136959f8dfd0d661d72261286d2959b8a7309dfed47a79d0",
-      "static_build_passed": true,
-      "existing_native_suites_passed": 4,
-      "new_native_combinations_passed": 8,
-      "library_min_contrast_day": 8.868,
-      "library_min_contrast_night": 9.486,
-      "universe_min_contrast": 9.486,
-      "actual_catalogue_star_count": 550,
-      "all_550_2d": true,
-      "ananda_verified_edges": 10,
-      "no_overflow": true,
-      "no_uncaught_exceptions": true
-    },
-    "commit": "9c2e9427d80657ba890e6f8c879d3b387f9366f7",
-    "tree": "6d0197be34b773b7a8316472c56e5ae7b1142657",
-    "pr": 15,
+    "scope": "Living Sri Lankan hardcover, in-place native page curl, compact cosmos and upright shelf",
+    "commit": "dbf5fb7548e745ec54c9ac05512664042a00977e",
+    "tree": "4faf1d65888dc3c1167368b887bd936893825ead",
+    "pr": 16,
+    "feature_ci": 51297510579,
+    "pr_ci": 51297520083,
+    "main_ci": 51298002421,
+    "pages_ci": 51298001857,
     "tests_passed": 100,
-    "feature_ci": 51218414211,
-    "feature_ci_attempt": 2,
-    "pr_ci": 51218466905,
-    "main_ci": 51221606841,
-    "pages_ci": 51221606944,
-    "site_version": 43,
-    "site_version_id": "appgprj_6b28e49e6fec8191976c976419363f86~appgver_a75be142b9948191aea437385be83d09",
-    "site_source": "bd6e5466d5795b4ae21de2a1e20f9cbd06f3cd89",
-    "site_deployment": "appgdep_6b2b289c36dc81919bfddce90fbda337",
-    "deployed_at_utc": "2026-12-23T01:49:25.609720Z",
-    "static_asset_count": 42,
-    "static_asset_manifest_sha256": "7450e0407137ee58ebad54963c62afb13a3902adb23522f55b94e8b8f4e3ff16",
-    "verification_report_sha256": "af2babb1fb8aaf43136959f8dfd0d661d72261286d2959b8a7309dfed47a79d0",
+    "native_suites_passed": 5,
+    "native_cover_drag": {
+      "1440": "animated",
+      "390": "animated"
+    },
+    "viewport_theme_locale_combinations": 8,
+    "reader_contrast_min": {
+      "day": 16.804,
+      "night": 13.4286
+    },
+    "correction_modal_contrast_min": {
+      "day": 15.8475,
+      "night": 13.4286
+    },
+    "upright_books_per_smoke_combination": 57,
+    "shelf_rail_min_contrast": 6.14549,
+    "universe_min_contrast": 9.48636,
+    "horizontal_overflow": false,
     "pages_verified_urls": 43,
     "pages_exact_urls": 43,
+    "site_version": 44,
+    "site_version_id": "appgprj_6b28e49e6fec8191976c976419363f86~appgver_da305b2f32788191900f7e601c2aa9da",
+    "site_source": "1556df887626e90e9e6b8f978adf03e487e77988",
+    "site_deployment": "appgdep_6b2b98550040819199a39ceff6de671d",
+    "deployed_at": "2026-12-23T09:46:09.304542Z",
     "site_verified_urls": 43,
     "site_exact_urls": 41,
     "site_html_hosting_script_normalizations": 2,
+    "site_archive_sha256": "7488cbd96ce8f29a8314ecc6bd8f8d216d19b109868bd258ba67f091c796add0",
+    "site_archive_storage_sha256": "f4ab67fe26f954f67e44b07a248d978556e41f4b11331de53a0ccd1aad9980c7",
+    "static_asset_manifest_sha256": "de3d5e1a34edda8fb2296d48f8288340331499f0321934ffe4f2e1b0ca10630e",
+    "verification_report_sha256": "af2babb1fb8aaf43136959f8dfd0d661d72261286d2959b8a7309dfed47a79d0",
+    "source_data_changed": false,
+    "ocr_uncertainty_changed": false,
+    "new_art_released": 0,
+    "indexed": 30,
+    "queued": 520,
+    "provisional_full_readers": 1,
+    "fully_certified_full_books": 0,
+    "summary_only": 29,
+    "live_story_artwork": 1,
     "live_browser": {
-      "hosts": [
-        "site",
-        "pages"
+      "site": "ChatGPT Site v44",
+      "viewport": [
+        1363,
+        936
       ],
-      "managed_actual_verified": true,
-      "library_rows": 50,
-      "parami_controls": 11,
-      "dana_slot": 541,
-      "dana_exact_source_links": 2,
-      "sila_empty": true,
-      "list_mode": true,
-      "queued_slot": 550,
-      "queued_no_fake_story": true,
-      "universe_2d_slots": 550,
-      "ananda_edges": 10,
-      "initial_receipt_ref": "ja6",
-      "initial_receipt_paragraph": 23,
-      "receipt_source_links": 3,
-      "play_sequence": [
-        "ja9",
-        "ja12"
-      ],
-      "pause_verified": true,
-      "languages": [
-        "si",
-        "en"
-      ],
-      "overflow": false,
-      "managed_webgl": "unavailable; accessible 2D fallback verified",
-      "native_public_status": "DOM readiness timeout both hosts, not reported as pass",
-      "native_exact_build_combinations_passed": 8
-    },
-    "ocr_uncertainty_changed": false
+      "language": "si",
+      "theme": "night",
+      "story": "ja28",
+      "engine": "stpageflip",
+      "gesture": "accepted",
+      "turn": "animated",
+      "opened_page": 1,
+      "illustrated_spread": true,
+      "exact_pali_receipt": "ja28:1.1",
+      "modern_summary_separate": true,
+      "reader_hidden_while_previewing": true,
+      "full_reader_opens": true,
+      "ocr_uncertain_lines_preserved": 4,
+      "horizontal_overflow": false,
+      "webgl": "managed browser used supported 2D fallback; exact native CI passed true 3D"
+    }
   },
   "staged_roadmap": {
     "new_story_ingestion_paused": true,
@@ -153,7 +130,7 @@
         "status": "separate_candidate_pending_release"
       }
     ],
-    "next_stage": "puskola_ui_run_4",
+    "next_stage": "artwork_registry_integration_then_puskola_ui_run_4",
     "scheduled_interval_minutes": 30,
     "scheduled_minutes": [
       15,
@@ -184,7 +161,12 @@
         "status": "pending",
         "scope": "scholar reading desk and exact OCR proof workflow"
       }
-    ]
+    ],
+    "living_hardcover": {
+      "status": "verified_release",
+      "commit": "dbf5fb7548e745ec54c9ac05512664042a00977e",
+      "site_version": 44
+    }
   },
   "source_review_preparation": {
     "policy": "Research-only visual comparison, separate from the generated verification report and public reader. No promotion from provisional OCR support.",
@@ -759,14 +741,19 @@
     "new_scene_images_released": 0,
     "separate_registry_candidate": {
       "published": false,
-      "story_specific_artwork_stories_if_approved": 3,
-      "unit_tests_passed": 103,
-      "new_responsive_checks": 16,
-      "existing_reader_checks": 8,
+      "story_specific_artwork_stories_if_approved": 5,
+      "private_candidate_unit_tests_passed": 107,
       "archival_plates_prepared": [
         "ja1",
         "ja3"
-      ]
+      ],
+      "original_story_specific_candidate": [
+        "ja1",
+        "ja3",
+        "ja4",
+        "ja5"
+      ],
+      "integration_required": true
     }
   },
   "private_source_qa_candidates": {
@@ -813,6 +800,49 @@
       "actor_paragraph_pins": 4,
       "bodhisatta_thread_pins": 1,
       "usj_catalogue_number": "018",
+      "public_release": false
+    },
+    "ja15": {
+      "rows_screened": 35,
+      "source_dpi": 280,
+      "provisional_lexical": 13,
+      "uncertain": 19,
+      "nontext": 1,
+      "boundaries": 2,
+      "certified": 0,
+      "bilingual_canonical_refs": 4,
+      "commentary_paragraphs": 8,
+      "actor_paragraph_pins": 4,
+      "usj_catalogue_number": "019",
+      "public_release": false
+    },
+    "ja16": {
+      "rows_screened": 120,
+      "source_dpi": 280,
+      "provisional_lexical": 47,
+      "uncertain": 70,
+      "nontext": 1,
+      "boundaries": 2,
+      "certified": 0,
+      "bilingual_canonical_refs": 4,
+      "commentary_paragraphs": 16,
+      "actor_paragraph_pins": 5,
+      "usj_catalogue_number": "020",
+      "public_release": false
+    },
+    "ja17": {
+      "rows_screened": 41,
+      "source_dpi": 280,
+      "provisional_lexical": 15,
+      "uncertain": 21,
+      "ornaments": 3,
+      "boundaries": 2,
+      "excluded_trailing_scan_dot": 1,
+      "certified": 0,
+      "bilingual_canonical_refs": 4,
+      "commentary_paragraphs": 8,
+      "actor_paragraph_pins": 5,
+      "usj_catalogue_number": "012",
       "public_release": false
     }
   },
@@ -913,5 +943,80 @@
       "native_exact_build_combinations_passed": 8
     },
     "ocr_uncertainty_changed": false
+  },
+  "living_hardcover_release": {
+    "status": "verified_main_and_both_hosts",
+    "scope": "Living Sri Lankan hardcover, in-place native page curl, compact cosmos and upright shelf",
+    "commit": "dbf5fb7548e745ec54c9ac05512664042a00977e",
+    "tree": "4faf1d65888dc3c1167368b887bd936893825ead",
+    "pr": 16,
+    "feature_ci": 51297510579,
+    "pr_ci": 51297520083,
+    "main_ci": 51298002421,
+    "pages_ci": 51298001857,
+    "tests_passed": 100,
+    "native_suites_passed": 5,
+    "native_cover_drag": {
+      "1440": "animated",
+      "390": "animated"
+    },
+    "viewport_theme_locale_combinations": 8,
+    "reader_contrast_min": {
+      "day": 16.804,
+      "night": 13.4286
+    },
+    "correction_modal_contrast_min": {
+      "day": 15.8475,
+      "night": 13.4286
+    },
+    "upright_books_per_smoke_combination": 57,
+    "shelf_rail_min_contrast": 6.14549,
+    "universe_min_contrast": 9.48636,
+    "horizontal_overflow": false,
+    "pages_verified_urls": 43,
+    "pages_exact_urls": 43,
+    "site_version": 44,
+    "site_version_id": "appgprj_6b28e49e6fec8191976c976419363f86~appgver_da305b2f32788191900f7e601c2aa9da",
+    "site_source": "1556df887626e90e9e6b8f978adf03e487e77988",
+    "site_deployment": "appgdep_6b2b98550040819199a39ceff6de671d",
+    "deployed_at": "2026-12-23T09:46:09.304542Z",
+    "site_verified_urls": 43,
+    "site_exact_urls": 41,
+    "site_html_hosting_script_normalizations": 2,
+    "site_archive_sha256": "7488cbd96ce8f29a8314ecc6bd8f8d216d19b109868bd258ba67f091c796add0",
+    "site_archive_storage_sha256": "f4ab67fe26f954f67e44b07a248d978556e41f4b11331de53a0ccd1aad9980c7",
+    "static_asset_manifest_sha256": "de3d5e1a34edda8fb2296d48f8288340331499f0321934ffe4f2e1b0ca10630e",
+    "verification_report_sha256": "af2babb1fb8aaf43136959f8dfd0d661d72261286d2959b8a7309dfed47a79d0",
+    "source_data_changed": false,
+    "ocr_uncertainty_changed": false,
+    "new_art_released": 0,
+    "indexed": 30,
+    "queued": 520,
+    "provisional_full_readers": 1,
+    "fully_certified_full_books": 0,
+    "summary_only": 29,
+    "live_story_artwork": 1,
+    "live_browser": {
+      "site": "ChatGPT Site v44",
+      "viewport": [
+        1363,
+        936
+      ],
+      "language": "si",
+      "theme": "night",
+      "story": "ja28",
+      "engine": "stpageflip",
+      "gesture": "accepted",
+      "turn": "animated",
+      "opened_page": 1,
+      "illustrated_spread": true,
+      "exact_pali_receipt": "ja28:1.1",
+      "modern_summary_separate": true,
+      "reader_hidden_while_previewing": true,
+      "full_reader_opens": true,
+      "ocr_uncertain_lines_preserved": 4,
+      "horizontal_overflow": false,
+      "webgl": "managed browser used supported 2D fallback; exact native CI passed true 3D"
+    }
   }
 }
