@@ -21,7 +21,7 @@
 | Fully verified complete books | 0 |
 | Source-complete provisional full reader | 1 (JA28; four unresolved Sinhala readings) |
 | Indexed summary-only stories awaiting full reader upgrade | 29 |
-| Indexed stories with independent editorial art (Site v53) | 21/30 (9 gaps) |
+| Indexed stories with independent editorial art (Site v54) | 23/30 (7 gaps) |
 | Original JA28 Sinhala lines visually compared | 75/75 |
 | Released source preparation awaiting proofreading | JA1 + JA3: 407 Sinhala OCR rows, 52 English paragraphs, 8 canonical Pāli lines |
 | Released source-audit batch coverage (not reader-ready) | JA4 + JA5 + JA6: 588 further Sinhala OCR rows, 87 English paragraphs, 12 canonical Pāli lines, 15 nonverse keys |
@@ -115,3 +115,5 @@ After every verified release, update the dashboard and per-story counts directly
 **Art v52:** JA19/20 released, 19/30 illustrated, 11 gaps. Both hosts verified 67/67 URLs; 120 tests, 72 native artwork cases and 8 Scholar cases. Source/graph/OCR unchanged, 29 summary-only retained.
 
 **Art v53:** JA21/22 released, 21/30 illustrated, nine gaps. Both hosts verified 69/69 URLs; 121 tests, 80 native artwork cases and 8 Scholar cases. Source/graph/OCR unchanged, 29 summary-only retained.
+
+**Art v54:** JA23/24 released, 23/30 illustrated, seven gaps. Both hosts verified 71/71 URLs; 122 tests, 88 native artwork cases and 8 Scholar cases. Source/graph/OCR unchanged, 29 summary-only retained.
