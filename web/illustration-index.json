@@ -1080,6 +1080,172 @@
           }
         }
       }
+    },
+    "ja13": {
+      "cover": "mural",
+      "entries": {
+        "mural": {
+          "kind": "ai_editorial_illustration",
+          "path": "illustrations/ja13/ja13-doe-warning-mural.webp",
+          "asset": {
+            "sha256": "31b332cb7f991cae4c1405a84607b4a918280983593c98e54c797c71f2c08c45",
+            "bytes": 151470,
+            "width": 960,
+            "height": 640
+          },
+          "title": {
+            "si": "මුවදෙනගේ අනතුරු ඇඟවීම",
+            "en": "The doe’s warning"
+          },
+          "alt": {
+            "si": "වනයේ කෙළවර සිටින මුවදෙන කඳුකර මුවා දෙසට හැරී අනතුර ගැන කියයි. ඈතින් ගම්මානයක් පෙනේ.",
+            "en": "At the forest edge, a doe turns to warn the mountain stag; a village appears in the distance."
+          },
+          "caption": {
+            "si": "ගම්මාන අසල අනතුරු තිබෙන බව මුවදෙන කඳුකර මුවාට කියයි. එහෙත් මුවා ඇගේ අනතුරු ඇඟවීම නොතකා ඇය සමඟ යයි.",
+            "en": "The doe warns the mountain stag of dangers near the villages, but he accompanies her despite the warning."
+          },
+          "label": {
+            "en": "AI illustration · not historical evidence",
+            "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+            "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+          },
+          "disclaimer": {
+            "en": "Modern editorial illustration of the commentary narrative; not an ancient image, historical evidence, or a facsimile of the Sinhala text. Visual details are artistic interpretation. The subsequent harm is not depicted.",
+            "si": "අටුවා කතාව පදනම් කරගත් නූතන චිත්‍රයකි. පුරාණ සිතුවමක්, ඓතිහාසික සාක්ෂියක් හෝ සිංහල පාඨයේ ඡායා පිටපතක් නොවේ. රූපමය විස්තර කලාත්මක අර්ථකථනයකි. පසුව සිදුවන අනතුර මෙහි නිරූපණය නොකෙරේ."
+          },
+          "attribution": {
+            "origin": "Built-in OpenAI ImageGen, original editorial art, generated 2026-12-23 UTC; no source image copied",
+            "baseline_commit": "dc2fde50d63c62475b725e45b9e67353083a6065",
+            "generated_png": {
+              "sha256": "3468bdcdb901e27940bfe6f71e1b7a1a5d4cadffccbea4ca73368205d6e824ff",
+              "bytes": 3856579,
+              "width": 1536,
+              "height": 1024
+            },
+            "optimization": "Pillow RGB, Lanczos 960x640, WebP quality 75 / method 6",
+            "prompt": "Use case: illustration-story. Original Jātaka Cosmos storybook artwork for JA13 Kaṇḍijātaka, grounded in Chalmers 1895 commentary archived paragraphs 3–4: a doe from near a village warns the mountain stag that the neighbourhood of villages is perilous and asks him not to accompany her, but he follows despite her warning. Show only a peaceful moment of warning before the subsequent harm. In daylight at the edge of forested hills, two adult deer face one another: the doe turns her head and raises it attentively as if warning the stag; he stands near her, clearly intending to follow. A barely visible distant rural settlement beyond vegetation symbolizes the place mentioned in the warning, not an identified historic site. No archers, hunters, weapons, blood, wounds, dead animals, sexual imagery, or other characters. Original Sri Lankan Kandyan temple mural-inspired style, flattened graceful composition, fine ochre contour drawing, antique terracotta, muted jade and warm ivory mineral pigments, hand-painted texture, elegant liyawela floral frame. Landscape 3:2, crisp forms at 960px, no text or watermark. Modern editorial depiction of traditional commentary, not a historical document or a copied fresco."
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja13.html",
+            "source_sha256": "1eb9759870986daeadb9cf45b91335a7cbe5c378b46ad2e32183c5035fef302d",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 3,
+                "sha256": "44e4e0e5b9d705e9f691ed2d4d61369de6274647c79db9265c2165cc18ddcba2"
+              },
+              {
+                "ordinal": 4,
+                "sha256": "a30766bd27ab72251eebeddfedf3725f4b9abc3767d9068003f248f601f7299d"
+              }
+            ],
+            "crosscheck": {
+              "kind": "existing_character_evidence",
+              "anchors": [
+                {
+                  "paragraph": 3,
+                  "character_ids": [
+                    "village-doe"
+                  ]
+                },
+                {
+                  "paragraph": 4,
+                  "character_ids": [
+                    "mountain-stag"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "ja14": {
+      "cover": "mural",
+      "entries": {
+        "mural": {
+          "kind": "ai_editorial_illustration",
+          "path": "illustrations/ja14/ja14-deer-return-mural.webp",
+          "asset": {
+            "sha256": "9ef6b0bd339998e3bdac33cbab87203653621bcddb916277430d34d72fceed68",
+            "bytes": 143694,
+            "width": 960,
+            "height": 640
+          },
+          "title": {
+            "si": "වාතමුවා යළි වනයට මුදා හැරීම",
+            "en": "The wind-deer returns to the forest"
+          },
+          "alt": {
+            "si": "රජු අත දිගු කර නිදහස් කිරීම හඟවන අතර වාතමුවා විවෘත උයන් දොරටුවෙන් වනය දෙසට ගමන් කරයි.",
+            "en": "The king gestures release as the wind-deer walks freely through an open garden gate toward the forest."
+          },
+          "caption": {
+            "si": "රසයට ඇලීම නිසා රජ මැදුර තුළට පැමිණි මුවා බියට පත්වෙයි. රජු එහි පාඩම පැහැදිලි කර මුවා යළි වනයට මුදා හරියි.",
+            "en": "After explaining the lesson of attachment to taste, the king releases the frightened wind-deer back to the forest."
+          },
+          "label": {
+            "en": "AI illustration · not historical evidence",
+            "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+            "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+          },
+          "disclaimer": {
+            "en": "Modern editorial illustration of the commentary narrative; not an ancient image, historical evidence, or a facsimile of the Sinhala text. Visual details are artistic interpretation. The picture depicts the safe final moment of release. Species and architecture are artistic interpretation.",
+            "si": "අටුවා කතාව පදනම් කරගත් නූතන චිත්‍රයකි. පුරාණ සිතුවමක්, ඓතිහාසික සාක්ෂියක් හෝ සිංහල පාඨයේ ඡායා පිටපතක් නොවේ. රූපමය විස්තර කලාත්මක අර්ථකථනයකි. දැක්වෙන්නේ මුවා නිදහස් කරන ආරක්ෂිත අවසාන අවස්ථාවයි. සත්ත්ව වර්ගය හා ගොඩනැගිලි කලාත්මක නිරූපණයකි."
+          },
+          "attribution": {
+            "origin": "Built-in OpenAI ImageGen, original editorial art, generated 2026-12-23 UTC; no source image copied",
+            "baseline_commit": "dc2fde50d63c62475b725e45b9e67353083a6065",
+            "generated_png": {
+              "sha256": "20d2050cbb4e230faa820b2f7b93236213e40c16c73f902ed4bc167fb27a61fc",
+              "bytes": 3591035,
+              "width": 1536,
+              "height": 1024
+            },
+            "optimization": "Pillow RGB, Lanczos 960x640, WebP quality 75 / method 6",
+            "prompt": "Use case: illustration-story. Original Jātaka Cosmos family storybook art for JA14 Vātamigajātaka, based on exact Chalmers 1895 archived paragraphs 13 and 15: the wind-antelope, drawn into the palace by the taste of honeyed grass, becomes frightened; after explaining the lesson the king lets it return to the forest. Show only the safe concluding moment, a calm slender uninjured wind-antelope walking freely through an open palace garden gate toward a verdant forest. King Brahmadatta stands at a respectful distance, one open hand indicating release. No cages, ropes, closed doors, swarming crowds, pursuit, violence, honey being fed, weapons or fear. Use a stylized antelope with elegant slender limbs without claiming exact zoological species. Original Sri Lankan Kandyan temple mural-inspired art, graceful flattening, ochre linework, antique terracotta palace gate and warm ivory walls, soft jade forest, hand-painted mineral pigments and decorative liyawela floral border. Landscape 3:2, readable at 960px. No text, watermark, historical location claim, or copied fresco. Modern editorial interpretation of traditional commentary."
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja14.html",
+            "source_sha256": "b6c71d0bd12c8a3e6635a0577ce532b3ee97e5c4d4039156530bdc41f36b8535",
+            "fingerprint": "sc2016-ja14-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 13,
+                "sha256": "f329148e17a370a570f39f5bd0e1bf8f6fda6594782b5cc32fdde3c015c56f90"
+              },
+              {
+                "ordinal": 15,
+                "sha256": "c63a94b20e5a92d754ae53a2329d0320b9cae2abfca232a8b997e36f7653719c"
+              }
+            ],
+            "crosscheck": {
+              "kind": "existing_character_evidence",
+              "anchors": [
+                {
+                  "paragraph": 13,
+                  "character_ids": [
+                    "wind-deer-ja14"
+                  ]
+                },
+                {
+                  "paragraph": 15,
+                  "character_ids": [
+                    "brahmadatta-ja14"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
     }
   }
 }

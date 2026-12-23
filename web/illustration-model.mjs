@@ -20,7 +20,19 @@ export function validateIllustrationIndex(index,stories){
    for(const k of labelKeys)demand(['en','si'].every(l=>typeof entry[k]?.[l]==='string'&&entry[k][l].trim()),'missing translation: '+k);
    demand(entry.grounding?.source_url===receipt.url&&entry.grounding.source_sha256===receipt.sha256&&entry.grounding.fingerprint===receipt.fingerprint,'source mismatch');
    const pp=entry.grounding.paragraphs;
-   demand(Array.isArray(pp)&&pp.length&&new Set(pp.map(p=>p.ordinal)).size===pp.length&&pp.every(p=>Number.isInteger(p.ordinal)&&p.ordinal>=1&&p.ordinal<=receipt.archive_paragraph_count&&sha.test(p.sha256)),'invalid narrative locator');
+   // Exact legacy JA14 fingerprint uses archivedJa14Content (source-content.mjs),
+   // which independently rejects anything but the verified 16-paragraph archive.
+   // This is not a fallback for any other story or source receipt.
+   const legacyJa14Url='https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja14.html';
+   const legacyJa14=storyId==='ja14'&&receipt.fingerprint==='sc2016-ja14-content-v1'&&
+     receipt.url===legacyJa14Url&&receipt.pin_url===legacyJa14Url&&
+     receipt.sha256==='b6c71d0bd12c8a3e6635a0577ce532b3ee97e5c4d4039156530bdc41f36b8535';
+   // Even an explicitly supplied 16 cannot authorize a different JA14
+   // receipt or reuse the JA14-only legacy normalizer for a different story.
+   demand(!(storyId==='ja14'||receipt.fingerprint==='sc2016-ja14-content-v1')||legacyJa14,'invalid source paragraph scope');
+   const paragraphCount=legacyJa14&&receipt.archive_paragraph_count===undefined?16:receipt.archive_paragraph_count;
+   demand(Number.isSafeInteger(paragraphCount)&&paragraphCount>0&&(!legacyJa14||paragraphCount===16),'invalid source paragraph scope');
+   demand(Array.isArray(pp)&&pp.length&&new Set(pp.map(p=>p.ordinal)).size===pp.length&&pp.every(p=>Number.isInteger(p.ordinal)&&p.ordinal>=1&&p.ordinal<=paragraphCount&&sha.test(p.sha256)),'invalid narrative locator');
    if(entry.kind==='archival_editorial_illustration'){
     const a=entry.attribution;
     demand(a?.title&&a.illustrator&&a.rights?.includes('Public domain')&&Number.isInteger(a.year)&&Number.isInteger(a.printed_page)&&a.image_url==='https://www.gutenberg.org/cache/epub/62514/images/p'+String(a.printed_page).padStart(3,'0')+'.jpg'&&a.edition_url==='https://www.gutenberg.org/cache/epub/62514/pg62514-images.html','archive credit/rights');
