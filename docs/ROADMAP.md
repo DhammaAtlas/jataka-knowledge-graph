@@ -5,9 +5,9 @@ Live Sites: https://jataka-cosmos.laceypigeon64.chatgpt.site/ | https://dhammaat
 Tipiṭaka Reference (READ-ONLY — DO NOT MODIFY): https://github.com/chamarairesh1982/tipitaka-knowledge-grap
 
 ## SCHEDULING & EXECUTION RULES
-- Continue running on the existing **hourly schedule at `:15` past the hour** (staggered with the 30-minute Tipiṭaka task; never modify or interfere with Tipiṭaka).
+- Continue running on the existing **30-minute schedule at `:15` and `:45` past the hour** (staggered with the 30-minute Tipiṭaka task; never modify or interfere with Tipiṭaka).
 - Keep bulk new-story ingestion paused until the existing 30 stories meet the full-book quality gate.
-- Execute the 3 breakthrough stages below **sequentially (one stage per PR / run)** so every release stays clean, tested, and green on `main`.
+- Preserve the completed breakthrough stages; execute the latest Puskola design roadmap **sequentially (one stage per PR / run)** so every release stays clean, tested, and green on `main`.
 - Use **100% free, open-source tools and free-tier hosting only**. Preserve all provenance receipts, SHA-256 hashes, OCR uncertainty flags, and strict separation between canonical Pāli, commentary, and editorial layers.
 
 ---
@@ -36,7 +36,7 @@ Branch: `feat/samsara-thread-flythrough`
 
 ---
 
-## STAGE 3 (NEXT ELIGIBLE HOURLY RUN) — KEYLESS, READ-ONLY "DHAMMAATLAS MCP SERVER"
+## STAGE 3 (SEPARATE MCP CANDIDATE, NOT YET LIVE) — KEYLESS, READ-ONLY "DHAMMAATLAS MCP SERVER"
 Branch: `feat/dhammaatlas-mcp-server`
 Build a public, read-only, keyless **Model Context Protocol (MCP)** server inside `mcp/` (deployable on free-tier Cloudflare Workers or GitHub Pages-backed static edge worker) that reads directly from our verified static JSON shards (`web/stories.json`, `packs/catalogue/catalogue.json`, `graph/verification_report.json`):
 1. **Supported Read-Only MCP Tools:**
@@ -57,11 +57,21 @@ Build a public, read-only, keyless **Model Context Protocol (MCP)** server insid
 3. Open PR -> confirm CI passes -> merge to `main` -> deploy to both GitHub Pages and the ChatGPT Site -> report back with live links, test counts, and next scheduled stage.
 
 
-## Current status (22 December 2026, Stage 2 verified release)
+## Previous status (22 December 2026, Stage 2 verified release)
 - Latest exact release on main and both live sites: [066c1907](https://github.com/DhammaAtlas/jataka-knowledge-graph/commit/066c19079a8e27cb6ee96f3309f16780a4dae3a6) ([PR #9](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/9)), ChatGPT Site v39 and GitHub Pages; 97 tests, strict source audit, exact CI, native Chromium and build passed. Both hosts verified 38/38 URLs.
 - Stage 1 complete, four unresolved flags preserved; public issue draft only, none submitted.
 - Stage 2 complete: 48 traditional commentary stops, 28 stories, four character threads. No historical or chronological claims.
 - Stage 3 read-only MCP next eligible 23:15 UK run, separate PR. Hourly schedule unchanged; bulk ingestion paused. 1,166 audited source rows, zero certified complete books, 134 existing pins, JA28 provisional only.
+
+
+## Current status (23 December 2026, Run 2 verified release)
+Current verified Run 2 UI release: [fc4771a](https://github.com/DhammaAtlas/jataka-knowledge-graph/commit/fc4771a4a22f15a641761a9f47806c86911f52fe) ([PR #14](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/14)), ChatGPT Site v42 and GitHub Pages. All 98 tests, strict source verifier, static build, four native Chromium suites and exact feature/PR/main CI gates passed. Both public hosts matched 42/42 bare URLs (41 static assets plus homepage).
+- Existing Verify 1 Line and Saṃsāra Thread verified features remain intact; four JA28 uncertainty flags, zero certified full books and all source pins unchanged.
+- Separate MCP candidate is not production. Keep it separate and rebase/test deliberately, not part of this UI release.
+- Existing 30-minute cadence :15/:45 UK, staggered with Tipiṭaka :00/:30. No new schedule or bulk new-story ingestion.
+- **Next Run 3:** 550-title Puskola library shelves, Pāramī filter and full-screen Saṃsāra Thread with localized exact traditional-commentary receipts. Run 4: Scholar’s reading desk and source/Verify 1 Line enhancements.
+- Parallel source QA: JA11 91 and JA12 296 privately inspected OCR rows, zero certified; no source promotion. Illustration coverage remains JA28 only; JA1/JA3 scene sources and two optional archival plate preparations remain private; generation quota expected after 03:54:26 UTC, no new artwork deployed. The 29 summary-only stories still require source/art review.
+- First-release gate: [Reader intake checklist](READER_INTAKE_CHECKLIST.md). No new story may be promoted until its source, illustration and reader requirements pass with exact evidence and both live hosts verified.
 
 ## Previous roadmap (historical)
 # Scope and next priorities

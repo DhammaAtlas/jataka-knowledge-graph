@@ -8,7 +8,7 @@ The same physical-book component is used for the source-complete provisional nar
 4. **Shared reader:** test the canonical cover number/title, desktop paired illustrated spreads, mobile portrait art + text, bilingual labels, measured exact-text reassembly, no clipping/inner page scrolling, keyboard/corner/touch navigation, reduced motion, source drawer, bookmark and Day/Night contrast.
 5. **Release:** run exact pinned source verifier, unit tests, static build and native Chromium tests at 1440px/390px, Day/Night and Sinhala/English. Merge only after CI, compare both published hosts against the exact manifest and update the run/review logs.
 
-## Current illustration and reader readiness baseline (Run 2 candidate)
+## Current illustration and reader readiness baseline (Run 2 verified release)
 
 | Metric | Current |
 |---|---:|

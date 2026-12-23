@@ -34,36 +34,80 @@
     "sinhala_ocr_rows_sha256": "d980da379422806ff89adf66f63332602ffe62342c982348c0ae953fbc3a0701"
   },
   "ui_release": {
-    "commit": "41d4c4d5bd99f6dcd2a7fe384e3daa4a2c6dbaa9",
-    "tree": "a31e771c5ee2d72a17e173ce6502d0d233abf6ea",
-    "pr": 4,
-    "tests_passed": 79,
-    "feature_ci": 51158278587,
-    "pr_ci": 51158295938,
-    "main_ci": 51158917820,
-    "pages_ci": 51158917707,
-    "pages_verified_urls": 35,
-    "site_version": 35,
-    "site_verified_urls": 35,
+    "status": "verified_main_and_both_hosts",
+    "commit": "fc4771a4a22f15a641761a9f47806c86911f52fe",
+    "tree": "026295b9ec300b95ee1a5602f806491d103575b9",
+    "pr": 14,
+    "tests_passed": 98,
+    "feature_ci": 51208068458,
+    "feature_ci_attempt": 3,
+    "pr_ci": 51208128818,
+    "main_ci": 51212105428,
+    "pages_ci": 51212105395,
+    "pages_verified_urls": 42,
+    "pages_exact_urls": 42,
+    "site_version": 42,
+    "site_version_id": "appgprj_6b28e49e6fec8191976c976419363f86~appgver_eb99693af5e881919e9d778ce848e838",
+    "site_source": "b6ac45da356883bdbee76046c15aae2680c5b9bb",
+    "site_deployment": "appgdep_6b2b1b0179f48191807a9bb2fc64f1ac",
+    "deployed_at_utc": "2026-12-23T00:51:23.679915Z",
+    "site_verified_urls": 42,
+    "site_exact_urls": 40,
     "site_html_hosting_script_normalizations": 2,
-    "static_asset_manifest_sha256": "74d289501e8a7660a13ac8669fcf82b5f0a8071c42deff2ffe20282ee7094d66",
-    "verification_report_sha256": "0eb419947a36a88ee0abf4a0590db42dd410c9ee8b9202161bf6c54cff952ac3",
-    "native_hero": {
-      "desktop_story_labels": 8,
-      "desktop_virtue_labels": 3,
-      "zoom_story_labels": 10,
-      "zoom_virtue_labels": 3,
-      "mobile_story_labels": 6,
-      "mobile_virtue_labels": 3,
-      "minimum_sampled_hero_contrast": 6.918,
-      "minimum_reader_day_contrast": 16.804,
-      "minimum_reader_night_contrast": 13.429,
-      "overlapping_labels": 0
+    "static_asset_count": 41,
+    "static_asset_manifest_sha256": "419cec1b6f7c9ecb24fcda6e713098674a89da044c64c4a787cb160488edd88f",
+    "verification_report_sha256": "af2babb1fb8aaf43136959f8dfd0d661d72261286d2959b8a7309dfed47a79d0",
+    "native_reader": {
+      "desktop_width": 1440,
+      "mobile_width": 390,
+      "languages": [
+        "si",
+        "en"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "combinations_passed": 8,
+      "minimum_day_contrast": 16.804,
+      "minimum_night_contrast": 13.429,
+      "exact_source_reassembly": true,
+      "page_overflows": 0,
+      "uncaught_runtime_exceptions": 0
     },
-    "source_data_changed": false
+    "live_reader": {
+      "site": {
+        "managed_desktop_interaction": "passed",
+        "stpageflip": true,
+        "illustrated_spread": true,
+        "page_turn": true,
+        "si_en": true,
+        "no_desktop_horizontal_overflow": true,
+        "source_drawer": true,
+        "verify_1_line_ref": "137:21",
+        "exact_facsimile": "books/facsimile/ja28/137.webp",
+        "issue_submitted": false,
+        "direct_headless_public_url_suite": "timed_out_before_dom_readiness"
+      },
+      "pages": {
+        "managed_desktop_interaction": "passed",
+        "stpageflip": true,
+        "illustrated_spread": true,
+        "page_turn": true,
+        "si_en": true,
+        "no_desktop_horizontal_overflow": true,
+        "source_drawer": true,
+        "verify_1_line_ref": "137:21",
+        "exact_facsimile": "books/facsimile/ja28/137.webp",
+        "issue_submitted": false,
+        "direct_headless_public_url_suite": "timed_out_before_dom_readiness"
+      },
+      "exact_build_native_suite": "passed_all_8"
+    },
+    "source_data_changed": false,
+    "ocr_uncertainty_changed": false
   },
   "staged_roadmap": {
-    "scheduled_hourly_minute": 15,
     "new_story_ingestion_paused": true,
     "stages": [
       {
@@ -75,14 +119,46 @@
       },
       {
         "id": "samsara_thread",
-        "status": "local_prototype_next_eligible_release"
+        "status": "verified_main_and_live_release",
+        "commit": "066c19079a8e27cb6ee96f3309f16780a4dae3a6",
+        "pr": 9,
+        "site_version": 39
       },
       {
         "id": "mcp",
-        "status": "pending_after_stage_2"
+        "status": "separate_candidate_pending_release"
       }
     ],
-    "next_stage": "samsara_thread"
+    "next_stage": "puskola_ui_run_3",
+    "scheduled_interval_minutes": 30,
+    "scheduled_minutes": [
+      15,
+      45
+    ],
+    "puskola_ui_runs": [
+      {
+        "run": 1,
+        "status": "verified_release",
+        "commit": "059ab6c0504c999dc3617e2ac76cec918d0cff53",
+        "site_version": 41
+      },
+      {
+        "run": 2,
+        "status": "verified_release",
+        "commit": "fc4771a4a22f15a641761a9f47806c86911f52fe",
+        "site_version": 42
+      },
+      {
+        "run": 3,
+        "status": "pending",
+        "scope": "550-title library, Pāramī filters, full-screen Saṃsāra with verified localized receipts"
+      },
+      {
+        "run": 4,
+        "status": "pending",
+        "scope": "scholar reading desk and exact OCR proof workflow"
+      }
+    ]
   },
   "source_review_preparation": {
     "policy": "Research-only visual comparison, separate from the generated verification report and public reader. No promotion from provisional OCR support.",
@@ -460,5 +536,149 @@
     "source_review_rows_preserved": 1166,
     "certified_transcription_rows": 0,
     "verification_report_sha256": "af2babb1fb8aaf43136959f8dfd0d661d72261286d2959b8a7309dfed47a79d0"
+  },
+  "prior_ui_releases": [
+    {
+      "commit": "41d4c4d5bd99f6dcd2a7fe384e3daa4a2c6dbaa9",
+      "tree": "a31e771c5ee2d72a17e173ce6502d0d233abf6ea",
+      "pr": 4,
+      "tests_passed": 79,
+      "feature_ci": 51158278587,
+      "pr_ci": 51158295938,
+      "main_ci": 51158917820,
+      "pages_ci": 51158917707,
+      "pages_verified_urls": 35,
+      "site_version": 35,
+      "site_verified_urls": 35,
+      "site_html_hosting_script_normalizations": 2,
+      "static_asset_manifest_sha256": "74d289501e8a7660a13ac8669fcf82b5f0a8071c42deff2ffe20282ee7094d66",
+      "verification_report_sha256": "0eb419947a36a88ee0abf4a0590db42dd410c9ee8b9202161bf6c54cff952ac3",
+      "native_hero": {
+        "desktop_story_labels": 8,
+        "desktop_virtue_labels": 3,
+        "zoom_story_labels": 10,
+        "zoom_virtue_labels": 3,
+        "mobile_story_labels": 6,
+        "mobile_virtue_labels": 3,
+        "minimum_sampled_hero_contrast": 6.918,
+        "minimum_reader_day_contrast": 16.804,
+        "minimum_reader_night_contrast": 13.429,
+        "overlapping_labels": 0
+      },
+      "source_data_changed": false
+    }
+  ],
+  "puskola_run_2": {
+    "status": "verified_main_and_both_hosts",
+    "commit": "fc4771a4a22f15a641761a9f47806c86911f52fe",
+    "tree": "026295b9ec300b95ee1a5602f806491d103575b9",
+    "pr": 14,
+    "tests_passed": 98,
+    "feature_ci": 51208068458,
+    "feature_ci_attempt": 3,
+    "pr_ci": 51208128818,
+    "main_ci": 51212105428,
+    "pages_ci": 51212105395,
+    "pages_verified_urls": 42,
+    "pages_exact_urls": 42,
+    "site_version": 42,
+    "site_version_id": "appgprj_6b28e49e6fec8191976c976419363f86~appgver_eb99693af5e881919e9d778ce848e838",
+    "site_source": "b6ac45da356883bdbee76046c15aae2680c5b9bb",
+    "site_deployment": "appgdep_6b2b1b0179f48191807a9bb2fc64f1ac",
+    "deployed_at_utc": "2026-12-23T00:51:23.679915Z",
+    "site_verified_urls": 42,
+    "site_exact_urls": 40,
+    "site_html_hosting_script_normalizations": 2,
+    "static_asset_count": 41,
+    "static_asset_manifest_sha256": "419cec1b6f7c9ecb24fcda6e713098674a89da044c64c4a787cb160488edd88f",
+    "verification_report_sha256": "af2babb1fb8aaf43136959f8dfd0d661d72261286d2959b8a7309dfed47a79d0",
+    "native_reader": {
+      "desktop_width": 1440,
+      "mobile_width": 390,
+      "languages": [
+        "si",
+        "en"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "combinations_passed": 8,
+      "minimum_day_contrast": 16.804,
+      "minimum_night_contrast": 13.429,
+      "exact_source_reassembly": true,
+      "page_overflows": 0,
+      "uncaught_runtime_exceptions": 0
+    },
+    "live_reader": {
+      "site": {
+        "managed_desktop_interaction": "passed",
+        "stpageflip": true,
+        "illustrated_spread": true,
+        "page_turn": true,
+        "si_en": true,
+        "no_desktop_horizontal_overflow": true,
+        "source_drawer": true,
+        "verify_1_line_ref": "137:21",
+        "exact_facsimile": "books/facsimile/ja28/137.webp",
+        "issue_submitted": false,
+        "direct_headless_public_url_suite": "timed_out_before_dom_readiness"
+      },
+      "pages": {
+        "managed_desktop_interaction": "passed",
+        "stpageflip": true,
+        "illustrated_spread": true,
+        "page_turn": true,
+        "si_en": true,
+        "no_desktop_horizontal_overflow": true,
+        "source_drawer": true,
+        "verify_1_line_ref": "137:21",
+        "exact_facsimile": "books/facsimile/ja28/137.webp",
+        "issue_submitted": false,
+        "direct_headless_public_url_suite": "timed_out_before_dom_readiness"
+      },
+      "exact_build_native_suite": "passed_all_8"
+    },
+    "source_data_changed": false,
+    "ocr_uncertainty_changed": false
+  },
+  "artwork_readiness": {
+    "indexed_stories": 30,
+    "story_specific_artwork_stories": 1,
+    "unique_existing_scene_art": 4,
+    "existing_ja28_scenes": 6,
+    "summary_only_without_story_art": 29,
+    "new_assets_released": 0,
+    "prepared_scene_sources": [
+      "ja1",
+      "ja3"
+    ],
+    "generation_quota_expected_reset_utc": "2026-12-23T03:54:26Z",
+    "illustration_is_not_source_evidence": true,
+    "optional_archival_plate_preparations_private": 2,
+    "new_scene_images_released": 0
+  },
+  "private_source_qa_candidates": {
+    "scope": "Quote-free audit summaries only; no private row text, new receipt or public source release. Zero certified transcription rows.",
+    "ja11": {
+      "ja11_total": 91,
+      "provisional_lexical": 59,
+      "uncertain": 17,
+      "tentative_narrative_correction": 10,
+      "nontext": 3,
+      "boundaries": 2,
+      "certified": 0,
+      "public_release": false
+    },
+    "ja12": {
+      "visual_rows_inspected": 296,
+      "tentative_corrections": 29,
+      "certified": 0,
+      "bilingual_canonical_refs": 4,
+      "english_commentary_paragraphs": 34,
+      "thread_pins": 3,
+      "usj_catalogue_number": "016",
+      "public_release": false
+    }
   }
 }
