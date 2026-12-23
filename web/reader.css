@@ -115,3 +115,67 @@ main>#reader:not([hidden]){background:var(--reader-surface);color:var(--reader-i
 #reader .puskola-correction-dialog textarea{box-sizing:border-box;width:100%;max-width:100%;padding:.5rem;resize:vertical;font:inherit;background:var(--reader-button);color:var(--reader-ink);border:1px solid var(--reader-border);border-radius:.25rem}
 #reader .puskola-correction-original{white-space:pre-wrap}
 #reader .puskola-correction-submit[aria-disabled=true]{opacity:.6;cursor:not-allowed}
+
+/* Run 2: the open Puskola stage retains source pages and depicts the book
+   using decorative lacquer, binding holes and layered leaf edges. No text is
+   baked into art. The mounted page-curl stage remains the real StPageFlip. */
+#reader .physical-book-host{max-width:1040px;--kamba-gold:#d8ad62;--kamba-red:#782c22;--leaf-shadow:#674321}
+#reader .puskola-kamba{display:flex;align-items:center;justify-content:space-between;gap:1rem;box-sizing:border-box;width:100%;height:26px;padding:0 9%;margin:0 auto 3px;border:3px double var(--kamba-gold);border-radius:5px 5px 3px 3px;background:repeating-linear-gradient(0deg,#3d1b15 0 1px,transparent 1px 5px),linear-gradient(100deg,#5b261e,#9e4630 52%,#4b221c);box-shadow:0 3px 0 #412016,0 6px 9px #24130c40;position:relative}
+#reader .puskola-kamba-inlay{flex:1;height:6px;border-block:1px solid var(--kamba-gold);background:repeating-linear-gradient(90deg,transparent 0 13px,#d8ad6288 13px 16px,transparent 16px 29px)}
+#reader .puskola-sidu{width:12px;height:12px;flex:none;border:2px solid var(--kamba-gold);border-radius:50%;background:#27170f;box-shadow:inset 0 1px 2px #0e0906;position:relative}
+#reader .puskola-sidu::after{content:'';position:absolute;width:8px;height:20px;left:0;top:2px;border-radius:5px;background:repeating-linear-gradient(42deg,#6a291e 0 2px,#ad593c 2px 4px,#be7950 4px 5px);box-shadow:1px 2px 4px #1d100e80;transform:rotate(-9deg);z-index:2}
+#reader .physical-book-host[data-cover=true] .puskola-kamba{visibility:hidden}
+#reader .physical-leaf{border-color:#cdb07c;box-shadow:inset 0 0 18px #6c44191a}
+#reader .physical-text{background:linear-gradient(90deg,#6d4d2426,transparent 6%,transparent 95%,#a1783a12),#fff8e5}
+#reader .physical-art{background:linear-gradient(270deg,#6d4d2426,transparent 6%),#f6e8c8;justify-content:center;gap:.2rem;padding:.85rem}
+#reader .physical-illustration{display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;min-height:0;flex:1;margin:0}
+#reader .physical-illustration img{display:block;width:100%;height:auto;max-height:calc(var(--leaf-height) - 100px);object-fit:contain;border:2px double #a97a40}
+#reader .physical-illustration .physical-caption{line-height:1.4;margin:.5rem 0 0;font-size:.72rem}
+#reader .physical-art h3{font-size:.88rem;margin:.25rem 0;line-height:1.4}
+#reader .physical-cover h3{max-width:100%;overflow-wrap:anywhere}
+#reader .physical-book-stage{box-shadow:0 6px 0 -2px #b89a63,0 9px 0 -3px #987547,0 12px 0 -4px #684725;border-radius:3px}
+#reader .physical-book-host[data-cover=true] .physical-book-stage{box-shadow:none}
+#reader .physical-mobile-illustration{margin:0 0 .5rem;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;height:148px;overflow:hidden;background:#f2dfb8;border:1px solid #a97a40}
+#reader .physical-mobile-illustration img{display:block;width:100%;height:106px;object-fit:contain}
+#reader .physical-mobile-illustration figcaption{font-size:.66rem;line-height:1.3;margin:.22rem}
+#reader .physical-mobile-illustration .decorative-lotus{font-size:3rem;line-height:1}
+#reader .physical-text .physical-kicker{color:#6f291d}
+#reader .physical-text .physical-folio{color:#654723}
+#reader .puskola-book[data-paper=night] .physical-text,#reader .puskola-book[data-paper=night] .physical-art{background:#34271e;color:#f6ead5}
+#reader .puskola-book[data-paper=night] .physical-text .physical-kicker,#reader .puskola-book[data-paper=night] .physical-folio{color:#F5ECD8}
+#reader .puskola-book[data-paper=night] .physical-mobile-illustration{background:#2a211a;border-color:#b88a44}
+#reader .puskola-book[data-paper=night] .physical-mobile-illustration figcaption{color:#F5ECD8}
+#reader .puskola-source-panel{padding:.5rem .75rem;border-radius:.4rem}
+#reader .puskola-footer{margin-top:.6rem}
+@media(max-width:700px){
+ #reader .puskola-kamba{height:22px}
+ #reader .physical-book-host{touch-action:pan-y}
+ #reader .physical-text{padding:.8rem .75rem 1.7rem}
+ #reader .physical-book-stage{max-width:100%}
+ #reader .puskola-controls input{flex:1 1 8rem;min-width:0}
+ #reader .puskola-footer button{min-height:44px;padding:.4rem .5rem}
+ #reader .reader-navigation a,#reader .reader-navigation button{min-height:36px;display:inline-flex;align-items:center}
+}
+#reader .reader-nav-actions{display:flex;flex-wrap:nowrap;align-items:center;gap:.3rem;margin:0}
+#reader .reader-nav-actions button{white-space:nowrap}
+#reader .puskola-footer{position:sticky;bottom:0;z-index:4;border-top:1px solid var(--reader-border);border-radius:.25rem}
+@media(max-width:700px){
+ #reader .reader-navigation{position:sticky;top:0;justify-content:center;padding:.3rem}
+ #reader .reader-nav-actions{gap:.2rem}
+ #reader .puskola-footer{gap:.3rem;flex-wrap:nowrap;justify-content:space-between}
+ #reader .puskola-footer progress{display:none}
+ #reader .puskola-counter{white-space:nowrap;font-size:.75rem}
+ #reader .puskola-footer button{font-size:.75rem}
+}
+#reader .physical-illustration:has(.decorative-lotus){border:3px double #b38b50;position:relative;padding:.8rem;background:radial-gradient(ellipse at center,#d3aa6433,transparent 67%)}
+#reader .physical-illustration:has(.decorative-lotus) .decorative-lotus{display:grid;place-items:center;width:56%;aspect-ratio:1;border:3px double #b38b50;border-radius:50%;color:#986129;font-size:clamp(3rem,7vw,6.5rem);box-shadow:0 0 0 7px #b38b501f}
+#reader .physical-decorative-title{font-size:.9rem;line-height:1.4;text-align:center;margin:.5rem 0 .15rem;color:#59371e}
+#reader .physical-mobile-illustration .physical-decorative-title{font-size:.78rem;line-height:1.4;margin:.2rem}
+#reader .puskola-book[data-paper=night] .physical-decorative-title{color:#F5ECD8}
+/* Give the portrait artwork a calm visual lead without cropping the mural. */
+#reader .physical-mobile-illustration{height:184px}
+#reader .physical-mobile-illustration img{height:145px}
+/* A sticky toolbar/footer cannot work under an ancestor with overflow:hidden.
+   Scope this to the focused reader, preserving the homepage/Cosmos clipping. */
+:root[data-view=book] main:has(#reader:not([hidden])){overflow:visible}
+#reader .puskola-book:not(:fullscreen):not(.expanded){overflow:visible}

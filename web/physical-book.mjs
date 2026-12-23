@@ -22,11 +22,11 @@ export function physicalBook({title,subtitle,lang,chapters,story=null,coverImage
  const host=e('div',null,{class:'physical-book-host',tabindex:'0','aria-label':lang==='si'?'පිටු පෙරළන පොත':'Page-turning book'});
  let disposed=false,engine=null,leafs=[],pageMap=[],current=0,stage=null,ro=null,frame=0,lastWidth=0,lastHeight=0,lastFont='',fallback=false;
  const motion=matchMedia('(prefers-reduced-motion: reduce)');
- const metrics=()=>{const width=Math.min(1040,Math.max(240,host.clientWidth||Math.min(1040,window.innerWidth-36))),mobile=width<700;const naturalLeaf=Math.floor(mobile?Math.min(510,width):width/2);const height=mobile?Math.max(360,Math.round(naturalLeaf*1.19)):Math.max(300,Math.min(640,Math.floor(window.innerHeight*.60),Math.floor(window.innerHeight-230),Math.round(naturalLeaf*1.19)));const leaf=mobile?naturalLeaf:Math.min(naturalLeaf,Math.floor(height/1.08));return{leaf,height,mobile,width};};
+ const metrics=()=>{const width=Math.min(1040,Math.max(240,host.clientWidth||Math.min(1040,window.innerWidth-36))),mobile=width<700;const naturalLeaf=Math.floor(mobile?Math.min(510,width):width/2);const height=mobile?Math.max(440,Math.min(600,Math.round(naturalLeaf*1.58))):Math.max(300,Math.min(640,Math.floor(window.innerHeight*.57),Math.floor(window.innerHeight-280),Math.round(naturalLeaf*1.19)));const leaf=mobile?naturalLeaf:naturalLeaf;return{leaf,height,mobile,width};};
  const anchor=()=>pageMap[current]??start;
  function report(index){
-  current=Math.max(0,Math.min(pageMap.length-1,index));host.dataset.page=String(current);host.dataset.count=String(pageMap.length);
-  const meta=pageMap[current];if(meta)onChange({...meta,index:current,count:pageMap.length});
+  current=Math.max(0,Math.min(pageMap.length-1,index));host.dataset.page=String(current);host.dataset.count=String(pageMap.length);host.dataset.cover=String(Boolean(pageMap[current]?.cover));
+  const meta=pageMap[current];if(meta){const readingCount=pageMap.filter(p=>!p.art).length,readingIndex=pageMap.slice(0,current+1).filter(p=>!p.art).length+(meta.art?1:0);onChange({...meta,index:current,count:pageMap.length,readingIndex,readingCount});}
  }
  function makeLeaf(kind,meta){
   const page=e('article',null,{class:'physical-leaf '+kind,'data-scene-index':String(meta.scene),'data-part':String(meta.part)});pageMap.push(meta);leafs.push(page);return page;
@@ -40,20 +40,31 @@ export function physicalBook({title,subtitle,lang,chapters,story=null,coverImage
   if(coverImage&&!ending)p.append(e('img',null,{src:coverImage,alt:'',class:'cover-art'}));
   p.append(e('div','◆ ─ ❖ ─ ◆',{class:'cover-mark','aria-hidden':'true'}));return p;
  }
- function paginate(chapter,scene,probe){
-  if(leafs.length%2===0)makeLeaf('physical-blank',{scene,part:-2}).append(e('span','❖',{'aria-hidden':'true'}));
-  const art=makeLeaf('physical-art',{scene,part:-1});
-  if(chapter.image){art.append(e('img',null,{src:chapter.image,alt:chapter.title}),e('p',chapter.imageCaption??'',{class:'physical-caption'}));}
-  else art.append(e('div','❖',{class:'decorative-lotus','aria-hidden':'true'}),e('h3',chapter.title),e('small',lang==='si'?'අලංකාර පිටුව · ඓතිහාසික සාක්ෂියක් නොවේ':'Decorative plate · not historical evidence'));
+ // The visual is decorative and must remain explicitly labelled. Every real
+ // desktop reading spread has an illustration on the left and exact text on
+ // the right; portrait uses the same visual above its measured text.
+ function makeIllustration(chapter,mobile=false){
+  const visual=e('figure',null,{class:mobile?'physical-mobile-illustration':'physical-illustration'});
+  if(chapter.image)visual.append(e('img',null,{src:chapter.image,alt:chapter.title,draggable:'false'}),e('figcaption',chapter.imageCaption??'',{class:'physical-caption'}));
+  else visual.append(e('div','❖',{class:'decorative-lotus','aria-hidden':'true'}),e('strong',title,{class:'physical-decorative-title'}),e('figcaption',lang==='si'?'අලංකාර පිටුව · කතා දර්ශනයක් හෝ ඓතිහාසික සාක්ෂියක් නොවේ':'Decorative plate · not a story illustration or historical evidence',{class:'physical-caption'}));
+  return visual;
+ }
+ function paginate(chapter,scene,probe,mobile){
   let part=0;
   for(const [blockIndex,block] of chapter.blocks.entries()){
    const kind=block.kind??'puskola-paragraph',prefix=block.label??chapter.title;
-   probe.replaceChildren(e('header',prefix,{class:'physical-kicker'}),e('div',null,{class:'physical-content '+kind}));
-   const measure=probe.lastChild;
+   const measure=e('div',null,{class:'physical-content '+kind});
+   probe.replaceChildren(...(mobile?[makeIllustration(chapter,true)]:[]),e('header',prefix,{class:'physical-kicker'}),measure);
    const fit=txt=>{measure.textContent=txt;return probe.scrollHeight<=probe.clientHeight;};
    for(const piece of splitMeasuredText(block.text,fit,lang)){
+    // showCover:true pairs [1,2], [3,4], ... . The artwork carries
+    // the same logical part anchor as its right-hand text, not new data.
+    if(!mobile){
+     const art=makeLeaf('physical-art',{scene,part,art:true});
+     art.append(makeIllustration(chapter),e('h3',chapter.title));
+    }
     const page=makeLeaf('physical-text',{scene,part:part++});page.dataset.block=String(blockIndex);
-    page.append(e('header',prefix,{class:'physical-kicker'}),e('div',piece,{class:'physical-content '+kind,lang:block.lang??lang}),e('footer',String(leafs.length-1),{class:'physical-folio','aria-hidden':'true'}));
+    page.append(...(mobile?[makeIllustration(chapter,true)]:[]),e('header',prefix,{class:'physical-kicker'}),e('div',piece,{class:'physical-content '+kind,lang:block.lang??lang}),e('footer',String(pageMap.filter(p=>!p.art).length),{class:'physical-folio','aria-hidden':'true'}));
    }
   }
  }
@@ -72,11 +83,13 @@ export function physicalBook({title,subtitle,lang,chapters,story=null,coverImage
   host.replaceChildren();leafs=[];pageMap=[];
   host.dataset.orientation=m.mobile?'portrait':'landscape';host.style.setProperty('--leaf-width',m.leaf+'px');host.style.setProperty('--leaf-height',m.height+'px');
   const probe=e('article',null,{class:'physical-leaf physical-text physical-probe','aria-hidden':'true'});host.append(probe);
-  cover();chapters.forEach((chapter,i)=>paginate(chapter,i,probe));cover(true);probe.remove();
+  cover();chapters.forEach((chapter,i)=>paginate(chapter,i,probe,m.mobile));cover(true);probe.remove();
   const locate=pageMap.findIndex(p=>p.scene===at.scene&&p.part===at.part&&Boolean(p.cover)===Boolean(at.cover));
   const sceneFallback=pageMap.findIndex(p=>p.scene===at.scene&&p.part>=0&&!p.cover);
   current=locate>=0?locate:sceneFallback>=0?sceneFallback:0;
-  stage=e('div',null,{class:'physical-book-stage'});host.append(stage);
+  const board=e('div',null,{class:'puskola-kamba','aria-hidden':'true'});
+  board.append(e('span',null,{class:'puskola-sidu'}),e('span',null,{class:'puskola-kamba-inlay'}),e('span',null,{class:'puskola-sidu'}));
+  stage=e('div',null,{class:'physical-book-stage'});host.append(board,stage);
   if(fallback){host.dataset.engine='static';showFallback(current);return;}
   try{
    engine=new PageFlip(stage,{width:m.leaf,height:m.height,size:'fixed',startPage:current,showCover:true,useMouseEvents:true,usePortrait:true,mobileScrollSupport:true,maxShadowOpacity:.45,drawShadow:true,showPageCorners:true,disableFlipByClick:true,flippingTime:650,autoSize:false});
@@ -85,8 +98,12 @@ export function physicalBook({title,subtitle,lang,chapters,story=null,coverImage
  }
  function go(index){if(index<0||index>=pageMap.length)return;if(engine)engine.turnToPage(index);else showFallback(index);}
  function turn(delta){if(!pageMap.length)return;if(engine){if(delta>0)engine.flipNext('bottom');else engine.flipPrev('bottom');}else{let next=current+delta;if(!metrics().mobile&&current!==0&&current!==pageMap.length-1)next=current+delta*2;go(Math.max(0,Math.min(pageMap.length-1,next)));}}
- function goScene(scene){const index=pageMap.findIndex(p=>p.scene===scene&&p.part===-1);if(index>=0)go(index);}
+ function goScene(scene){const index=pageMap.findIndex(p=>p.scene===scene&&p.part===0&&!p.cover);if(index>=0)go(index);}
  function schedule(){cancelAnimationFrame(frame);frame=requestAnimationFrame(rebuild);}
+ let touchStart=null;
+ host.addEventListener('touchstart',ev=>{if(!engine&&ev.touches.length===1)touchStart={x:ev.touches[0].clientX,y:ev.touches[0].clientY};},{passive:true});
+ host.addEventListener('touchend',ev=>{if(!touchStart)return;const t=ev.changedTouches[0],dx=t.clientX-touchStart.x,dy=t.clientY-touchStart.y;touchStart=null;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.5)turn(dx<0?1:-1);},{passive:true});
+ host.addEventListener('touchcancel',()=>{touchStart=null;},{passive:true});
  host.addEventListener('keydown',ev=>{if(ev.key==='ArrowLeft'||ev.key==='ArrowRight'){ev.preventDefault();turn(ev.key==='ArrowLeft'?-1:1);}});
  function mount(){if(disposed)return;ro=new ResizeObserver(schedule);ro.observe(host);motion.addEventListener('change',schedule);window.addEventListener('resize',schedule);document.fonts.ready.then(schedule);schedule();}
  function dispose(){disposed=true;cancelAnimationFrame(frame);ro?.disconnect();motion.removeEventListener('change',schedule);window.removeEventListener('resize',schedule);engine?.destroy();engine=null;}

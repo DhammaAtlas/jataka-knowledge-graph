@@ -177,7 +177,7 @@ function reader(){
  for(const [delta,label,k]of [[-.1,'A−','fontDown'],[.1,'A+','fontUp']])controls.append(click(label,()=>{
   font=Math.max(.9,Math.min(1.6,font+delta));safeSet('font',String(font));decorate();panel.querySelector('.puskola-book,.summary-book')?.relayout?.();
  },{'aria-label':t(k)}));
- heading.append(names,controls);controls.append(toggle);
+ heading.append(names);controls.classList.add('reader-nav-actions');controls.append(toggle);
  const section=E('div',null,{class:'reading'});
  const cite=E('blockquote',story.verse.text,{lang:'pi-Latn'});cite.append(E('br'),E('small',story.verse.ref));
  if(hasFamilyReader(story)){
@@ -210,7 +210,7 @@ function reader(){
  const back=click(si?'← පුස්තකාලයට':'← Back to library',closeReader,{'data-reader-back':'true'});
  const prev=neighbors.previous?linkFor(neighbors.previous,si?'← පෙර ජාතකය':'← Previous book'):click(si?'← පෙර ජාතකය':'← Previous book',()=>{}, {disabled:''});
  const next=neighbors.next?linkFor(neighbors.next,si?'මීළඟ ජාතකය →':'Next book →'):click(si?'මීළඟ ජාතකය →':'Next book →',()=>{}, {disabled:''});
- prev.dataset.readerPrev='true';next.dataset.readerNext='true';bookNav.append(back,prev,next,click(si?'English':'සිංහල',()=>$('#lang').click(),{'data-reader-lang':'true'}));
+ prev.dataset.readerPrev='true';next.dataset.readerNext='true';bookNav.append(back,prev,next,click(si?'English':'සිංහල',()=>$('#lang').click(),{'data-reader-lang':'true'}),controls,click(si?'දිවා / රාත්‍රී':'Day / night',()=>$('#mode').click(),{'data-reader-theme':'true'}));
  panel.replaceChildren(bookNav,heading,lanes,adj);
  if(bookIndex[story.id]){
   const mount=E('div',null,{class:'book-mount'});panel.insertBefore(mount,lanes);
@@ -222,7 +222,7 @@ function reader(){
    pendingBooks.get(story.id).then(drawBook).catch(()=>{if(mount.isConnected)mount.textContent=lang==='si'?'පොත ලබාගත නොහැක.':'Book unavailable; open the linked source.';});
   }
  }else{
-  const summary=E('section',null,{class:'summary-book'}),caption=E('p',t('summaryNote'),{class:'quiet',role:'note'}),pages=physicalBook({story,title:s(story.title),subtitle:t('pilotSummary'),lang,chapters:[{title:t('pilotSummary'),blocks:[{text:s(story.familyExcerpt??story.summaries),label:t('pilotSummary')},{text:story.verse.text,label:t('verse'),lang:'pi-Latn'}]}],start:{scene:Number(safeGet(story.id+':summary-scene','-1')),part:Number(safeGet(story.id+':summary-part','0'))},onChange:page=>{safeSet(story.id+':summary-scene',String(page.scene));safeSet(story.id+':summary-part',String(page.part));counter.textContent=(si?'පිටුව ':'Page ')+(page.index+1)+' / '+page.count;prevPage.disabled=page.index===0;nextPage.disabled=page.index===page.count-1;}});
+  const summary=E('section',null,{class:'summary-book'}),caption=E('p',t('summaryNote'),{class:'quiet',role:'note'}),pages=physicalBook({story,title:s(story.title),subtitle:t('pilotSummary'),lang,chapters:[{title:t('pilotSummary'),blocks:[{text:s(story.familyExcerpt??story.summaries),label:t('pilotSummary')},{text:story.verse.text,label:t('verse'),lang:'pi-Latn'}]}],start:{scene:Number(safeGet(story.id+':summary-scene','-1')),part:Number(safeGet(story.id+':summary-part','0'))},onChange:page=>{safeSet(story.id+':summary-scene',String(page.scene));safeSet(story.id+':summary-part',String(page.part));counter.textContent=(si?'පිටුව ':'Page ')+(page.readingIndex??page.index+1)+' / '+(page.readingCount??page.count);prevPage.disabled=page.index===0;nextPage.disabled=page.index===page.count-1;}});
   const counter=E('span',null,{'aria-live':'polite'}),prevPage=click(si?'← පෙර පිටුව':'← Previous page',()=>pages.turn(-1)),nextPage=click(si?'ඊළඟ පිටුව →':'Next page →',()=>pages.turn(1)),controls=E('div',null,{class:'puskola-footer'});
   controls.append(prevPage,counter,nextPage);summary.append(caption,pages.host,controls);summary.dispose=pages.dispose;summary.relayout=pages.relayout;panel.insertBefore(summary,lanes);requestAnimationFrame(pages.mount);
  }
