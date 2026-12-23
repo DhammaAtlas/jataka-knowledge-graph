@@ -1,0 +1,5 @@
+# JA12 existing-story source audit (metadata only)
+
+Private visual triage completed on 23 December 2026 from the existing pinned 1928 Sinhala PDF/OCR witness. Public metadata records 296 bounded rows at PDF 102:31–109:36; next heading 110:2. 214 provisional lexical-support rows, 72 uncertain narrative rows, 8 nonnarrative rows and 2 edition boundaries. All 286 narrative rows require final specialist review. 29 unaccepted proposals on 29 rows, including any title-boundary proposals. **Zero certified rows.** No transcription text, proposals or scans published. See [row ledger](../packs/source-reviews/ja12-row-ledger.json).
+
+The existing pinned sources match 34 bounded English commentary paragraphs, 4 exact Pāli verse IDs and 5 classified nonverse IDs; catalogue number 016. Current existing actor paragraph pins are retained, not new relationships. This is not a full reader, a source-content release, proof of historic identities or a change to OCR uncertainty. Further specialist adjudication and reuse-rights review are required. No new story, UI or queue changes.
