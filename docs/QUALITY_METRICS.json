@@ -35,78 +35,81 @@
   },
   "ui_release": {
     "status": "verified_main_and_both_hosts",
-    "scope": "Living Sri Lankan hardcover, in-place native page curl, compact cosmos and upright shelf",
-    "commit": "dbf5fb7548e745ec54c9ac05512664042a00977e",
-    "tree": "4faf1d65888dc3c1167368b887bd936893825ead",
-    "pr": 16,
-    "feature_ci": 51297510579,
-    "pr_ci": 51297520083,
-    "main_ci": 51298002421,
-    "pages_ci": 51298001857,
-    "tests_passed": 100,
-    "native_suites_passed": 5,
-    "native_cover_drag": {
-      "1440": "animated",
-      "390": "animated"
-    },
-    "viewport_theme_locale_combinations": 8,
-    "reader_contrast_min": {
-      "day": 16.804,
-      "night": 13.4286
-    },
-    "correction_modal_contrast_min": {
-      "day": 15.8475,
-      "night": 13.4286
-    },
-    "upright_books_per_smoke_combination": 57,
-    "shelf_rail_min_contrast": 6.14549,
-    "universe_min_contrast": 9.48636,
-    "horizontal_overflow": false,
-    "pages_verified_urls": 43,
-    "pages_exact_urls": 43,
-    "site_version": 44,
-    "site_version_id": "appgprj_6b28e49e6fec8191976c976419363f86~appgver_da305b2f32788191900f7e601c2aa9da",
-    "site_source": "1556df887626e90e9e6b8f978adf03e487e77988",
-    "site_deployment": "appgdep_6b2b98550040819199a39ceff6de671d",
-    "deployed_at": "2026-12-23T09:46:09.304542Z",
-    "site_verified_urls": 43,
-    "site_exact_urls": 41,
+    "scope": "Six additional source-grounded editorial story illustrations in the living hardcover and summary-only reader",
+    "commit": "7cce58e9bff4a957fc04630aadde7cfa0a426800",
+    "tree": "d0f2147e5d7913282adf4f10cf0a94715020c6d9",
+    "pr": 17,
+    "feature_ci": 51308752343,
+    "pr_ci": 51308762047,
+    "main_ci": 51309373720,
+    "pages_ci": 51309373621,
+    "tests_passed": 108,
+    "native_suites_passed": 6,
+    "native_artwork_cases": 24,
+    "illustrated_new_stories": [
+      "ja1",
+      "ja3",
+      "ja4",
+      "ja5",
+      "ja6",
+      "ja7"
+    ],
+    "artwork_registry_entries": 12,
+    "new_art_released": 6,
+    "new_archival_alternatives_released": 2,
+    "new_art_bytes": 993226,
+    "archival_bytes": 22708,
+    "pages_verified_urls": 53,
+    "pages_exact_urls": 53,
+    "site_version": 45,
+    "site_version_id": "appgprj_6b28e49e6fec8191976c976419363f86~appgver_382302788cec8191a567ce2385972deb",
+    "site_source": "a4ec10feeaf05087f09e262cfc7402eb3d761cd9",
+    "site_deployment": "appgdep_6b2ba6786dd08191998da8c72de299bb",
+    "deployed_at": "2026-12-23T10:46:28.393198Z",
+    "site_verified_urls": 53,
+    "site_exact_urls": 51,
     "site_html_hosting_script_normalizations": 2,
-    "site_archive_sha256": "7488cbd96ce8f29a8314ecc6bd8f8d216d19b109868bd258ba67f091c796add0",
-    "site_archive_storage_sha256": "f4ab67fe26f954f67e44b07a248d978556e41f4b11331de53a0ccd1aad9980c7",
-    "static_asset_manifest_sha256": "de3d5e1a34edda8fb2296d48f8288340331499f0321934ffe4f2e1b0ca10630e",
+    "site_archive_sha256": "d6f5677ba3d9870f3196ba63eeb59490164e0cfef9ad1a40ca68388e58aadd56",
+    "site_archive_storage_sha256": "d4f26fb0c8273f278a90cde1f50bd1cd346ae99aacef8de7d1b3a19f415f4f52",
+    "static_asset_manifest_sha256": "0417e20dbe4ab27a6e8e703a4e79deabee2d05baa414cfcadc197881d7576878",
+    "live_route_report_sha256": "c451d2dfad579be26fc5c7d1cb78d0f8948921871656bcb6261dbff0caf4be91",
     "verification_report_sha256": "af2babb1fb8aaf43136959f8dfd0d661d72261286d2959b8a7309dfed47a79d0",
+    "illustration_index_sha256": "03f1b77bb6c4a20e56b1a7f4173230c86d792b457361e4bdc6e89e4cad8f7c37",
     "source_data_changed": false,
     "ocr_uncertainty_changed": false,
-    "new_art_released": 0,
     "indexed": 30,
     "queued": 520,
     "provisional_full_readers": 1,
     "fully_certified_full_books": 0,
     "summary_only": 29,
-    "live_story_artwork": 1,
+    "live_story_artwork": 7,
+    "remaining_story_art_gaps": 23,
     "live_browser": {
-      "site": "ChatGPT Site v44",
+      "site": "ChatGPT Site v45",
       "viewport": [
         1363,
         936
       ],
+      "story": "ja6",
       "language": "si",
-      "theme": "night",
-      "story": "ja28",
-      "engine": "stpageflip",
-      "gesture": "accepted",
-      "turn": "animated",
-      "opened_page": 1,
-      "illustrated_spread": true,
-      "exact_pali_receipt": "ja28:1.1",
-      "modern_summary_separate": true,
-      "reader_hidden_while_previewing": true,
-      "full_reader_opens": true,
-      "ocr_uncertain_lines_preserved": 4,
-      "horizontal_overflow": false,
-      "webgl": "managed browser used supported 2D fallback; exact native CI passed true 3D"
-    }
+      "actual_next_page": 2,
+      "image_visible": true,
+      "image_size": [
+        960,
+        640
+      ],
+      "image_path": "./illustrations/ja6/ja6-brothers-reunited-mural.webp",
+      "localized_art_disclosure": true,
+      "exact_commentary_paragraphs": [
+        19,
+        20
+      ],
+      "source_link": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja6.html",
+      "historical_evidence_claim": false,
+      "full_text_reader": false,
+      "horizontal_overflow": false
+    },
+    "native_checks": "24 actual illustration cases across six stories at 1440px/390px in si/en, hero and reader, visible settled page, exact same-story asset/source, summary-only, uncovered JA8 no unrelated image. All five baseline suites retained."
   },
   "staged_roadmap": {
     "new_story_ingestion_paused": true,
@@ -130,7 +133,7 @@
         "status": "separate_candidate_pending_release"
       }
     ],
-    "next_stage": "artwork_registry_integration_then_puskola_ui_run_4",
+    "next_stage": "next_independent_artwork_batch_then_puskola_ui_run_4",
     "scheduled_interval_minutes": 30,
     "scheduled_minutes": [
       15,
@@ -166,6 +169,16 @@
       "status": "verified_release",
       "commit": "dbf5fb7548e745ec54c9ac05512664042a00977e",
       "site_version": 44
+    },
+    "editorial_artwork": {
+      "status": "verified_release",
+      "commit": "7cce58e9bff4a957fc04630aadde7cfa0a426800",
+      "site_version": 45,
+      "live_story_artwork": 7,
+      "next_candidate": [
+        "ja8",
+        "ja9"
+      ]
     }
   },
   "source_review_preparation": {
@@ -648,6 +661,81 @@
       },
       "source_data_changed": false,
       "ocr_uncertainty_changed": false
+    },
+    {
+      "status": "verified_main_and_both_hosts",
+      "scope": "Living Sri Lankan hardcover, in-place native page curl, compact cosmos and upright shelf",
+      "commit": "dbf5fb7548e745ec54c9ac05512664042a00977e",
+      "tree": "4faf1d65888dc3c1167368b887bd936893825ead",
+      "pr": 16,
+      "feature_ci": 51297510579,
+      "pr_ci": 51297520083,
+      "main_ci": 51298002421,
+      "pages_ci": 51298001857,
+      "tests_passed": 100,
+      "native_suites_passed": 5,
+      "native_cover_drag": {
+        "1440": "animated",
+        "390": "animated"
+      },
+      "viewport_theme_locale_combinations": 8,
+      "reader_contrast_min": {
+        "day": 16.804,
+        "night": 13.4286
+      },
+      "correction_modal_contrast_min": {
+        "day": 15.8475,
+        "night": 13.4286
+      },
+      "upright_books_per_smoke_combination": 57,
+      "shelf_rail_min_contrast": 6.14549,
+      "universe_min_contrast": 9.48636,
+      "horizontal_overflow": false,
+      "pages_verified_urls": 43,
+      "pages_exact_urls": 43,
+      "site_version": 44,
+      "site_version_id": "appgprj_6b28e49e6fec8191976c976419363f86~appgver_da305b2f32788191900f7e601c2aa9da",
+      "site_source": "1556df887626e90e9e6b8f978adf03e487e77988",
+      "site_deployment": "appgdep_6b2b98550040819199a39ceff6de671d",
+      "deployed_at": "2026-12-23T09:46:09.304542Z",
+      "site_verified_urls": 43,
+      "site_exact_urls": 41,
+      "site_html_hosting_script_normalizations": 2,
+      "site_archive_sha256": "7488cbd96ce8f29a8314ecc6bd8f8d216d19b109868bd258ba67f091c796add0",
+      "site_archive_storage_sha256": "f4ab67fe26f954f67e44b07a248d978556e41f4b11331de53a0ccd1aad9980c7",
+      "static_asset_manifest_sha256": "de3d5e1a34edda8fb2296d48f8288340331499f0321934ffe4f2e1b0ca10630e",
+      "verification_report_sha256": "af2babb1fb8aaf43136959f8dfd0d661d72261286d2959b8a7309dfed47a79d0",
+      "source_data_changed": false,
+      "ocr_uncertainty_changed": false,
+      "new_art_released": 0,
+      "indexed": 30,
+      "queued": 520,
+      "provisional_full_readers": 1,
+      "fully_certified_full_books": 0,
+      "summary_only": 29,
+      "live_story_artwork": 1,
+      "live_browser": {
+        "site": "ChatGPT Site v44",
+        "viewport": [
+          1363,
+          936
+        ],
+        "language": "si",
+        "theme": "night",
+        "story": "ja28",
+        "engine": "stpageflip",
+        "gesture": "accepted",
+        "turn": "animated",
+        "opened_page": 1,
+        "illustrated_spread": true,
+        "exact_pali_receipt": "ja28:1.1",
+        "modern_summary_separate": true,
+        "reader_hidden_while_previewing": true,
+        "full_reader_opens": true,
+        "ocr_uncertain_lines_preserved": 4,
+        "horizontal_overflow": false,
+        "webgl": "managed browser used supported 2D fallback; exact native CI passed true 3D"
+      }
     }
   ],
   "puskola_run_2": {
@@ -726,35 +814,30 @@
   },
   "artwork_readiness": {
     "indexed_stories": 30,
-    "story_specific_artwork_stories": 1,
+    "story_specific_artwork_stories": 7,
     "unique_existing_scene_art": 4,
     "existing_ja28_scenes": 6,
-    "summary_only_without_story_art": 29,
-    "new_assets_released": 0,
+    "summary_only_without_story_art": 23,
+    "new_assets_released": 8,
     "prepared_scene_sources": [
       "ja1",
       "ja3"
     ],
-    "generation_quota_expected_reset_utc": "2026-12-23T03:54:26Z",
     "illustration_is_not_source_evidence": true,
-    "optional_archival_plate_preparations_private": 2,
-    "new_scene_images_released": 0,
+    "optional_archival_plate_preparations_private": 0,
+    "new_scene_images_released": 6,
     "separate_registry_candidate": {
       "published": false,
-      "story_specific_artwork_stories_if_approved": 5,
-      "private_candidate_unit_tests_passed": 107,
-      "archival_plates_prepared": [
-        "ja1",
-        "ja3"
-      ],
+      "story_specific_artwork_stories_if_approved": 9,
       "original_story_specific_candidate": [
-        "ja1",
-        "ja3",
-        "ja4",
-        "ja5"
+        "ja8",
+        "ja9"
       ],
+      "private_candidate_unit_tests_passed": 109,
       "integration_required": true
-    }
+    },
+    "live_art_registry_entries": 12,
+    "archival_alternatives_released": 2
   },
   "private_source_qa_candidates": {
     "scope": "Quote-free audit summaries only; no private row text, new receipt or public source release. Zero certified transcription rows.",
@@ -1018,5 +1101,83 @@
       "horizontal_overflow": false,
       "webgl": "managed browser used supported 2D fallback; exact native CI passed true 3D"
     }
+  },
+  "editorial_artwork_release": {
+    "status": "verified_main_and_both_hosts",
+    "scope": "Six additional source-grounded editorial story illustrations in the living hardcover and summary-only reader",
+    "commit": "7cce58e9bff4a957fc04630aadde7cfa0a426800",
+    "tree": "d0f2147e5d7913282adf4f10cf0a94715020c6d9",
+    "pr": 17,
+    "feature_ci": 51308752343,
+    "pr_ci": 51308762047,
+    "main_ci": 51309373720,
+    "pages_ci": 51309373621,
+    "tests_passed": 108,
+    "native_suites_passed": 6,
+    "native_artwork_cases": 24,
+    "illustrated_new_stories": [
+      "ja1",
+      "ja3",
+      "ja4",
+      "ja5",
+      "ja6",
+      "ja7"
+    ],
+    "artwork_registry_entries": 12,
+    "new_art_released": 6,
+    "new_archival_alternatives_released": 2,
+    "new_art_bytes": 993226,
+    "archival_bytes": 22708,
+    "pages_verified_urls": 53,
+    "pages_exact_urls": 53,
+    "site_version": 45,
+    "site_version_id": "appgprj_6b28e49e6fec8191976c976419363f86~appgver_382302788cec8191a567ce2385972deb",
+    "site_source": "a4ec10feeaf05087f09e262cfc7402eb3d761cd9",
+    "site_deployment": "appgdep_6b2ba6786dd08191998da8c72de299bb",
+    "deployed_at": "2026-12-23T10:46:28.393198Z",
+    "site_verified_urls": 53,
+    "site_exact_urls": 51,
+    "site_html_hosting_script_normalizations": 2,
+    "site_archive_sha256": "d6f5677ba3d9870f3196ba63eeb59490164e0cfef9ad1a40ca68388e58aadd56",
+    "site_archive_storage_sha256": "d4f26fb0c8273f278a90cde1f50bd1cd346ae99aacef8de7d1b3a19f415f4f52",
+    "static_asset_manifest_sha256": "0417e20dbe4ab27a6e8e703a4e79deabee2d05baa414cfcadc197881d7576878",
+    "live_route_report_sha256": "c451d2dfad579be26fc5c7d1cb78d0f8948921871656bcb6261dbff0caf4be91",
+    "verification_report_sha256": "af2babb1fb8aaf43136959f8dfd0d661d72261286d2959b8a7309dfed47a79d0",
+    "illustration_index_sha256": "03f1b77bb6c4a20e56b1a7f4173230c86d792b457361e4bdc6e89e4cad8f7c37",
+    "source_data_changed": false,
+    "ocr_uncertainty_changed": false,
+    "indexed": 30,
+    "queued": 520,
+    "provisional_full_readers": 1,
+    "fully_certified_full_books": 0,
+    "summary_only": 29,
+    "live_story_artwork": 7,
+    "remaining_story_art_gaps": 23,
+    "live_browser": {
+      "site": "ChatGPT Site v45",
+      "viewport": [
+        1363,
+        936
+      ],
+      "story": "ja6",
+      "language": "si",
+      "actual_next_page": 2,
+      "image_visible": true,
+      "image_size": [
+        960,
+        640
+      ],
+      "image_path": "./illustrations/ja6/ja6-brothers-reunited-mural.webp",
+      "localized_art_disclosure": true,
+      "exact_commentary_paragraphs": [
+        19,
+        20
+      ],
+      "source_link": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja6.html",
+      "historical_evidence_claim": false,
+      "full_text_reader": false,
+      "horizontal_overflow": false
+    },
+    "native_checks": "24 actual illustration cases across six stories at 1440px/390px in si/en, hero and reader, visible settled page, exact same-story asset/source, summary-only, uncovered JA8 no unrelated image. All five baseline suites retained."
   }
 }

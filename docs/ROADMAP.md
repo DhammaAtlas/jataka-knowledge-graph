@@ -91,3 +91,5 @@ Current verified Run 3 UI release: [9c2e942](https://github.com/DhammaAtlas/jata
 ## Current status (23 December 2026, living hardcover verified)
 **Latest verified living-book release (23 December 2026):** [dbf5fb7](https://github.com/DhammaAtlas/jataka-knowledge-graph/commit/dbf5fb7548e745ec54c9ac05512664042a00977e) ([PR #16](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/16)), ChatGPT Site v44 and GitHub Pages. All 100 tests, strict source verifier, five native Chromium suites and feature/PR/main/Pages CI passed. Both hosts verified 43/43 URLs.
 - Next: rebase story-specific artwork registry on exact v44; test independent artwork release before promotion. Scholar reading desk and separate MCP PR #11 remain later gated tasks. Preserve regular :15/:45 stagger, no bulk ingestion while the existing book gate is open.
+
+**Verified editorial artwork v45:** seven of 30 indexed stories now have their own source-grounded editorial artwork. Next JA8/JA9 independently tested candidate, further source QA, scholar desk and separate MCP; no bulk intake or source-certification changes.
