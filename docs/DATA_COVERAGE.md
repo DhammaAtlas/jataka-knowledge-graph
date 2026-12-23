@@ -25,14 +25,15 @@
 | Original JA28 Sinhala lines visually compared | 75/75 |
 | Released source preparation awaiting proofreading | JA1 + JA3: 407 Sinhala OCR rows, 52 English paragraphs, 8 canonical Pāli lines |
 | Released source-audit batch coverage (not reader-ready) | JA4 + JA5 + JA6: 588 further Sinhala OCR rows, 87 English paragraphs, 12 canonical Pāli lines, 15 nonverse keys |
-| Cumulative visual audit coverage across eight audited stories | 1,166 rows: 304 provisional, 811 uncertain, 37 non-narrative, 14 edition boundaries; 0 certified transcription rows |
-| Cumulative exact witness checks across five audited stories | 139 English paragraphs, 20 canonical Pāli lines, 26 nonverse keys |
+| Cumulative visual audit coverage across nine audited stories | 1,248 rows: 304 prior provisional lexical-support, 883 pending/uncertain, 45 non-narrative, 16 edition boundaries; 0 certified transcription rows |
+| Cumulative exact witness checks across nine audited stories | 183 English paragraphs, 36 canonical Pāli verse IDs, 52 nonverse IDs |
 | JA4 visual triage (verified metadata release) | 314/314: 93 provisional, 209 uncertain, 10 nontext, 2 boundaries |
 | JA5 visual triage (verified metadata release) | 116/116: 25 provisional, 86 uncertain, 3 nontext, 2 boundaries |
 | JA6 visual triage (verified metadata release) | 158/158: 18 provisional, 136 uncertain, 2 nontext, 2 boundaries |
 | JA7 visual triage (verified audit) | 74/74: 19 provisional, 51 uncertain, 2 nontext, 2 boundaries |
 | JA8 visual triage (verified audit) | 27/27: 11 provisional, 13 uncertain, 1 nontext, 2 boundaries |
 | JA9 visual triage (verified audit) | 70/70: 24 provisional, 36 uncertain, 8 nontext, 2 boundaries |
+| JA10 visual triage (verified audit) | 82/82: 72 narrative pending (12 rows with 14 unaccepted proposed corrections), 8 nontext, 2 boundaries; 0 certified |
 | JA1 full visual row triage (not reader) | 310/310 inspected; 89 provisional, 210 uncertain, 9 nontext, 2 edition boundaries; 0 certified |
 | JA3 provisional visual comparison (audit, not reader) | 97/97 OCR rows inspected; 25 provisionally supported, 70 uncertain, 2 nontext; 0 certified transcription rows |
 
@@ -127,3 +128,13 @@ After every verified release, update the dashboard and per-story counts directly
 **Metadata v58:** JA12 four existing actor paragraph receipts now live, total pinned 138/142; artwork 29/30 unchanged. No OCR, full-book, queue, new story or traditional thread changes.
 
 **Art v59:** JA12 released; 30/30 indexed stories illustrated, 35 registry entries. No new text, story IDs, source receipts, OCR certification or queue advancement.
+
+## Verified JA10 source-quality audit (23 December 2026; metadata only)
+
+[PR #32](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/32), code `ca928caef2b942249d08f962697c59d48621be74`, tree `d4eea6ff8767d53ec5b3c961e47492a66e07a228`. Feature 51429203396/job158918707409, PR51429228861/job158917469871, main Verify51430762999/job158922798316 and Pages51430763257/job158922800024 passed; 130 local tests without skips and unchanged exact source report. Initial feature CI failed closed on the existing JA547 publisher witness; independent exact source verification passed and one unchanged retry succeeded. No gate weakening. No new ChatGPT Site deployment; Site v59 unchanged. Fresh both-host route recheck accounted for all 156 URLs: 78 Pages exact, 76 Site direct exact, root HTML normalized only for known hosting-script insertion, and the Site index canonical same-origin redirect to that exact normalized root. Completed 2026-12-23T20:46:59.864389Z, route evidence SHA-256 `9613325cd7a07a8046a96c01bc8fb160b88138544625c8435dcc82d2740564de`.
+
+JA10 USJ010 first complete quote-free row triage of the already pinned Sinhala OCR witness: 82 rows PDF98:16–100:14, next actual heading100:15; 72 narrative rows all pending, of which 12 contain 14 unaccepted candidate glyph/segmentation changes, and 60 need other manual review. Eight non-narrative rows and two boundary rows; 0 certified. Four exact Pāli verse segments and 11 nonverse IDs, 14 Chalmers paragraphs and four existing actor pins, and USJ catalogue row010 independently reverified. Ledger `970a8195c1e3d2b88de7ab6cfdf94bec5f6ff8a7770b84a576aa78f14afa3515`; no raw OCR/source text corrections or scans published, no source/graph/queue/reader/art changes. JA10 remains summary-only; JA28 four OCR flags remain unchanged.
+
+Cumulative nine summary-only audits: **1,248 inspected rows** (304 prior provisional lexical-support rows, 883 pending/uncertain including the 72 JA10 narrative rows, 45 non-narrative, 16 edition boundaries), 0 certified transcription rows. 183 English archive paragraphs, 36 canonical Pāli verse IDs, 52 nonverse IDs. No new story or complete reader; 30/30 indexed artwork remains distinct from source certification. Latest UI release remains v59.
+
+[JA10 audit and limitations](JA10_SOURCE_REVIEW.md).
