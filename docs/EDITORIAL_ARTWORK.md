@@ -14,9 +14,11 @@ remain unchanged.
 | JA5 | Rice valuation in court; symbolic rice/horse border | 11 |
 | JA6 | Pool guardian releases both brothers | 19–20 |
 | JA7 | King accepts his son, safe concluding scene | 9, 13 |
+| JA8 | King remembers his teacher beneath a white canopy; abridged account | 2 |
+| JA9 | King contemplates first grey hair in his palm | 5 |
 | JA28 | Existing illustrated care scene / full reader scenes | Existing pinned scenes |
 
-The six new 960×640 WebPs total 993,226 bytes, and the two archival
+The eight new 960×640 WebPs total 1,284,748 bytes, and the two archival
 storybook alternatives (JA1 and JA3) add 22,708 bytes. No artwork is
 reused for another story. The registry carries source URLs, archive
 SHA-256 and exact paragraph SHA-256, asset SHA-256, dimensions and byte
@@ -41,17 +43,19 @@ paragraph link. JA28's existing full-reader page/scene artwork is unchanged.
 Uncovered stories display the explicitly non-narrative decorative plate,
 never a different story's image. All 29 summary-only stories remain so.
 
-Verified live registry coverage: 7 of 30 indexed stories, with 23 original-art
-gaps still to fill. PR #17 and Site v45 passed all exact main, Pages and
-both-host verification gates. Six generated artworks and the archival alternatives
+Verified live Site v45 and GitHub Pages have 7/30 story-specific art, 23 gaps, and passed 108 tests, 24 native illustration cases and 53/53 URLs each. The next JA8/JA9 artwork is a separate unverified candidate, not a live claim.
+
+Candidate registry coverage: 9 of 30 indexed stories, with 21 original-art
+gaps still to fill; both public sites must be checked before claiming these
+new assets are released. Eight generated artworks and the archival alternatives
 are kept as an independent editorial layer for future expansion, not source
 ingestion.
 
-Validation: `npm test`, `npm run build` (which audits all 12 artwork
+Validation: `npm test`, `npm run build` (which audits all 14 artwork
 entries), exact source verifier, and `scripts/illustration-smoke.mjs` via
 native Chromium for desktop/mobile and English/Sinhala. The smoke requires
 real StPageFlip rendering, actual cover/page turns, matching story images,
 closed-cover ornament, exact bilingual alt/credit/source note, unchanged
-summary status, and decorative fallback for uncovered JA8. Existing tests
-are retained. The complete CI and live release checks passed for Site v45 (108 tests, 24
-native illustration cases, 53/53 URLs on both hosts).
+summary status, and decorative fallback for uncovered JA10. Existing tests
+are retained. No production claim is made until the complete CI and live
+release checks pass.

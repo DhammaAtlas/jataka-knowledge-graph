@@ -11,7 +11,7 @@ const ev=async expression=>{const r=await cmd('Runtime.evaluate',{expression,ret
 async function wait(p){for(let i=0;i<120;i++){try{if(await ev(p))return;}catch(e){if(!/Execution context was destroyed|Cannot find context with specified id|Inspected target navigated|Cannot read properties of null|Cannot access 'document'/.test(e.message))throw e;}await new Promise(r=>setTimeout(r,100));}throw Error('Timeout: '+p);}
 const errors=[];ws.addEventListener('message',e=>{const m=JSON.parse(e.data);if(m.method==='Runtime.exceptionThrown')errors.push(m.params.exceptionDetails.text);});
 await cmd('Runtime.enable');await cmd('Page.enable');const results=[];
-const ids=['ja1','ja3','ja4','ja5','ja6','ja7'];
+const ids=['ja1','ja3','ja4','ja5','ja6','ja7','ja8','ja9'];
 const selector=(s)=>JSON.stringify(s);
 async function inspect(host,story,lang,entry){
  const sel=selector(host);
@@ -62,8 +62,8 @@ try{
  // Uncovered story must never borrow a different story's art.
  await cmd('Page.navigate',{url:new URL('?lang=si&cosmos=2d',base).href});
  await wait("document.querySelector('#rail input[type=range]')&&document.querySelector('.living-book-host')?.dataset.engine==='stpageflip'");
- await ev("(()=>{const r=document.querySelector('#rail input[type=range]');r.value='8';r.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#rail .range button').click();})()");
- await wait("document.querySelector('.hero-book-cover')?.dataset.featuredStory==='ja8'&&document.querySelector('.living-book-host')?.dataset.engine==='stpageflip'");
+ await ev("(()=>{const r=document.querySelector('#rail input[type=range]');r.value='10';r.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#rail .range button').click();})()");
+ await wait("document.querySelector('.hero-book-cover')?.dataset.featuredStory==='ja10'&&document.querySelector('.living-book-host')?.dataset.engine==='stpageflip'");
  assert.ok(await ev("!document.querySelector('#featured .artwork-notes,.living-book-host figure[data-artwork-story]')&&document.querySelector('.living-book-host .decorative-lotus')"));
  await ev("document.querySelector('[data-hero-full-book]').click()");
  await wait("document.querySelector('#reader .summary-book .physical-book-host')?.dataset.engine==='stpageflip'");

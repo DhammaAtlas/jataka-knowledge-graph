@@ -775,6 +775,145 @@
           }
         }
       }
+    },
+    "ja8": {
+      "cover": "mural",
+      "entries": {
+        "mural": {
+          "kind": "ai_editorial_illustration",
+          "path": "illustrations/ja8/ja8-grateful-king-mural.webp",
+          "asset": {
+            "sha256": "bbc8a112ffc4cff52b6972c8449ff965442353881be06dfad93d512da5955dd6",
+            "bytes": 166804,
+            "width": 960,
+            "height": 640
+          },
+          "title": {
+            "si": "ගුරුවරයා සිහි කරන ගාමණී රජු",
+            "en": "King Gāmani remembers his teacher"
+          },
+          "alt": {
+            "si": "සුදු සේසතක් යට සිංහාසනයේ හිඳින ගාමණී රජු තම ගුරුවරයාගේ උපකාරය කෘතඥව සිහි කරයි. සහෝදරයෝ ඔහු වටා සිටිති.",
+            "en": "King Gāmani seated beneath the white royal canopy, gratefully remembering his teacher, with brothers around him."
+          },
+          "caption": {
+            "si": "අටුවාවේ කෙටි සටහන අනුව ගාමණී රජු තමන් ලැබූ රාජ සම්පත්තිය ගුරුවරයාගේ උපදෙස් නිසා ලැබූ බව කෘතඥව සිහි කරයි.",
+            "en": "In the abridged commentary, King Gāmani attributes his royal success to his teacher’s advice."
+          },
+          "label": {
+            "en": "AI illustration · not historical evidence",
+            "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+            "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+          },
+          "disclaimer": {
+            "en": "Modern editorial illustration of the commentary narrative; not an ancient image, historical evidence, or a facsimile of the Sinhala text. Visual details are artistic interpretation. A few figures symbolize the larger retinue; the teacher’s physical presence is not depicted.",
+            "si": "අටුවා කතාව පදනම් කරගත් නූතන චිත්‍රයකි. පුරාණ සිතුවමක්, ඓතිහාසික සාක්ෂියක් හෝ සිංහල පාඨයේ ඡායා පිටපතක් නොවේ. රූපමය විස්තර කලාත්මක අර්ථකථනයකි. සහෝදරයන් කිහිපදෙනෙකු මගින් විශාල පිරිවර සංකේතවත් කර ඇත; ගුරුවරයා එහි සිටින බව නිරූපණය නොකරයි."
+          },
+          "attribution": {
+            "origin": "Built-in OpenAI ImageGen, original editorial art, generated 2026-12-23 UTC; no source image copied",
+            "baseline_commit": "dbf5fb7548e745ec54c9ac05512664042a00977e",
+            "generated_png": {
+              "sha256": "592653538ef7d128a7c2c5f1e3efafde25e3824065f384531676ca2acb6b0118",
+              "bytes": 4048655,
+              "width": 1536,
+              "height": 1024
+            },
+            "optimization": "Pillow RGB, Lanczos 960x640, WebP quality 75 / method 6",
+            "prompt": "Use case: illustration-story. Original Jātaka Cosmos storybook illustration for JA8 Gāmaṇijātaka, based solely on Chalmers 1895 archived paragraph 2: young Prince Gāmani has become king, sits beneath the WHITE royal canopy, surrounded by his brothers as retinue, and gratefully contemplates that his success is owed to the Bodhisatta teacher's advice. Show exactly that moment: peaceful youthful adult king seated under an ivory white fringed canopy, open palm at his heart indicating quiet gratitude, a modest ceremonial retinue of his adult brothers, a small symbolic group suggesting the much larger retinue, arranged respectfully around the throne. Do not show the teacher physically in court, or invent a coronation scene; the teacher is only gratefully remembered. Original Sri Lankan Kandyan temple mural-inspired craftsmanship, stylized graceful natural gestures, flattened perspective, fine ochre linework, antique terracotta, muted jade and warm ivory mineral pigments, hand-painted textured surface, graceful floral liyawela border. Landscape 3:2, readable at 960px, clean simple composition, no text or watermark. Modern artistic interpretation of the short commentary entry, not a historical portrait or copied ancient fresco."
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja8.html",
+            "source_sha256": "bbe6a9cedd188f0d5dd5a3201c2eb5cbb27051d63a56d78a489be64b1cea72dd",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 2,
+                "sha256": "7e5c96a9fc1181e123d442dc35255cc0c6cab52e882646c89653e94433a7c582"
+              }
+            ],
+            "crosscheck": {
+              "kind": "existing_character_evidence",
+              "character_ids": [
+                "prince-gamani",
+                "bodhisatta-teacher"
+              ],
+              "paragraph": 2
+            }
+          }
+        }
+      }
+    },
+    "ja9": {
+      "cover": "mural",
+      "entries": {
+        "mural": {
+          "kind": "ai_editorial_illustration",
+          "path": "illustrations/ja9/ja9-first-grey-hair-mural.webp",
+          "asset": {
+            "sha256": "7c33c040a1c19e78d129f83e334c9aebf8fbab38881b16594db399a9bfb8d887",
+            "bytes": 124718,
+            "width": 960,
+            "height": 640
+          },
+          "title": {
+            "si": "පළමු පැසුණු කෙස් ගස",
+            "en": "The first grey hair"
+          },
+          "alt": {
+            "si": "මඛාදේව රජු අත්ල මත තැබූ පැසුණු කෙස් ගස දෙස සිතාබලමින් සිටී. කරණවෑමියා රන් අඬුවක් අතැතිව අසල සිටී.",
+            "en": "King Makhādeva contemplates the grey hair in his open palm, with the barber holding golden tweezers nearby."
+          },
+          "caption": {
+            "si": "අටුවාව අනුව කරණවෑමියා රජුගේ පළමු පැසුණු කෙස් ගස ගලවා අත්ල මත තැබූ විට රජු වයසට යාම ගැන සිතා පැවිදි වීමට තීරණය කරයි.",
+            "en": "In the commentary, the barber places the king’s first grey hair in his palm, prompting the king to reflect on ageing and resolve to renounce."
+          },
+          "label": {
+            "en": "AI illustration · not historical evidence",
+            "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+            "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+          },
+          "disclaimer": {
+            "en": "Modern editorial illustration of the commentary narrative; not an ancient image, historical evidence, or a facsimile of the Sinhala text. Visual details are artistic interpretation. The single grey hair is artistically enlarged for readability.",
+            "si": "අටුවා කතාව පදනම් කරගත් නූතන චිත්‍රයකි. පුරාණ සිතුවමක්, ඓතිහාසික සාක්ෂියක් හෝ සිංහල පාඨයේ ඡායා පිටපතක් නොවේ. රූපමය විස්තර කලාත්මක අර්ථකථනයකි. කතාවේ පැසුණු කෙස් ගස පැහැදිලිව පෙන්වීමට කලාත්මකව විශාල කොට ඇත."
+          },
+          "attribution": {
+            "origin": "Built-in OpenAI ImageGen, original editorial art, generated 2026-12-23 UTC; no source image copied",
+            "baseline_commit": "dbf5fb7548e745ec54c9ac05512664042a00977e",
+            "generated_png": {
+              "sha256": "7ec02b28554cfd0369d2069e2ad93d1e578d2127b797cb3305dfa4c68b9d5cb1",
+              "bytes": 3535125,
+              "width": 1536,
+              "height": 1024
+            },
+            "optimization": "Pillow RGB, Lanczos 960x640, WebP quality 75 / method 6",
+            "prompt": "Use case: illustration-story. Original Jātaka Cosmos family storybook art for JA9 Maghadevajātaka, King Makhādeva and the Grey Hair, grounded in Chalmers 1895 commentary archived paragraph 5. Show the exact quiet moment when the royal barber has laid the king’s single first grey hair into his open palm. A thoughtful adult king with black hair sits on a low ornate throne, looking down at the one slender curved silvery grey hair resting in his upturned palm; a respectful barber standing nearby holds small golden tweezers lowered away from the king. Visible emotional focus on contemplation of ageing and renunciation, no death figure, no fire, no other events imagined. Original Sri Lankan Kandyan temple mural-inspired craftsmanship, flat perspective, fine ochre outlines, hand-painted warm ivory, earth terracotta and muted bronze-jade mineral pigments, restrained royal architecture, delicately patterned liyawela floral frame. Landscape 3:2, clear simple readable composition at 960px, natural hands, no script or watermark. Artistic interpretation of the narrative, not historical evidence, no claim about costumes or actual sites, not reproduction of a real ancient mural."
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja9.html",
+            "source_sha256": "78171885dd47ef6d605c7c9d38245b2ec07359a58147b72be42e4925b043b8f9",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 5,
+                "sha256": "5ec67246a8061b486228f85105a2309f68e69a5921a1c937d66b6dfa81b3157e"
+              }
+            ],
+            "crosscheck": {
+              "kind": "existing_character_evidence",
+              "character_ids": [
+                "royal-barber"
+              ],
+              "paragraph": 5
+            }
+          }
+        }
+      }
     }
   }
 }
