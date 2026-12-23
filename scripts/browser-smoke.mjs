@@ -482,7 +482,7 @@ await wait("document.querySelector('#puskola-book')");
 await evalJS("document.querySelector('.shelf-toggle').click()");
 assert.equal(await evalJS("document.querySelectorAll('.heritage-shelf li').length"),50);
 assert.ok(await evalJS("document.querySelector('.heritage-shelf .shelf-pending').textContent.includes('Queued')"));
-await evalJS("document.querySelector('.shelf-controls input').value=10;document.querySelector('.shelf-controls input').dispatchEvent(new Event('change'))");
+await evalJS("document.querySelector('.shelf-controls input').value=550;document.querySelector('.shelf-controls input').dispatchEvent(new Event('change'))");
 assert.ok(await evalJS("document.querySelector('.heritage-shelf li:last-child').textContent.includes('550')"));
 await evalJS("document.querySelector('#query').value='550';document.querySelector('#query').dispatchEvent(new Event('input'))");
 assert.equal(await evalJS("document.querySelectorAll('.heritage-shelf li[data-status=queued]').length"),1);

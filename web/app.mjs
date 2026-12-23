@@ -1,3 +1,4 @@
+import {paramiNames,editorialParami,filterParami} from './parami-library.mjs';
 import {validateThreads,threadState} from './samsara-thread.mjs';
 import {mountCosmos,navigateFeatured} from './hero-constellation.mjs';
 import {physicalBook} from './physical-book.mjs';
@@ -18,7 +19,7 @@ let lang=initial==='si'||initial==='en'?initial:(safeGet('language')==='en'?'en'
 let dark=safeGet('color','dark')==='dark', font=Number(safeGet('font','1.05'));
 if(!Number.isFinite(font)||font<.9||font>1.6)font=1.05;
 let corpus, report, verified, selected=null, character=null, theme='', fullReading=null;
-let threads=[],threadId='',threadIndex=0;
+let threads=[],threadId='',threadIndex=0,threadPlayback=null;
 const books=new Map(); const pendingBooks=new Map();
 const familyWords={
  si:{note:'කියවීමට පෙර',partial:'පවුලේ අය සමඟ කියවීමට කෙටි කොටස',help:'මෙය කතාවේ කොටසක් පමණි. සම්පූර්ණ සාරාංශය නොවේ.',show:'සම්පූර්ණ සාරාංශය පෙන්වන්න',hide:'කෙටි කොටසට ආපසු යන්න',full:'සම්පූර්ණ සංස්කාරක සාරාංශය'},
@@ -29,7 +30,8 @@ const atlasStrings={
  en:{depth:'3D perspective',orbitControls:'Atlas view options',left:'Turn left',right:'Turn right',reset:'Reset view',sharedThemes:'Other stories with this theme',themeNote:'Themes are editorial reading suggestions, not links between character identities.',pinnedParagraph:'Checked commentary paragraph',excerptNote:'This is one selected stanza, not the complete Jātaka text.'},
 };
 let perspective=false,turn=0;
-let catalogueData=null,shelfPage=0,shelfOpen=false,lastShelfQuery='',viewMode=new URL(location.href).searchParams.get('view')==='cosmos'?'cosmos':'book';
+let catalogueData=null,shelfPage=0,shelfOpen=location.hash==='#library',shelfMode='shelf',parami='',lastShelfQuery='',viewMode=readView();
+function readView(){const v=new URL(location.href).searchParams.get('view');return ['cosmos','universe'].includes(v)?v:'book';}
 const museumWords={
  si:{museumTitle:'ජාතක කතා',virtues:'පාරමී ගවේෂකය',knowledge:'දත්ත ග්‍රාෆ්',familyMode:'පවුලේ මාදිලිය',searchShort:'සොයන්න',passed:'මූලාශ්‍ර විගණනය සමත්',segments:'පාලි පද',receipts:'මූලාශ්‍ර සටහන්',pins:'පිරික්සූ ඡේද සබැඳි',verifiedVerse:'පිරික්සූ ගාථාව',verifiedComment:'අටුවා සාක්ෂිය',crosswalk:'සංස්කරණ අංක සැසඳීම',pinned:'පිරික්සූ ඡේද',storyLevel:'කතා මට්ටමේ මූලාශ්‍රය',onlyPinned:'ඡේද සාක්ෂි ඇති කතා',animals:'සත්ත්ව චරිත',allCharacters:'සියලු චරිත',allLengths:'සියලු දිග',short:'කෙටි කියවීම',long:'දිග කියවීම',featuredCTA:'කතාව කියවන්න →',flat:'2D දසුන',zoom:'දසුන විශාලනය',viewOptions:'සිතියම් පාලන',stories:'කතා',characters:'චරිත',appearance:'අටුවාවේ පෙනී සිටීම',editorial:'සංස්කාරක තේමාව',related:'පොදු කියවීම් තේමාව',roleScope:'කතා රාමුව හෝ පෙරභව සම්බන්ධය වෙනම සත්‍යාපනය කර නැත.',identityScope:'මෙහි ඓතිහාසික අනන්‍යතාවක් තහවුරු නොකෙරේ.',sourceLane:'මූලාශ්‍ර තොරතුරු'},
  en:{museumTitle:'Jātaka stories',virtues:'Virtue Explorer',knowledge:'Knowledge Graph',familyMode:'Family Mode',searchShort:'Search',passed:'Source audit passed',segments:'Pāli lines',receipts:'source receipts',pins:'paragraph-pinned appearances',verifiedVerse:'Canonical verse verified',verifiedComment:'Commentary pinned',crosswalk:'Edition crosswalk',pinned:'Paragraph-pinned',storyLevel:'Story-level locator',onlyPinned:'Paragraph-pinned only',animals:'Animal characters',allCharacters:'All characters',allLengths:'All lengths',short:'Short read',long:'Longer read',featuredCTA:'Explore story →',flat:'2D accessible view',zoom:'Zoom graph',viewOptions:'Graph controls',stories:'Stories',characters:'Characters',appearance:'Commentary appearance',editorial:'Editorial theme',related:'Shared editorial theme',roleScope:'Present-life and past-life scope are not separately attested for this appearance.',identityScope:'This does not establish a historical identity.',sourceLane:'Source apparatus'},
@@ -48,7 +50,7 @@ function decorate(){
  document.documentElement.lang=lang;document.documentElement.dataset.color=dark?'dark':'light';document.documentElement.style.setProperty('--reading',font.toFixed(2)+'rem');
  for(const el of document.querySelectorAll('[data-text]'))el.textContent=t(el.dataset.text);
  $('#lang').textContent=lang==='si'?'English':'සිංහල';$('#lang').lang=lang==='si'?'en':'si';
- const view=$('#view-mode');view.textContent=viewMode==='cosmos'?(lang==='si'?'පොත':'Book'):(lang==='si'?'විශ්වය':'Cosmos');view.setAttribute('aria-pressed',String(viewMode==='cosmos'));
+ const view=$('#view-mode');view.textContent=viewMode==='universe'?(lang==='si'?'විශ්වයෙන් පිටවන්න':'Exit universe'):viewMode==='cosmos'?(lang==='si'?'පොත':'Book'):(lang==='si'?'විශ්වය':'Cosmos');view.setAttribute('aria-pressed',String(viewMode!=='book'));
  document.documentElement.dataset.view=viewMode;
  const si=lang==='si';
  $('#site-name').replaceChildren(si?'ජාතක කොස්මෝස්':'Jātaka Cosmos',E('small',si?'පන්සිය පනස් ජාතක කතා':'The 550 Jātaka tales'));
@@ -63,10 +65,11 @@ function decorate(){
 }
 function applyUrl(){
  fullReading=null;
- const url=new URL(location.href);viewMode=url.searchParams.get('view')==='cosmos'?'cosmos':'book';
+ const url=new URL(location.href);viewMode=readView();
  if(readLocator(url.searchParams.get('story'),corpus.stories)){
   selected=url.searchParams.get('story');character=null;
  }else {selected=null;character=null;}
+ if(viewMode==='universe'&&!threadId&&threads.length){threadId=threads[0].id;threadIndex=0;sky.stories=true;}
 }
 function select(id,focus=true){
  fullReading=null;
@@ -77,7 +80,7 @@ function select(id,focus=true){
  if(focus)focusReader();
 }
 function catalogue(){
- const all=corpus.stories, result=filterLibrary(findStories(all,$('#query').value,theme),verified,filters);
+ const all=corpus.stories, result=filterParami(filterLibrary(findStories(all,$('#query').value,theme),verified,filters),parami,x=>x);
  const regions=$('#status'), recent=readLocator(safeGet('recent'),all);
  const today=all[Math.floor(Date.now()/86400000)%all.length];
  regions.replaceChildren(...[[report.verified_stories,t('verified')],[report.exact_pali_segments,t('segments')],[report.source_receipts,t('receipts')],[report.paragraph_pinned_appearances,t('pins')]].map(([n,label])=>E('span',n+' '+label)),E('strong','✓ '+t('passed')));
@@ -100,23 +103,32 @@ function catalogue(){
 function drawShelf(all){
  const host=$('#heritage-catalogue'), si=lang==='si',query=$('#query').value.trim();
  if(lastShelfQuery!==query){shelfPage=0;lastShelfQuery=query;if(query)shelfOpen=true;}
- const slots=catalogueSlots(all,catalogueData),matching=searchCatalogueSlots(slots,query),maxPage=Math.max(0,Math.ceil(matching.length/50)-1);
+ const slots=catalogueSlots(all,catalogueData),matching=filterParami(searchCatalogueSlots(slots,query),parami),maxPage=Math.max(0,Math.ceil(matching.length/50)-1);
  shelfPage=Math.max(0,Math.min(maxPage,shelfPage));const page=matching.slice(shelfPage*50,shelfPage*50+50);
  const note=E('p',si?'ශ්‍රී ජයවර්ධනපුර විශ්වවිද්‍යාලයේ සහ විහාර නාමාවලියේ මාතෘකා වෙන වෙනම දක්වා ඇත. පිරික්සූ අනන්‍යතාව ඇති කතා පමණක් කියවිය හැකිය.':'University and temple catalogue titles are separate source witnesses. Queued titles do not establish a Pāli identity or a ready-to-read story.',{class:'quiet shelf-note'});
  const status=E('strong',all.length+' / 550 · '+(si?'කියවීමට පිරික්සූ':'indexed for reading')+' · '+(550-all.length)+' '+(si?'පෝලිමේ':'queued'));
  const toggle=click(shelfOpen?(si?'දර්ශකය වසන්න':'Close shelf'):(si?'අංක 550 දර්ශකය':'Open 550-title shelf'),()=>{shelfOpen=!shelfOpen;drawShelf(all);host.querySelector('.shelf-toggle').focus();},{class:'shelf-toggle','aria-expanded':String(shelfOpen)});
  const row=E('div',null,{class:'shelf-head'});row.append(status,toggle);host.replaceChildren(row,note);
+ const paramiBar=E('div',null,{class:'parami-filter','aria-label':si?'පාරමී කියවීම් පෙරහන්':'Pāramī reading filters'});
+ for(const [id,label] of [['',si?'සියලු කතා':'All stories'],...paramiNames.map(x=>[x.id,s(x)])]){
+   const count=id?filterParami(slots,id).length:slots.length;
+   const b=click(label+' · '+count,()=>{parami=id;shelfPage=0;shelfOpen=true;catalogue();host.querySelector('[data-parami="'+id+'"]')?.focus();},{'data-parami':id,'aria-pressed':String(parami===id)});paramiBar.append(b);
+ }
+ host.append(paramiBar,E('p',si?'පාරමී නාම කියවීම් මාර්ග පමණි. දැනට තිබෙන සංස්කාරක තේමාව හරියටම ගැළපෙන කතා පමණක් පෙන්වයි. මෙය පාරමී බව තහවුරු කිරීමක් නොවේ.':'Pāramī names are reading-navigation headings only. Only matching existing editorial themes are included, not canonical classifications or attestations of attainment.',{class:'quiet parami-note'}));
  if(!shelfOpen)return;
- const controls=E('div',null,{class:'shelf-controls'}),range=E('input',null,{type:'range',min:0,max:maxPage,value:shelfPage,'aria-label':si?'නාමාවලි අංක පරාසය':'Catalogue number range'});
+ const controls=E('div',null,{class:'shelf-controls'}),range=E('input',null,{type:'range',min:1,max:550,value:page[0]?.number??1,'aria-label':si?'නාමාවලි අංක පරාසය':'Catalogue number range'});
  const fmt=n=>String(n).padStart(3,'0'),pageLabel=p=>{const set=matching.slice(p*50,p*50+50);return set.length?fmt(set[0].number)+'–'+fmt(set.at(-1).number):'—';};
- const label=E('output',pageLabel(shelfPage));range.disabled=maxPage===0;
- range.oninput=()=>{label.textContent=pageLabel(Number(range.value));};
- range.onchange=()=>{shelfPage=Number(range.value);drawShelf(all);host.querySelector('input').focus();};
+ const label=E('output',pageLabel(shelfPage)+' / 550');range.disabled=maxPage===0;
+ const volumePage=n=>Math.floor(Math.max(0,matching.findLastIndex(x=>x.number<=n))/50);
+ range.setAttribute('aria-valuetext',pageLabel(shelfPage)+' / 550');
+ range.oninput=()=>{label.textContent=pageLabel(volumePage(Number(range.value)))+' / 550';};
+ range.onchange=()=>{shelfPage=volumePage(Number(range.value));drawShelf(all);host.querySelector('input').focus();};
  const nav=(delta)=>{shelfPage=Math.max(0,Math.min(maxPage,shelfPage+delta));drawShelf(all);};
  const prev=click('‹',()=>nav(-1),{'aria-label':si?'පෙර අංක පරාසය':'Previous number range'}),next=click('›',()=>nav(1),{'aria-label':si?'ඊළඟ අංක පරාසය':'Next number range'});prev.disabled=shelfPage===0;next.disabled=shelfPage===maxPage;
- controls.append(prev,range,label,next);
+ controls.append(prev,E('span','001'),range,E('span','550'),label,next);
+ for(const [mode,text]of [['shelf',si?'පුස්කොළ රාක්ක':'Puskola shelves'],['list',si?'ලැයිස්තු දසුන':'List view']])controls.append(click(text,()=>{shelfMode=mode;drawShelf(all);host.querySelector('[data-library-view="'+mode+'"]')?.focus();},{'data-library-view':mode,'aria-pressed':String(shelfMode===mode)}));
  if(query)controls.append(E('span',matching.length+' '+(si?'ගැළපීම්':'catalogue matches'),{role:'status'}));
- const grid=E('ol',null,{class:'heritage-shelf','aria-label':si?'නාමාවලි අංක':'Catalogue numbers',start:page[0]?.number??1});
+ const grid=E('ol',null,{class:'heritage-shelf','data-layout':shelfMode,'aria-label':si?'නාමාවලි අංක':'Catalogue numbers',start:page[0]?.number??1});
  const sourceLink=(label,url)=>E('a',label,{href:url,target:'_blank',rel:'noopener noreferrer'});
  function witness(label,title,record,hash){
   const div=E('div',null,{class:'shelf-witness'});div.append(E('strong',label),E('span',title|| (si?'මාතෘකාව සඳහන් නැත':'No title recorded')));
@@ -126,9 +138,12 @@ function drawShelf(all){
  for(const item of page){
   const m=item.metadata,li=E('li',null,{class:item.story?'shelf-ready':'shelf-pending','data-catalogue-number':String(item.number),'data-status':item.story?'indexed':'queued'}),n=fmt(item.number);
   const identity=coverIdentity(item,lang),tile=E('div',null,{class:'shelf-cover-identity'});
-  tile.append(E('small',identity.heading,{'data-cover-heading':''}),E('small',identity.number,{'data-cover-number':''}));
-  if(item.story){const title=linkFor(item.story,identity.title);title.setAttribute('data-cover-title','');tile.append(title);li.append(tile,E('small',item.story.id in bookIndex?(si?'මුල් පාඨය · අවසන් පිරික්සුම අවශ්‍යයි':'Full text · review pending'):(si?'සාරාංශය':'Summary')));}
+  tile.append(E('span',null,{class:'library-bundle','aria-hidden':'true'}),E('small',identity.heading,{'data-cover-heading':''}),E('small',identity.number,{'data-cover-number':''}));
+  if(item.story){const title=linkFor(item.story,identity.title);title.setAttribute('data-cover-title','');tile.append(title);li.append(tile,E('strong',si?'සත්‍යාපිතයි · කියවන්න →':'Indexed · Read →',{class:'indexed-label'}),E('small',item.story.id in bookIndex?(si?'මුල් පාඨය · අවසන් පිරික්සුම අවශ්‍යයි':'Full text · review pending'):(si?'සාරාංශය':'Summary')));}
   else{tile.append(E('strong',identity.title,{'data-cover-title':'',class:'shelf-title'}));li.append(tile,E('strong',si?'පෝලිමේ':'Queued',{class:'queue-label'}),E('span',si?'පාලි අනන්‍යතාව තහවුරු කර නැත':'Pāli identity not verified',{class:'quiet queue-scope'}));}
+  if(parami&&item.story){for(const match of editorialParami(item.story,parami)){
+    const evidence=E('details',null,{class:'parami-receipt'});evidence.append(E('summary',s(match.theme)+' · '+(si?'සංස්කාරක තේමාව':'Editorial theme')),E('p',(si?'වෙනම මූලාශ්‍ර සටහන්':'Separate source receipts')+' · '+match.ref),sourceLink(si?'පාලි ↗':'Pāli ↗',match.pali.url),sourceLink(si?'අටුවාව ↗':'Commentary ↗',match.commentary.url));li.append(evidence);
+  }}
   if(m){const witnesses=E('details',null,{class:'shelf-witnesses'});witnesses.append(E('summary',si?'නාමාවලි සාක්ෂි':'Catalogue witnesses'));
     const uni=witness(si?'විශ්වවිද්‍යාල නාමාවලිය':'University index',m.usj.label,m.usj,m.usj.sha256),temple=witness(si?'විහාර නාමාවලිය':'Temple index',m.sinhala_index.title,m.sinhala_index,m.sinhala_index.sha256);
     if(si)witnesses.append(temple,uni);else witnesses.append(uni,temple);
@@ -137,7 +152,7 @@ function drawShelf(all){
   }
   grid.append(li);
  }
- if(!page.length)grid.append(E('li',si?'ගැළපෙන නාමාවලි මාතෘකා නැත.':'No matching catalogue titles.'));
+ if(!page.length)grid.append(E('li',parami?(si?'ගැළපෙන සංස්කාරක තේමාව තවම නැත.':'No existing editorial theme mapping for this filter.'):(si?'ගැළපෙන නාමාවලි මාතෘකා නැත.':'No matching catalogue titles.'),{class:'library-empty'}));
  host.append(controls,grid);
 }
 function linkFor(story,caption){
@@ -352,6 +367,14 @@ function rail(featured){
  bar.append('001',range,'550',title,click(si?'තෝරන්න →':'Select →',()=>open(slots[Number(range.value)-1])));
  root.replaceChildren(bar,tray);paint();
 }
+function setUniverse(open,featured){
+ viewMode=open?'universe':'cosmos';
+ const url=new URL(location.href);url.searchParams.set('view',viewMode);url.hash='astrolabe';history.replaceState({},'',url);
+ if(open){sky.stories=true;if(!threadId){const match=threads.find(x=>x.stops.some(y=>y.story_id===featured.id))??threads[0];threadId=match?.id??'';threadIndex=Math.max(0,match?.stops.findIndex(y=>y.story_id===featured.id)??0);}}
+ decorate();drawSky(featured);
+ if(open){$('#astrolabe [data-thread-panel]').open=true;$('#astrolabe [data-universe-control]')?.focus({preventScroll:true});window.scrollTo(0,0);}
+ else $('#astrolabe').scrollIntoView({block:'start',behavior:'instant'});
+}
 function feature(){
  if(selected!==lastFeatureSelection){railNumber=null;featuredId=selected;lastFeatureSelection=selected;}
  const featured=readLocator(featuredId,corpus.stories)??readLocator('ja28',corpus.stories)??corpus.stories[0];
@@ -391,10 +414,8 @@ function feature(){
  nav.append(prev,E('small',identity.number,{class:'quiet','aria-live':'polite'}),next);
  info.append(E('p',(si?'පාලි ගාථාව':'Pāli verse')+' · '+featured.verse.text.split('\n')[0].replace(/^“/,'')+' …',{lang:'pi-Latn',class:'verse-sample'}));
  actions.append(progress,caption,click(si?'භව චාරිකාව →':'Saṃsāra thread →',()=>{
- const panel=$('[data-thread-panel]');panel.open=true;
  const match=threads.find(x=>x.stops.some(y=>y.story.id===featured.id));
- threadId=match?.id??'';threadIndex=match?match.stops.findIndex(y=>y.story.id===featured.id):0;drawSky(featured);$('[data-thread-panel]').open=true;
- $('[data-thread-select]').focus();
+ threadId=match?.id??'';threadIndex=match?match.stops.findIndex(y=>y.story.id===featured.id):0;setUniverse(true,featured);$('[data-thread-select]').focus();
  }),nav);rail(featured);
  info.append(actions);$('#featured').replaceChildren(row);
  const seen=new Map(corpus.stories.flatMap(x=>x.themes).map(x=>[x.id,x]));
@@ -403,8 +424,9 @@ function feature(){
  drawSky(featured);
 }
 function drawSky(featured){
+ if(threadPlayback){clearInterval(threadPlayback);threadPlayback=null;}
  skyDispose?.();skyDispose=null;
- const target=$('#astrolabe');target.setAttribute('aria-label',t('knowledge'));
+ const target=$('#astrolabe');target.setAttribute('aria-label',viewMode==='universe'?(lang==='si'?'සසර බැඳීම් · නාමාවලි විශ්වය':'Saṃsāra · catalogue universe'):t('knowledge'));
  const choice=featured, m=constellation(choice,corpus,sky);
  const nodes=m.nodes;const detail=E('div',null,{class:'sky-evidence','aria-live':'polite'});
  const graph=N('svg',{viewBox:'0 0 540 470',class:'sky-wheel','aria-label':t('knowledge'),role:'group'});
@@ -480,10 +502,10 @@ function drawSky(featured){
  }
  const modes=E('div',null,{class:'cosmos-view-controls','aria-label':si?'දසුන':'View',role:'group'});
  modes.append(modeBtn('3d',si?'ත්‍රිමාණ දසුන (3D)':'3D'),modeBtn('2d',si?'ද්විමාණ දසුන (2D)':'2D'),click(t('zoom'),()=>{sky.zoom=sky.zoom===1?(cosmosMode==='3d'?1.16:.76):1;redraw('[data-sky-control="zoom"]');},{'aria-pressed':String(sky.zoom!==1),'data-sky-control':'zoom'}));
- controls.append(keys,modes);
+ controls.append(keys,modes,click(viewMode==='universe'?(si?'← විශ්වයෙන් පිටවන්න':'← Exit universe'):(si?'පූර්ණ විශ්වය':'Full universe'),()=>setUniverse(viewMode!=='universe',featured),{'data-universe-control':'true'}));
  const three=E('div',null,{class:'cosmos-host','aria-label':si?'ත්‍රිමාණ කතා විශ්වය':'3D story constellation'});
  const tip=E('div',si?'කතාවක් තෝරා තරුව ඔබන්න':'Choose a star to open a story',{class:'cosmos-hover','aria-live':'off'});three.append(tip);
- const footer=E('details',null,{class:'cosmos-footer'});footer.append(E('summary',si?'කතාව තෝරන්න · සංකේත විස්තර':'Find a story · map legend'));
+ const footer=E('details',null,{class:'cosmos-footer'});footer.open=viewMode==='universe';footer.append(E('summary',si?'කතාව තෝරන්න · සංකේත විස්තර':'Find a story · map legend'));
  const legend=E('ul',null,{class:'sky-legend'});for(const [k,label] of [['commentary_appearance','appearance'],['editorial_theme','editorial'],['shared_editorial_theme','related']])legend.append(E('li',t(label),{class:k}));
  const fallback=E('details',null,{class:'sky-list'});fallback.append(E('summary',si?'යතුරුපුවරුවෙන් දත්ත සිතියම':'Keyboard-accessible map'));
  for(const n of nodes)fallback.append(click(s(n.name),()=>choose(n)));
@@ -494,8 +516,20 @@ function drawSky(featured){
  footer.append(picker,legend,note,fallback);
  if(cosmosMode==='2d')footer.append(click(t(sky.depth?'flat':'depth'),()=>{sky.depth=!sky.depth;drawSky(featured);target.querySelector('.cosmos-footer').open=true;target.querySelector('[data-sky-control="depth"]')?.focus();},{'aria-pressed':String(sky.depth),'data-sky-control':'depth'}));
  // A separate, explicitly traditional commentary timeline; no graph identity edges.
+ const universeMap=viewMode==='universe'&&cosmosMode==='2d'?N('svg',{viewBox:'0 0 540 470',class:'universe-map','data-catalogue-count':'550',role:'img','aria-label':si?'නාමාවලි අංක 550 සහ පිරික්සූ මාර්ගය':'All 550 catalogue slots and verified thread'}):null;
+ const universePoints=new Map(),universeActive=[];
+ if(universeMap){
+  universeMap.append(N('circle',{cx:270,cy:235,r:218,class:'universe-map-ring','aria-hidden':'true'}));
+  for(const slot of catalogueSlots(corpus.stories,catalogueData)){
+   const a=slot.number*Math.PI*(3-Math.sqrt(5)),r=214*Math.sqrt((slot.number-.5)/550),x=270+Math.cos(a)*r,y=235+Math.sin(a)*r;
+   const node=N('circle',{cx:x,cy:y,r:slot.story?3.6:1.2,class:slot.story?'universe-indexed':'universe-queued','data-universe-slot':slot.number});
+   if(slot.story){universePoints.set(slot.story.id,{x,y,node});node.append(N('title',{},numberOf(slot.story)+' · '+s(slot.story.title)));node.onclick=()=>select(slot.story.id);}
+   else{const id=coverIdentity(slot,lang);node.append(N('title',{},id.number+' · '+id.title));node.onclick=()=>queued(slot);}
+   universeMap.append(node);
+  }
+ }
  const journey=E('details',null,{class:'samsara-thread','data-thread-panel':'true'});
- journey.open=Boolean(threadId);
+ journey.open=Boolean(threadId)||viewMode==='universe';
  journey.append(E('summary',si?'භව චාරිකාව · අටුවා සමෝධානය':'Fly Across Lives · traditional commentary'));
  const threadChoose=E('select',null,{'aria-label':si?'සමෝධාන චරිතය':'Character thread','data-thread-select':'true'});
  threadChoose.append(E('option',si?'චරිතයක් තෝරන්න':'Choose a character',{value:''}));
@@ -504,19 +538,33 @@ function drawSky(featured){
  const threadControls=E('div',null,{class:'thread-controls'}),evidence=E('div',null,{class:'thread-evidence','aria-live':'polite','data-thread-evidence':'true'}),steps=E('div',null,{class:'thread-timeline','aria-label':si?'කතා අංක පිළිවෙළ':'Story-number order'});
  function updateJourney(){
   for(const b of figures.children)b.setAttribute('aria-pressed',String(b.dataset.figure===threadId));
-  const state=threadState(threads,threadId,threadIndex);const prev=click(si?'← පෙර කතාව':'← Previous',()=>{threadIndex--;updateJourney();},{'data-thread-prev':'true'}),next=click(si?'ඊළඟ කතාව →':'Next Life →',()=>{threadIndex++;updateJourney();},{'data-thread-next':'true'});
+  const state=threadState(threads,threadId,threadIndex);
+  if(universeMap){universeMap.querySelector('.universe-thread-path')?.remove();for(const n of universeActive.splice(0))n.classList.remove('active');if(state){
+   const points=state.ids.map(id=>universePoints.get(id)).filter(Boolean);if(points.length>1)universeMap.insertBefore(N('polyline',{points:points.map(p=>p.x+','+p.y).join(' '),class:'universe-thread-path','data-thread-links':points.length-1,'aria-hidden':'true'}),universeMap.children[1]);const point=universePoints.get(state.active);if(point){point.node.classList.add('active');universeActive.push(point.node);}universeMap.dataset.threadActive=state.active;
+  }else delete universeMap.dataset.threadActive;}
+  const prev=click(si?'← පෙර කතාව':'← Previous',()=>{threadIndex--;updateJourney();},{'data-thread-prev':'true'}),next=click(si?'ඊළඟ කතාව →':'Next Life →',()=>{threadIndex++;updateJourney();},{'data-thread-next':'true'});
   prev.disabled=!state||state.step===0;next.disabled=!state||state.step===state.thread.stops.length-1;
   const focused=document.activeElement?.dataset?.threadPrev?'prev':document.activeElement?.dataset?.threadNext?'next':null;
-  threadControls.replaceChildren(threadChoose,prev,next);if(focused==='prev'&&!prev.disabled)prev.focus();if(focused==='next'&&!next.disabled)next.focus();steps.replaceChildren();evidence.replaceChildren();
+  threadControls.replaceChildren(threadChoose,prev,next);
+  if(viewMode==='universe'){const play=click(threadPlayback?(si?'⏸ නවත්වන්න':'Pause'):(si?'▶ චාරිකාව':'Play journey'),()=>{
+   if(threadPlayback){clearInterval(threadPlayback);threadPlayback=null;updateJourney();return;}
+   if(!state)return;if(state.step===state.thread.stops.length-1)threadIndex=0;
+   threadPlayback=setInterval(()=>{const active=threadState(threads,threadId,threadIndex);if(!active||active.step>=active.thread.stops.length-1){clearInterval(threadPlayback);threadPlayback=null;}else threadIndex++;updateJourney();},2200);updateJourney();
+  },{'data-thread-play':'true','aria-pressed':String(Boolean(threadPlayback))});play.disabled=!state;threadControls.append(play);}
+  if(focused==='prev'&&!prev.disabled)prev.focus();if(focused==='next'&&!next.disabled)next.focus();steps.replaceChildren();evidence.replaceChildren();
   if(!state){delete journey.dataset.threadActive;skyDispose?.setThread?.(null);return;}
   threadIndex=state.step;const stop=state.stop;journey.dataset.threadActive=stop.story_id;
-  evidence.append(E('p',si?'සාම්ප්‍රදායික අටුවා සමෝධානය':'Traditional Commentary Appearance',{class:'eyebrow'}),E('strong',numberOf(stop.story)+' · '+s(stop.story.title)),E('p',si?'කතා චරිතය: '+s(stop.actor.name):'Story role: '+s(stop.actor.name)),E('small',(si?'පිරික්සූ අටුවා ඡේදය ':'Pinned commentary paragraph ')+stop.paragraph+' · '+state.thread.stops.length+' '+(si?'කතා':'stories'),{'data-thread-paragraph':String(stop.paragraph)}));
+  evidence.append(E('p',si?'සාම්ප්‍රදායික අටුවා සමෝධානය':'Traditional Commentary Appearance',{class:'eyebrow'}),E('strong',numberOf(stop.story)+' · '+s(stop.story.title)),E('p',(si?'කතා චරිතය: ':'Story role: ')+s(stop.actor.name)+' · '+s(stop.actor.role)),E('small',(si?'පිරික්සූ අටුවා ඡේදය ':'Pinned commentary paragraph ')+stop.paragraph+' · '+state.thread.stops.length+' '+(si?'කතා':'stories'),{'data-thread-paragraph':String(stop.paragraph)}));
   const receipt=E('details',null,{class:'thread-digest'});
   receipt.append(E('summary',t('sources')+' · SHA-256 '+stop.sha256.slice(0,8)+'…'),E('code',stop.sha256));
-  evidence.append(receipt,E('small',(si?'වෙනම කැනොනික ගාථාව: ':'Separate canonical stanza: ')+stop.story.verse.ref));
+  const verse=E('details',null,{class:'thread-verse'});
+  verse.append(E('summary',(si?'වෙනම කැනොනික ගාථාව: ':'Separate canonical stanza: ')+stop.story.verse.ref),E('p',stop.story.verse.text,{lang:'pi-Latn','data-thread-verse':stop.story.verse.ref}));
+  const mapped=editorialParami(stop.story);evidence.append(E('small',(si?'සංස්කාරක තේමා: ':'Editorial themes: ')+stop.story.themes.map(s).join(' · ')),E('small',(si?'පාරමී කියවීම් මාර්ග: ':'Pāramī navigation: ')+(mapped.length?mapped.map(x=>s(x.parami)).join(' · '):(si?'තවම සම්බන්ධ කර නැත':'Not mapped'))),receipt,verse);
   const link=(label,url)=>E('a',label,{href:url,target:'_blank',rel:'noopener noreferrer'});
   const links=E('div',null,{class:'thread-links'});
-  links.append(link(si?'අටුවා මූලාශ්‍රය ↗':'Commentary source ↗',stop.commentary.url),link(si?'පාලි ගාථාව ↗':'Canonical Pāli ↗',stop.pali.url));
+  const enLink=link(si?'ඉංග්‍රීසි අටුවා මූලාශ්‍රය ↗':'English commentary source ↗',stop.commentary.url);
+  enLink.dataset.threadSource='commentary';const piLink=link(si?'පාලි ගාථාව ↗':'Canonical Pāli ↗',stop.pali.url);piLink.dataset.threadSource='pali';links.append(enLink,piLink);
+  const catalogue=stop.story.sources.find(x=>x.kind==='sinhala_catalog');if(catalogue){const siLink=link(si?'සිංහල නාමාවලිය ↗':'Sinhala catalogue source ↗',catalogue.url);siLink.dataset.threadSource='sinhala_catalog';links.append(siLink);}
   if(stop.reader_scene==='identification'){
    links.append(click(si?'සමෝධාන කොටස කියවන්න':'Open identification scene',()=>{safeSet('ja28:page','5');safeSet('ja28:leaf','-1');select('ja28');},{'data-thread-reader':'scene'}));
   }else links.append(click(si?'කතා සාරාංශය':'Open story summary',()=>select(stop.story_id),{'data-thread-reader':'summary'}));
@@ -526,15 +574,21 @@ function drawSky(featured){
   }
   skyDispose?.setThread?.(state);
  }
- threadChoose.onchange=()=>{threadId=threadChoose.value;threadIndex=0;if(threadId&&!sky.stories){sky.stories=true;drawSky(featured);return;}updateJourney();};
+ threadChoose.onchange=()=>{if(threadPlayback){clearInterval(threadPlayback);threadPlayback=null;}threadId=threadChoose.value;threadIndex=0;if(threadId&&!sky.stories){sky.stories=true;drawSky(featured);return;}updateJourney();};
  const figures=E('div',null,{class:'thread-figures'});
  for(const th of threads)figures.append(click(s(th.name),()=>{
   threadChoose.value=th.id;threadChoose.onchange();
  },{'data-figure':th.id}));
  journey.append(figures,threadControls,evidence,steps);
- target.replaceChildren(controls,three,graph,detail,journey,footer);
+ if(viewMode==='universe'){
+  const allSlots=catalogueSlots(corpus.stories,catalogueData),catalogueChoose=E('select',null,{'aria-label':si?'සියලු නාමාවලි අංක':'All 550 catalogue entries','data-universe-catalogue':'true'});
+  for(const slot of allSlots){const id=coverIdentity(slot,lang);catalogueChoose.append(E('option',id.number+' · '+id.title+(slot.story?'':(si?' · පෝලිමේ':' · Queued')),{value:slot.number}));}
+  catalogueChoose.value=String(featured.sinhalaNumber);const catalogueOpen=click(si?'නාමාවලි අංකය බලන්න':'Inspect catalogue entry',()=>{const slot=allSlots[Number(catalogueChoose.value)-1];if(slot.story)select(slot.story.id);else queued(slot);},{'data-universe-catalogue-open':'true'});
+  footer.append(E('div',null,{class:'cosmos-story-picker'}));footer.lastChild.append(catalogueChoose,catalogueOpen);
+ }
+ target.replaceChildren(controls,three,graph,...(universeMap?[universeMap]:[]),detail,journey,footer);
  updateJourney();
- graph.toggleAttribute('hidden',cosmosMode==='3d');three.hidden=cosmosMode==='2d';
+ graph.toggleAttribute('hidden',cosmosMode==='3d'||Boolean(universeMap));three.hidden=cosmosMode==='2d';
  // Character evidence remains available through the accessible 2D map/list.
  choose(nodes.find(n=>n.key===sky.active)??nodes[0]);
  if(cosmosMode==='2d'){
@@ -548,13 +602,16 @@ function drawSky(featured){
 
 }
 function draw(){decorate();catalogue();reader();atlas();feature();}
-$('#view-mode').onclick=()=>{viewMode=viewMode==='cosmos'?'book':'cosmos';const u=new URL(location.href);if(viewMode==='cosmos')u.searchParams.set('view','cosmos');else u.searchParams.delete('view');history.replaceState({},'',u);decorate();const target=viewMode==='cosmos'?$('#astrolabe'):(!$('#reader').hidden?$('#reader'):$('#featured'));target.scrollIntoView({block:'start',behavior:'instant'});};
+$('#view-mode').onclick=()=>{if(viewMode==='universe'){setUniverse(false,readLocator(featuredId,corpus.stories)??corpus.stories[0]);return;}viewMode=viewMode==='cosmos'?'book':'cosmos';const u=new URL(location.href);if(viewMode==='cosmos')u.searchParams.set('view','cosmos');else u.searchParams.delete('view');history.replaceState({},'',u);decorate();const target=viewMode==='cosmos'?$('#astrolabe'):(!$('#reader').hidden?$('#reader'):$('#featured'));target.scrollIntoView({block:'start',behavior:'instant'});};
 document.querySelector('.views a[href="#astrolabe"]').addEventListener('click',ev=>{
  if(selected&&viewMode==='book'){ev.preventDefault();$('#view-mode').click();}
 });
 $('#mode').onclick=()=>{dark=!dark;safeSet('color',dark?'dark':'light');decorate();};
 $('#lang').onclick=()=>{lang=lang==='si'?'en':'si';safeSet('language',lang);const u=new URL(location.href);u.searchParams.set('lang',lang);history.replaceState({},'',u);if(corpus){const y=window.scrollY;draw();requestAnimationFrame(()=>window.scrollTo(0,y));}else decorate();};
 $('#query').oninput=()=>{if(corpus)catalogue();};
+for(const a of document.querySelectorAll('.views a:not([href="#astrolabe"])'))a.addEventListener('click',()=>{if(viewMode==='universe'){viewMode='cosmos';const u=new URL(location.href);u.searchParams.set('view','cosmos');history.replaceState({},'',u);decorate();feature();}if(a.getAttribute('href')==='#library'){shelfOpen=true;catalogue();}});
+document.addEventListener('keydown',ev=>{if(ev.key==='Escape'&&viewMode==='universe'&&!$('#volume').open){setUniverse(false,readLocator(featuredId,corpus.stories)??corpus.stories[0]);}});
+
 window.addEventListener('popstate',()=>{if(corpus){const v=new URL(location.href).searchParams.get('lang');if(v==='si'||v==='en')lang=v;applyUrl();draw();if(selected&&viewMode==='book')focusReader();}});
 decorate();
 try{

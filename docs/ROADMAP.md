@@ -81,3 +81,5 @@ Current verified Run 2 UI release: [fc4771a](https://github.com/DhammaAtlas/jata
 3. Add precise passage receipts for character identity and roles; explicitly separate traditional identifications from history.
 4. Add a 3D enhancement only after accessibility and mobile fallback tests, without degrading the keyboard-first reading experience.
 5. Add sharded retrieval, virtue comparison, offline-friendly reading and compatible read-only MCP only after real coverage.
+
+**Run 3 candidate (01:15 UK slot):** 550-title library shelf/list and full-window Saṃsāra view staged locally. Conservative ten-heading editorial Pāramī navigation uses only four exact pre-existing bilingual theme correspondences, with receipts and six explicitly empty mappings; no invented doctrinal or story relation. Run 3 remains candidate until exact CI and verified both-host deployments. Run 4 scholar reading desk remains next after Run 3 releases. Separate art registry and private source review do not change current production scope.

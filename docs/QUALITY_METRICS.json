@@ -680,5 +680,47 @@
       "usj_catalogue_number": "016",
       "public_release": false
     }
+  },
+  "puskola_run_3_candidate": {
+    "status": "candidate_pending_exact_release_gate",
+    "base_commit": "6ee204b20e35ac62b985511f02922b992f146195",
+    "catalogue_slots": 550,
+    "indexed": 30,
+    "queued": 520,
+    "parami_navigation_terms": 10,
+    "mapped_headings": 4,
+    "unmapped_headings": 6,
+    "existing_editorial_correspondences": {
+      "dana": 1,
+      "nekkhamma": 2,
+      "panna": 8,
+      "khanti": 4
+    },
+    "scope": "Existing exact bilingual editorial themes with existing story source receipts; not a canonical perfection classification or new graph relation.",
+    "traditional_threads": 4,
+    "traditional_stops": 48,
+    "source_data_changed": false,
+    "new_art_released": 0,
+    "private_source_review_candidate": {
+      "ja13_rows_screened": 66,
+      "ja13_tentative_corrections": 10,
+      "ja13_certified": 0,
+      "public_release": false
+    },
+    "local_gates": {
+      "unit_tests_passed": 100,
+      "exact_source_report_sha256": "af2babb1fb8aaf43136959f8dfd0d661d72261286d2959b8a7309dfed47a79d0",
+      "static_build_passed": true,
+      "existing_native_suites_passed": 4,
+      "new_native_combinations_passed": 8,
+      "library_min_contrast_day": 8.868,
+      "library_min_contrast_night": 9.486,
+      "universe_min_contrast": 9.486,
+      "actual_catalogue_star_count": 550,
+      "all_550_2d": true,
+      "ananda_verified_edges": 10,
+      "no_overflow": true,
+      "no_uncaught_exceptions": true
+    }
   }
 }

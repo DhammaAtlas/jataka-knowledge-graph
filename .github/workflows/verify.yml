@@ -40,3 +40,4 @@ jobs:
           node scripts/reader-theme-smoke.mjs
           node scripts/open-reader-smoke.mjs
           node scripts/hero-smoke.mjs
+          node scripts/library-universe-smoke.mjs

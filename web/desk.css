@@ -92,3 +92,78 @@ main .hero{max-width:102rem;margin:auto;padding:0;gap:0}
 @media(max-width:730px){.tray{--columns:3}.mast .views a,.mast .options a{font-size:.72rem}.hero .cosmos-map-label:is(.active,.story,.virtue){font-size:.71rem}}
 @media(max-width:560px){.tray{--columns:2}.hero .manuscript-actions{display:flex;flex-wrap:wrap}.hero .manuscript-actions :is(.primary,button){font-size:.74rem;padding:.54rem}.hero .hero-preview-nav button{padding:.3rem 0}}
 @media(max-width:350px){.tray{--columns:1}}
+
+/* Run 3. Layered teak shelf plus compact list; covers use real catalogue
+   identity text only, never imply a queued title is a readable story. */
+#heritage-catalogue{padding:clamp(.65rem,1.6vw,1.2rem);min-width:0}
+#heritage-catalogue .shelf-head{gap:.65rem}
+#heritage-catalogue .parami-filter{display:flex;flex-wrap:wrap;gap:.35rem;margin:.65rem 0}
+#heritage-catalogue :is(.parami-filter,.shelf-controls,.shelf-head) button{background:var(--surface-card);color:var(--btn-outline-text);border-color:var(--btn-outline-border);font-size:.82rem;border-radius:.35rem;padding:.45rem .6rem}
+#heritage-catalogue :is(.parami-filter,.shelf-controls) button[aria-pressed=true]{background:var(--badge-bg);color:var(--badge-text);border-color:var(--btn-outline-border);font-weight:700}
+#heritage-catalogue .shelf-controls{display:flex;min-width:0;gap:.5rem;margin-top:.6rem}
+#heritage-catalogue .shelf-controls output{font-weight:700;min-width:8ch}
+#heritage-catalogue .shelf-controls input{min-width:4rem;max-width:100%;flex:1 1 8rem}
+#heritage-catalogue .parami-note{margin:.35rem 0;font-size:.78rem}
+.heritage-shelf[data-layout=shelf]{gap:0;grid-template-columns:repeat(auto-fit,minmax(min(100%,12.25rem),1fr));border:5px double #865d3c;background:#402519;padding:.35rem;box-shadow:inset 0 0 16px #231109}
+.heritage-shelf[data-layout=shelf] li{min-width:0;position:relative;margin:0;border:0;border-inline:2px solid #865e42;border-bottom:9px ridge #986b43;border-radius:0;background:#3b2419;color:#f5ecd8;box-shadow:inset 0 1px 10px #180a03;padding:1rem .65rem .75rem;text-align:center}
+.heritage-shelf[data-layout=shelf] li :is(small,.quiet,.queue-scope,.shelf-witness,.shelf-witness *,.shelf-witnesses summary,.parami-receipt,.parami-receipt *){color:#f5ecd8}
+.heritage-shelf[data-layout=shelf] :is(.shelf-ready a,.shelf-witnesses a,.parami-receipt a){color:#ffe1a0}
+.heritage-shelf .shelf-pending{opacity:1}
+.shelf-cover-identity{display:flex;min-width:0;flex-direction:column;gap:.25rem}
+.library-bundle{position:relative;display:block;margin:.25rem auto .35rem;width:min(90%,12rem);height:34px;border-radius:3px;border:1px solid #855b36;border-top:6px solid #ad8650;background:repeating-linear-gradient(0deg,#b89558 0 2px,#ead4a0 2px 4px);box-shadow:0 4px 2px #24160f88}
+.library-bundle::before,.library-bundle::after{content:'';position:absolute;top:-6px;bottom:0;width:6px;border-radius:2px;background:repeating-linear-gradient(90deg,#674229 0 2px,#c09960 2px 3px,#674229 3px 5px)}
+.library-bundle::before{left:22%}.library-bundle::after{right:22%}
+.shelf-ready .library-bundle{border-top:10px double #d6a95e;background:repeating-linear-gradient(0deg,#977342 0 2px,#e2c690 2px 4px);box-shadow:0 4px 0 #772f20,0 7px 4px #24130a;outline:2px solid #7b3326}
+.shelf-ready .library-bundle::before,.shelf-ready .library-bundle::after{background:repeating-linear-gradient(90deg,#692519 0 2px,#cc9b67 2px 3px,#692519 3px 5px)}
+.heritage-shelf .indexed-label,.heritage-shelf .queue-label{display:inline-block;align-self:center;border-radius:99px;padding:.18rem .45rem;font-size:.7rem;background:#f5ecd8;color:#3b2419;max-width:100%;font-weight:650}
+.heritage-shelf .shelf-witnesses,.heritage-shelf .parami-receipt{text-align:start;width:100%;border-top:1px solid #a77b53;padding-top:.3rem;margin-top:.25rem;overflow-wrap:anywhere}
+.heritage-shelf[data-layout=list]{display:flex;flex-direction:column;gap:.35rem;border:none;background:none;padding:0}
+.heritage-shelf[data-layout=list] li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:.4rem;padding:.6rem;background:var(--surface-card);color:var(--text-primary);border:1px solid var(--line)}
+.heritage-shelf[data-layout=list] .shelf-cover-identity{display:grid;grid-template-columns:5.3rem minmax(0,1fr);align-items:center;text-align:start}
+.heritage-shelf[data-layout=list] .library-bundle{grid-row:span 3;width:100%;margin:0}
+.heritage-shelf[data-layout=list] :is(.shelf-witnesses,.parami-receipt){grid-column:1/-1}
+.heritage-shelf[data-layout=list] :is(.queue-scope,li>small){grid-column:1/-1}
+.heritage-shelf .library-empty{grid-column:1/-1;min-height:4rem}
+/* Dedicated full-window universe reuses one actual 3D mount and registry.
+   On mobile the evidence remains readable below the map, no inner clipping. */
+:root[data-view=universe] main{overflow:visible}
+:root[data-view=universe] main>*:not(.hero):not(#totals):not(dialog){display:none}
+:root[data-view=universe] .hero{display:block;max-width:none;width:100%;padding:clamp(.4rem,1vw,1.25rem)}
+:root[data-view=universe] .hero .manuscript{display:none}
+:root[data-view=universe] #astrolabe{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(19rem,1fr);grid-template-areas:'controls controls' 'map thread' 'detail thread' 'footer footer';align-items:start;gap:.75rem;border-radius:8px;min-height:calc(100dvh - 8rem)}
+:root[data-view=universe] #astrolabe>.cosmos-toolbar{grid-area:controls}
+:root[data-view=universe] #astrolabe>.cosmos-host,:root[data-view=universe] #astrolabe>.universe-map,:root[data-view=universe] #astrolabe>.sky-wheel{grid-area:map;width:100%;height:clamp(420px,66vh,740px);max-width:none}
+:root[data-view=universe] #astrolabe>.sky-evidence{grid-area:detail}
+:root[data-view=universe] #astrolabe>.samsara-thread{grid-area:thread;margin:0;padding:.9rem;min-width:0;max-height:none;overflow:visible}
+:root[data-view=universe] #astrolabe>.cosmos-footer{grid-area:footer}
+:root[data-view=universe] .thread-evidence{gap:.65rem}
+:root[data-view=universe] .thread-timeline{flex-wrap:wrap;overflow:visible;gap:.35rem}
+:root[data-view=universe] .thread-timeline button{max-width:100%;flex:0 1 auto;white-space:normal}
+.thread-verse{border-block-start:1px solid var(--line);padding-top:.5rem}
+.thread-verse p{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.75}
+.universe-map{background:#241a13;border:1px solid #9c7747;border-radius:6px;overflow:hidden}
+.universe-map-ring{fill:none;stroke:#b38d55;stroke-width:1.5;stroke-opacity:.6}
+.universe-queued{fill:#c8a671;opacity:.6;cursor:pointer}
+.universe-indexed{fill:#ffdf8a;stroke:#bc8a46;stroke-width:1;cursor:pointer}
+.universe-indexed.active{fill:#fff2bf;stroke:#fff2bf;stroke-width:5}
+.universe-thread-path{stroke:#ffcf73;stroke-width:2;fill:none;stroke-linejoin:round;stroke-linecap:round}
+@media(max-width:800px){
+ .heritage-shelf[data-layout=shelf]{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .heritage-shelf[data-layout=shelf] li{padding:.6rem .35rem}
+ .heritage-shelf[data-layout=list] li{grid-template-columns:minmax(0,1fr)}
+ .heritage-shelf[data-layout=list] .indexed-label,.heritage-shelf[data-layout=list] .queue-label{justify-self:start}
+ :root[data-view=universe] #astrolabe{grid-template-columns:minmax(0,1fr);grid-template-areas:'controls' 'map' 'detail' 'thread' 'footer';gap:.5rem;padding:.5rem}
+ :root[data-view=universe] #astrolabe>.cosmos-host,:root[data-view=universe] #astrolabe>.universe-map,:root[data-view=universe] #astrolabe>.sky-wheel{height:clamp(330px,52vh,540px)}
+ :root[data-view=universe] #astrolabe>.samsara-thread{padding:.65rem}
+}
+/* The active right-hand evidence owns the dedicated view; don't repeat the
+   unrelated homepage featured card beneath the sky. */
+:root[data-view=universe] #astrolabe{grid-template-areas:'controls controls' 'map thread' 'footer footer';align-content:start}
+:root[data-view=universe] #astrolabe>.sky-evidence{display:none}
+:root[data-view=universe] #astrolabe>.cosmos-host,:root[data-view=universe] #astrolabe>.universe-map,:root[data-view=universe] #astrolabe>.sky-wheel{height:clamp(500px,74vh,800px)}
+:root[data-view=universe] .thread-figures{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible;gap:.35rem;padding:.35rem 0}
+:root[data-view=universe] .thread-figures button{white-space:normal;min-width:0;max-width:100%;overflow-wrap:anywhere}
+@media(max-width:800px){
+ :root[data-view=universe] #astrolabe{grid-template-areas:'controls' 'map' 'thread' 'footer'}
+ :root[data-view=universe] #astrolabe>.cosmos-host,:root[data-view=universe] #astrolabe>.universe-map,:root[data-view=universe] #astrolabe>.sky-wheel{height:clamp(330px,52vh,540px)}
+}
