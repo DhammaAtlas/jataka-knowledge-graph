@@ -1720,6 +1720,164 @@
           }
         }
       }
+    },
+    "ja21": {
+      "cover": "mural",
+      "entries": {
+        "mural": {
+          "kind": "ai_editorial_illustration",
+          "path": "illustrations/ja21/ja21-watchful-antelope-mural.webp",
+          "asset": {
+            "sha256": "8c9fef11ea97e1e817ef27b2ff86ff65e824333b7fbe3154ec583d50a5dca2c1",
+            "bytes": 176516,
+            "width": 960,
+            "height": 640
+          },
+          "title": {
+            "si": "සුපරීක්ෂාකාරී මුවා",
+            "en": "The watchful antelope"
+          },
+          "alt": {
+            "si": "පලතුරු ගසක් යට සිටින මුවා වැටෙන පලතුර දෙසත් අතු අතර සැඟවී සිටින මිනිසා දෙසත් සැලකිල්ලෙන් බලයි.",
+            "en": "An antelope looks alertly at falling fruit and a man partly hidden among the branches of a fruit tree."
+          },
+          "caption": {
+            "si": "අසාමාන්‍ය ලෙස පලතුරු වැටීම දුටු මුවා ගසේ සැඟවී සිටි මිනිසා දැක වෙනත් ගසකට යාමට තීරණය කරයි.",
+            "en": "Noticing fruit falling unusually, the antelope spots the hidden man in the tree and decides to seek another tree."
+          },
+          "label": {
+            "en": "AI illustration · not historical evidence",
+            "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+            "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+          },
+          "disclaimer": {
+            "en": "Modern editorial illustration of the commentary narrative; not an ancient image, historical evidence, or a facsimile of the Sinhala text. Visual details are artistic interpretation. Only the moment of recognising danger is depicted, not the hunt.",
+            "si": "අටුවා කතාව පදනම් කරගත් නූතන චිත්‍රයකි. පුරාණ සිතුවමක්, ඓතිහාසික සාක්ෂියක් හෝ සිංහල පාඨයේ ඡායා පිටපතක් නොවේ. රූපමය විස්තර කලාත්මක අර්ථකථනයකි. මෙහි දැක්වෙන්නේ අනතුර හඳුනාගන්නා අවස්ථාවයි. දඩයමක් නිරූපණය නොකෙරේ."
+          },
+          "attribution": {
+            "origin": "Built-in OpenAI ImageGen, original editorial art, generated 2026-12-23 UTC; no source image copied",
+            "baseline_commit": "dc2fde50d63c62475b725e45b9e67353083a6065",
+            "generated_png": {
+              "sha256": "9f5b6ad41cb5779729dee72a5faa2cf6b489f6bd6325a46df875c3a56d266fa4",
+              "bytes": 4166326,
+              "width": 1536,
+              "height": 1024
+            },
+            "optimization": "Pillow RGB, Lanczos 960x640, WebP quality 70 / method 6",
+            "prompt": "Use case: illustration-story. Original family-friendly Jātaka Cosmos book illustration for canonical JA21 Kuruṅgamigajātaka (Sinhala catalogue 014), based on source-pinned Chalmers 1895 archived paragraph 3: a watchful antelope notices unusual fallen fruit and spots the person hidden in the tree, then chooses another tree. Show the moment of recognition: one natural slender antelope with four normal hooved legs on the dry forest floor, head lifted and looking alertly upward at a human partly concealed among high fruit-tree leaves; a few round fruit lie on ground beneath tree or one fruit is mid-fall. The human is not attacking and holds no weapon. Show no trap, hunt, injury, chase, blood, weapon, fear, or violent act; this is the safe moment of watchfulness. Use natural animal anatomy, no human animal hands or clothes. Original Sri Lankan Kandyan temple mural-inspired flattened composition with rich warm ochre, terracotta, muted jade, parchment ivory mineral pigments, fine linework and floral liyawela frame, landscape 3:2 legible at 960px, no text or watermark. Modern editorial illustration of traditional commentary, not historical evidence, no precise species, person identity, or geographic site asserted, not a copied ancient fresco."
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja21.html",
+            "source_sha256": "352fbcf02a3c6624bcc3d7aa37a588c88c12ac7aa8f5f04c171d47521924a45f",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 3,
+                "sha256": "b325e808eec289bc5aa3aeb586f6b20bbd784f97b25f487b874ba777987db8ce"
+              }
+            ],
+            "crosscheck": {
+              "kind": "existing_character_evidence",
+              "anchors": [
+                {
+                  "paragraph": 3,
+                  "character_ids": [
+                    "antelope-ja21",
+                    "hunter-ja21"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "ja22": {
+      "cover": "mural",
+      "entries": {
+        "mural": {
+          "kind": "ai_editorial_illustration",
+          "path": "illustrations/ja22/ja22-dog-asks-justice-mural.webp",
+          "asset": {
+            "sha256": "05dbf2c148fc87edaeae80e612d9da31da284e56942ca52347985d13c1ab8703",
+            "bytes": 162112,
+            "width": 960,
+            "height": 640
+          },
+          "title": {
+            "si": "යුක්තිය ඉල්ලන සුනඛ නායකයා",
+            "en": "The dog leader asks for justice"
+          },
+          "alt": {
+            "si": "රාජ ශාලාවේ රජු සිංහාසනය මත හිඳ සුනඛයා දෙස අවධානයෙන් බලයි. සේවකයෝ දුරින් සන්සුන්ව සිටිති.",
+            "en": "In the royal hall, the king sits on the throne listening to the dog standing before him, while servants stand back."
+          },
+          "caption": {
+            "si": "වරද කළ සුනඛයන් හඳුනා නොගෙන සියල්ලන්ට දඬුවම් කිරීම අසාධාරණ බව සුනඛ නායකයා රජුට පහදයි. පසුව රජු සියලු සතුන්ගේ ජීවිත ආරක්ෂා කිරීමට නියම කරයි.",
+            "en": "The dog leader explains that it is unjust to punish all dogs without identifying the culprits. Later, the king orders protection for all creatures."
+          },
+          "label": {
+            "en": "AI illustration · not historical evidence",
+            "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+            "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+          },
+          "disclaimer": {
+            "en": "Modern editorial illustration of the commentary narrative; not an ancient image, historical evidence, or a facsimile of the Sinhala text. Visual details are artistic interpretation. Only the calm dialogue is depicted; neither punishment nor harm is shown.",
+            "si": "අටුවා කතාව පදනම් කරගත් නූතන චිත්‍රයකි. පුරාණ සිතුවමක්, ඓතිහාසික සාක්ෂියක් හෝ සිංහල පාඨයේ ඡායා පිටපතක් නොවේ. රූපමය විස්තර කලාත්මක අර්ථකථනයකි. මෙහි දැක්වෙන්නේ සන්සුන් සංවාදය පමණි. දඬුවම් කිරීමක් හෝ ජීවිත හානියක් නිරූපණය නොකෙරේ."
+          },
+          "attribution": {
+            "origin": "Built-in OpenAI ImageGen, original editorial art, generated 2026-12-23 UTC; no source image copied",
+            "baseline_commit": "dc2fde50d63c62475b725e45b9e67353083a6065",
+            "generated_png": {
+              "sha256": "7e273d7e8c090d0a609a2915b879c0b8918a0ac2a8aadbb0569a0333d8ee6460",
+              "bytes": 3851336,
+              "width": 1536,
+              "height": 1024
+            },
+            "optimization": "Pillow RGB, Lanczos 960x640, WebP quality 75 / method 6",
+            "prompt": "Use case: illustration-story. Original family-friendly Jātaka Cosmos book illustration for canonical JA22 Kukkurajātaka (Sinhala catalogue 023), based on Chalmers 1895 archived paragraphs 6 and 13. The wise dog leader comes out from beneath the king's throne in the hall of justice and respectfully explains why it is unjust to punish dogs without knowing who is responsible; the king listens and ultimately commands protection for all creatures. Show ONLY the calm discussion: a seated king under an ivory canopy at left listens thoughtfully, while a single ordinary natural dog stands on all four paws in front of the throne at right with lowered head respectfully looking toward the king. Two modest servants stand back quietly, not restraining anything. No weapons, attack, mistreatment, chained dogs, punishments, ritual, or other violent reenactment. Dog entirely natural four-legged anatomy, no human arms, hands or clothing; no invented identities or historical assertion. Original Sri Lankan Kandyan temple mural-inspired hand-painted style, rich warm ochre linework, antique terracotta, muted jade, parchment ivory mineral pigments, gracious palace architecture as artistic interpretation, delicate floral liyawela border. Landscape 3:2 readable at 960px, no text/watermark, not a copied ancient mural."
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja22.html",
+            "source_sha256": "d6a5e7df0c4250f0fe7d3bad184c882d8747aa0e4ac46bf9145e7d08c5f73191",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 6,
+                "sha256": "7a8eaafe0d568d57e353d62bd1f4f037ca07c47e549436d4240eadcced4adf95"
+              },
+              {
+                "ordinal": 13,
+                "sha256": "7fa16b51604b929348a9653e8c077d6d2d6bd67f6db0df09913393084d9ff726"
+              }
+            ],
+            "crosscheck": {
+              "kind": "existing_character_evidence",
+              "anchors": [
+                {
+                  "paragraph": 6,
+                  "character_ids": [
+                    "dog-leader-ja22",
+                    "servants-ja22"
+                  ]
+                },
+                {
+                  "paragraph": 13,
+                  "character_ids": [
+                    "brahmadatta-ja22"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
     }
   }
 }

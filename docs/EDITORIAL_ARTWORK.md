@@ -26,11 +26,13 @@ remain unchanged.
 | JA18 | Students question a laughing and crying goat by the river | 4 |
 | JA19 | Banyan spirit answers the village headman | 4 |
 | JA20 | Monkey king examines tracks at a lake | 4, 7 |
+| JA21 | Watchful antelope notices danger | 3 |
+| JA22 | Dog asks the king for justice | 6, 13 |
 | JA28 | Existing illustrated care scene / full reader scenes | Existing pinned scenes |
 
 The eighteen released 960×640 original WebPs for summary stories total
-2,848,042 bytes, including the latest JA19/JA20 originals (326,638 bytes);
-the two archival
+2,848,042 bytes. The two JA21/JA22 candidate originals add 338,628 bytes
+(twenty originals total 3,186,670 bytes if approved); the two archival
 storybook alternatives (JA1 and JA3) add 22,708 bytes. No artwork is
 reused for another story. The registry carries source URLs, archive
 SHA-256 and exact paragraph SHA-256, asset SHA-256, dimensions and byte
@@ -126,3 +128,13 @@ bilingual native art matrix passed 72 cases plus JA12 Sinhala catalogue
 016 fallback. All eight Scholar Desk cases and 120 unit tests passed,
 exact feature/PR/main/Pages CI green; both hosts 67/67 URLs verified.
 No source files, OCR uncertainty flags, queue or reading status changed.
+
+**JA21/JA22 release candidate (not yet live):** 21/30 indexed stories have
+independent source-grounded artwork, nine remaining gaps. Both candidate
+960×640 editorial WebPs total 338,628 bytes, exact existing paragraph and
+art asset receipts with localized captions. Prior 19 records unchanged.
+Registry 26 entries; 80 responsive native art cases plus genuine JA12
+USJ016 decorative fallback; all eight Scholar Desk cases retained.
+Strict JA14 archive scope unchanged. Exact feature, PR, main, Pages and
+live gates required before publication. No source, OCR flags, graph,
+queue or reading-status edits.
