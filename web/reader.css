@@ -232,3 +232,5 @@ main>#reader:not([hidden]){background:var(--reader-surface);color:var(--reader-i
 @media(max-width:560px){.hero .living-book-host{max-width:300px}.hero .featured-info h2{font-size:1rem}.hero #featured{padding:.65rem .5rem}}
 
 .hero .living-coverage-meter{display:block;width:min(10rem,70%);height:4px;margin:.3rem auto;accent-color:#e8c988;border:0;border-radius:9px;overflow:hidden}
+
+.hero .living-book-host .hero-verse-kicker{margin-top:.6rem;padding-top:.4rem;border-top:1px solid #cda35c}.hero .living-book-host .hero-preview-verse{font-size:.75rem;line-height:1.55}

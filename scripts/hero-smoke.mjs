@@ -186,10 +186,10 @@ async function auditNativeHeroCover(width){
  }else{
   await command('Input.dispatchMouseEvent',{type:'mouseMoved',x:corner.x,y:corner.y});
   await command('Input.dispatchMouseEvent',{type:'mousePressed',x:corner.x,y:corner.y,button:'left',buttons:1,clickCount:1});
-  for(let i=1;i<=8;i++){await command('Input.dispatchMouseEvent',{type:'mouseMoved',x:corner.x+(left-corner.x)*i/8,y:corner.y-20*i/8,buttons:1,button:'left'});await new Promise(r=>setTimeout(r,30));}
+  for(let i=1;i<=8;i++){await command('Input.dispatchMouseEvent',{type:'mouseMoved',x:corner.x+(left-corner.x)*i/8,y:corner.y-20*i/8,buttons:1,button:'none'});await new Promise(r=>setTimeout(r,30));}
   await command('Input.dispatchMouseEvent',{type:'mouseReleased',x:left,y:corner.y-20,button:'left',clickCount:1});
  }
- await wait("document.querySelector('.living-book-host').dataset.cornerGesture==='accepted'");
+ try{await wait("document.querySelector('.living-book-host').dataset.cornerGesture==='accepted'");}catch(error){const state=await evalJS("(()=>{const h=document.querySelector('.living-book-host'),c=h.querySelector('.living-corner-control');return {dataset:{...h.dataset},rect:c?.getBoundingClientRect().toJSON(),hidden:c?.hidden}})()");throw Error(error.message+' '+JSON.stringify({corner,state}));}
  await wait("Number(document.querySelector('.living-book-host').dataset.page)>0");
  const turnMode=await evalJS("document.querySelector('.living-book-host').dataset.cornerTurn");
  assert.ok(['animated','engine-fallback'].includes(turnMode),'Expected real StPageFlip turn, got '+turnMode);
@@ -199,7 +199,10 @@ async function auditNativeHeroCover(width){
  await wait("document.querySelector('.living-book-host[data-engine=static]')");
 }
 await auditNativeHeroCover(1440);
-assert.ok(await evalJS("document.querySelector('.living-book-host .physical-content').textContent.length>0"));
+// The 1440px illustrated opening spread must fit the actual modern summary
+// and the exact, separately labelled canonical stanza, not merely a cover.
+const spread=await evalJS(`(async()=>{const h=document.querySelector('.living-book-host'),r=h.querySelector('.physical-text[data-preview-spread="bilingual"]'),story=(await(await fetch('./stories.json')).json()).stories.find(s=>s.id==='ja28');return {page:h.dataset.page,summary:!!r?.querySelector('.hero-preview-text')?.textContent.trim(),verse:r?.querySelector('.hero-preview-verse')?.textContent,expected:story.verse.text,lang:r?.querySelector('.hero-preview-verse')?.lang,contained:r? r.scrollHeight<=r.clientHeight+2:false};})()`);
+assert.ok(spread.summary&&spread.verse===spread.expected&&spread.lang==='pi-Latn'&&spread.contained,JSON.stringify(spread));
 await evalJS("document.querySelector('[data-hero-full-book]').click()");
 await wait("location.search.includes('story=ja28')&&!document.querySelector('#reader').hidden");
 if(required){
