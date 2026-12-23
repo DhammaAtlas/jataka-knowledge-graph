@@ -1,0 +1,1122 @@
+{
+  "story_id": "ja10",
+  "title": "Sukhavihāri Jātaka",
+  "source_status": "First complete character-level triage of already indexed summary-only story. Existing public repository does not contain a JA10 prepared-row ledger; the 82 records are freshly materialized exact rows of the already pinned OCR witness, not claimed to match a previous JA10 ledger.",
+  "scope": {
+    "start": "98:16",
+    "end": "100:14",
+    "next_heading_exclusive": "100:15",
+    "printed_pages": [
+      32,
+      33,
+      34
+    ],
+    "note": "PDF98:1 running header excluded (JA9 continues through 98:14); decorated title 98:16 starts JA10. PDF100 running header names next tale but narrative continues to 100:14. Actual next decorated title is 100:15, not the running header."
+  },
+  "source_pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+  "source_ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+  "source_url": "https://tipitaka.lk/library/1878",
+  "ocr_pages_validated": 914,
+  "prepared_row_array_sha256": "a254c84a490e4e5d532afc69e5a5cd316c2dc1fdbb8551d7e0db37639dbc576a",
+  "row_hashes_sha256": "97dd640661543db265a98544d867a09b69fb4decb253cb6fb8dacbaa24435eff",
+  "page_image_hashes_280dpi": {
+    "98": "32819ba1d26210695a99453df3d8944e177a89bd09ecbe0c1d4060a589e84c99",
+    "99": "048a1024247ef35666d6ed47a047297326385565a30bd7f4cf342298bdc1a860",
+    "100": "897c65cf3bcb5b779b025b2e8fbcb0742790243b99c31329ce0a630eda559b2b"
+  },
+  "verified_pali_sha256": "e19e77eb83c5557dea9de46312970abca41ad0cf51fef8708de4f649e3dbfaa7",
+  "canonical_stanza_refs": [
+    "ja10:1.1",
+    "ja10:1.2",
+    "ja10:1.3",
+    "ja10:1.4"
+  ],
+  "other_keys": [
+    "ja10:0.1",
+    "ja10:0.2",
+    "ja10:0.3",
+    "ja10:0.4",
+    "ja10:2.1",
+    "ja10:2.2",
+    "ja10:3.1",
+    "ja10:4.1",
+    "ja10:4.2",
+    "ja10:4.3",
+    "ja10:4.4"
+  ],
+  "commentary_sha256": "8b474877b1c87029448fdc4c6b769552a862e763b7b2d3b920dcabe93723e678",
+  "commentary_paragraphs": 14,
+  "paragraph_pins_verified": [
+    2,
+    11,
+    8,
+    10
+  ],
+  "catalogue_sha256": "8d4a5127517ccf9fd6e8cfd9de3aab0f266ece1b02afe87ba75122aa87228a00",
+  "notes": [
+    "98:23–30 contains traditional commentary claims of attainments and a cross-reference; not independent historical events or extra canonical stanza.",
+    "99:19–20 has an apparent abrupt narrative transition in the actual printed witness too; inspected full page; do not fill from another edition.",
+    "99:40–100:5 elaborates the meaning of the four canonical stanza segments with additional commentary. No exact bilingual one-to-one alignment established.",
+    "100:13–14 traditional samodhāna attributions not historical proof."
+  ],
+  "rows_count": 82,
+  "non_narrative_count": 8,
+  "boundary_count": 2,
+  "narrative_count": 72,
+  "fully_certified_rows": 0,
+  "low_confidence_rows": [
+    "98:17",
+    "98:18",
+    "98:19",
+    "98:41"
+  ],
+  "all_narrative_rows_pending": true,
+  "proposed_correction_count": 14,
+  "proposed_row_count": 12,
+  "limitations": "Provisional candidate fragments only, independently validated source receipts do not establish correctness of all visual readings, no full corrected transcription or rights clearance and no changes to source, repo, site or graph. Existing story remains summary-only.",
+  "rows": [
+    {
+      "ref": "98:16",
+      "bbox": [
+        514,
+        1180,
+        1113,
+        1266
+      ],
+      "ocr_confidence": 0.94,
+      "raw_ocr_row_sha256": "7a97c980ef653868f8a8f1daabdca8bfe3920847f78203de9d5ad99aeb925ee1",
+      "classification": "story_boundary"
+    },
+    {
+      "ref": "98:17",
+      "bbox": [
+        549,
+        1235,
+        787,
+        1351
+      ],
+      "ocr_confidence": 0.698,
+      "raw_ocr_row_sha256": "dd6e2687695135b2801ccb4e359b72d14e89078c24c7242ea59aaf3cc0d436de",
+      "classification": "non_narrative_margin_or_ornament"
+    },
+    {
+      "ref": "98:18",
+      "bbox": [
+        733,
+        1233,
+        1095,
+        1356
+      ],
+      "ocr_confidence": 0.633,
+      "raw_ocr_row_sha256": "72c44a7b9238588cbe38a97fbf6fcc766333b9c5155f989193d4ee4cc7940b1d",
+      "classification": "non_narrative_margin_or_ornament"
+    },
+    {
+      "ref": "98:19",
+      "bbox": [
+        735,
+        1270,
+        1018,
+        1369
+      ],
+      "ocr_confidence": 0.438,
+      "raw_ocr_row_sha256": "2b1e2f986ac918c42932d424664677c911606f06c6718fb8db1413355fd32923",
+      "classification": "non_narrative_margin_or_ornament"
+    },
+    {
+      "ref": "98:20",
+      "bbox": [
+        231,
+        1387,
+        1597,
+        1445
+      ],
+      "ocr_confidence": 0.963,
+      "raw_ocr_row_sha256": "91f14f822fae50be1e6c7d968541047c3e2f9eee89f98c94caf620842ed638b0",
+      "classification": "provisional_character_change"
+    },
+    {
+      "ref": "98:21",
+      "bbox": [
+        105,
+        1453,
+        1597,
+        1511
+      ],
+      "ocr_confidence": 0.991,
+      "raw_ocr_row_sha256": "42f4b75b8aa906650a77156a28c1e07b2ef149f0f4b717e8757d528585de1464",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "98:22",
+      "bbox": [
+        105,
+        1526,
+        1596,
+        1591
+      ],
+      "ocr_confidence": 0.971,
+      "raw_ocr_row_sha256": "d0ff41d7f7c8eab5e9aea7a88b7d1ba2280eaec17cbb37d45138980195b30650",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "98:23",
+      "bbox": [
+        106,
+        1596,
+        1587,
+        1659
+      ],
+      "ocr_confidence": 0.986,
+      "raw_ocr_row_sha256": "682a1e229a220fc1ae2e2b01a4f3c739d463cf8f36859a737a946183c006127b",
+      "classification": "provisional_character_change"
+    },
+    {
+      "ref": "98:24",
+      "bbox": [
+        101,
+        1670,
+        1596,
+        1734
+      ],
+      "ocr_confidence": 0.959,
+      "raw_ocr_row_sha256": "527ade6d3d8fdae8388e84fe0114f23608a38a0bd0b68b84cfcafa1b51934fe1",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "98:25",
+      "bbox": [
+        106,
+        1740,
+        1596,
+        1796
+      ],
+      "ocr_confidence": 0.974,
+      "raw_ocr_row_sha256": "921618ab6c98423d71f594c907d14475a67fdbc8d93e1183b713d5a90e3652ac",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "98:26",
+      "bbox": [
+        111,
+        1812,
+        1633,
+        1864
+      ],
+      "ocr_confidence": 0.963,
+      "raw_ocr_row_sha256": "ab24ae55ba7ff18baed2ea82c6f095cc4bf7e0aa7f78380296582f4a2216bba0",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "98:27",
+      "bbox": [
+        111,
+        1882,
+        1595,
+        1944
+      ],
+      "ocr_confidence": 0.974,
+      "raw_ocr_row_sha256": "0bd31cd04a73f25179e982ae060800572af3342fa00ced0d26b33b4cd33e0b8b",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "98:28",
+      "bbox": [
+        115,
+        1957,
+        1600,
+        2010
+      ],
+      "ocr_confidence": 0.966,
+      "raw_ocr_row_sha256": "89c349eea772d890dc0a43a8bb8c315472004a5128658b32a293ffdb34670854",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "98:29",
+      "bbox": [
+        115,
+        2029,
+        1605,
+        2087
+      ],
+      "ocr_confidence": 0.962,
+      "raw_ocr_row_sha256": "f62090c12fc7540bb864e2548d548eea00e2fdca48c6fe7b991db5b81cf28a00",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "98:30",
+      "bbox": [
+        111,
+        2088,
+        1605,
+        2141
+      ],
+      "ocr_confidence": 0.973,
+      "raw_ocr_row_sha256": "a9e789cc080611487102440d14a6c2d618cd763bee12dde5ec3e106a90688e19",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "98:31",
+      "bbox": [
+        116,
+        2144,
+        1605,
+        2196
+      ],
+      "ocr_confidence": 0.966,
+      "raw_ocr_row_sha256": "b3ca42ea1882f3871f000a151a3933c9fd1a5fed67bcd0f510ff9b0c33d78ce7",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "98:32",
+      "bbox": [
+        116,
+        2201,
+        1605,
+        2261
+      ],
+      "ocr_confidence": 0.989,
+      "raw_ocr_row_sha256": "6663e8884eaada72fa34d20af8047ae38101bda03e28bafd804f3baf2e2be468",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "98:33",
+      "bbox": [
+        106,
+        2261,
+        1600,
+        2315
+      ],
+      "ocr_confidence": 0.98,
+      "raw_ocr_row_sha256": "306595744aead14902c0323cb92a65b4e021bf4e264ee9feb0903f18f1bde0b6",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "98:34",
+      "bbox": [
+        111,
+        2315,
+        1600,
+        2374
+      ],
+      "ocr_confidence": 0.954,
+      "raw_ocr_row_sha256": "6b48a8a3328502e4501e753cb4a498c7bbd6c670adebb79e44046407f2527b7e",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "98:35",
+      "bbox": [
+        111,
+        2373,
+        1605,
+        2430
+      ],
+      "ocr_confidence": 0.976,
+      "raw_ocr_row_sha256": "4d0ede2a878138fc8769085c99dbe5b8a54f3a3b77e9836878c6c455bf2c7f90",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "98:36",
+      "bbox": [
+        115,
+        2432,
+        1605,
+        2489
+      ],
+      "ocr_confidence": 0.98,
+      "raw_ocr_row_sha256": "f44feba40bed5a4963135de328a481085762af8471abfecab52342a27f729615",
+      "classification": "provisional_character_change"
+    },
+    {
+      "ref": "98:37",
+      "bbox": [
+        115,
+        2489,
+        1605,
+        2546
+      ],
+      "ocr_confidence": 0.975,
+      "raw_ocr_row_sha256": "02b2a4c1ccbc5e97e7670ec61a1c6479e8f29956d1a84e1c428e7b441cf52703",
+      "classification": "provisional_character_change"
+    },
+    {
+      "ref": "98:38",
+      "bbox": [
+        101,
+        2545,
+        1606,
+        2612
+      ],
+      "ocr_confidence": 0.973,
+      "raw_ocr_row_sha256": "ac260b438fac510114a2d85f49ba6763e16f9f33d6a03f4098d9be77f7829ecc",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "98:39",
+      "bbox": [
+        91,
+        2605,
+        1610,
+        2671
+      ],
+      "ocr_confidence": 0.957,
+      "raw_ocr_row_sha256": "e4598801b700e2455c6bf1f05ecf74b97abe69a822b74dc112f00344deb9d77f",
+      "classification": "provisional_character_change"
+    },
+    {
+      "ref": "98:40",
+      "bbox": [
+        820,
+        2838,
+        863,
+        2892
+      ],
+      "ocr_confidence": 0.869,
+      "raw_ocr_row_sha256": "b79fff9bd261ef96249e782feb6dac13179b609b758140d8e5bcf80a38b363c6",
+      "classification": "non_narrative_margin_or_ornament"
+    },
+    {
+      "ref": "98:41",
+      "bbox": [
+        1491,
+        2925,
+        1713,
+        2962
+      ],
+      "ocr_confidence": 0.463,
+      "raw_ocr_row_sha256": "9b10258e679af390c9a6402350b982663b806ddc99cd85a6b35984ce01117cfd",
+      "classification": "non_narrative_margin_or_ornament"
+    },
+    {
+      "ref": "99:0",
+      "bbox": [
+        628,
+        142,
+        1027,
+        200
+      ],
+      "ocr_confidence": 0.891,
+      "raw_ocr_row_sha256": "6cbaa69500beefda391c923a262aa02f41704046fde86f9cf54a519a14096ebb",
+      "classification": "non_narrative_margin_or_ornament"
+    },
+    {
+      "ref": "99:1",
+      "bbox": [
+        673,
+        207,
+        1581,
+        269
+      ],
+      "ocr_confidence": 0.903,
+      "raw_ocr_row_sha256": "97c8d4e500b01cbea7dd0783f02cea645e8ad113aba83f7f2fe33ce1e8f19c59",
+      "classification": "running_header"
+    },
+    {
+      "ref": "99:2",
+      "bbox": [
+        123,
+        259,
+        191,
+        303
+      ],
+      "ocr_confidence": 0.866,
+      "raw_ocr_row_sha256": "fb7700711f2f93f24d30bf41b01e418c0d12565a4b6d59e8bed154a6029d864d",
+      "classification": "non_narrative_margin_or_ornament"
+    },
+    {
+      "ref": "99:3",
+      "bbox": [
+        68,
+        304,
+        1587,
+        362
+      ],
+      "ocr_confidence": 0.953,
+      "raw_ocr_row_sha256": "f2bd9373410c0ebe774858fac681cd8d8ecdf15cc5e36e1e10d2fd4ef03a0c42",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:4",
+      "bbox": [
+        96,
+        375,
+        1484,
+        433
+      ],
+      "ocr_confidence": 0.97,
+      "raw_ocr_row_sha256": "0e8637592ff72bbde85bfe5416dea980f1fcd8d512d6da0c4dccc7551968789f",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:5",
+      "bbox": [
+        115,
+        494,
+        1596,
+        562
+      ],
+      "ocr_confidence": 0.973,
+      "raw_ocr_row_sha256": "ae1d7cebe1f774c6860d40bdfa70f2a936bac100512c0c8b4ede1c7f015fdd34",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:6",
+      "bbox": [
+        115,
+        559,
+        1591,
+        623
+      ],
+      "ocr_confidence": 0.969,
+      "raw_ocr_row_sha256": "8c1a7a6cd320d7fe81164e3dee19b1b2de38d3a35e5ed78a998f22d4f91d461b",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:7",
+      "bbox": [
+        101,
+        628,
+        1591,
+        688
+      ],
+      "ocr_confidence": 0.967,
+      "raw_ocr_row_sha256": "89992a3a3c72d65458f7cd47802e3e839127ba83cd77b5f1d4bd4e0f208a26dc",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:8",
+      "bbox": [
+        111,
+        704,
+        1591,
+        759
+      ],
+      "ocr_confidence": 0.962,
+      "raw_ocr_row_sha256": "3dc2213ad4d79dd6bc12c0bd8f0cb58ae9a9e6203b6959e32a5003cda1fec455",
+      "classification": "provisional_character_change"
+    },
+    {
+      "ref": "99:9",
+      "bbox": [
+        83,
+        776,
+        1595,
+        839
+      ],
+      "ocr_confidence": 0.97,
+      "raw_ocr_row_sha256": "00970e332ab348774fdc4bfd3c80a950b624d539de7c223e6f01d7c03d052c46",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:10",
+      "bbox": [
+        92,
+        849,
+        1591,
+        905
+      ],
+      "ocr_confidence": 0.98,
+      "raw_ocr_row_sha256": "cd45e2732aa6d96eb4b45b0cf8307d55a64d16a7ddf159affe883ba615ea51a1",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:11",
+      "bbox": [
+        115,
+        921,
+        1591,
+        984
+      ],
+      "ocr_confidence": 0.971,
+      "raw_ocr_row_sha256": "83d7fdf164f9a6dfb37163ba823589fb1ee15a307b4a7728d10c1f4d07c668aa",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:12",
+      "bbox": [
+        116,
+        995,
+        1590,
+        1048
+      ],
+      "ocr_confidence": 0.973,
+      "raw_ocr_row_sha256": "03be99cb947aae188a02ae91ddf74b49935a556ac0557c9cfcb9e25601e26231",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:13",
+      "bbox": [
+        116,
+        1065,
+        1595,
+        1117
+      ],
+      "ocr_confidence": 0.99,
+      "raw_ocr_row_sha256": "9f94b5a83e285c5c1863ae170756cd8d57bb9bb22b25de94499557afa90efad9",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:14",
+      "bbox": [
+        121,
+        1124,
+        1595,
+        1177
+      ],
+      "ocr_confidence": 0.98,
+      "raw_ocr_row_sha256": "12f1b917bb59774de18c50458d1ad0c756eedb2d5bf974f152ae79d9ae474163",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:15",
+      "bbox": [
+        116,
+        1180,
+        1595,
+        1237
+      ],
+      "ocr_confidence": 0.971,
+      "raw_ocr_row_sha256": "c9fd4b4c1743871fdde5ba14b95ece284691f3f56d53a14fe0808eea3d477b29",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:16",
+      "bbox": [
+        116,
+        1240,
+        1599,
+        1292
+      ],
+      "ocr_confidence": 0.969,
+      "raw_ocr_row_sha256": "fa64c037ebe652f291b3dc46c7815cfab2eede547f16acec3e4f47b6da6caef3",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:17",
+      "bbox": [
+        121,
+        1296,
+        1595,
+        1354
+      ],
+      "ocr_confidence": 0.97,
+      "raw_ocr_row_sha256": "c8ca4f73efb75479fed1fddf3347fd52c062f91492f2eb64d21fd6c84dae3228",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:18",
+      "bbox": [
+        121,
+        1356,
+        1595,
+        1410
+      ],
+      "ocr_confidence": 0.973,
+      "raw_ocr_row_sha256": "a8ccbbfad01288c6986f2ec2ea0819703c6186fad53931365b337d5ed0513865",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:19",
+      "bbox": [
+        116,
+        1414,
+        1599,
+        1466
+      ],
+      "ocr_confidence": 0.949,
+      "raw_ocr_row_sha256": "339e22f226eb595477216303b541bc17375370b22279cffc5164330128aae334",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:20",
+      "bbox": [
+        112,
+        1471,
+        1599,
+        1520
+      ],
+      "ocr_confidence": 0.964,
+      "raw_ocr_row_sha256": "4e60731a224ea4d4b70a2118ea8c6f6a38e170c1258fdbc52499efcc065c52a6",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:21",
+      "bbox": [
+        102,
+        1530,
+        1595,
+        1581
+      ],
+      "ocr_confidence": 0.983,
+      "raw_ocr_row_sha256": "16eeaa410e31d72c839618aa36afa7d4f6fcd57c48563da0566a9158413c0ffb",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:22",
+      "bbox": [
+        55,
+        1588,
+        1600,
+        1647
+      ],
+      "ocr_confidence": 0.972,
+      "raw_ocr_row_sha256": "4c93e28aab4de571ba35ed5dbd94ebe206ee193ec29f81c7d398e889a3a39f2f",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:23",
+      "bbox": [
+        121,
+        1645,
+        1600,
+        1698
+      ],
+      "ocr_confidence": 0.98,
+      "raw_ocr_row_sha256": "680b929b95e0b6eed6cb56479317cc8c04462201aee017e572f4e028105a5851",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:24",
+      "bbox": [
+        121,
+        1704,
+        1599,
+        1754
+      ],
+      "ocr_confidence": 0.979,
+      "raw_ocr_row_sha256": "b2fd086a3912d951d872d4bde08c8d18ed35ed97017d446bd07d506126a5249d",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:25",
+      "bbox": [
+        121,
+        1762,
+        1600,
+        1813
+      ],
+      "ocr_confidence": 0.978,
+      "raw_ocr_row_sha256": "6de7bd2f1b80c9ce9447a1f876b054f44d6f9dbb5a48cc8bf9740716d710a584",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:26",
+      "bbox": [
+        125,
+        1818,
+        1604,
+        1872
+      ],
+      "ocr_confidence": 0.989,
+      "raw_ocr_row_sha256": "aaefa92088837db05ffef9825628563cb20441d39c8c727e321a92acf5efc6e1",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:27",
+      "bbox": [
+        125,
+        1877,
+        1604,
+        1929
+      ],
+      "ocr_confidence": 0.981,
+      "raw_ocr_row_sha256": "2b1279395647c745aa5190199b60c23d51a837444c52e33fe6cf7e3429779d44",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:28",
+      "bbox": [
+        97,
+        1937,
+        1605,
+        1989
+      ],
+      "ocr_confidence": 0.98,
+      "raw_ocr_row_sha256": "d1e52399454f2ab23e966f55847441ef74e4dc34325cd992e02ac246645e8d3b",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:29",
+      "bbox": [
+        130,
+        1993,
+        1605,
+        2046
+      ],
+      "ocr_confidence": 0.993,
+      "raw_ocr_row_sha256": "092f64eb17c59eb4a256226c468a0c6c3ffcc46421435c48fe9783630b4ecb89",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:30",
+      "bbox": [
+        -5,
+        2044,
+        1609,
+        2117
+      ],
+      "ocr_confidence": 0.966,
+      "raw_ocr_row_sha256": "2a0759e02a42c277f8ae40a5f4004904a0489c2952f4a70bb66b511ce34a4f67",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:31",
+      "bbox": [
+        130,
+        2107,
+        1609,
+        2161
+      ],
+      "ocr_confidence": 0.962,
+      "raw_ocr_row_sha256": "bcd08b91b61748c0dd7514e66009594a7d86d009fd4bf57c53377c07615ffd17",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:32",
+      "bbox": [
+        78,
+        2164,
+        1610,
+        2220
+      ],
+      "ocr_confidence": 0.943,
+      "raw_ocr_row_sha256": "b28cdbe19998215f5ee1701ab88a010d3c214517cccfc91013f1d411168d445e",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:33",
+      "bbox": [
+        134,
+        2222,
+        1623,
+        2278
+      ],
+      "ocr_confidence": 0.96,
+      "raw_ocr_row_sha256": "f73bf39e37147b23547a34492211be434ffe790981bfd135d662209002e7e8e8",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:34",
+      "bbox": [
+        129,
+        2277,
+        1619,
+        2338
+      ],
+      "ocr_confidence": 0.971,
+      "raw_ocr_row_sha256": "2d2a7ae155e3fec16340567cd174ee62ae13c1c13a5f21121024b8859fd58d32",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:35",
+      "bbox": [
+        115,
+        2329,
+        1619,
+        2393
+      ],
+      "ocr_confidence": 0.946,
+      "raw_ocr_row_sha256": "366c83a812da6ee1af31a0e81fac8ef2841a2e9b70b317889a666c339769dfcd",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:36",
+      "bbox": [
+        124,
+        2388,
+        1619,
+        2453
+      ],
+      "ocr_confidence": 0.979,
+      "raw_ocr_row_sha256": "c56f072b8f22534aede4122330e4862650d12487713321a57a092e5da2daf8ec",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:37",
+      "bbox": [
+        124,
+        2444,
+        1615,
+        2511
+      ],
+      "ocr_confidence": 0.956,
+      "raw_ocr_row_sha256": "f7b2eb03edd38e1b5666c18118927a9820158cf47f9e35c832ce06fb38189c3b",
+      "classification": "provisional_character_change"
+    },
+    {
+      "ref": "99:38",
+      "bbox": [
+        124,
+        2505,
+        1610,
+        2571
+      ],
+      "ocr_confidence": 0.961,
+      "raw_ocr_row_sha256": "8f4851accb470fab3d5facbb668b8e6348a44314bd53e992d212c7b262739027",
+      "classification": "provisional_character_change"
+    },
+    {
+      "ref": "99:39",
+      "bbox": [
+        120,
+        2563,
+        1610,
+        2630
+      ],
+      "ocr_confidence": 0.97,
+      "raw_ocr_row_sha256": "119f45fae2b1137b244dd69a8a5fe8cbcb79c510d20a3d9e8519db694471fdb8",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "99:40",
+      "bbox": [
+        110,
+        2622,
+        1611,
+        2692
+      ],
+      "ocr_confidence": 0.957,
+      "raw_ocr_row_sha256": "7a42360ad43e7a0b6913194d7608eaf1a47b979a11cf5dc25aca2e12a355523d",
+      "classification": "provisional_character_change"
+    },
+    {
+      "ref": "100:0",
+      "bbox": [
+        92,
+        229,
+        1587,
+        285
+      ],
+      "ocr_confidence": 0.946,
+      "raw_ocr_row_sha256": "ad1411a2066ab8ae1109cd24ad363a820d0c9172a10eba19cbe728adc3ca105c",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "100:1",
+      "bbox": [
+        92,
+        300,
+        1596,
+        355
+      ],
+      "ocr_confidence": 0.98,
+      "raw_ocr_row_sha256": "759da585247bc6f8a49ce812f12b2bf89f90420315599127a2c55a14a066e8a4",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "100:2",
+      "bbox": [
+        96,
+        363,
+        1591,
+        422
+      ],
+      "ocr_confidence": 0.969,
+      "raw_ocr_row_sha256": "535f8a1389854e735d1ba44a89dc37834e7cca8a52a098c1bd7d8d48ee1f448b",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "100:3",
+      "bbox": [
+        96,
+        427,
+        1586,
+        487
+      ],
+      "ocr_confidence": 0.949,
+      "raw_ocr_row_sha256": "379a0ddc7f80e997ac119080d4c8fcdb08a7995632acb957fbcc662015e1d236",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "100:4",
+      "bbox": [
+        97,
+        494,
+        1591,
+        550
+      ],
+      "ocr_confidence": 0.957,
+      "raw_ocr_row_sha256": "c856ed7ae8bfc70cf399dc431ae129c35be793296953b015c3ee933db87aaabb",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "100:5",
+      "bbox": [
+        101,
+        563,
+        1586,
+        617
+      ],
+      "ocr_confidence": 0.911,
+      "raw_ocr_row_sha256": "a0523af0d1e49c23f28227c030fb9a028c19b2add9e943d7e52ede7aadb51b53",
+      "classification": "provisional_character_change"
+    },
+    {
+      "ref": "100:6",
+      "bbox": [
+        97,
+        629,
+        1623,
+        683
+      ],
+      "ocr_confidence": 0.967,
+      "raw_ocr_row_sha256": "9fe9a45c0f4880955dbbff19819d7626c8a58e13bb18c58f56baff7882c9b6a0",
+      "classification": "provisional_character_change"
+    },
+    {
+      "ref": "100:7",
+      "bbox": [
+        102,
+        694,
+        1591,
+        748
+      ],
+      "ocr_confidence": 0.969,
+      "raw_ocr_row_sha256": "c2d01ba6a5482ce9224240ac4ac729e56cf90d973906f3a8d8fefd641f678477",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "100:8",
+      "bbox": [
+        111,
+        762,
+        1591,
+        814
+      ],
+      "ocr_confidence": 0.958,
+      "raw_ocr_row_sha256": "32984faee16df0949c4fbd6002aab3339a8b56c5d07ec0c6ba4ffa9672e3f082",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "100:9",
+      "bbox": [
+        97,
+        829,
+        1586,
+        889
+      ],
+      "ocr_confidence": 0.981,
+      "raw_ocr_row_sha256": "efde92f8683af19b3875057b1df791afea6bd0c08afb99496a5c09f8f35022e7",
+      "classification": "provisional_character_change"
+    },
+    {
+      "ref": "100:10",
+      "bbox": [
+        101,
+        897,
+        1591,
+        952
+      ],
+      "ocr_confidence": 0.965,
+      "raw_ocr_row_sha256": "f48c79a5e239a5485b48752ee043d677c4a63974dfa64c0041f92a926e3f9a46",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "100:11",
+      "bbox": [
+        106,
+        954,
+        1591,
+        1009
+      ],
+      "ocr_confidence": 0.964,
+      "raw_ocr_row_sha256": "e1a49c91292a8184d631fc270162860c79aee09da32c1f1dff87b1095079599c",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "100:12",
+      "bbox": [
+        106,
+        1009,
+        1591,
+        1065
+      ],
+      "ocr_confidence": 0.973,
+      "raw_ocr_row_sha256": "b92664f316f805f05f4f2c435b98687150d274fac9d50af6659b48a2462b2737",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "100:13",
+      "bbox": [
+        101,
+        1065,
+        1591,
+        1123
+      ],
+      "ocr_confidence": 0.955,
+      "raw_ocr_row_sha256": "690d0181d27baa518a2dd051b0f9d6cf553627ab0cb99922734b8fade72616f7",
+      "classification": "visually_triaged_needs_manual_review"
+    },
+    {
+      "ref": "100:14",
+      "bbox": [
+        101,
+        1124,
+        1592,
+        1181
+      ],
+      "ocr_confidence": 0.977,
+      "raw_ocr_row_sha256": "e42902e15048114d6557b5d15457ea7ce7472e32234140a44af6428af9ee9ca0",
+      "classification": "story_boundary"
+    }
+  ],
+  "proposals": [
+    {
+      "ref": "98:20",
+      "type": "provisional glyph or segmentation candidate"
+    },
+    {
+      "ref": "98:23",
+      "type": "provisional glyph or segmentation candidate"
+    },
+    {
+      "ref": "98:36",
+      "type": "provisional glyph or segmentation candidate"
+    },
+    {
+      "ref": "98:37",
+      "type": "provisional glyph or segmentation candidate"
+    },
+    {
+      "ref": "98:39",
+      "type": "provisional glyph or segmentation candidate"
+    },
+    {
+      "ref": "98:39",
+      "type": "provisional glyph or segmentation candidate"
+    },
+    {
+      "ref": "99:8",
+      "type": "provisional glyph or segmentation candidate"
+    },
+    {
+      "ref": "99:8",
+      "type": "provisional glyph or segmentation candidate"
+    },
+    {
+      "ref": "99:37",
+      "type": "provisional glyph or segmentation candidate"
+    },
+    {
+      "ref": "99:38",
+      "type": "provisional glyph or segmentation candidate"
+    },
+    {
+      "ref": "99:40",
+      "type": "provisional glyph or segmentation candidate"
+    },
+    {
+      "ref": "100:5",
+      "type": "provisional glyph or segmentation candidate"
+    },
+    {
+      "ref": "100:6",
+      "type": "provisional glyph or segmentation candidate"
+    },
+    {
+      "ref": "100:9",
+      "type": "provisional glyph or segmentation candidate"
+    }
+  ],
+  "original_fragment_matches": "14/14 exact single occurrence in pinned raw OCR. All proposed corrections remain unaccepted."
+}
