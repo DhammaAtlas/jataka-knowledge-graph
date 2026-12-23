@@ -30,4 +30,4 @@ This counts only actual local story artwork, not a decorative title page, cover,
 
 **Current scope v48:** 11/30 source-grounded illustrations live, 19 gaps. No new full reader or OCR certification; existing four JA28 flags unchanged.
 
-**Current scope v58:** 29/30 source-grounded illustrations live, one gap (JA12 USJ016, four actor receipts released; separate art gate remains). No new full reader or OCR certification; existing four JA28 flags unchanged.
+**Current scope v59:** 30/30 indexed stories now have source-grounded editorial illustrations, including JA12 USJ016. 520 catalogue entries remain queued. No new full reader or OCR certification; existing four JA28 flags unchanged.

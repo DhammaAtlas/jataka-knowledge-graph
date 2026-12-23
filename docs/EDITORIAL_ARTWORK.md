@@ -186,3 +186,5 @@ compassion at ¶302, not full-text evidence. JA12 remains the sole held gap.
 No source files, OCR uncertainty flags, queue or reading status changed.
 
 **Verified v58 metadata prerequisite (no artwork):** four existing JA12 USJ016 traditional-commentary actor receipts now publicly verified at ¶23/¶26. 29/30 independent art coverage and 34 registry entries unchanged; genuine JA12 summary-only decorative fallback remains. The separate JA12 art candidate may be tested only against these released exact receipts. No full-text certification, OCR edits or new historical claims.
+
+**Verified v59:** JA12 USJ016 editorial mural released against existing paragraph23 pinned actor receipts. 30/30 indexed stories have independent artwork, 35 registry entries. The other 520 catalogue slots remain queued, not certified. Artwork is modern interpretation, not historical evidence or full-book provenance.

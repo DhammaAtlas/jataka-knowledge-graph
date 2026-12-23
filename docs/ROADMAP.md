@@ -119,3 +119,5 @@ Current verified Run 3 UI release: [9c2e942](https://github.com/DhammaAtlas/jata
 **Verified v57:** JA407/JA547 artwork complete; 29/30 independent story artworks. Sole held JA12 USJ016 requires a separate, exact actor paragraph-receipt metadata release first, followed only after its live gate by the independently checked artwork. Keep all four JA28 OCR flags, Scholar Desk and ingestion pause.
 
 **Verified v58:** JA12 USJ016 metadata gate complete; four existing commentary actor paragraph receipts, 138 total pinned appearances. Sole held JA12 editorial artwork can now proceed through its independent source/CI/live gate; no OCR/full-text certification or ingestion changes.
+
+**Verified v59:** first 30 indexed stories have source-grounded editorial artwork; JA12 is released, not pending. Remaining 520 are still queued; every future intake needs separate source and artwork/reader gates. No ingestion scheduling change.
