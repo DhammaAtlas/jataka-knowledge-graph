@@ -1,0 +1,77 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {validateIllustrationIndex,resolveIllustration} from '../web/illustration-model.mjs';
+import {auditIllustrations} from '../scripts/illustration-audit.mjs';
+import {bookIndex} from '../web/puskola-book.mjs';
+const read=async path=>JSON.parse(await readFile(new URL('../'+path,import.meta.url),'utf8'));
+const corpus=await read('web/stories.json'),index=await read('web/illustration-index.json'),report=await read('graph/verification_report.json');
+test('source and art byte receipts match independently pinned source content',async()=>{assert.ok(await auditIllustrations(corpus,index));});
+test('strict story ownership, localized alt, and explicit archival credit; no corpus status promotion',()=>{
+ const original=structuredClone(corpus);validateIllustrationIndex(index,corpus.stories);
+ for(const id of ['ja1','ja3','ja4','ja5','ja6','ja7','ja28'])for(const lang of ['si','en']){
+  const art=resolveIllustration(index,id,lang);assert.ok(art.path.startsWith('./illustrations/'+id+'/'));assert.ok(art.alt);assert.ok(art.caption);assert.ok(art.credit);
+  assert.equal(art.kind,'ai_editorial_illustration');
+  if(['ja1','ja3'].includes(id)){const archive=resolveIllustration(index,id,lang,{variant:'archival'});assert.equal(archive.kind,'archival_editorial_illustration');assert.ok(archive.source.includes('gutenberg.org'));assert.ok(art.sceneCaption);}
+  assert.notEqual(art.alt,resolveIllustration(index,id,lang==='si'?'en':'si').alt);
+ }
+ for(const story of corpus.stories.filter(s=>!['ja1','ja3','ja4','ja5','ja6','ja7','ja28'].includes(s.id)))assert.equal(resolveIllustration(index,story.id,'si'),null);
+ assert.equal(resolveIllustration(index,'ja1','en',{variant:'missing'}),null);assert.equal(resolveIllustration(index,'ja1','en',{scene:'care'}),null);assert.equal(resolveIllustration(index,'ja28','en',{scene:'teaching'}).path,'./illustrations/ja28/frame.webp');
+ assert.equal(Object.keys(bookIndex).join(','),'ja28');assert.equal(report.full_book_audit.full_verified_stories,0);assert.equal(report.full_book_audit.summary_only_stories,corpus.stories.length-1);assert.deepEqual(corpus,original);
+});
+test('cross-story art, identical hashes, missing localization, and false source IDs fail closed',()=>{
+ for(const mutate of [
+  x=>x.stories.ja1.entries.archival.path=x.stories.ja28.entries.care.path,
+  x=>x.stories.ja1.entries.archival.asset.sha256=x.stories.ja3.entries.archival.asset.sha256,
+  x=>delete x.stories.ja1.entries.archival.alt.si,
+  x=>x.stories.ja1.entries.archival.grounding.source_sha256='0'.repeat(64),
+  x=>x.stories.ja1.entries.archival.grounding.paragraphs[0].ordinal=999
+ ]){const x=structuredClone(index);mutate(x);assert.throws(()=>validateIllustrationIndex(x,corpus.stories));}
+});
+test('modified asset bytes and modified source paragraph hashes fail the build audit',async()=>{
+ const corrupted=structuredClone(index);corrupted.stories.ja3.entries.archival.grounding.paragraphs[0].sha256='0'.repeat(64);await assert.rejects(auditIllustrations(corpus,corrupted),/narrative scene locator differs/);
+ await assert.rejects(auditIllustrations(corpus,index,{read:async(url,...a)=>url.pathname.endsWith('ja3-babbitt-young-1912-p017.webp')?Buffer.alloc(index.stories.ja3.entries.archival.asset.bytes):readFile(url,...a)}),/asset SHA-256/);
+});
+
+test('declared pixel dimensions cannot diverge from original or optimized files',async()=>{
+ const corrupt=structuredClone(index);corrupt.stories.ja3.entries.archival.asset.width=499;corrupt.stories.ja3.entries.archival.original.width=499;
+ await assert.rejects(auditIllustrations(corpus,corrupt),/asset dimensions/);
+});
+
+test('new mural entries carry exact narrative paragraphs, original image provenance and web budget',async()=>{
+ for(const [id,ord] of [['ja1',[30,31,32]],['ja3',[9,10]]]){
+  const e=index.stories[id].entries.mural;assert.deepEqual(e.grounding.paragraphs.map(p=>p.ordinal),ord);
+  assert.equal(e.asset.width,960);assert.equal(e.asset.height,640);assert.ok(e.asset.bytes<180000);
+  assert.match(e.attribution.generated_png.sha256,/^[a-f0-9]{64}$/);assert.equal(e.attribution.generated_png.width,1536);
+  assert.ok(e.caption.si&&e.caption.en);
+ }
+ assert.deepEqual(index.stories.ja1.entries.archival.grounding.paragraphs.map(p=>p.ordinal),[33]);
+});
+
+test('no-pack stories retain only exact verified character paragraph receipts',async()=>{
+ for(const [id,ord] of [['ja4',41],['ja5',11]]){
+  const e=index.stories[id].entries.mural;assert.deepEqual(e.grounding.paragraphs.map(p=>p.ordinal),[ord]);
+  const s=corpus.stories.find(s=>s.id===id);assert.ok(e.grounding.crosscheck.character_ids.every(c=>s.characters.some(x=>x.id===c&&x.evidence.paragraph===ord&&x.evidence.sha256===e.grounding.paragraphs[0].sha256)));
+  assert.equal(e.asset.width,960);assert.equal(e.asset.height,640);assert.ok(e.asset.bytes<180000);assert.ok(e.caption.si&&e.caption.en);
+ }
+ for(const mutate of [
+  x=>x.stories.ja4.entries.mural.grounding.paragraphs[0].sha256='0'.repeat(64),
+  x=>x.stories.ja5.entries.mural.grounding.crosscheck.character_ids=['king-brahmadatta'],
+  x=>delete x.stories.ja5.entries.mural.grounding.crosscheck
+ ]){const corrupt=structuredClone(index);mutate(corrupt);await assert.rejects(auditIllustrations(corpus,corrupt),/locator differs|missing verified character anchor/);}
+});
+
+test('multi-scene art grounds every paragraph in an exact character receipt and fails closed',async()=>{
+ for(const [id,ord] of [['ja6',[19,20]],['ja7',[9,13]]]){
+  const e=index.stories[id].entries.mural;assert.deepEqual(e.grounding.paragraphs.map(p=>p.ordinal),ord);
+  const s=corpus.stories.find(s=>s.id===id);assert.deepEqual(e.grounding.crosscheck.anchors.map(a=>a.paragraph),ord);
+  for(const p of e.grounding.paragraphs){const anchor=e.grounding.crosscheck.anchors.find(a=>a.paragraph===p.ordinal);assert.ok(anchor.character_ids.every(c=>s.characters.some(x=>x.id===c&&x.evidence.paragraph===p.ordinal&&x.evidence.sha256===p.sha256)));}
+  assert.equal(e.asset.width,960);assert.equal(e.asset.height,640);assert.ok(e.asset.bytes<180000);assert.ok(e.caption.si&&e.caption.en);
+ }
+ for(const mutate of [
+  x=>x.stories.ja6.entries.mural.grounding.crosscheck.anchors.pop(),
+  x=>x.stories.ja6.entries.mural.grounding.crosscheck.anchors[1].paragraph=19,
+  x=>x.stories.ja7.entries.mural.grounding.paragraphs[1].sha256='0'.repeat(64),
+  x=>x.stories.ja7.entries.mural.grounding.crosscheck.anchors[0].character_ids=['king-of-benares']
+ ]){const corrupt=structuredClone(index);mutate(corrupt);await assert.rejects(auditIllustrations(corpus,corrupt),/locator differs|missing verified character anchor/);}
+});

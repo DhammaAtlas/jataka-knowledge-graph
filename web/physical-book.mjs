@@ -56,7 +56,11 @@ export function physicalBook({title,subtitle,lang,chapters,story=null,coverImage
  // the right; portrait uses the same visual above its measured text.
  function makeIllustration(chapter,mobile=false){
   const visual=e('figure',null,{class:mobile?'physical-mobile-illustration':'physical-illustration'});
-  if(chapter.image)visual.append(e('img',null,{src:chapter.image,alt:chapter.title,draggable:'false'}),e('figcaption',chapter.imageCaption??'',{class:'physical-caption'}));
+  if(chapter.image){
+   if(chapter.imageKind)visual.dataset.artworkKind=chapter.imageKind;
+   if(chapter.imageStory)visual.dataset.artworkStory=chapter.imageStory;
+   visual.append(e('img',null,{src:chapter.image,alt:chapter.imageAlt??chapter.title,draggable:'false',...(chapter.imageWidth&&chapter.imageHeight?{width:String(chapter.imageWidth),height:String(chapter.imageHeight)}:{})}),e('figcaption',chapter.imageCaption??'',{class:'physical-caption'}));
+  }
   else visual.append(e('div','❖',{class:'decorative-lotus','aria-hidden':'true'}),e('strong',title,{class:'physical-decorative-title'}),e('figcaption',lang==='si'?'අලංකාර පිටුව · කතා දර්ශනයක් හෝ ඓතිහාසික සාක්ෂියක් නොවේ':'Decorative plate · not a story illustration or historical evidence',{class:'physical-caption'}));
   return visual;
  }

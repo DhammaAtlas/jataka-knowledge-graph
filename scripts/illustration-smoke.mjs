@@ -1,0 +1,67 @@
+// Native Chromium CDP: exact art content is inspected after real StPageFlip
+// turns in the living preview and summary-only reader, at both breakpoints.
+import assert from 'node:assert/strict';
+const base=process.env.JATAKA_URL??'http://127.0.0.1:4198/';
+const debug=process.env.JATAKA_CDP??'http://127.0.0.1:4199/';
+const [registry,stories]=await Promise.all(['illustration-index.json','stories.json'].map(async path=>(await fetch(new URL(path,base))).json()));
+const tab=(await(await fetch(new URL('json',debug))).json()).find(t=>t.type==='page');
+const ws=new WebSocket(tab.webSocketDebuggerUrl);await new Promise(r=>ws.addEventListener('open',r,{once:true}));let seq=0;
+const cmd=(method,params={})=>new Promise((res,rej)=>{let id=++seq;const cb=e=>{const m=JSON.parse(e.data);if(m.id!==id)return;ws.removeEventListener('message',cb);m.error?rej(Error(m.error.message)):res(m.result);};ws.addEventListener('message',cb);ws.send(JSON.stringify({id,method,params}));});
+const ev=async expression=>{const r=await cmd('Runtime.evaluate',{expression,returnByValue:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.exception?.description??r.exceptionDetails.text);return r.result.value;};
+async function wait(p){for(let i=0;i<120;i++){try{if(await ev(p))return;}catch(e){if(!/Execution context was destroyed|Cannot find context with specified id|Inspected target navigated|Cannot read properties of null|Cannot access 'document'/.test(e.message))throw e;}await new Promise(r=>setTimeout(r,100));}throw Error('Timeout: '+p);}
+const errors=[];ws.addEventListener('message',e=>{const m=JSON.parse(e.data);if(m.method==='Runtime.exceptionThrown')errors.push(m.params.exceptionDetails.text);});
+await cmd('Runtime.enable');await cmd('Page.enable');const results=[];
+const ids=['ja1','ja3','ja4','ja5','ja6','ja7'];
+const selector=(s)=>JSON.stringify(s);
+async function inspect(host,story,lang,entry){
+ const sel=selector(host);await wait(`(()=>{let h=document.querySelector(${sel});return Number(h?.dataset.page)>0&&[...h.querySelectorAll('[data-artwork-story] img')].some(img=>img.complete&&img.naturalWidth>0)})()`);
+ const state=await ev(`(()=>{const h=document.querySelector(${sel}),figures=[...h.querySelectorAll('figure[data-artwork-story]')];return {engine:h.dataset.engine,page:Number(h.dataset.page),images:figures.map(f=>({story:f.dataset.artworkStory,kind:f.dataset.artworkKind,src:f.querySelector('img').getAttribute('src'),width:f.querySelector('img').naturalWidth,height:f.querySelector('img').naturalHeight,alt:f.querySelector('img').alt,caption:f.querySelector('figcaption').textContent})),coverImages:h.querySelectorAll('.physical-cover img').length,visible:figures.some(f=>{const r=f.getBoundingClientRect(),s=getComputedStyle(f),l=f.closest('.physical-leaf');return r.width>0&&r.height>0&&s.visibility!=='hidden'&&getComputedStyle(l).display!=='none'&&l.scrollHeight<=l.clientHeight+3}),overflow:document.documentElement.scrollWidth>document.documentElement.clientWidth+1};})()`);
+ assert.equal(state.engine,'stpageflip');assert.ok(state.page>0&&state.visible&&!state.overflow,JSON.stringify(state));assert.equal(state.coverImages,0);
+ assert.ok(state.images.length>0);for(const a of state.images){assert.equal(a.story,story.id);assert.equal(a.kind,entry.kind);assert.equal(a.src,'./'+entry.path);assert.equal(a.alt,entry.alt[lang]);assert.equal(a.caption,entry.label[lang]);}
+ assert.ok(state.images.some(a=>a.width===entry.asset.width&&a.height===entry.asset.height),'No loaded, correctly sized source artwork');
+}
+async function notes(sel,story,lang,entry){
+ const n=await ev(`(()=>{const n=document.querySelector(${selector(sel)});return {story:n?.dataset.artworkStory,text:n?.textContent,source:n?.querySelector('a')?.getAttribute('href')};})()`);
+ assert.equal(n.story,story.id);assert.equal(n.source,entry.grounding.source_url);assert.ok(n.text.includes(entry.credit[lang])&&n.text.includes(entry.disclaimer[lang])&&n.text.includes(entry.caption[lang]));
+ assert.ok(entry.grounding.paragraphs.every(p=>n.text.includes(String(p.ordinal))));
+}
+try{
+ for(const width of [1440,390])for(const lang of ['si','en']){
+  await cmd('Emulation.setDeviceMetricsOverride',{width,height:844,deviceScaleFactor:1,mobile:width===390});
+  await cmd('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'no-preference'}]});
+  for(const id of ids){
+   const story=stories.stories.find(s=>s.id===id),record=registry.stories[id],entry=record.entries[record.cover];
+   await cmd('Page.navigate',{url:new URL('?lang='+lang+'&cosmos=2d',base).href});
+   await wait(`document.documentElement.lang===${selector(lang)}&&document.querySelector('#rail input[type=range]')&&document.querySelector('.living-book-host')?.dataset.engine==='stpageflip'&&document.fonts.status==='loaded'`);
+   // Use the public shelf control to set the featured story; direct reader
+   // URLs intentionally hide/collapse the home stage.
+   await ev(`(()=>{const r=document.querySelector('#rail input[type=range]');r.value=${selector(String(story.sinhalaNumber))};r.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#rail .range button').click();})()`);
+   await wait(`document.querySelector('.hero-book-cover')?.dataset.featuredStory===${selector(id)}&&document.querySelector('.living-book-host')?.dataset.engine==='stpageflip'`);
+   assert.ok(await ev("document.querySelector('#reader').hidden&&document.querySelector('.hero-preview-quality').textContent.trim()==="+selector(lang==='si'?'සාරාංශය පමණි':'Summary only')));
+   assert.equal(await ev("document.querySelector('.living-book-host').dataset.page"),'0');
+   assert.equal(await ev("document.querySelectorAll('.hero-book-cover .liyawela').length"),4);
+   await ev("document.querySelector('.living-book-host').focus()");
+   await cmd('Input.dispatchKeyEvent',{type:'keyDown',key:'Enter',code:'Enter',windowsVirtualKeyCode:13});await cmd('Input.dispatchKeyEvent',{type:'keyUp',key:'Enter',code:'Enter',windowsVirtualKeyCode:13});
+   await inspect('.living-book-host',story,lang,entry);
+   assert.ok(await ev("document.querySelector('#reader').hidden&&!location.search.includes('story=')"));
+   await notes('#featured .artwork-notes',story,lang,entry);
+   await ev("document.querySelector('[data-hero-full-book]').click()");
+   await wait("location.search.includes('story="+id+"')&&document.querySelector('#reader .summary-book .physical-book-host')?.dataset.engine==='stpageflip'");
+   assert.ok(await ev("!document.querySelector('#puskola-book')"));
+   if(await ev("document.querySelector('#reader .summary-book .physical-book-host').dataset.page==='0'"))await ev("document.querySelector('#reader .summary-book .puskola-footer button:last-child').click()");
+   await inspect('#reader .summary-book .physical-book-host',story,lang,entry);
+   await notes('#reader .summary-book .artwork-notes',story,lang,entry);
+   results.push({id,width,lang,hero:true,summary:true,exactImage:true,summaryOnly:true,disclosures:true});
+  }
+ }
+ // Uncovered story must never borrow a different story's art.
+ await cmd('Page.navigate',{url:new URL('?lang=si&cosmos=2d',base).href});
+ await wait("document.querySelector('#rail input[type=range]')&&document.querySelector('.living-book-host')?.dataset.engine==='stpageflip'");
+ await ev("(()=>{const r=document.querySelector('#rail input[type=range]');r.value='8';r.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#rail .range button').click();})()");
+ await wait("document.querySelector('.hero-book-cover')?.dataset.featuredStory==='ja8'&&document.querySelector('.living-book-host')?.dataset.engine==='stpageflip'");
+ assert.ok(await ev("!document.querySelector('#featured .artwork-notes,.living-book-host figure[data-artwork-story]')&&document.querySelector('.living-book-host .decorative-lotus')"));
+ await ev("document.querySelector('[data-hero-full-book]').click()");
+ await wait("document.querySelector('#reader .summary-book .physical-book-host')?.dataset.engine==='stpageflip'");
+ assert.ok(await ev("!document.querySelector('#reader .summary-book .artwork-notes,#reader .summary-book figure[data-artwork-story]')&&document.querySelector('#reader .summary-book .decorative-lotus')"));
+ assert.deepEqual(errors,[]);console.log(JSON.stringify({cases:results.length,results,uncoveredStoryRejected:true,errors}));
+}finally{ws.close();}

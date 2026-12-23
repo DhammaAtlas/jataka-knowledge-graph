@@ -1,0 +1,780 @@
+{
+  "schema_version": 1,
+  "scope": "editorial_art_only_not_source_certification",
+  "stories": {
+    "ja1": {
+      "cover": "mural",
+      "entries": {
+        "archival": {
+          "kind": "archival_editorial_illustration",
+          "path": "illustrations/ja1/ja1-babbitt-young-1912-p050.webp",
+          "asset": {
+            "sha256": "a0f4887acc3d9eb7f65386a091e8d251a6687888f8e1ead0198807798a938960",
+            "bytes": 13040,
+            "width": 500,
+            "height": 329
+          },
+          "original": {
+            "path": "assets/archival-art/ja1/ja1-babbitt-young-1912-p050.jpg",
+            "sha256": "5b767f5b578fa1f5dce26272a40a751d340e21b8114120e8eb7c59c476bd7811",
+            "bytes": 34372,
+            "width": 500,
+            "height": 329
+          },
+          "title": {
+            "en": "Guarding the caravan at night",
+            "si": "රාත්‍රියේ ගැල් රැකීම"
+          },
+          "alt": {
+            "en": "Black silhouettes of the caravan leader and four companions carrying curved swords, illustrating their night watch.",
+            "si": "රාත්‍රී මුරකාවල නිරූපණය කරන, වක් කඩු රැගත් වෙළෙඳ නායකයාගේ සහ සගයන් හතරදෙනෙකුගේ කළු සෙවණැලි රූපයකි."
+          },
+          "label": {
+            "en": "1912 illustration · not historical evidence",
+            "si": "1912 චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Ellsworth Young · 1912 · p. 50",
+            "si": "එල්ස්වර්ත් යං · 1912 · පි. 50"
+          },
+          "disclaimer": {
+            "si": "1912 කතා පොතක චිත්‍රයකි; පුරාණ සාක්ෂියක් හෝ සිංහල මූලාශ්‍රයේ ඡායා පිටපතක් නොවේ.",
+            "en": "1912 storybook illustration, not ancient evidence or a facsimile of the Sinhala text."
+          },
+          "attribution": {
+            "title": "Jataka Tales",
+            "author": "Ellen C. Babbitt",
+            "illustrator": "Ellsworth Young (1866–1952)",
+            "publisher": "The Century Co.",
+            "year": 1912,
+            "chapter": "X",
+            "chapter_title": "The Wise and the Foolish Merchant",
+            "printed_page": 50,
+            "image_url": "https://www.gutenberg.org/cache/epub/62514/images/p050.jpg",
+            "edition_url": "https://www.gutenberg.org/cache/epub/62514/pg62514-images.html",
+            "catalogue_url": "https://www.gutenberg.org/ebooks/62514",
+            "creator_authority": "https://ink.nbmaa.org/people/1758/ellsworth-young",
+            "rights": "Public domain in the United States (Project Gutenberg); illustrator died 1952, ordinary UK life-plus-70 term expired. Preserve credit and original image signature.",
+            "credit_en": "Ellsworth Young, illustration in Ellen C. Babbitt, Jataka Tales (The Century Co., 1912), p. 50. Project Gutenberg #62514.",
+            "credit_si": "එල්ස්වර්ත් යංගේ චිත්‍රය, එලන් සී. බැබිට්ගේ Jataka Tales (1912), පිටුව 50. Project Gutenberg #62514.",
+            "printed_caption": "He himself with the head men stood on guard."
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja1.html",
+            "source_sha256": "f61cc9543b86e1f284618060f205c8c374941c3cd6b570e5124520f353f8b936",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 33,
+                "sha256": "0b974c6576f6a858f718996f3de14597bf1edbfcd1b7ab4e3089d81d7d3e71f7"
+              }
+            ]
+          }
+        },
+        "mural": {
+          "kind": "ai_editorial_illustration",
+          "path": "illustrations/ja1/ja1-wise-caravan-mural.webp",
+          "asset": {
+            "sha256": "2778d3af944ced04d6918714d06c1bf38b9cd2c3744075720be19f9fcf37b8ad",
+            "bytes": 153616,
+            "width": 960,
+            "height": 640
+          },
+          "title": {
+            "si": "නුවණැති වෙළෙන්දා දිය තොගය රැකීම",
+            "en": "The wise merchant safeguards the water"
+          },
+          "alt": {
+            "si": "දිය බඳුන් බැඳ ඇති ගොන් ගැලක් අසල වෙළෙඳ නායකයා වියළි කාන්තාරයේ සගයන්ට කතා කරයි. ඈතින් අනෙක් ගැල් පෙනේ.",
+            "en": "The wise caravan leader talks to his companions beside an ox cart loaded with tied water jars in a dry desert. Other carts appear in the distance."
+          },
+          "caption": {
+            "si": "දිය තොගය ඉවත නොදමන ලෙස නුවණැති වෙළෙන්දා තම සගයන්ට උපදෙස් දෙයි.",
+            "en": "The wise merchant advises his companions not to discard their water supply."
+          },
+          "label": {
+            "en": "AI illustration · not historical evidence",
+            "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+            "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+          },
+          "disclaimer": {
+            "en": "Modern editorial illustration of the commentary narrative; not an ancient image, historical evidence, or a facsimile of the Sinhala text. Visual details are artistic interpretation.",
+            "si": "අටුවා කතාව පදනම් කරගත් නූතන චිත්‍රයකි. පුරාණ සිතුවමක්, ඓතිහාසික සාක්ෂියක් හෝ සිංහල පාඨයේ ඡායා පිටපතක් නොවේ. රූපමය විස්තර කලාත්මක අර්ථකථනයකි."
+          },
+          "attribution": {
+            "origin": "Built-in OpenAI ImageGen, original editorial art, generated 2026-12-23 UTC; no source image copied",
+            "baseline_commit": "8d41f9ff98c965ec19604025fadee831a67d6678",
+            "generated_png": {
+              "sha256": "265fe9386a6093881e3bcb32db5558dfbc5b75acc1ed15bf166cefc98663b501",
+              "bytes": 3762096,
+              "width": 1536,
+              "height": 1024
+            },
+            "optimization": "Pillow RGB, Lanczos 960x640, WebP quality 75 / method 6",
+            "prompt": "Use case: illustration-story. Original editorial artwork for a Sinhala-first Jātaka digital storybook: JA1 Apaṇṇakajātaka (The Two Caravan Leaders). Scene grounded solely in Robert Chalmers, The Jātaka vol. I, 1895, archived commentary paras 30–32: the wise caravan leader halts his group in a waterless desert, asks them to check signs of rain, and directs them to safeguard their ample water supply. Depict one wise merchant standing or seated beside an ox-drawn wooden cart loaded with securely tied clay water jars and speaking calmly to a few fellow merchants. An arid landscape, dry ground and clear sky without rain or visible water; distant ox carts suggest the larger caravan without depicting literal counts. The emphasis is careful judgment and preparation, not a dramatic confrontation. Original Sri Lankan temple mural-inspired painted story illustration, traditional Kandyan hand-painted linework and earthy mineral pigments, flattened perspective, stylized drapery, delicate decorative liyawela floral border, muted ochre, terracotta, deep lacquer maroon, muted jade on warm aged ivory. Wide 3:2 landscape composition, main figures centered with breathing space for page cropping, hand-painted textured surface, crisp lines readable at small sizes, no typography/watermark. No Indian palace aesthetics, no violence, skeletons, monsters, magical claims, or historical geography. Modern artistic interpretation of a narrative episode, not a reproduction of a historical fresco."
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja1.html",
+            "source_sha256": "f61cc9543b86e1f284618060f205c8c374941c3cd6b570e5124520f353f8b936",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 30,
+                "sha256": "2a97936f763a52de5b946dd2b1e39131bd83dbac208c5cb250684062e9d7934d"
+              },
+              {
+                "ordinal": 31,
+                "sha256": "840939541cc6f04f51c751f12422a0f855af8e053ade0873b0e7f28791a7aaaf"
+              },
+              {
+                "ordinal": 32,
+                "sha256": "5e84f6394e181e0b59c49e3f865a807a39ad4a217c1b9644e0fa0f2f8198905d"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "ja3": {
+      "cover": "mural",
+      "entries": {
+        "archival": {
+          "kind": "archival_editorial_illustration",
+          "path": "illustrations/ja3/ja3-babbitt-young-1912-p017.webp",
+          "asset": {
+            "sha256": "21c5b2cd19a6173d5c3bd3e446ccd708613246eac446177f407764f152369dcb",
+            "bytes": 9668,
+            "width": 500,
+            "height": 276
+          },
+          "original": {
+            "path": "assets/archival-art/ja3/ja3-babbitt-young-1912-p017.jpg",
+            "sha256": "b45f4cd0b0cb3d3bf20139f7b5fae14656b49e908979a8ad13fbddec4f466db1",
+            "bytes": 25541,
+            "width": 500,
+            "height": 276
+          },
+          "title": {
+            "en": "The honest merchant and the golden bowl",
+            "si": "අවංක වෙළෙන්දා සහ රන් බඳුන"
+          },
+          "alt": {
+            "en": "Black silhouette of the honest merchant bending forward and showing a bowl to an elderly woman and a young girl.",
+            "si": "මහලු කාන්තාවකට සහ දැරියකට ඉදිරියට නැමී බඳුනක් පෙන්වන අවංක වෙළෙන්දාගේ කළු සෙවණැලි රූපයකි."
+          },
+          "label": {
+            "en": "1912 illustration · not historical evidence",
+            "si": "1912 චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Ellsworth Young · 1912 · p. 17",
+            "si": "එල්ස්වර්ත් යං · 1912 · පි. 17"
+          },
+          "disclaimer": {
+            "si": "1912 කතා පොතක චිත්‍රයකි; පුරාණ සාක්ෂියක් හෝ සිංහල මූලාශ්‍රයේ ඡායා පිටපතක් නොවේ.",
+            "en": "1912 storybook illustration, not ancient evidence or a facsimile of the Sinhala text."
+          },
+          "attribution": {
+            "title": "Jataka Tales",
+            "author": "Ellen C. Babbitt",
+            "illustrator": "Ellsworth Young (1866–1952)",
+            "publisher": "The Century Co.",
+            "year": 1912,
+            "chapter": "III",
+            "chapter_title": "The Merchant of Seri",
+            "printed_page": 17,
+            "image_url": "https://www.gutenberg.org/cache/epub/62514/images/p017.jpg",
+            "edition_url": "https://www.gutenberg.org/cache/epub/62514/pg62514-images.html",
+            "catalogue_url": "https://www.gutenberg.org/ebooks/62514",
+            "creator_authority": "https://ink.nbmaa.org/people/1758/ellsworth-young",
+            "rights": "Public domain in the United States (Project Gutenberg); illustrator died 1952, ordinary UK life-plus-70 term expired. Preserve credit and original image signature.",
+            "credit_en": "Ellsworth Young, illustration in Ellen C. Babbitt, Jataka Tales (The Century Co., 1912), p. 17. Project Gutenberg #62514.",
+            "credit_si": "එල්ස්වර්ත් යංගේ චිත්‍රය, එලන් සී. බැබිට්ගේ Jataka Tales (1912), පිටුව 17. Project Gutenberg #62514.",
+            "printed_caption": "It is a golden bowl."
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja3.html",
+            "source_sha256": "458ec4cf27e546b6f8d487317609d2c349c1959f92ba809d93ab0a6e957416ac",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 9,
+                "sha256": "03d4ce1fb519c81a6e7323dca2b3f79adca3df22c3a2757338387b2be4a809b3"
+              },
+              {
+                "ordinal": 10,
+                "sha256": "608335e4086752c72c6f6b4a262acb0f4f5c7f147bac314f6d4949afef78d1b6"
+              }
+            ]
+          }
+        },
+        "mural": {
+          "kind": "ai_editorial_illustration",
+          "path": "illustrations/ja3/ja3-golden-bowl-mural.webp",
+          "asset": {
+            "sha256": "27b5b6d0793484b0dfc73d8c862bbcbaaf202d2307f439c7ede345c1d6c53dd9",
+            "bytes": 161900,
+            "width": 960,
+            "height": 640
+          },
+          "title": {
+            "si": "අවංක වෙළෙන්දා සහ රන් බඳුන",
+            "en": "The honest merchant and the golden bowl"
+          },
+          "alt": {
+            "si": "අවංක වෙළෙන්දා මහලු මිත්තණියට සහ ඇගේ මිණිබිරියට රන් බඳුන පෙන්වයි. කාසි හා වෙළෙඳ භාණ්ඩ ඔවුන් ඉදිරියේ ඇත.",
+            "en": "An honest hawker presents a golden bowl before an elderly grandmother and granddaughter, with coins and merchandise nearby."
+          },
+          "caption": {
+            "si": "වෙළෙන්දා බඳුනේ රන් වටිනාකම හෙළිකර ඔවුන්ගේ එකඟතාවෙන් හුවමාරු කර ගනී.",
+            "en": "The honest trader discloses the bowl’s value and exchanges for it with their agreement."
+          },
+          "label": {
+            "en": "AI illustration · not historical evidence",
+            "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+            "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+          },
+          "disclaimer": {
+            "en": "Modern editorial illustration of the commentary narrative; not an ancient image, historical evidence, or a facsimile of the Sinhala text. Visual details are artistic interpretation.",
+            "si": "අටුවා කතාව පදනම් කරගත් නූතන චිත්‍රයකි. පුරාණ සිතුවමක්, ඓතිහාසික සාක්ෂියක් හෝ සිංහල පාඨයේ ඡායා පිටපතක් නොවේ. රූපමය විස්තර කලාත්මක අර්ථකථනයකි."
+          },
+          "attribution": {
+            "origin": "Built-in OpenAI ImageGen, original editorial art, generated 2026-12-23 UTC; no source image copied",
+            "baseline_commit": "8d41f9ff98c965ec19604025fadee831a67d6678",
+            "generated_png": {
+              "sha256": "1585be29d4b14e99f8b553d7ff9e113ff223872574529c6be5366e11f11408e0",
+              "bytes": 3927434,
+              "width": 1536,
+              "height": 1024
+            },
+            "optimization": "Pillow RGB, Lanczos 960x640, WebP quality 75 / method 6",
+            "prompt": "Use case: illustration-story. Original culturally respectful editorial artwork for a Sinhala-first Jātaka digital storybook, JA3 Serivavāṇijajātaka (The Golden Bowl). Scene grounded solely in Chalmers, The Jātaka vol. I, 1895, archived commentary paras 9–10: inside a modest household, an honest travelling hawker seated before an elderly grandmother and her granddaughter recognises their old golden bowl, truthfully explains its value, and exchanges his cash and wares with their agreement. Depict the honest trader respectfully presenting the bowl, grandmother and child attentively watching, small pile of coins and simple water pots/trader wares beside him. A warm and compassionate expression, no dramatic plot elements. An original Sri Lankan temple mural-inspired painted story illustration (traditional Kandyan hand-painted linework and earthy mineral pigments, flattened perspective, stylized drapery, delicate decorative liyawela floral border, muted ochre, terracotta, deep lacquer maroon, muted jade on warm aged ivory). Wide 3:2 landscape composition, main figures centered with breathing space for page cropping, hand-painted textured surface, crisp lines readable at small sizes, no typography or watermark. No Indian palace aesthetics, no deities/magic, no violence, no assertion of historical geography or portrait, no extra figures. This is a modern editorial illustration in a Sri Lankan artistic idiom of a narrative scene, not a reproduction of an actual historical fresco."
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja3.html",
+            "source_sha256": "458ec4cf27e546b6f8d487317609d2c349c1959f92ba809d93ab0a6e957416ac",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 9,
+                "sha256": "03d4ce1fb519c81a6e7323dca2b3f79adca3df22c3a2757338387b2be4a809b3"
+              },
+              {
+                "ordinal": 10,
+                "sha256": "608335e4086752c72c6f6b4a262acb0f4f5c7f147bac314f6d4949afef78d1b6"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "ja28": {
+      "cover": "care",
+      "scenes": {
+        "frame": "frame",
+        "care": "care",
+        "contest": "contest",
+        "kindness": "kindness",
+        "teaching": "frame",
+        "identification": "frame"
+      },
+      "entries": {
+        "frame": {
+          "kind": "ai_editorial_illustration",
+          "path": "illustrations/ja28/frame.webp",
+          "asset": {
+            "sha256": "d9a40d2588b22942ed480bf5a8a5a0c18fac0a121b076d27a2de0e898afe7341",
+            "bytes": 180252,
+            "width": 629,
+            "height": 615
+          },
+          "title": {
+            "en": "A teaching at Jetavana",
+            "si": "ජේතවනේ දේශනාවක්"
+          },
+          "alt": {
+            "en": "The seated Buddha teaching a group of monks under a tree.",
+            "si": "ගසක් යට වැඩ සිටින බුදුරජාණන් වහන්සේ භික්ෂූන් පිරිසකට ධර්මය දේශනා කරති."
+          },
+          "label": {
+            "en": "AI illustration · not historical evidence",
+            "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Jātaka Cosmos · AI-generated illustration",
+            "si": "ජාතක කොස්මෝස් · කෘත්‍රිම බුද්ධි නිර්මාණය"
+          },
+          "disclaimer": {
+            "en": "Original editorial story illustration, not an ancient image, source facsimile or historical evidence.",
+            "si": "කතා චිත්‍රයකි; පුරාණ චිත්‍රයක්, මුල් පාඨයේ ඡායා පිටපතක් හෝ ඓතිහාසික සාක්ෂියක් නොවේ."
+          },
+          "attribution": {
+            "origin": "Existing Jātaka Cosmos AI-generated illustration",
+            "baseline_commit": "6ee204b20e35ac62b985511f02922b992f146195"
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja28.html",
+            "source_sha256": "7fa59199f98bc5d620fd0eb516e9e4b1c2098934970df0c4c2bc8016fb282eaf",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 1,
+                "sha256": "649cd2ce712368346e62a24d08ce43d5c1aa7b0ec9cc484606f5ce2369d2a35d"
+              }
+            ]
+          }
+        },
+        "care": {
+          "kind": "ai_editorial_illustration",
+          "path": "illustrations/ja28/care.webp",
+          "asset": {
+            "sha256": "268cb881615d810ab0c553af21583ad531728da5883457bcb316f9dc83a02f15",
+            "bytes": 169760,
+            "width": 630,
+            "height": 615
+          },
+          "title": {
+            "en": "Caring for the calf",
+            "si": "වසු පැටවා රැකබලා ගැනීම"
+          },
+          "alt": {
+            "en": "An elderly man gently holds the young calf beside a bowl of fodder.",
+            "si": "මහලු මිනිසෙක් ආහාර බඳුනක් අසල වසු පැටවා ආදරයෙන් රැකබලා ගනී."
+          },
+          "label": {
+            "en": "AI illustration · not historical evidence",
+            "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Jātaka Cosmos · AI-generated illustration",
+            "si": "ජාතක කොස්මෝස් · කෘත්‍රිම බුද්ධි නිර්මාණය"
+          },
+          "disclaimer": {
+            "en": "Original editorial story illustration, not an ancient image, source facsimile or historical evidence.",
+            "si": "කතා චිත්‍රයකි; පුරාණ චිත්‍රයක්, මුල් පාඨයේ ඡායා පිටපතක් හෝ ඓතිහාසික සාක්ෂියක් නොවේ."
+          },
+          "attribution": {
+            "origin": "Existing Jātaka Cosmos AI-generated illustration",
+            "baseline_commit": "6ee204b20e35ac62b985511f02922b992f146195"
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja28.html",
+            "source_sha256": "7fa59199f98bc5d620fd0eb516e9e4b1c2098934970df0c4c2bc8016fb282eaf",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 2,
+                "sha256": "262921c92bef0a82a555d13c04048a19e7026f780cf90e67523676f7718baa17"
+              }
+            ]
+          }
+        },
+        "contest": {
+          "kind": "ai_editorial_illustration",
+          "path": "illustrations/ja28/contest.webp",
+          "asset": {
+            "sha256": "96292a45ae662940e7b8919edccdc5ac462437c93bc97cd4dd97f030777cd8f2",
+            "bytes": 172524,
+            "width": 629,
+            "height": 629
+          },
+          "title": {
+            "en": "The first challenge",
+            "si": "පළමු අභියෝගය"
+          },
+          "alt": {
+            "en": "A worried man and another merchant stand beside a bull and loaded carts.",
+            "si": "කනස්සල්ලෙන් සිටින මිනිසෙක් සහ තවත් වෙළෙන්දෙක් ගොනෙකු හා බඩු පැටවූ ගැල් අසල සිටිති."
+          },
+          "label": {
+            "en": "AI illustration · not historical evidence",
+            "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Jātaka Cosmos · AI-generated illustration",
+            "si": "ජාතක කොස්මෝස් · කෘත්‍රිම බුද්ධි නිර්මාණය"
+          },
+          "disclaimer": {
+            "en": "Original editorial story illustration, not an ancient image, source facsimile or historical evidence.",
+            "si": "කතා චිත්‍රයකි; පුරාණ චිත්‍රයක්, මුල් පාඨයේ ඡායා පිටපතක් හෝ ඓතිහාසික සාක්ෂියක් නොවේ."
+          },
+          "attribution": {
+            "origin": "Existing Jātaka Cosmos AI-generated illustration",
+            "baseline_commit": "6ee204b20e35ac62b985511f02922b992f146195"
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja28.html",
+            "source_sha256": "7fa59199f98bc5d620fd0eb516e9e4b1c2098934970df0c4c2bc8016fb282eaf",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 3,
+                "sha256": "c6d4fbfee832d1e88aaaa905b742035dafbc871350aba3b022cab18059dbeb8a"
+              },
+              {
+                "ordinal": 4,
+                "sha256": "90cc2af5a94b3ba7d960a72d65591699f3c0e8768744dc79ec1fe9b36366df79"
+              }
+            ]
+          }
+        },
+        "kindness": {
+          "kind": "ai_editorial_illustration",
+          "path": "illustrations/ja28/kindness.webp",
+          "asset": {
+            "sha256": "fec201011b147b4e3a40f85f49acaae7b02f21009c59bc7168d1961faf4fee0f",
+            "bytes": 182112,
+            "width": 630,
+            "height": 629
+          },
+          "title": {
+            "en": "Kind speech and the second challenge",
+            "si": "කාරුණික වචන හා දෙවන අභියෝගය"
+          },
+          "alt": {
+            "en": "A bull pulls a loaded cart as a man speaks kindly and onlookers watch.",
+            "si": "මිනිසෙකු කාරුණිකව කතා කරන අතර ගොනෙක් බඩු පිරවූ ගැලක් ඇදගෙන යයි. නරඹන්නෝ බලා සිටිති."
+          },
+          "label": {
+            "en": "AI illustration · not historical evidence",
+            "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Jātaka Cosmos · AI-generated illustration",
+            "si": "ජාතක කොස්මෝස් · කෘත්‍රිම බුද්ධි නිර්මාණය"
+          },
+          "disclaimer": {
+            "en": "Original editorial story illustration, not an ancient image, source facsimile or historical evidence.",
+            "si": "කතා චිත්‍රයකි; පුරාණ චිත්‍රයක්, මුල් පාඨයේ ඡායා පිටපතක් හෝ ඓතිහාසික සාක්ෂියක් නොවේ."
+          },
+          "attribution": {
+            "origin": "Existing Jātaka Cosmos AI-generated illustration",
+            "baseline_commit": "6ee204b20e35ac62b985511f02922b992f146195"
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja28.html",
+            "source_sha256": "7fa59199f98bc5d620fd0eb516e9e4b1c2098934970df0c4c2bc8016fb282eaf",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 5,
+                "sha256": "fb2b9f680702d9c8ca65ee1b2e526014ad6b9be950c0ffca251763ab53f77681"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "ja4": {
+      "cover": "mural",
+      "entries": {
+        "mural": {
+          "kind": "ai_editorial_illustration",
+          "path": "illustrations/ja4/ja4-flower-gatherers-mural.webp",
+          "asset": {
+            "sha256": "9778079e1c96cfdc7af15085ae1e78fb44f5b1e897934df5a61c0982c8c10388",
+            "bytes": 177176,
+            "width": 960,
+            "height": 640
+          },
+          "title": {
+            "si": "මල් එකතු කරන්නන්ට දිය හා පැණි",
+            "en": "Water and molasses for the flower gatherers"
+          },
+          "alt": {
+            "si": "තරුණ වෙළෙන්දා දිය බඳුනකින් මල් එකතු කරන්නියකට දිය පිරිනමයි. අසල පැණි බඳුනක් ඇත. අනෙක් මල් එකතු කරන්නෝ මල් අතැතිව සිටිති.",
+            "en": "A young trader ladles water for a flower gatherer beside a clay water pot and a bowl of molasses. Other gatherers hold flowers."
+          },
+          "caption": {
+            "si": "තරුණයා දිය හා පැණි පිරිනැමූ විට මල් එකතු කරන්නෝ ඔහුට මල් අහුර බැගින් දුන්හ.",
+            "en": "The young trader gives water and molasses to the flower gatherers, and they give him handfuls of flowers."
+          },
+          "label": {
+            "en": "AI illustration · not historical evidence",
+            "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+            "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+          },
+          "disclaimer": {
+            "en": "Modern editorial illustration of the commentary narrative; not an ancient image, historical evidence, or a facsimile of the Sinhala text. Visual details are artistic interpretation.",
+            "si": "අටුවා කතාව පදනම් කරගත් නූතන චිත්‍රයකි. පුරාණ සිතුවමක්, ඓතිහාසික සාක්ෂියක් හෝ සිංහල පාඨයේ ඡායා පිටපතක් නොවේ. රූපමය විස්තර කලාත්මක අර්ථකථනයකි."
+          },
+          "attribution": {
+            "origin": "Built-in OpenAI ImageGen, original editorial art, generated 2026-12-23 UTC; no source image copied",
+            "baseline_commit": "8d41f9ff98c965ec19604025fadee831a67d6678",
+            "generated_png": {
+              "sha256": "e1d3182e3ebadfdb70bf088aca00eb6c43174fe38de8714b5fc653ae179c2e3c",
+              "bytes": 3934999,
+              "width": 1536,
+              "height": 1024
+            },
+            "optimization": "Pillow RGB, Lanczos 960x640, WebP quality 75 / method 6",
+            "prompt": "Original editorial storybook art for JA4 Cūḷaseṭṭhijātaka, \"The Young Trader's Small Start\", anchored only to Chalmers 1895 commentary archived paragraph 41. A resourceful young traveller at a dry forest-edge path pours a ladle of drinking water from his clay water pot into a small cup for flower gatherers returning from the forest; a small quantity of molasses is beside the pot and the returning gatherers offer handfuls of freshly gathered flowers in gratitude. Depict modest people, gratitude and calm helpfulness, not luxury, palace or later plot. Sri Lankan temple-mural-inspired original painting in Kandyan decorative tradition, finely controlled ochre ink outlines, flattened perspective, stylised natural poses, terracotta and muted jade with aged ivory paper, lyrical liyawela floral border matching a Sri Lankan heritage family book. Landscape 3:2, complete figures and expressive hands crisp at 960px, main focus central. No text, watermark, magic, deities, identifiable historical portrait or assertion of actual historical location. This is a modern artistic interpretation of a commentary episode, not a copied ancient mural or historical evidence."
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja4.html",
+            "source_sha256": "211bfc08559e8ee3f9fa0e6f010ae58d09ad14a4ca2d9a3433a3be4aeb48c110",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 41,
+                "sha256": "9fed5543387d2dd06ddd1e4f36f4a0275b09bba6ffc1fcf5ee3780e303535b62"
+              }
+            ],
+            "crosscheck": {
+              "kind": "existing_character_evidence",
+              "character_ids": [
+                "apprentice",
+                "flower-gatherers"
+              ],
+              "paragraph": 41
+            }
+          }
+        }
+      }
+    },
+    "ja5": {
+      "cover": "mural",
+      "entries": {
+        "mural": {
+          "kind": "ai_editorial_illustration",
+          "path": "illustrations/ja5/ja5-rice-valuation-mural.webp",
+          "asset": {
+            "sha256": "439a1799040acc0e76c33d462386a5221311316900ed4db995ba9501d3d70860",
+            "bytes": 162394,
+            "width": 960,
+            "height": 640
+          },
+          "title": {
+            "si": "රජු ඉදිරියේ හාල් නැළියේ වටිනාකම විමසීම",
+            "en": "Asking the price of a measure of rice before the king"
+          },
+          "alt": {
+            "si": "අශ්ව වෙළෙන්දා රජුට ගෞරවයෙන් කතා කරයි. තක්සේරුකරු සහ ඇමැතිවරු සභාවේ සිටිති. පහළ සැරසිල්ලේ හාල් බඳුනක් හා අශ්වයෙක් සංකේතාත්මකව දක්වා ඇත.",
+            "en": "The horse dealer respectfully addresses the seated king. The appraiser and ministers stand in court. A bowl of rice and one horse in the lower border symbolize the question."
+          },
+          "caption": {
+            "si": "අශ්වයන් පන්සියයක වටිනාකම හාල් නැළියක් නම් එම හාල් නැළිය කොපමණ වටිනවාදැයි අශ්ව වෙළෙන්දා රජු ඉදිරියේ විමසයි.",
+            "en": "The horse dealer asks before the king what one measure of rice is worth, after five hundred horses were valued at that amount."
+          },
+          "label": {
+            "en": "AI illustration · not historical evidence",
+            "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+            "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+          },
+          "disclaimer": {
+            "en": "Modern editorial illustration of the commentary narrative; not an ancient image, historical evidence, or a facsimile of the Sinhala text. Visual details are artistic interpretation. The horse and rice in the border are symbolic, not literal court objects.",
+            "si": "අටුවා කතාව පදනම් කරගත් නූතන චිත්‍රයකි. පුරාණ සිතුවමක්, ඓතිහාසික සාක්ෂියක් හෝ සිංහල පාඨයේ ඡායා පිටපතක් නොවේ. රූපමය විස්තර කලාත්මක අර්ථකථනයකි. පහළ සැරසිල්ලේ අශ්වයා සහ හාල් සංකේතාත්මක රූප පමණි."
+          },
+          "attribution": {
+            "origin": "Built-in OpenAI ImageGen, original editorial art, generated 2026-12-23 UTC; no source image copied",
+            "baseline_commit": "8d41f9ff98c965ec19604025fadee831a67d6678",
+            "generated_png": {
+              "sha256": "460c0a622c839ac0b264205975636fb3d42f4a135730590a7b5d6c411db47866",
+              "bytes": 3936350,
+              "width": 1536,
+              "height": 1024
+            },
+            "optimization": "Pillow RGB, Lanczos 960x640, WebP quality 75 / method 6",
+            "prompt": "Original editorial storybook art for JA5 Taṇḍulanāḷijātaka, \"A Measure of Rice\", based on Robert Chalmers 1895 commentary archived paragraph 11 only: at a royal audience, a horse dealer respectfully asks the king what one measure of rice is worth, after the new appraiser valued five hundred horses at that amount; the appraiser answers that the measure is worth the entire city. Show a respectful trader with palms together or open hand appealing to a seated king, the new appraiser speaking beside him, and a few attentive ministers behind. Include only a small symbolic painted vignette in the decorative lower frame of rice grains in a simple measuring bowl and one horse as a visual metaphor of the question, not a literal claim that those objects were in the court; keep the main court area free of horses, scales, coins and rice. Sri Lankan temple-mural-inspired original painting with Kandyan decorative sensibility, ochre ink outlines, flat perspective, modest stylized garment folds, antique terracotta, muted jade, gold and puskola ivory, delicate liyawela frame. Wide 3:2 scene, simple architectural backdrop, figures complete, clear gesture and main narrative legible at small screen. No readable text, watermarks, modern objects, bribe depiction, violence, magic or historical portrait. This is a modern artistic interpretation of the commentary narrative, not historical evidence or a reproduction of actual ancient mural."
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja5.html",
+            "source_sha256": "03468a1f783fb98fe1995d3a70991a2595bc4dcd8a5b5865845df4c5175b53c4",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 11,
+                "sha256": "9b6b461014cdbbea54d4516712349ceac1f4a3dea38ada90a128587a0da2af38"
+              }
+            ],
+            "crosscheck": {
+              "kind": "existing_character_evidence",
+              "character_ids": [
+                "horse-dealer"
+              ],
+              "paragraph": 11
+            }
+          }
+        }
+      }
+    },
+    "ja6": {
+      "cover": "mural",
+      "entries": {
+        "mural": {
+          "kind": "ai_editorial_illustration",
+          "path": "illustrations/ja6/ja6-brothers-reunited-mural.webp",
+          "asset": {
+            "sha256": "cc017c38d180082379a0b9c5729dbee7e732f68107813bc6cdd7056baa770132",
+            "bytes": 179174,
+            "width": 960,
+            "height": 640
+          },
+          "title": {
+            "si": "සොහොයුරන් දෙදෙනා නිදහස් කිරීම",
+            "en": "The release of the two brothers"
+          },
+          "alt": {
+            "si": "වනයේ පොකුණක් අසල මහිංසාස කුමරු තම සොහොයුරන් දෙදෙනා පිළිගනී. මනුෂ්‍ය ස්වරූපයෙන් සිතුවම් කළ පොකුණේ යක්ෂයා ඔවුන් නිදහස් කිරීමට එකඟ වේ.",
+            "en": "Prince Mahiṃsāsa welcomes his two brothers beside a forest pool. The humanlike interpretation of the pool guardian gestures approval as they are released."
+          },
+          "caption": {
+            "si": "මහිංසාස කුමරු තමන් ඉගැන්වූ යහපත් ගුණ අනුව ක්‍රියා කරන බව දුටු පොකුණේ යක්ෂයා ඔහුගේ සොහොයුරන් දෙදෙනාම නිදහස් කරයි.",
+            "en": "Seeing that Prince Mahiṃsāsa practises the noble conduct he teaches, the pool guardian releases both his brothers."
+          },
+          "label": {
+            "en": "AI illustration · not historical evidence",
+            "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+            "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+          },
+          "disclaimer": {
+            "en": "Modern editorial illustration of the commentary narrative; not an ancient image, historical evidence, or a facsimile of the Sinhala text. Visual details are artistic interpretation. The guardian is shown in a non-threatening, humanlike artistic form.",
+            "si": "අටුවා කතාව පදනම් කරගත් නූතන චිත්‍රයකි. පුරාණ සිතුවමක්, ඓතිහාසික සාක්ෂියක් හෝ සිංහල පාඨයේ ඡායා පිටපතක් නොවේ. රූපමය විස්තර කලාත්මක අර්ථකථනයකි. පොකුණේ යක්ෂයා බිය නොගෙන මනුෂ්‍ය ස්වරූපයෙන් කලාත්මකව නිරූපණය කර ඇත."
+          },
+          "attribution": {
+            "origin": "Built-in OpenAI ImageGen, original editorial art, generated 2026-12-23 UTC; no source image copied",
+            "baseline_commit": "8d41f9ff98c965ec19604025fadee831a67d6678",
+            "generated_png": {
+              "sha256": "728ecf97df947ae9850ac1a7c7f06c24d636f0e20c2dea5d8ba863ab372ac966",
+              "bytes": 4079596,
+              "width": 1536,
+              "height": 1024
+            },
+            "optimization": "Pillow RGB, Lanczos 960x640, WebP quality 73 / method 6",
+            "prompt": "Use case: illustration-story. Original Sinhala-first Jātaka storybook art for JA6 Devadhammajātaka, grounded in Chalmers 1895 commentary archived paragraphs 19 and 20: the pool guardian recognizes Prince Mahiṃsāsa acts according to the moral conduct he teaches, approves his explanation and releases BOTH brothers to him. Depict at the forest pool, exactly three young royal brothers meeting peacefully: eldest prince at left extends an open welcoming hand toward his two released brothers in the middle, a humanlike traditional water-sprite guardian at right gestures approval and releases them. No restraints, violence, danger, monstrous features, frightening depiction, or magic effects. One gentle family-friendly scene of reunion, compassion and moral action. Original Sri Lankan Kandyan temple mural-inspired craftsmanship, stylized graceful natural gestures, flattened perspective, fine ochre linework, antique terracotta, soft jade and warm ivory mineral pigments, leafy forest and peaceful pond, hand-painted textured surface, lyrical liyawela floral border. Landscape 3:2 frame, readable at 960 pixels, distinct faces and simple scene, no text or watermark. Artistic interpretation of the narrative, not historical evidence, no historical costume or location claims, not reproduction of an actual temple fresco."
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja6.html",
+            "source_sha256": "4a5e73169ae5a84323c8c76ad8ca36074c7d63b36952c09e3a965fbb678c13d9",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 19,
+                "sha256": "6f1d6f97b0373fe88c52d670b5648c9f64b9102179a7c70d8ca190b332acd69e"
+              },
+              {
+                "ordinal": 20,
+                "sha256": "679d94655fabd94c51240d20019d0e76cda4fca119694b99afe82dde2f89da32"
+              }
+            ],
+            "crosscheck": {
+              "kind": "existing_character_evidence",
+              "anchors": [
+                {
+                  "paragraph": 19,
+                  "character_ids": [
+                    "mahisasa"
+                  ]
+                },
+                {
+                  "paragraph": 20,
+                  "character_ids": [
+                    "pool-guardian"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "ja7": {
+      "cover": "mural",
+      "entries": {
+        "mural": {
+          "kind": "ai_editorial_illustration",
+          "path": "illustrations/ja7/ja7-king-cares-for-child-mural.webp",
+          "asset": {
+            "sha256": "4ce95f5963027ac89df2e5dbe8d139804c7a30ef08ce1b3305e3b3dcbbfc2cde",
+            "bytes": 158966,
+            "width": 960,
+            "height": 640
+          },
+          "title": {
+            "si": "රජු තම පුතා පිළිගනී",
+            "en": "The king accepts his son"
+          },
+          "alt": {
+            "si": "රජු තම කුඩා පුතා උකුල මත රඳවාගෙන ආදරයෙන් බලා සිටී. දර එකතු කළ මව අසල සන්සුන්ව සිටී.",
+            "en": "The king holds his young son safely on his lap. The wood-gathering mother stands calmly nearby."
+          },
+          "caption": {
+            "si": "දර එකතු කළ මව රජු වෙත ගෙන ආ දරුවා අවසානයේ රජු පිළිගෙන ඔහු රැකබලා ගැනීමට එකඟ වෙයි.",
+            "en": "The king finally acknowledges the child brought before him by the wood gatherer and accepts responsibility for his care."
+          },
+          "label": {
+            "en": "AI illustration · not historical evidence",
+            "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+            "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+          },
+          "disclaimer": {
+            "en": "Modern editorial illustration of the commentary narrative; not an ancient image, historical evidence, or a facsimile of the Sinhala text. Visual details are artistic interpretation. The picture depicts the safe concluding moment, not the full commentary’s supernatural episode.",
+            "si": "අටුවා කතාව පදනම් කරගත් නූතන චිත්‍රයකි. පුරාණ සිතුවමක්, ඓතිහාසික සාක්ෂියක් හෝ සිංහල පාඨයේ ඡායා පිටපතක් නොවේ. රූපමය විස්තර කලාත්මක අර්ථකථනයකි. මෙහි දැක්වෙන්නේ ආරක්ෂිත අවසාන අවස්ථාව පමණි; ආශ්චර්යමත් සිදුවීම නිරූපණය නොකෙරේ."
+          },
+          "attribution": {
+            "origin": "Built-in OpenAI ImageGen, original editorial art, generated 2026-12-23 UTC; no source image copied",
+            "baseline_commit": "8d41f9ff98c965ec19604025fadee831a67d6678",
+            "generated_png": {
+              "sha256": "2fa860fdea4a17cc27260e45a9afa3adc9782ebf61aa083e556082667143440f",
+              "bytes": 3858701,
+              "width": 1536,
+              "height": 1024
+            },
+            "optimization": "Pillow RGB, Lanczos 960x640, WebP quality 75 / method 6",
+            "prompt": "Use case: illustration-story. Original Jātaka Cosmos family storybook editorial artwork for JA7 Kaṭṭhahārijātaka, The Wood Gatherer, grounded in Chalmers 1895 commentary archived paragraphs 9 and 13: the wood-gathering mother brings her son to the royal court, and the king finally acknowledges the child and accepts responsibility for his care. Show ONLY the safe, peaceful concluding moment. A seated king holds his small son securely on his lap in a warm, tender but modest embrace; the child's feet are supported on the royal seat, the boy looks comfortable and reassured. The mother, modestly dressed, stands calmly nearby, with an expression of relief; this is a narrative interpretation of reconciliation. No distress, falling, throwing, levitation, mid-air child, supernatural scene, family-background discrimination, sensuality, or violence. Sri Lankan temple mural-inspired Kandyan decorative visual idiom, fine ochre outline drawing, flattened scene perspective, richly restrained terracotta, muted jade, aged puskola ivory, delicate floral liyawela frame, graceful hands and expressions. Landscape 3:2 designed for reading at 960px, simple architectural backdrop, main focus on care. No text or watermark; not a historical portrait or exact costume/location claim, not a copied ancient temple fresco."
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja7.html",
+            "source_sha256": "155d3fd0ce10c7f3ee2095e0cd8b4455ae2c0c6f92ff55347bd1d2df83193b69",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 9,
+                "sha256": "280044442b159dd71cbc1f6e1f53e20f4360ddb40720eea5161f44c02aef281a"
+              },
+              {
+                "ordinal": 13,
+                "sha256": "b5decf9a4b49625923ef8da4201e1d07cc8fbca9f0df4167b53300a46f62d9ca"
+              }
+            ],
+            "crosscheck": {
+              "kind": "existing_character_evidence",
+              "anchors": [
+                {
+                  "paragraph": 9,
+                  "character_ids": [
+                    "wood-gatherer"
+                  ]
+                },
+                {
+                  "paragraph": 13,
+                  "character_ids": [
+                    "king-of-benares"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

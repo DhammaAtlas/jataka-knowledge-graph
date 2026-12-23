@@ -234,3 +234,16 @@ main>#reader:not([hidden]){background:var(--reader-surface);color:var(--reader-i
 .hero .living-coverage-meter{display:block;width:min(10rem,70%);height:4px;margin:.3rem auto;accent-color:#e8c988;border:0;border-radius:9px;overflow:hidden}
 
 .hero .living-book-host .hero-verse-kicker{margin-top:.6rem;padding-top:.4rem;border-top:1px solid #cda35c}.hero .living-book-host .hero-preview-verse{font-size:.75rem;line-height:1.55}
+
+/* Compact editorial credit outside the measured page flow. Never replace
+   living hardcover ornament or render artwork on its closed front cover. */
+.artwork-notes{margin:.35rem auto;max-width:65ch;padding:.45rem .65rem;border:1px solid #927049;border-radius:.4rem;background:#f9efd8;color:#453421;font-size:.86rem;line-height:1.5}
+.artwork-notes summary{cursor:pointer;font-weight:650;color:inherit}
+.artwork-notes p{margin:.4rem 0;color:inherit}
+.artwork-notes a{color:#754116;text-decoration:underline;overflow-wrap:anywhere}
+.hero .artwork-notes{font-size:.78rem;max-width:100%;margin:.3rem 0 0;background:#2a1812;color:#f4e8cb}
+.hero .artwork-notes a{color:#f4d18d}
+.physical-illustration[data-artwork-kind] img,.physical-mobile-illustration[data-artwork-kind] img{object-fit:contain}
+
+.hero .living-book-host .physical-mobile-illustration[data-artwork-kind]{height:124px}
+.hero .living-book-host .physical-mobile-illustration[data-artwork-kind] figcaption{font-size:.69rem;line-height:1.35;flex:none}

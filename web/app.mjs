@@ -2,6 +2,7 @@ import {paramiNames,editorialParami,filterParami} from './parami-library.mjs';
 import {validateThreads,threadState} from './samsara-thread.mjs';
 import {mountCosmos,navigateFeatured} from './hero-constellation.mjs';
 import {physicalBook} from './physical-book.mjs';
+import {validateIllustrationIndex,resolveIllustration} from './illustration-model.mjs';
 import {catalogueSlots,adjacentBooks,searchCatalogueSlots,coverIdentity} from './heritage-model.mjs';
 import {bookIndex,validateBook,renderBook} from './puskola-book.mjs';
 import {bindVerification,filterLibrary,constellation} from './museum-model.mjs';
@@ -12,13 +13,26 @@ const strings={
  si:{skip:'ප්‍රධාන අන්තර්ගතයට',kicker:'කතා · චරිත · මූලාශ්‍ර',hero:'ජාතක කතා\nනව ඇසකින්',intro:'කතා කියවන්න. ඒවායේ චරිත හා තීරණ අනුගමනය කරන්න. පාලි ගාථා සහ පසුකාලීන කතා විස්තර වෙන වෙනම බලන්න.',browse:'කතා ගවේෂණය කරන්න ↓',library:'කතා එකතුව',search:'කතාවක්, චරිතයක් හෝ අංකයක් සොයන්න',connections:'චරිත සිතියම',graphNote:'කතාවක් තෝරා එහි චරිත බලන්න. ඉරි දක්වන්නේ කතාවක චරිතයක් පෙනී සිටීමයි.',footer:'ආගමික සම්ප්‍රදාය, පාඨ සාක්ෂි හා නූතන සාරාංශ වෙන වෙනම දක්වා ඇත.',verified:'මූලාශ්‍ර පරීක්ෂා කළ කතා',initial:'නියමු එකතුව',all:'සියලු තේමා',none:'ගැළපෙන කතා නැත.',read:'කියවන්න →',numbers:'සිංහල නාමාවලි අංකය',resume:'නැවත කියවන්න',featured:'අද විශේෂ කතාව',pilotSummary:'නූතන කියවීම් සාරාංශය',summaryNote:'අටුවා කතා විස්තරය ඇසුරින් අලුතින් ලියූ සාරාංශයකි. මුල් පාඨයේ පරිවර්තනයක් නොවේ.',verse:'කැනොනික පාලි ගාථාව',commentary:'කතා විස්තරයේ මූලාශ්‍රය (ඉංග්‍රීසි)',pali:'පාලි පාඨ මූලාශ්‍රය',sinhala_catalog:'සිංහල නාමාවලිය',sources:'සාක්ෂි හා මූලාශ්‍ර',open:'මූලාශ්‍රය විවෘත කරන්න ↗',role:'අටුවා කතාවේ චරිතය',question:'එකට කතා කරමු',bookmark:'පොත් සලකුණ තබන්න',bookmarked:'සලකුණ ඉවත් කරන්න',fontDown:'අකුරු කුඩා කරන්න',fontUp:'අකුරු විශාල කරන්න',light:'පැහැදිලි පසුබිම',dark:'අඳුරු පසුබිම',error:'කතා දත්ත ලබාගත නොහැක.',graphTitle:'කතාව හා එහි චරිත සම්බන්ධතා'},
  en:{skip:'Skip to main content',kicker:'Stories · Characters · Sources',hero:'Jātaka stories\nthrough a new lens',intro:'Read the stories, follow their characters and decisions, and distinguish the canonical Pāli verses from later narrative accounts.',browse:'Explore stories ↓',library:'Story library',search:'Find a story, character or number',connections:'Character atlas',graphNote:'Choose a story to see its characters. A line represents a character’s appearance in that story.',footer:'Religious tradition, textual evidence and modern summaries are presented separately.',verified:'source-checked stories',initial:'Pilot collection',all:'All themes',none:'No matching stories.',read:'Read story →',numbers:'Sinhala catalogue number',resume:'Continue reading',featured:'Featured story',pilotSummary:'Modern reading summary',summaryNote:'An original summary based on the commentary narrative, not a translation of the source text.',verse:'Canonical Pāli verse',commentary:'Commentary narrative source (English)',pali:'Pāli text source',sinhala_catalog:'Sinhala catalogue',sources:'Evidence and sources',open:'Open source ↗',role:'Character in the commentary narrative',question:'A question to discuss',bookmark:'Bookmark story',bookmarked:'Remove bookmark',fontDown:'Decrease reading font size',fontUp:'Increase reading font size',light:'Light theme',dark:'Dark theme',error:'The story data could not be loaded.',graphTitle:'Story and character appearances'},
 };
+// Artwork is editorial only and may never change source/reader readiness.
+function chapterArtwork(story){
+ const art=resolveIllustration(illustrationIndex,story.id,lang);
+ return art?{image:art.path,imageCaption:art.caption,imageAlt:art.alt,imageKind:art.kind,imageStory:art.storyId,imageWidth:art.width,imageHeight:art.height}: {};
+}
+function artworkNotes(story){
+ const art=resolveIllustration(illustrationIndex,story.id,lang);if(!art)return null;
+ const si=lang==='si',details=E('details',null,{class:'artwork-notes','data-artwork-story':story.id});
+ const paragraph=art.groundingParagraphs.join(', ');
+ details.append(E('summary',si?'චිත්‍රය හා මූලාශ්‍ර විස්තර':'Artwork and its source'),E('p',art.sceneCaption),E('p',art.credit,{class:'artwork-credit'}),E('p',art.disclaimer),
+ E('a',(si?'අටුවා මූලාශ්‍රය · ඡේද ':'Commentary source · paragraphs ')+paragraph+' ↗',{href:art.groundingUrl,target:'_blank',rel:'noopener noreferrer'}));
+ return details;
+}
 function safeGet(key,fallback=null){try{return localStorage.getItem('jc:'+key)??fallback;}catch{return fallback;}}
 function safeSet(key,v){try{localStorage.setItem('jc:'+key,v);}catch{}}
 const initial=new URL(location.href).searchParams.get('lang');
 let lang=initial==='si'||initial==='en'?initial:(safeGet('language')==='en'?'en':'si');
 let dark=safeGet('color','dark')==='dark', font=Number(safeGet('font','1.05'));
 if(!Number.isFinite(font)||font<.9||font>1.6)font=1.05;
-let corpus, report, verified, selected=null, character=null, theme='', fullReading=null;
+let corpus, report, verified, selected=null, character=null, theme='', fullReading=null,illustrationIndex=null;
 let threads=[],threadId='',threadIndex=0,threadPlayback=null;
 const books=new Map(); const pendingBooks=new Map();
 const familyWords={
@@ -242,9 +256,9 @@ function reader(){
    pendingBooks.get(story.id).then(drawBook).catch(()=>{if(mount.isConnected)mount.textContent=lang==='si'?'පොත ලබාගත නොහැක.':'Book unavailable; open the linked source.';});
   }
  }else{
-  const summary=E('section',null,{class:'summary-book'}),caption=E('p',t('summaryNote'),{class:'quiet',role:'note'}),pages=physicalBook({story,title:s(story.title),subtitle:t('pilotSummary'),lang,chapters:[{title:t('pilotSummary'),blocks:[{text:s(story.familyExcerpt??story.summaries),label:t('pilotSummary')},{text:story.verse.text,label:t('verse'),lang:'pi-Latn'}]}],start:{scene:Number(safeGet(story.id+':summary-scene','-1')),part:Number(safeGet(story.id+':summary-part','0'))},onChange:page=>{safeSet(story.id+':summary-scene',String(page.scene));safeSet(story.id+':summary-part',String(page.part));counter.textContent=(si?'පිටුව ':'Page ')+(page.readingIndex??page.index+1)+' / '+(page.readingCount??page.count);prevPage.disabled=page.index===0;nextPage.disabled=page.index===page.count-1;}});
+  const summary=E('section',null,{class:'summary-book'}),caption=E('p',t('summaryNote'),{class:'quiet',role:'note'}),pages=physicalBook({story,title:s(story.title),subtitle:t('pilotSummary'),lang,chapters:[{title:t('pilotSummary'),...chapterArtwork(story),blocks:[{text:s(story.familyExcerpt??story.summaries),label:t('pilotSummary')},{text:story.verse.text,label:t('verse'),lang:'pi-Latn'}]}],start:{scene:Number(safeGet(story.id+':summary-scene','-1')),part:Number(safeGet(story.id+':summary-part','0'))},onChange:page=>{safeSet(story.id+':summary-scene',String(page.scene));safeSet(story.id+':summary-part',String(page.part));counter.textContent=(si?'පිටුව ':'Page ')+(page.readingIndex??page.index+1)+' / '+(page.readingCount??page.count);prevPage.disabled=page.index===0;nextPage.disabled=page.index===page.count-1;}});
   const counter=E('span',null,{'aria-live':'polite'}),prevPage=click(si?'← පෙර පිටුව':'← Previous page',()=>pages.turn(-1)),nextPage=click(si?'ඊළඟ පිටුව →':'Next page →',()=>pages.turn(1)),controls=E('div',null,{class:'puskola-footer'});
-  controls.append(prevPage,counter,nextPage);summary.append(caption,pages.host,controls);summary.dispose=pages.dispose;summary.relayout=pages.relayout;panel.insertBefore(summary,lanes);requestAnimationFrame(pages.mount);
+  controls.append(prevPage,counter,nextPage);summary.append(caption,pages.host,controls);const note=artworkNotes(story);if(note)summary.append(note);summary.dispose=pages.dispose;summary.relayout=pages.relayout;panel.insertBefore(summary,lanes);requestAnimationFrame(pages.mount);
  }
 }
 function atlas(){
@@ -393,9 +407,9 @@ function feature(){
  const identity=coverIdentity(featured,lang),isFull=featured.id in bookIndex;
  const caption=linkFor(featured,isFull?(si?'පූර්ණ පොත අරින්න →':'Open full book →'):(si?'කතා සාරාංශය අරින්න →':'Open story summary →'));caption.className='primary';caption.dataset.heroFullBook='true';
  const stage=E('div',null,{class:'living-book-shell'});
- // Only the already published editorial artwork is used for JA28; other
- // previews show a non-narrative decorative plate, never a fabricated scene.
- const chapter={title:name,image:featured.id==='ja28'?'./illustrations/ja28/care.webp':null,imageCaption:si?'කෘත්‍රිම බුද්ධියෙන් නිම කළ සංස්කාරක චිත්‍රයකි · ඓතිහාසික සාක්ෂියක් නොවේ':'AI-generated editorial illustration · not historical evidence',blocks:[{text:preview,label:si?'වර්තමාන කතාව · නූතන සාරාංශ කොටස':'Present story · modern summary excerpt',kind:'hero-preview-text',lang},{text:featured.verse.text,label:si?'කැනොනික පාලි ගාථාව':'Canonical Pāli verse',kind:'hero-preview-verse',lang:'pi-Latn'}]};
+ // Select only exact same-story, source-linked editorial artwork inside the
+ // open living book. Uncovered stories retain the honest decorative plate.
+ const chapter={title:name,...chapterArtwork(featured),blocks:[{text:preview,label:si?'වර්තමාන කතාව · නූතන සාරාංශ කොටස':'Present story · modern summary excerpt',kind:'hero-preview-text',lang},{text:featured.verse.text,label:si?'කැනොනික පාලි ගාථාව':'Canonical Pāli verse',kind:'hero-preview-verse',lang:'pi-Latn'}]};
  const flipNote=E('p',si?'කවරයේ කොන අල්ලා පෙරළන්න · Enter':'Turn the cover at its corner · Enter',{class:'hero-cover-note','aria-live':'polite'});
  const flipControls=E('div',null,{class:'living-flip-controls'}),backFlip=click(si?'← පෙර පිටුව':'← Previous page',()=>heroBook?.turn(-1),{'data-hero-flip':'prev',disabled:''}),nextFlip=click(si?'කවරය පෙරළන්න →':'Turn cover →',()=>heroBook?.turn(1),{'data-hero-flip':'next'});
  flipControls.append(backFlip,nextFlip);
@@ -405,7 +419,7 @@ function feature(){
   nextFlip.textContent=page.index===0?(si?'කවරය පෙරළන්න →':'Turn cover →'):(si?'ඊළඟ පිටුව →':'Next page →');
   flipNote.textContent=page.index===0?(si?'කවරයේ කොන අල්ලා පෙරළන්න · Enter':'Turn the cover at its corner · Enter'):(si?'පිටු පෙරළන්න · වම / දකුණ':'Turn pages · Left / Right');
  }});
- stage.append(heroBook.host,flipControls,flipNote);
+ stage.append(heroBook.host,flipControls,flipNote);const artNote=artworkNotes(featured);if(artNote)stage.append(artNote);
  const browse=delta=>{railNumber=null;featuredId=navigateFeatured(corpus.stories,featured.id,delta).id;feature();};
  const info=E('div',null,{class:'featured-info'});
  info.append(E('h1',(si?'පන්සිය පනස් ජාතක පොත':'PANSIYA PANAS JĀTAKA')+' · '+identity.number,{id:'hero-title'}));
@@ -641,8 +655,8 @@ document.addEventListener('keydown',ev=>{if(ev.key==='Escape'&&viewMode==='unive
 window.addEventListener('popstate',()=>{if(corpus){const v=new URL(location.href).searchParams.get('lang');if(v==='si'||v==='en')lang=v;applyUrl();draw();if(selected&&viewMode==='book')focusReader();}});
 decorate();
 try{
- const [r,v,c,q]=await Promise.all([fetch('./stories.json'),fetch('./verification_report.json'),fetch('./catalogue.json'),fetch('./samsara-threads.json')]);if(!r.ok||!v.ok||!c.ok||!q.ok)throw Error('Story data or verification report unavailable');
- corpus=validateCorpus(await r.json());threads=validateThreads(await q.json(),corpus.stories);report=await v.json();verified=bindVerification(corpus,report);catalogueData=await c.json();catalogueSlots(corpus.stories,catalogueData);applyUrl();draw();if(selected&&viewMode==='book')focusReader();
+ const [r,v,c,q,art]=await Promise.all([fetch('./stories.json'),fetch('./verification_report.json'),fetch('./catalogue.json'),fetch('./samsara-threads.json'),fetch('./illustration-index.json').then(r=>r.ok?r.json():null).catch(()=>null)]);if(!r.ok||!v.ok||!c.ok||!q.ok)throw Error('Story data or verification report unavailable');
+ corpus=validateCorpus(await r.json());if(art)try{illustrationIndex=validateIllustrationIndex(art,corpus.stories);}catch{illustrationIndex=null;}threads=validateThreads(await q.json(),corpus.stories);report=await v.json();verified=bindVerification(corpus,report);catalogueData=await c.json();catalogueSlots(corpus.stories,catalogueData);applyUrl();draw();if(selected&&viewMode==='book')focusReader();
 }catch(error){
  $('#status').textContent=t('error');$('#status').setAttribute('role','alert');console.error(error.message);
 }
