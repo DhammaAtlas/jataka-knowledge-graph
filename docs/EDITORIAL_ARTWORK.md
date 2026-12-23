@@ -28,11 +28,13 @@ remain unchanged.
 | JA20 | Monkey king examines tracks at a lake | 4, 7 |
 | JA21 | Watchful antelope notices danger | 3 |
 | JA22 | Dog asks the king for justice | 6, 13 |
+| JA23 | King accepts a pledge and releases captured kings on the horse’s counsel | 6, 7 |
+| JA24 | Charioteer harnesses two horse brothers | 3 |
 | JA28 | Existing illustrated care scene / full reader scenes | Existing pinned scenes |
 
 The twenty released 960×640 original WebPs for summary stories total
-3,186,670 bytes, including the latest JA21/JA22 originals (338,628 bytes);
-the two archival
+3,186,670 bytes. The two JA23/JA24 candidate originals add 327,946 bytes
+(twenty-two originals total 3,514,616 bytes if approved); the two archival
 storybook alternatives (JA1 and JA3) add 22,708 bytes. No artwork is
 reused for another story. The registry carries source URLs, archive
 SHA-256 and exact paragraph SHA-256, asset SHA-256, dimensions and byte
@@ -137,3 +139,13 @@ bilingual native art matrix passed 80 cases plus JA12 Sinhala catalogue
 016 fallback. All eight Scholar Desk cases and 121 unit tests passed,
 exact feature/PR/main/Pages CI green; both hosts 69/69 URLs verified.
 No source files, OCR uncertainty flags, queue or reading status changed.
+
+**JA23/JA24 release candidate (not yet live):** 23/30 indexed stories have
+independent source-grounded artwork, seven remaining gaps. Both candidate
+960×640 editorial WebPs total 327,946 bytes, exact existing paragraph and
+art asset receipts with localized captions. Prior 21 records unchanged.
+Registry 28 entries; 88 responsive native art cases plus genuine JA12
+USJ016 decorative fallback; all eight Scholar Desk cases retained.
+Strict JA14 archive scope unchanged. Exact feature, PR, main, Pages and
+live gates required before publication. No source, OCR flags, graph,
+queue or reading-status edits.

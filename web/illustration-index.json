@@ -1878,6 +1878,164 @@
           }
         }
       }
+    },
+    "ja23": {
+      "cover": "mural",
+      "entries": {
+        "mural": {
+          "kind": "ai_editorial_illustration",
+          "path": "illustrations/ja23/ja23-king-grants-mercy-mural.webp",
+          "asset": {
+            "sha256": "2f35c2ac332376092119e74c30633126c416c58e84083ecb26f5436adcae106f",
+            "bytes": 178472,
+            "width": 960,
+            "height": 640
+          },
+          "title": {
+            "si": "රජවරුන්ට කරුණාව දැක්වීම",
+            "en": "Mercy shown to the kings"
+          },
+          "alt": {
+            "si": "රජු විවෘත මැදුරු දොරටුව අසල හිඳ අත දිගු කර නිදහස් කිරීම හඟවයි. ඔහු ඉදිරියේ රජවරුන් කිහිපදෙනෙක් දෑත් එක් කර සිටිති.",
+            "en": "A seated king gestures release beside an open palace gateway as several royal figures stand with joined palms."
+          },
+          "caption": {
+            "si": "අශ්වයාගේ අවවාදය අනුව රජු අල්ලාගත් රජවරුන් සත්දෙනාගෙන් යළි යුද්ධ නොකරන බවට පොරොන්දුවක් ලබාගෙන ඔවුන් සිය රටවලට යවයි.",
+            "en": "Following the horse’s counsel, the king takes a pledge from the seven captured kings not to wage war against him again and sends them home."
+          },
+          "label": {
+            "en": "AI illustration · not historical evidence",
+            "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+            "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+          },
+          "disclaimer": {
+            "en": "Modern editorial illustration of the commentary narrative; not an ancient image, historical evidence, or a facsimile of the Sinhala text. Visual details are artistic interpretation. A small group symbolizes the seven kings. This peaceful release occurs after the horse’s death; neither the horse nor the preceding events are depicted.",
+            "si": "අටුවා කතාව පදනම් කරගත් නූතන චිත්‍රයකි. පුරාණ සිතුවමක්, ඓතිහාසික සාක්ෂියක් හෝ සිංහල පාඨයේ ඡායා පිටපතක් නොවේ. රූපමය විස්තර කලාත්මක අර්ථකථනයකි. රජවරු කිහිපදෙනෙකු මගින් සත්දෙනා සංකේතවත් කර ඇත. අශ්වයාගේ මරණයෙන් පසු නිදහස් කරන අවස්ථාව පමණි; පෙර සිදුවීම් නිරූපණය නොවේ."
+          },
+          "attribution": {
+            "origin": "Built-in OpenAI ImageGen, original editorial art, generated 2026-12-23 UTC; no source image copied",
+            "baseline_commit": "dc2fde50d63c62475b725e45b9e67353083a6065",
+            "generated_png": {
+              "sha256": "02602bdfce730603673ffa00e0a36955e818286b9dac753c8fda2a5caf870b95",
+              "bytes": 3899600,
+              "width": 1536,
+              "height": 1024
+            },
+            "optimization": "Pillow RGB, Lanczos 960x640, WebP quality 74 / method 6",
+            "prompt": "Use case: illustration-story. Original family-friendly Jātaka Cosmos illustration for canonical JA23 Bhojājānīyajātaka (Sinhala catalogue 024), based on Chalmers 1895 archived paragraphs 6–7: King Brahmadatta follows the counsel of his valued horse and spares and releases seven captured kings under a pledge of peace. Show only the peaceful conclusion, after the horse's death, NO horse present. A seated benevolent king stands or sits beside an OPEN palace gate, extending one open palm in a gesture of release, while a few respectfully dressed adult royal visitors with distinctive crowns and joined palms prepare to depart freely. A small group represents the seven kings symbolically, not the literal count; no captive restraints, weapons, armor, battle, injury, grieving, dead body or violence. Respectful calm and reconciliation. Original Sri Lankan Kandyan temple mural-inspired hand-painted craftsmanship, flat graceful composition, antique ochre lines, warm terracotta, muted jade foliage, ivory and deep gold mineral pigments, temple-like decorative liyawela border. Landscape 3:2 readable at 960px, no script or watermark. Modern editorial illustration of traditional commentary, not historical evidence and not an actual historical building or portrait, not a copied fresco."
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja23.html",
+            "source_sha256": "f653621b81ebdc765ab142f55c629440ec89a74e3ffb07528f4672fff58980a8",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 6,
+                "sha256": "47d5458c97b39c0eed8c20761366942066f90714a3742cfac662020e1074e456"
+              },
+              {
+                "ordinal": 7,
+                "sha256": "f9bc8ecffc66c142d09301c6e04ec7404ab29e6fd8e49b96709ef2c8bcb17d1c"
+              }
+            ],
+            "crosscheck": {
+              "kind": "existing_character_evidence",
+              "anchors": [
+                {
+                  "paragraph": 6,
+                  "character_ids": [
+                    "horse-ja23"
+                  ]
+                },
+                {
+                  "paragraph": 7,
+                  "character_ids": [
+                    "king-ja23"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "ja24": {
+      "cover": "mural",
+      "entries": {
+        "mural": {
+          "kind": "ai_editorial_illustration",
+          "path": "illustrations/ja24/ja24-two-horse-brothers-mural.webp",
+          "asset": {
+            "sha256": "25ace03f3141fe5ff55830ad5addadf793af083601b20496b21332abc67e9c0e",
+            "bytes": 149474,
+            "width": 960,
+            "height": 640
+          },
+          "title": {
+            "si": "අශ්ව සොහොයුරන් දෙදෙනා රථයට යෙදවීම",
+            "en": "The two horse brothers are harnessed"
+          },
+          "alt": {
+            "si": "රථාචාර්යයා නගර දොරටුවක් අසල නිරෝගී අශ්ව සොහොයුරන් දෙදෙනා රථයට සවි කරයි.",
+            "en": "A charioteer adjusts the harness of two healthy horse brothers beside a chariot near a city gate."
+          },
+          "caption": {
+            "si": "අටුවා කතාව අනුව රථාචාර්යයා සින්ධව අශ්ව සොහොයුරන් දෙදෙනකු රථයට යොදවා ගමනට සූදානම් වෙයි.",
+            "en": "In the commentary, the charioteer harnesses the two Sindh horses who are brothers, preparing to depart."
+          },
+          "label": {
+            "en": "AI illustration · not historical evidence",
+            "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+            "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+          },
+          "disclaimer": {
+            "en": "Modern editorial illustration of the commentary narrative; not an ancient image, historical evidence, or a facsimile of the Sinhala text. Visual details are artistic interpretation. Only the initial preparations are depicted, not the later battle or injury, and neither individual horse is assigned a special identification.",
+            "si": "අටුවා කතාව පදනම් කරගත් නූතන චිත්‍රයකි. පුරාණ සිතුවමක්, ඓතිහාසික සාක්ෂියක් හෝ සිංහල පාඨයේ ඡායා පිටපතක් නොවේ. රූපමය විස්තර කලාත්මක අර්ථකථනයකි. මෙහි දැක්වෙන්නේ මුල් සූදානම් වීම පමණි. පසුව සිදුවන යුද සිදුවීම් හෝ තුවාල නිරූපණය නොවන අතර එක් අශ්වයකු විශේෂයෙන් හඳුන්වා නොදේ."
+          },
+          "attribution": {
+            "origin": "Built-in OpenAI ImageGen, original editorial art, generated 2026-12-23 UTC; no source image copied",
+            "baseline_commit": "dc2fde50d63c62475b725e45b9e67353083a6065",
+            "generated_png": {
+              "sha256": "eca31151483e911223fd5f91757d90c0b7ff0268b4750bf49673c6eb87174591",
+              "bytes": 3750404,
+              "width": 1536,
+              "height": 1024
+            },
+            "optimization": "Pillow RGB, Lanczos 960x640, WebP quality 75 / method 6",
+            "prompt": "Use case: illustration-story. Original family-friendly Jātaka Cosmos illustration for canonical JA24 Ājaññajātaka (Sinhala catalogue 015), based solely on Chalmers 1895 archived paragraph 3: before departure, a charioteer harnesses two Sindh horses who are brothers. Depict ONLY the safe preparatory moment at the city gate, no battle: two healthy elegant adult horses standing side by side facing the open path, both with four natural hooved legs and matching simple lightweight harness attached to a small two-wheeled chariot behind them. A modestly dressed charioteer stands beside the pair checking harness with calm natural posture. The two horses must be distinct and fully visible, both unharmed; no armor, military equipment, weapons, wounded/dead figures, restraint other than ordinary chariot harness, attack or violence. No kings or crowd. They are two animal brothers in a traditional commentary; no specific bodhisatta identification, no historical reenactment. Original Sri Lankan Kandyan temple mural inspired design, warm ochre linework, restrained terracotta and muted jade, parchment ivory background, graceful flattened perspective, hand-painted mineral pigment texture and lively liyawela floral frame. Landscape 3:2 clear at 960px, no text or watermark, no actual palace or costume claim, not copied fresco."
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja24.html",
+            "source_sha256": "897fe24f1d0a80b387d7d25edf2f0d4c78169454e90e40970634d713b381ffbf",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 3,
+                "sha256": "664e9c7eab427b57e869c688034ac47b50570e5031658b6bfb33f134ebcf8043"
+              }
+            ],
+            "crosscheck": {
+              "kind": "existing_character_evidence",
+              "anchors": [
+                {
+                  "paragraph": 3,
+                  "character_ids": [
+                    "elder-horse-ja24",
+                    "younger-horse-ja24",
+                    "charioteer-ja24"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
     }
   }
 }
