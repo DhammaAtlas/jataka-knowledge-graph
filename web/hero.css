@@ -7,14 +7,14 @@ body{background-image:none;background:var(--deep)}.mast{border-bottom:1px solid 
 #featured{min-width:0}.featured-kicker{color:var(--gold)}
 .featured-book-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(.8rem,2vw,1.7rem);align-items:center;min-width:0}
 .book-cover-shell{position:relative;perspective:1100px;padding:.7rem 1rem 1.35rem .3rem;min-width:0;overflow:visible}
-.hero-book-cover{font:inherit;width:100%;aspect-ratio:3/4;min-height:0;max-width:255px;margin:auto;display:block;position:relative;transform:rotateY(-12deg) rotateX(4deg) rotateZ(-2deg);transform-style:preserve-3d;transition:transform .35s;box-shadow:8px 14px 25px #3d211c35;border:0;padding:0;border-radius:3px 7px 7px 3px;cursor:pointer;background:#782c22;touch-action:pan-y}
-.book-cover-shell:hover .hero-book-cover,.hero-book-cover:focus-visible{transform:rotateY(-3deg) rotateX(0deg) rotateZ(0deg)}
+.legacy-hero-book-cover{font:inherit;width:100%;aspect-ratio:3/4;min-height:0;max-width:255px;margin:auto;display:block;position:relative;transform:rotateY(-12deg) rotateX(4deg) rotateZ(-2deg);transform-style:preserve-3d;transition:transform .35s;box-shadow:8px 14px 25px #3d211c35;border:0;padding:0;border-radius:3px 7px 7px 3px;cursor:pointer;background:#782c22;touch-action:pan-y}
+.book-cover-shell:hover .legacy-hero-book-cover,.legacy-hero-book-cover:focus-visible{transform:rotateY(-3deg) rotateX(0deg) rotateZ(0deg)}
 .book-cover-pages{position:absolute;inset:5px -8px 5px 9px;transform:translateZ(-13px);background:repeating-linear-gradient(0deg,#e2d5ad 0 1px,#fff9e8 1px 3px);border:1px solid #a67a47;border-radius:2px 5px 5px 2px;box-shadow:5px 7px 18px #4a2f244d}
 .book-cover-spine{position:absolute;left:-8px;top:0;bottom:0;width:13px;background:linear-gradient(90deg,#492014,#8a3e2d,#4b1c16);transform:rotateY(-90deg);transform-origin:right center;border-radius:3px 0 0 3px}
-.book-cover-front{position:absolute;inset:0;transform-origin:left center;transform-style:preserve-3d;transition:transform .45s ease;background:linear-gradient(145deg,#8a3b2c,#64241c);border:3px double #d8ad62;color:#fff3cf;border-radius:3px 6px 6px 3px;overflow:hidden;padding:.55rem;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:.35rem;box-shadow:inset 6px 0 12px #43150f80}
-.hero-book-cover:hover .book-cover-front,.hero-book-cover:focus-visible .book-cover-front{transform:rotateY(-11deg)}
+.legacy-book-cover-front{position:absolute;inset:0;transform-origin:left center;transform-style:preserve-3d;transition:transform .45s ease;background:linear-gradient(145deg,#8a3b2c,#64241c);border:3px double #d8ad62;color:#fff3cf;border-radius:3px 6px 6px 3px;overflow:hidden;padding:.55rem;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:.35rem;box-shadow:inset 6px 0 12px #43150f80}
+.legacy-hero-book-cover:hover .legacy-book-cover-front,.legacy-hero-book-cover:focus-visible .legacy-book-cover-front{transform:rotateY(-11deg)}
 .book-cover-corner{position:absolute;bottom:0;right:0;width:25px;height:25px;background:linear-gradient(135deg,#8c3d2a 0 51%,#fae9bc 52%);box-shadow:-2px -2px 4px #2e160e40}
-.book-cover-front small{font-size:.58rem;letter-spacing:.1em;line-height:1.3}.book-cover-front strong{font-size:clamp(.77rem,1.3vw,1.1rem);line-height:1.45;overflow-wrap:anywhere}
+.legacy-book-cover-front small{font-size:.58rem;letter-spacing:.1em;line-height:1.3}.legacy-book-cover-front strong{font-size:clamp(.77rem,1.3vw,1.1rem);line-height:1.45;overflow-wrap:anywhere}
 .cover-ornament{font-size:clamp(2.5rem,7vw,6rem);line-height:1;color:#e5bb72;display:grid;place-items:center;border:1px solid #d9a559;width:80%;aspect-ratio:1;max-height:45%}
 .cover-art{display:block;width:95%;min-height:0;height:50%;object-fit:cover;object-position:center;border:1px solid #dfa95e}
 .featured-info{min-width:0}.featured-info h2{color:var(--gold);font-size:clamp(1.2rem,2.1vw,1.85rem);line-height:1.3;margin:.1rem 0}.featured-info .pali-name{overflow-wrap:anywhere;color:var(--muted);font-size:.85rem}.feature-badges{display:flex;flex-wrap:wrap;gap:.25rem}.feature-badges .stamp{font-size:.62rem;padding:.14rem .35rem;background:var(--panel);color:var(--ink);border:1px solid var(--line)}.featured-summary{font-size:.9rem;color:var(--muted);line-height:1.75;margin:.4rem 0}
@@ -29,9 +29,9 @@ body{background-image:none;background:var(--deep)}.mast{border-bottom:1px solid 
 #heritage-catalogue{background:var(--ground);border:1px solid var(--line);border-radius:12px}.heritage-shelf .shelf-ready{border-left-color:#7a2e22}.heritage-shelf li{background:var(--panel)}
 :root[data-color=dark] .astrolabe{box-shadow:none}.reader{background:var(--panel)}
 @media(max-width:1050px){.featured-book-row{grid-template-columns:minmax(0,.85fr) minmax(0,1fr)}.hero .manuscript-actions{display:flex;grid-template-columns:none}.astrolabe{padding:.7rem}}
-@media(max-width:730px){.hero{grid-template-columns:1fr;padding:.9rem .85rem;gap:1rem}.featured-book-row{grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr)}.book-cover-shell{padding:.3rem .7rem .8rem .25rem}.hero-book-cover{max-width:190px}.cover-art{height:48%}.featured-info h2{font-size:1.13rem}.featured-summary{font-size:.82rem}.cosmos-host{height:310px}.astrolabe{padding:.65rem}.hero h1{font-size:2rem}}
-@media(max-width:390px){.hero{padding:.7rem}.book-cover-front{padding:.25rem}.book-cover-front small{font-size:.5rem}.book-cover-front strong{font-size:.71rem}.cosmos-host{height:280px}}
-@media(prefers-reduced-motion:reduce){.hero-book-cover,.book-cover-front{transition:none!important;transform:none!important}}
+@media(max-width:730px){.hero{grid-template-columns:1fr;padding:.9rem .85rem;gap:1rem}.featured-book-row{grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr)}.book-cover-shell{padding:.3rem .7rem .8rem .25rem}.legacy-hero-book-cover{max-width:190px}.cover-art{height:48%}.featured-info h2{font-size:1.13rem}.featured-summary{font-size:.82rem}.cosmos-host{height:310px}.astrolabe{padding:.65rem}.hero h1{font-size:2rem}}
+@media(max-width:390px){.hero{padding:.7rem}.legacy-book-cover-front{padding:.25rem}.legacy-book-cover-front small{font-size:.5rem}.legacy-book-cover-front strong{font-size:.71rem}.cosmos-host{height:280px}}
+@media(prefers-reduced-motion:reduce){.legacy-hero-book-cover,.legacy-book-cover-front{transition:none!important;transform:none!important}}
 
 /* Explicit component tokens avoid the old manuscript's paper-only colors
    inheriting into Night. Text-bearing surfaces are opaque for reliable contrast. */
@@ -40,7 +40,7 @@ body{background-image:none;background:var(--deep)}.mast{border-bottom:1px solid 
 .hero .manuscript .feature-kicker,.hero .manuscript .manuscript-rule,.hero .manuscript .featured-info h2,.hero .manuscript h1{color:var(--btn-outline-text)}
 .hero .manuscript .stamp{background:var(--badge-bg);color:var(--badge-text);border-color:var(--btn-outline-border)}
 .hero .manuscript-actions .primary,.hero .manuscript-actions .primary:hover{background:var(--btn-outline-text);color:var(--surface-card);border:1px solid var(--btn-outline-border)}
-.hero .manuscript-actions button:not(.hero-book-cover){background:var(--surface-card);color:var(--btn-outline-text);border:1px solid var(--btn-outline-border)}
+.hero .manuscript-actions button:not(.legacy-hero-book-cover){background:var(--surface-card);color:var(--btn-outline-text);border:1px solid var(--btn-outline-border)}
 .hero .astrolabe{--surface-card:#2E241C;--text-primary:#F5ECD8;--text-secondary:#C8B9A2;--badge-bg:#E8C988;--badge-text:#2E241C;--btn-outline-text:#E8C988;--btn-outline-border:#E8C988;--ink:var(--text-primary);--muted:var(--text-secondary);--gold:var(--btn-outline-text);--panel:var(--surface-card);--deep:#241912;color:var(--text-primary);background:var(--surface-card)}
 .cosmos-toolbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.45rem;margin-bottom:.6rem;min-width:0}
 .cosmos-toolbar .sky-controls,.cosmos-view-controls{display:flex;gap:.3rem;flex-wrap:wrap;justify-content:flex-start}
@@ -68,7 +68,7 @@ body{background-image:none;background:var(--deep)}.mast{border-bottom:1px solid 
 .shelf-cover-identity{display:flex;flex-direction:column;gap:.25rem;min-width:0;overflow-wrap:anywhere}
 .shelf-cover-identity [data-cover-heading],.card [data-cover-heading]{font-size:.66rem;letter-spacing:normal;color:var(--text-secondary)}
 .shelf-cover-identity [data-cover-number]{font-weight:700;color:var(--text-primary)}
-.book-cover-front [data-cover-heading]{letter-spacing:0;overflow-wrap:anywhere}
+.legacy-book-cover-front [data-cover-heading]{letter-spacing:0;overflow-wrap:anywhere}
 
 /* Traditional narrative threads are kept separate from the editorial graph. */
 .samsara-thread{margin:.5rem 0;border:1px solid var(--border-subtle,var(--line));border-radius:.6rem;padding:.55rem;min-width:0;background:var(--surface-card);color:var(--text-primary)}
@@ -84,3 +84,17 @@ body{background-image:none;background:var(--deep)}.mast{border-bottom:1px solid 
 .thread-timeline button{flex:0 0 auto;max-width:min(16rem,70%);scroll-snap-align:start}
 .thread-timeline button[aria-pressed=true]{background:var(--badge-bg);color:var(--badge-text);border-color:var(--btn-outline-border)}
 .thread-digest{font-family:monospace;font-size:.68rem;overflow-wrap:anywhere}
+
+/* Minimal map chrome: only view choices remain above the visualization.
+   All other controls have their native, keyboard-operable map disclosure. */
+.hero .astrolabe>.cosmos-toolbar{justify-content:flex-end;margin:.15rem 0 .45rem;gap:0}
+.hero .cosmos-toolbar .cosmos-view-controls{display:flex;flex-wrap:nowrap;justify-content:flex-end;gap:0;border:1px solid #aa875b;border-radius:999px;padding:3px;background:#271c15;color:#f5ecd8;max-width:100%}
+.hero .cosmos-toolbar .cosmos-view-controls button{margin:0;border:0;border-radius:999px;box-shadow:none;background:transparent;color:#f5ecd8;padding:.45rem .65rem;min-height:36px;white-space:nowrap}
+.hero .cosmos-toolbar .cosmos-view-controls button[aria-pressed=true]{background:#f0d19a;color:#2a1812}
+.hero .cosmos-toolbar .cosmos-view-controls button:focus-visible{outline:2px solid #ffdc94;outline-offset:1px}
+.hero .cosmos-footer>.sky-controls{display:flex;flex-wrap:wrap;gap:.4rem;margin:.35rem 0 .65rem}
+.hero .cosmos-footer>.sky-controls button[aria-pressed=true]{background:var(--badge-bg);color:var(--badge-text)}
+.hero .samsara-thread:not([open]){padding:.4rem .65rem;border-radius:.35rem;background:transparent}
+.hero .samsara-thread:not([open])>summary{color:var(--text-primary);font-size:.8rem}
+@media(max-width:390px){.hero .cosmos-toolbar .cosmos-view-controls button{padding:.36rem .52rem;font-size:.73rem}}
+.hero .astrolabe .cosmos-toolbar>.cosmos-view-controls>button{font-size:.77rem}

@@ -15,11 +15,7 @@ main .hero{max-width:102rem;margin:auto;padding:0;gap:0}
 .hero .manuscript{background:var(--ground);align-self:stretch}
 .hero .featured-book-row{display:block}
 .hero .book-cover-shell{display:block;width:100%;max-width:none;position:relative;margin:0;perspective:none;padding:0}
-.hero .hero-book-cover{width:100%;aspect-ratio:16/9;max-height:260px;max-width:462px;display:block;background:#402415 url(kamba.webp) center/cover;transform:none!important;box-shadow:none;padding:0;border:0;border-radius:8px;container-type:inline-size}
 .hero .book-cover-pages,.hero .book-cover-spine,.hero .book-cover-corner,.hero .cover-art,.hero .cover-ornament{display:none}
-.hero .book-cover-front,.hero .hero-book-cover:hover .book-cover-front{position:absolute;inset:55% auto auto 3%;width:43%;height:18%;padding:0;display:flex;flex-flow:row wrap;justify-content:center;align-content:center;gap:0 1cqw;color:#24150b;background:none;border:none;box-shadow:none;transform:rotate(-6deg)!important}
-.hero .book-cover-front :is(small,strong){font:700 2.55cqw/1.42 Abhaya,Georgia,serif;letter-spacing:0;color:#23150b;background-color:#e8bc7f;margin:0;padding:0 .16em}
-.hero .book-cover-front strong{font-size:3cqw;max-width:100%;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
 .hero .hero-cover-note{position:static;line-height:1.6;font-size:.72rem;text-align:center;color:#62412c;margin:.4rem .75rem}
 .hero #featured{max-width:35.5rem;margin:0 auto;background:var(--paper);color:var(--carbon);padding:1rem clamp(.7rem,1.6vw,1.5rem) .75rem;border:1px solid #bd965c;border-radius:12px;box-shadow:0 6px 18px #1b130e22}
 .hero .featured-book-row{margin:0}
@@ -67,8 +63,6 @@ main .hero{max-width:102rem;margin:auto;padding:0;gap:0}
 .hero .manuscript-actions progress{order:2;width:100%;max-width:none;flex:1 0 100%;height:4px;accent-color:#7a241c}
 .hero .cosmos-host{height:clamp(340px,31vw,465px)}
 .hero .featured-info .feature-kicker{letter-spacing:0}
-.hero .hero-book-cover:not([data-featured-story=ja28]){background-position:left 30%;background-size:130% auto}
-.hero .hero-book-cover:not([data-featured-story=ja28]) .book-cover-front{top:65%}
 .hero .featured-info .featured-summary{max-width:65ch}
 .hero .cosmos-toolbar{gap:.4rem}
 .hero .cosmos-toolbar button{padding:.45rem .55rem}
@@ -167,3 +161,49 @@ main .hero{max-width:102rem;margin:auto;padding:0;gap:0}
  :root[data-view=universe] #astrolabe{grid-template-areas:'controls' 'map' 'thread' 'footer'}
  :root[data-view=universe] #astrolabe>.cosmos-host,:root[data-view=universe] #astrolabe>.universe-map,:root[data-view=universe] #astrolabe>.sky-wheel{height:clamp(330px,52vh,540px)}
 }
+
+/* Living library: upright lacquer volumes rest directly on a carved teak ledge.
+   Catalogue-only entries retain their distinct linen covers and evidence drawers;
+   indexed means a source-checked summary or a provisional full-text reading. */
+#rail .range{background:var(--ground);color:var(--ink);flex-wrap:wrap}
+#rail .range input{min-width:4rem;flex:1 1 8rem;max-width:30rem}
+#rail .range output{font-weight:700;white-space:nowrap}
+#rail .tray{--book-width:118px;--book-height:160px;display:flex;justify-content:safe center;align-items:flex-end;gap:clamp(.55rem,1.1vw,1.25rem);padding:14px 16px 10px;scroll-padding-inline:16px;scroll-snap-type:x proximity;overflow-x:auto;background-color:#342016;background-image:linear-gradient(0deg,#956741 0 7px,#543522 7px 13px,transparent 13px),repeating-linear-gradient(0deg,#43291b 0 2px,#382217 2px 12px,#3b2518 12px 14px);border:0;border-bottom:5px solid #67432b;box-shadow:inset 0 -7px 16px #18100b80}
+#rail .tray button,.heritage-shelf[data-layout=shelf] .shelf-cover-identity{position:relative;box-sizing:border-box;isolation:isolate;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.4rem;width:118px;min-height:160px;padding:12px 8px 10px 13px;border:1px solid #a98750;border-radius:3px 5px 5px 3px;background-color:#3a2e24;color:#f0d8b0;background-image:repeating-linear-gradient(93deg,#d5b17b09 0 1px,transparent 1px 4px),linear-gradient(90deg,#0007 0 6px,#a9875030 7px 9px,transparent 10px 96%,#0006);box-shadow:2px 3px 0 #23150b,4px 5px 0 #bea979,6px 6px 0 #24160e,0 9px 13px #1a0e0990;text-align:center;text-decoration:none;transition:transform .18s ease,box-shadow .18s ease;overflow-wrap:anywhere;white-space:normal;line-height:1.5}
+#rail .tray button{flex:0 0 var(--book-width);scroll-snap-align:center;min-width:var(--book-width);max-width:var(--book-width)}
+#rail .tray .ready,.heritage-shelf[data-layout=shelf] .shelf-ready .shelf-cover-identity{background-color:#6e1f1a;color:#f8e2a8;border-color:#c89b4b;background-image:linear-gradient(90deg,#03010170 0 6px,#d5aa5150 7px 9px,transparent 10px 96%,#03010170),repeating-linear-gradient(145deg,#e3bf7c08 0 1px,transparent 1px 5px)}
+#rail .tray .ready:nth-child(3n),.heritage-shelf[data-layout=shelf] .shelf-ready:nth-child(3n) .shelf-cover-identity{background-color:#704120}
+#rail .tray button[aria-current=true]{outline:2px solid #f8d589;outline-offset:3px}
+#rail .tray button:focus-visible,.heritage-shelf[data-layout=shelf] .shelf-cover-identity:focus-visible{outline:3px solid #ffe2a0;outline-offset:3px}
+#rail .tray button:hover,.heritage-shelf[data-layout=shelf] .shelf-cover-identity:hover{transform:translateY(-6px);box-shadow:2px 3px 0 #23150b,4px 5px 0 #bea979,6px 6px 0 #24160e,0 14px 18px #1b0c08c9}
+#rail .tray i,.heritage-shelf[data-layout=shelf] .library-bundle{position:absolute;inset:5px 5px 5px 9px;z-index:-1;display:block;width:auto;height:auto;margin:0;border:1px solid #d9b26555;border-radius:2px;outline:0;box-shadow:none;background:none}
+#rail .tray i::before,#rail .tray i::after,.heritage-shelf[data-layout=shelf] .library-bundle::before,.heritage-shelf[data-layout=shelf] .library-bundle::after{content:"";position:absolute;left:auto;right:2px;top:2px;bottom:auto;width:11px;height:11px;border-top:1px solid #dfb76b;border-right:1px solid #dfb76b;border-radius:0 8px 0 0;transform:rotate(-2deg);background:none;box-shadow:inset -2px 2px #dfb76b28}
+#rail .tray i::after,.heritage-shelf[data-layout=shelf] .library-bundle::after{left:2px;right:auto;top:auto;bottom:2px;transform:rotate(180deg)}
+#rail .tray .volume-number,.heritage-shelf[data-layout=shelf] [data-cover-number]{display:block;font-size:.69rem;font-weight:700;line-height:1.25;letter-spacing:.025em;color:#f8e2a8;white-space:normal;overflow:visible;text-overflow:clip}
+#rail .tray .volume-title,.heritage-shelf[data-layout=shelf] [data-cover-title]{font:700 .83rem/1.6 Abhaya,Georgia,serif;font-family:Abhaya,"Noto Sans Sinhala",Georgia,serif;color:#fff0d0;overflow-wrap:anywhere}
+#rail .tray .volume-status,.heritage-shelf[data-layout=shelf] :is(.indexed-label,.queue-label){display:block;background:none;border:0;border-radius:0;padding:0;margin:0;color:#f0d8b0;font-size:.63rem;line-height:1.4;font-weight:600}
+#rail .tray .ready .volume-status::before,.heritage-shelf[data-layout=shelf] .indexed-label::before{content:"";display:inline-block;width:.38rem;height:.38rem;margin-inline-end:.3rem;vertical-align:.08em;background:#e7bc69;border-radius:50%;box-shadow:0 0 5px #e7bc6940}
+#heritage-catalogue .heritage-shelf[data-layout=shelf]{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));align-items:end;gap:12px 7px;padding:12px 9px;background-color:#342016;background-image:repeating-linear-gradient(0deg,#43291b 0 2px,#382217 2px 12px,#3b2518 12px 14px);border:3px solid #815639;border-radius:5px;min-width:0}
+#heritage-catalogue .heritage-shelf[data-layout=shelf] li{min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:.35rem;padding:6px 0 0;border:0;border-bottom:8px solid #886040;background:none;box-shadow:none;text-align:center;overflow-wrap:anywhere}
+.heritage-shelf[data-layout=shelf] .shelf-cover-identity{flex:none;margin:0 auto 8px;max-width:calc(100% - 7px)}
+.heritage-shelf[data-layout=shelf] .shelf-cover-identity [data-cover-heading]{font-size:.55rem;line-height:1.35;color:#f0d8b0}
+.heritage-shelf[data-layout=shelf] li .queue-scope{font-size:.66rem;line-height:1.45;color:#f0d8b0}
+.heritage-shelf[data-layout=shelf] .shelf-witnesses,.heritage-shelf[data-layout=shelf] .parami-receipt{padding:.3rem .25rem;margin:0;font-size:.65rem}
+.heritage-shelf[data-layout=shelf] .shelf-witnesses:focus-within,.heritage-shelf[data-layout=shelf] .parami-receipt:focus-within{outline:2px solid #ffe2a0;outline-offset:0}
+.heritage-shelf[data-layout=shelf] .library-empty{color:#f5ecd8}
+.heritage-shelf[data-layout=list] .shelf-cover-identity{grid-template-columns:4rem minmax(0,1fr);width:100%;background:var(--surface-card);color:var(--text-primary);border:1px solid var(--line);padding:.6rem;text-decoration:none}
+.heritage-shelf[data-layout=list] .shelf-cover-identity .library-bundle{grid-row:span 4}
+.heritage-shelf[data-layout=list] .shelf-cover-identity :is(.indexed-label,.queue-label){justify-self:start;align-self:start;border:0;border-radius:0;padding:0;background:none;color:var(--text-primary)}
+@media(max-width:560px){#rail .tray{justify-content:flex-start;gap:11px} #rail .range input{flex:1 1 35%;max-width:55%} #heritage-catalogue .heritage-shelf[data-layout=shelf]{grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:12px 5px;padding:10px 6px}}
+@media(prefers-reduced-motion:reduce){#rail .tray button,.heritage-shelf[data-layout=shelf] .shelf-cover-identity{transition:none}}
+/* Keep whole covers visible after every numbered scrub, while permitting a
+   native horizontal swipe between windows. Gaps match the side clearance. */
+#rail{background-color:#342016;background-image:linear-gradient(to bottom,var(--ground) 0 45px,#342016 45px calc(100% - 8px),#886040 calc(100% - 8px) 100%)}
+#rail .tray{width:min(100%,954px);margin-inline:auto;gap:16px;justify-content:flex-start;scroll-snap-type:x mandatory;scroll-padding-inline:16px}
+#rail .tray button{scroll-snap-align:start}
+@media(max-width:953px){#rail .tray{width:min(100%,820px)}}
+@media(max-width:819px){#rail .tray{width:min(100%,686px)}}
+@media(max-width:685px){#rail .tray{width:min(100%,552px)}}
+@media(max-width:551px){#rail .tray{width:min(100%,418px)}}
+@media(max-width:417px){#rail .tray{width:min(100%,284px)}}
+@media(max-width:283px){#rail .tray{width:min(100%,150px)}}

@@ -18,11 +18,11 @@ export function splitMeasuredText(text,fits,locale='en'){
  }
  if(current)out.push(current);return out;
 }
-export function physicalBook({title,subtitle,lang,chapters,story=null,coverImage=null,start={scene:-1,part:0},onChange=()=>{}}){
- const host=e('div',null,{class:'physical-book-host',tabindex:'0','aria-label':lang==='si'?'පිටු පෙරළන පොත':'Page-turning book'});
+export function physicalBook({title,subtitle,lang,chapters,story=null,coverImage=null,preview=false,start={scene:-1,part:0},onChange=()=>{}}){
+ const host=e('div',null,{class:'physical-book-host'+(preview?' living-book-host':''),tabindex:'0','aria-label':lang==='si'?'පිටු පෙරළන පොත · Enter / ඊතල':'Page-turning book · Enter / arrow keys'});
  let disposed=false,engine=null,leafs=[],pageMap=[],current=0,stage=null,ro=null,frame=0,lastWidth=0,lastHeight=0,lastFont='',fallback=false;
  const motion=matchMedia('(prefers-reduced-motion: reduce)');
- const metrics=()=>{const width=Math.min(1040,Math.max(240,host.clientWidth||Math.min(1040,window.innerWidth-36))),mobile=width<700;const naturalLeaf=Math.floor(mobile?Math.min(510,width):width/2);const height=mobile?Math.max(440,Math.min(600,Math.round(naturalLeaf*1.58))):Math.max(300,Math.min(640,Math.floor(window.innerHeight*.57),Math.floor(window.innerHeight-280),Math.round(naturalLeaf*1.19)));const leaf=mobile?naturalLeaf:naturalLeaf;return{leaf,height,mobile,width};};
+ const metrics=()=>{if(preview){const available=Math.max(180,Math.min(580,host.clientWidth||window.innerWidth-36)),mobile=window.innerWidth<731||available<420,leaf=Math.floor(mobile?Math.min(300,available):available/2);return {leaf,height:Math.round(leaf*4/3),mobile,width:available};}const width=Math.min(1040,Math.max(240,host.clientWidth||Math.min(1040,window.innerWidth-36))),mobile=width<700;const naturalLeaf=Math.floor(mobile?Math.min(510,width):width/2);const height=mobile?Math.max(440,Math.min(600,Math.round(naturalLeaf*1.58))):Math.max(300,Math.min(640,Math.floor(window.innerHeight*.57),Math.floor(window.innerHeight-280),Math.round(naturalLeaf*1.19)));const leaf=mobile?naturalLeaf:naturalLeaf;return{leaf,height,mobile,width};};
  const anchor=()=>pageMap[current]??start;
  function report(index){
   current=Math.max(0,Math.min(pageMap.length-1,index));host.dataset.page=String(current);host.dataset.count=String(pageMap.length);host.dataset.cover=String(Boolean(pageMap[current]?.cover));
@@ -34,8 +34,15 @@ export function physicalBook({title,subtitle,lang,chapters,story=null,coverImage
  function cover(ending=false){
   const p=makeLeaf('physical-cover',{scene:ending?chapters.length-1:-1,part:ending?999:0,cover:true});
   p.dataset.density='hard';p.append(e('div',null,{class:'cover-decoration','aria-hidden':'true'}));
+  // Corner filigree is original vector ornament; it depicts no unverified scene.
+  for(const corner of ['tl','tr','bl','br'])p.append(e('span',null,{class:'liyawela '+corner,'aria-hidden':'true'}));
   if(ending)p.append(e('small',lang==='si'?'නිමි':'End of edition'),e('h3',title),e('p',subtitle));
-  else if(story){const identity=coverIdentity(story,lang);p.append(e('small',identity.heading,{'data-cover-heading':''}),e('small',identity.number,{'data-cover-number':''}),e('h3',identity.title,{'data-cover-title':''}));}
+  else if(story){
+   const identity=coverIdentity(story,lang),front=e('div',null,{class:'physical-cover-identity'+(preview?' book-cover-front living-book-front':'')});
+   front.append(e('small',identity.heading,{'data-cover-heading':''}),e('small',identity.number,{'data-cover-number':''}),e('h3',identity.title,{'data-cover-title':''}));
+   p.append(front);
+   if(preview){p.classList.add('hero-book-cover');p.dataset.featuredStory=story.id;p.setAttribute('aria-label',identity.title);p.append(e('span',null,{class:'living-corner','aria-hidden':'true'}));}
+  }
   else p.append(e('small',lang==='si'?'පන්සිය පනස් ජාතක පොත':'THE JĀTAKA TALES'),e('h3',title),e('p',subtitle));
   if(coverImage&&!ending)p.append(e('img',null,{src:coverImage,alt:'',class:'cover-art'}));
   p.append(e('div','◆ ─ ❖ ─ ◆',{class:'cover-mark','aria-hidden':'true'}));return p;
@@ -92,7 +99,7 @@ export function physicalBook({title,subtitle,lang,chapters,story=null,coverImage
   stage=e('div',null,{class:'physical-book-stage'});host.append(board,stage);
   if(fallback){host.dataset.engine='static';showFallback(current);return;}
   try{
-   engine=new PageFlip(stage,{width:m.leaf,height:m.height,size:'fixed',startPage:current,showCover:true,useMouseEvents:true,usePortrait:true,mobileScrollSupport:true,maxShadowOpacity:.45,drawShadow:true,showPageCorners:true,disableFlipByClick:true,flippingTime:650,autoSize:false});
+   engine=new PageFlip(stage,{width:m.leaf,height:m.height,size:'fixed',startPage:current,showCover:true,useMouseEvents:true,usePortrait:true,mobileScrollSupport:true,maxShadowOpacity:.45,drawShadow:true,showPageCorners:true,disableFlipByClick:!preview,flippingTime:650,autoSize:false});
    engine.on('flip',event=>report(event.data));engine.loadFromHTML(leafs);host.dataset.engine='stpageflip';report(engine.getCurrentPageIndex());
   }catch(error){console.warn('Page engine fallback:',error.message);try{engine?.destroy();}catch{}engine=null;fallback=true;host.dataset.engine='static';if(!stage.isConnected)host.append(stage);showFallback(current);}
  }
@@ -104,7 +111,8 @@ export function physicalBook({title,subtitle,lang,chapters,story=null,coverImage
  host.addEventListener('touchstart',ev=>{if(!engine&&ev.touches.length===1)touchStart={x:ev.touches[0].clientX,y:ev.touches[0].clientY};},{passive:true});
  host.addEventListener('touchend',ev=>{if(!touchStart)return;const t=ev.changedTouches[0],dx=t.clientX-touchStart.x,dy=t.clientY-touchStart.y;touchStart=null;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.5)turn(dx<0?1:-1);},{passive:true});
  host.addEventListener('touchcancel',()=>{touchStart=null;},{passive:true});
- host.addEventListener('keydown',ev=>{if(ev.key==='ArrowLeft'||ev.key==='ArrowRight'){ev.preventDefault();turn(ev.key==='ArrowLeft'?-1:1);}});
+ if(preview)host.addEventListener('click',ev=>{if(!engine&&current===0&&ev.target.closest('.hero-book-cover'))turn(1);});
+ host.addEventListener('keydown',ev=>{if(ev.key==='ArrowLeft'||ev.key==='ArrowRight'||(preview&&(ev.key==='Enter'||ev.key===' '))){ev.preventDefault();turn(ev.key==='ArrowLeft'?-1:1);}});
  function mount(){if(disposed)return;ro=new ResizeObserver(schedule);ro.observe(host);motion.addEventListener('change',schedule);window.addEventListener('resize',schedule);document.fonts.ready.then(schedule);schedule();}
  function dispose(){disposed=true;cancelAnimationFrame(frame);ro?.disconnect();motion.removeEventListener('change',schedule);window.removeEventListener('resize',schedule);engine?.destroy();engine=null;}
  return {host,mount,dispose,goScene,turn,go,relayout:()=>{lastFont='';schedule();}};

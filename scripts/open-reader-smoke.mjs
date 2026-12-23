@@ -46,7 +46,7 @@ try{
       else assert.ok(audit.desktopPairs,'Every right-hand leaf has its matching left-hand visual');
       results.push({width,lang,mode,readingPages:audit.readingPages,minContrast:Math.min(...audit.ratios),exactText:true,overflow:false});
       if(process.env.JATAKA_SCREENSHOTS&&mode==='light'&&lang==='si'){
-        await ev("document.querySelector('.physical-book-host').scrollIntoView({block:'center',behavior:'instant'})");
+        await ev("document.querySelector('#reader .physical-book-host').scrollIntoView({block:'center',behavior:'instant'})");
         await new Promise(r=>setTimeout(r,300));
         const p=await cmd('Page.captureScreenshot',{format:'png',captureBeyondViewport:false});await writeFile(process.env.JATAKA_SCREENSHOTS+'/Jataka-Run2-'+width+'.png',Buffer.from(p.data,'base64'));
       }

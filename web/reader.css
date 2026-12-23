@@ -179,3 +179,54 @@ main>#reader:not([hidden]){background:var(--reader-surface);color:var(--reader-i
    Scope this to the focused reader, preserving the homepage/Cosmos clipping. */
 :root[data-view=book] main:has(#reader:not([hidden])){overflow:visible}
 #reader .puskola-book:not(:fullscreen):not(.expanded){overflow:visible}
+
+/* Living hardcover: original ornamental geometry, genuine page-flip engine.
+   Same maroon cover and ivory paper are shared by the preview and full reader. */
+.physical-cover{background:#6E1F1A;color:#fff7e6;border-color:#bd9856;border-radius:3px 7px 7px 3px;box-shadow:inset 8px 0 14px #2A181299,inset -2px 0 0 #e2b96f;}
+.physical-cover .cover-decoration{inset:9px;border:3px double #D8AD62;border-radius:2px 5px 5px 2px}
+.physical-cover-identity{position:relative;display:flex;flex-direction:column;gap:.3rem;align-items:center;max-width:94%;text-align:center}
+.physical-cover-identity :is(h3,small){color:#fff4df!important;max-width:100%;overflow-wrap:anywhere}
+.physical-cover-identity small{font-size:.78rem;line-height:1.6}
+.physical-cover .liyawela{position:absolute;width:clamp(28px,15%,60px);height:clamp(28px,15%,60px);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%23d8ad62' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 58C8 34 32 8 58 2M4 43Q11 23 27 21Q19 34 4 43M18 26Q19 13 32 8Q32 17 18 26M33 14Q44 6 57 6Q48 17 33 14M10 49Q19 42 28 44Q24 53 10 49M22 36Q34 25 46 29Q37 39 22 36M29 49q16 0 18-15q-3-11-13-5'/%3E%3Cpath d='M45 17Q45 7 51 5Q59 10 51 15Q60 13 57 20Q50 22 45 17Z'/%3E%3Ccircle cx='36' cy='24' r='2'/%3E%3C/g%3E%3C/svg%3E");background-size:contain;pointer-events:none;z-index:1}
+.physical-cover .liyawela.tl{top:13px;left:13px}.physical-cover .liyawela.tr{top:13px;right:13px;transform:rotate(90deg)}.physical-cover .liyawela.bl{bottom:13px;left:13px;transform:rotate(-90deg)}.physical-cover .liyawela.br{bottom:13px;right:13px;transform:rotate(180deg)}
+#reader .physical-text,#reader .physical-art{background-color:#F5ECD8}
+#reader .puskola-book[data-paper=night] .physical-text,#reader .puskola-book[data-paper=night] .physical-art{background-color:#34271e}
+.hero .manuscript{background-color:#2A1812;color:#F5ECD8;min-width:0;align-self:stretch}
+.hero #featured{width:100%;max-width:42rem;min-width:0;background:#2A1812;border:0;box-shadow:none;color:#F5ECD8;padding:.65rem clamp(.5rem,2vw,1rem);margin-inline:auto}
+.hero .featured-book-row{display:flex;flex-direction:column;gap:.3rem}
+.hero .featured-info,.hero .manuscript-actions{--surface-card:#2A1812;--text-primary:#F5ECD8;--text-secondary:#F5ECD8;--btn-outline-text:#F5ECD8;--btn-outline-border:#CDA35C;--ink:#F5ECD8;--muted:#F5ECD8;--gold:#E8C988;background:#2A1812;color:#F5ECD8;padding:0;min-width:0;width:100%}
+.hero .featured-info{text-align:center}
+.hero .featured-info h1,.hero .featured-info h2,.hero .featured-info p{color:#F5ECD8;border:0;padding:0;max-width:100%;margin:.2rem 0;overflow-wrap:anywhere}
+.hero .featured-info h1{font-size:.78rem}.hero .featured-info h2{font-size:1.18rem}
+.hero .feature-badges{justify-content:center;margin:.4rem 0}.hero .featured-info .stamp{background:#4D3326;color:#FFF4D9;border:1px solid #B88A44}
+.hero .hero-preview-quality{font-size:.7rem}.hero .hero-preview-nav{border-color:#8C6337;margin:0}
+.hero .manuscript-actions{display:flex;flex-wrap:wrap;justify-content:center;margin:.45rem 0;gap:.45rem}
+.hero .manuscript-actions .primary{background:#6E1F1A;color:#fff8ef;border:1px solid #d8ad62;padding:.5rem .6rem;font-size:.78rem}
+.hero .manuscript-actions button{background:#2A1812;color:#F5ECD8;border:1px solid #CDA35C;padding:.45rem .6rem;font-size:.78rem}
+.hero .hero-preview-nav small{color:#F5ECD8}
+.hero .living-book-shell{width:100%;max-width:580px;min-width:0;position:relative;margin:auto;padding:0}
+.hero .living-book-host{margin:0 auto .2rem;max-width:580px;--reading:.79rem;min-width:0;width:100%}
+.hero .living-book-host:focus-visible{outline:2px solid #E8C988;outline-offset:2px;border-radius:5px}
+.hero .living-book-host .puskola-kamba{display:none}
+.hero .living-book-host .physical-book-stage{filter:drop-shadow(0 9px 9px #100705aa)}
+.hero .living-book-host .physical-cover{padding:.8rem;background:#6E1F1A}
+.hero .living-book-host .physical-cover-identity{gap:.25rem}
+.hero .living-book-host .physical-cover-identity small{font-size:.72rem}
+.hero .living-book-host .physical-cover h3{font:700 clamp(1.05rem,2.5vw,1.65rem)/1.4 Abhaya,Georgia,serif;margin:.3rem}
+.hero .living-book-host .living-corner{position:absolute;bottom:0;right:0;width:20px;height:20px;border-radius:3px 0 5px 0;background:linear-gradient(135deg,#6E1F1A 49%,#E8C988 50%);pointer-events:none}
+.hero .living-book-host .physical-art{background:#F5ECD8;color:#231a14;padding:.5rem}
+.hero .living-book-host .physical-illustration{display:flex;flex-direction:column;justify-content:center;align-items:center;width:100%;min-height:0;flex:1;margin:0}
+.hero .living-book-host .physical-illustration img{display:block;width:100%;max-height:calc(var(--leaf-height) - 105px);height:auto;object-fit:contain;border:2px double #A97A40}
+.hero .living-book-host .physical-art h3,.hero .living-book-host .physical-art strong,.hero .living-book-host figcaption{color:#453421;background:#F5ECD8;line-height:1.4;font-size:.72rem;margin:.3rem;overflow-wrap:anywhere;max-width:100%;text-align:center}
+.hero .living-book-host .physical-text{background:#F5ECD8;color:#231a14;font-size:var(--reading);line-height:1.65;padding:.8rem .9rem 1.7rem;box-shadow:inset 5px 0 8px #A27C4533}
+.hero .living-book-host .physical-kicker{color:#6E1F1A;font-size:.75rem}
+.hero .living-book-host .physical-content{font-size:.81rem;line-height:1.65}
+.hero .living-book-host .physical-mobile-illustration{height:113px;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;margin:0 0 .35rem}
+.hero .living-book-host .physical-mobile-illustration img{width:100%;height:80px;object-fit:contain}
+.hero .living-book-host .physical-mobile-illustration .decorative-lotus{font-size:2.4rem}
+.hero .living-book-host .decorative-lotus{color:#8C6337}
+.hero .living-flip-controls{display:flex;justify-content:center;align-items:center;gap:.45rem}
+.hero .living-flip-controls button{font-size:.72rem;color:#F5ECD8;background:#2A1812;border:1px solid #CDA35C;padding:.4rem .55rem;border-radius:5px}
+.hero .living-flip-controls button:disabled{cursor:default;visibility:hidden}
+.hero .hero-cover-note{color:#F5ECD8;background:#2A1812;margin:.25rem 0;font-size:.69rem;text-align:center;line-height:1.5}
+@media(max-width:560px){.hero .living-book-host{max-width:300px}.hero .featured-info h2{font-size:1rem}.hero #featured{padding:.65rem .5rem}}

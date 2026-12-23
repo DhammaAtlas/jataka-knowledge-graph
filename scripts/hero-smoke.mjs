@@ -41,7 +41,7 @@ async function auditContrast(){
   const lum=c=>c.slice(0,3).map(v=>{v/=255;return v<=.04045?v/12.92:((v+.055)/1.055)**2.4;}).reduce((a,v,i)=>a+v*[.2126,.7152,.0722][i],0);
   const ratio=(a,b)=>{let x=lum(a),y=lum(b);return (Math.max(x,y)+.05)/(Math.min(x,y)+.05);};
   const isVisible=e=>e.getClientRects().length&&getComputedStyle(e).visibility!=='hidden';
-  const bg=e=>{for(let n=e;n;n=n.parentElement){const st=getComputedStyle(n),c=colors(st.backgroundColor);if(st.backgroundImage.includes('gradient')&&n.matches('.cosmos-host'))return [...st.backgroundImage.matchAll(/rgb[(]([0-9, ]+)[)]/g)].map(m=>colors(m[1]));if(st.backgroundImage.includes('gradient'))return st.backgroundImage.includes('rgb(138, 59, 44)')?[[138,59,44],[100,36,28]]:null;if(c&&((c[3]??1)===1))return [c];}return null;};
+  const bg=e=>{for(let n=e;n;n=n.parentElement){const st=getComputedStyle(n),c=colors(st.backgroundColor);if(st.backgroundImage.includes('gradient')&&n.matches('.cosmos-host'))return [...st.backgroundImage.matchAll(/rgb[(]([0-9, ]+)[)]/g)].map(m=>colors(m[1]));if(st.backgroundImage.includes('gradient')&&n.matches('#rail .tray button')){if(!c||((c[3]??1)!==1))return null;const grain=[Math.round(c[0]*.95+215*.05),Math.round(c[1]*.95+177*.05),Math.round(c[2]*.95+123*.05)];return [c,grain];}if(st.backgroundImage.includes('gradient'))return st.backgroundImage.includes('rgb(138, 59, 44)')?[[138,59,44],[100,36,28]]:null;if(c&&((c[3]??1)===1))return [c];}return null;};
   return [...document.querySelectorAll('.mast a,.mast button,.mast small,#rail button small,#totals,#rail button,#rail output,.hero p,.hero h1,.hero h2,.hero small,.hero strong,.hero .stamp,.hero button,.hero a,.hero summary,.hero select,.hero .sky-legend li,.hero .cosmos-hover,.hero .wordmark,.hero .manuscript-rule,.hero .quiet,.hero .cosmos-map-label')]
    .filter(e=>e instanceof HTMLElement&&isVisible(e)&&e.textContent.trim()&&!e.matches('.hero-book-cover'))
    .map(e=>{let c=colors(getComputedStyle(e).color),b=bg(e);return {label:e.textContent.trim().slice(0,70),class:e.className,foreground:getComputedStyle(e).color,background:b,ratio:b?Math.min(...b.map(x=>ratio(c,x))):null};});
@@ -56,6 +56,7 @@ async function auditModes(width){
   if(await evalJS("document.documentElement.dataset.color")!==theme)await evalJS("document.querySelector('#mode').click()");
   await evalJS("document.querySelector('.cosmos-footer').open=true;document.querySelector('.sky-list').open=true");
   await evalJS('document.fonts.ready.then(()=>true)');
+  await wait("document.querySelector('.hero-book-cover')?.getBoundingClientRect().width>100");
   const layout=await evalJS(`(()=>{
    const q=s=>document.querySelector(s), box=e=>e.getBoundingClientRect();
    const en=document.documentElement.lang==='en', h=q('#hero-title').textContent;
@@ -64,7 +65,7 @@ async function auditModes(width){
    const cut=header.filter(e=>box(e).left<-.5||box(e).right>document.documentElement.clientWidth+.5||e.scrollWidth>e.clientWidth+1&&e.clientWidth>0).map(e=>e.outerHTML.slice(0,90));
    const cards=[...q('.tray').children].map(box).filter(r=>r.right>rail.left+1&&r.left<rail.right-1);
    return {cut,h,en,single:Math.max(...[...q('.mast').children].map(e=>box(e).top))<Math.min(...[...q('.mast').children].map(e=>box(e).bottom)),
-    art:cover.height<=260.1&&Math.abs(cover.width/cover.height-16/9)<.02,
+    art:Math.abs(cover.width/cover.height-3/4)<.03&&q('.hero-book-cover').querySelectorAll('.liyawela').length===4&&!getComputedStyle(q('.hero-book-cover')).backgroundImage.includes('kamba.webp'),
     caption:box(q('.hero-cover-note')).top>=cover.bottom-1,
     clean:!/LESCBE|SADDA POTHA/i.test(document.body.textContent)&&!/[a-f0-9]{64}/i.test(q('#featured').textContent),
     shelf:cards.length>0&&cards.every(r=>r.left>=rail.left-1&&r.right<=rail.right+1)};
@@ -78,6 +79,8 @@ async function auditModes(width){
   contrast[width+'-'+theme+'-'+(layout.en?'en':'si')]=await auditContrast();
   assert.ok(await evalJS("document.documentElement.scrollWidth<=document.documentElement.clientWidth+1"));
   assert.equal(await evalJS("document.querySelectorAll('.cosmos-toolbar').length"),1);
+  assert.deepEqual(await evalJS("[...document.querySelectorAll('.cosmos-toolbar button')].map(b=>b.dataset.cosmosMode??(b.hasAttribute('data-universe-control')?'universe':null))"),['3d','2d','universe']);
+  assert.deepEqual(await evalJS("[...document.querySelectorAll('.cosmos-footer .sky-controls button')].map(b=>b.dataset.skyControl)"),['stories','characters','virtues','zoom']);
   assert.ok(await evalJS("[...document.querySelectorAll('.cosmos-toolbar button')].every(e=>e.getBoundingClientRect().right<=document.querySelector('.astrolabe').getBoundingClientRect().right+1)"));
   await evalJS("document.querySelector('.cosmos-footer').open=false");
  }
@@ -85,8 +88,8 @@ async function auditModes(width){
 }
 assert.equal(await evalJS("document.querySelector('[data-thread-panel]').open"),false);
 await auditModes(1440);
-assert.equal(await evalJS("getComputedStyle(document.querySelector('.featured-info')).backgroundColor"),'rgb(244, 235, 215)');
-assert.equal(await evalJS("getComputedStyle(document.querySelector('.hero .manuscript')).backgroundColor"),'rgb(243, 236, 224)');
+assert.equal(await evalJS("getComputedStyle(document.querySelector('.featured-info')).backgroundColor"),'rgb(42, 24, 18)');
+assert.equal(await evalJS("getComputedStyle(document.querySelector('.hero .manuscript')).backgroundColor"),'rgb(42, 24, 18)');
 assert.ok(await evalJS("!document.querySelector('.cosmos-footer').open"));
 async function auditProjectedLabels(lang,width,zoom=false){
  await evalJS('document.fonts.ready.then(()=>true)');
@@ -131,6 +134,7 @@ if(required){
  for(const p of pts){const v=p.v.clone().project(camera), x=r.left+(v.x+1)*r.width/2,y=r.top+(1-v.y)*r.height/2;if(x>r.left+10&&x<r.right-10&&y>r.top+10&&y<r.bottom-45&&document.elementFromPoint(x,y)===c)return {id:p.id,number:stories.find(s=>s.id===p.id).sinhalaNumber,x,y};}throw Error('No visible star');})()`);
  await command('Input.dispatchMouseEvent',{type:'mouseMoved',x:point.x,y:point.y});
  await wait("document.querySelector('.cosmos-hover')?.textContent.startsWith("+JSON.stringify('අංක '+String(point.number).padStart(3,'0'))+")");
+ assert.ok(await evalJS("document.querySelector('.cosmos-hover').textContent.includes('කතාව අරින්න')"));
  await command('Input.dispatchMouseEvent',{type:'mousePressed',x:point.x,y:point.y,button:'left',clickCount:1});
  await command('Input.dispatchMouseEvent',{type:'mouseReleased',x:point.x,y:point.y,button:'left',clickCount:1});
  await wait("location.search.includes("+JSON.stringify('story='+point.id)+")");
@@ -147,13 +151,50 @@ await command('Input.dispatchKeyEvent',{type:'keyUp',key:'Enter',code:'Enter',wi
 await wait("document.querySelector('.sky-node.character[aria-pressed=true]')");
 assert.ok(await evalJS("document.querySelector('.sky-node.character[aria-pressed=true]')"));
 await evalJS("document.querySelector('[data-hero-nav=next]').click()");
+await wait("document.querySelector('.hero-book-cover')?.dataset.featuredStory&&document.querySelector('.hero-book-cover').dataset.featuredStory!=='ja28'");
 const nextStory=await evalJS("document.querySelector('.hero-book-cover').dataset.featuredStory");
 assert.notEqual(nextStory,'ja28');
 assert.ok(await evalJS("document.querySelector('.book-cover-front [data-cover-number]').textContent.startsWith('අංක ')"));
-assert.ok(await evalJS("document.querySelector('.hero-preview-nav small').textContent===document.querySelector('.book-cover-front [data-cover-number]').textContent"));assert.ok(await evalJS("!location.search.includes('story=')"));
+assert.ok(await evalJS("document.querySelector('.hero-preview-nav small').textContent===document.querySelector('.book-cover-front [data-cover-number]').textContent+' / 550'"));assert.ok(await evalJS("!location.search.includes('story=')"));
 await evalJS("document.querySelector('[data-hero-nav=prev]').click()");
+await wait("document.querySelector('.hero-book-cover')?.dataset.featuredStory==='ja28'");
 assert.equal(await evalJS("document.querySelector('.hero-book-cover').dataset.featuredStory"),'ja28');
-await evalJS("document.querySelector('.hero-book-cover').click()");
+// On the homepage the cover opens the miniature reader, never navigates.
+await evalJS("document.querySelector('.living-book-host').focus()");
+await command('Input.dispatchKeyEvent',{type:'keyDown',key:'Enter',code:'Enter',windowsVirtualKeyCode:13});
+await command('Input.dispatchKeyEvent',{type:'keyUp',key:'Enter',code:'Enter',windowsVirtualKeyCode:13});
+await wait("Number(document.querySelector('.living-book-host').dataset.page)>0");
+assert.ok(await evalJS("!location.search.includes('story=')&&document.querySelector('#reader').hidden"));
+async function auditNativeHeroCover(width){
+ // Mount the actual same StPageFlip engine as the full reader, then perform
+ // a real corner gesture using native CDP input, no synthetic DOM click.
+ if(Number(await evalJS("document.querySelector('.living-book-host').dataset.page"))>0){
+  await evalJS("document.querySelector('[data-hero-flip=prev]').click()");
+  await wait("document.querySelector('.living-book-host').dataset.page==='0'");
+ }
+ await command('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'no-preference'}]});
+ await wait("document.querySelector('.living-book-host[data-engine=stpageflip]')?.dataset.page==='0'");
+ await evalJS("document.querySelector('.living-book-host').scrollIntoView({block:'center',behavior:'instant'})");
+ const corner=await evalJS("(()=>{const r=document.querySelector('.hero-book-cover').getBoundingClientRect();return {x:r.right-6,y:r.bottom-8,width:r.width};})()");
+ const left=Math.max(2,corner.x-corner.width*1.15);
+ if(width===390){
+  await command('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x:corner.x,y:corner.y}]});
+  for(let i=1;i<=8;i++){await command('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[{x:corner.x+(left-corner.x)*i/8,y:corner.y-12*i/8}]});await new Promise(r=>setTimeout(r,35));}
+  await command('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
+ }else{
+  await command('Input.dispatchMouseEvent',{type:'mouseMoved',x:corner.x,y:corner.y});
+  await command('Input.dispatchMouseEvent',{type:'mousePressed',x:corner.x,y:corner.y,button:'left',buttons:1,clickCount:1});
+  for(let i=1;i<=8;i++){await command('Input.dispatchMouseEvent',{type:'mouseMoved',x:corner.x+(left-corner.x)*i/8,y:corner.y-20*i/8,buttons:1,button:'left'});await new Promise(r=>setTimeout(r,30));}
+  await command('Input.dispatchMouseEvent',{type:'mouseReleased',x:left,y:corner.y-20,button:'left',clickCount:1});
+ }
+ await wait("Number(document.querySelector('.living-book-host').dataset.page)>0");
+ assert.ok(await evalJS("!location.search.includes('story=')&&document.querySelector('#reader').hidden"));
+ await command('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});
+ await wait("document.querySelector('.living-book-host[data-engine=static]')");
+}
+await auditNativeHeroCover(1440);
+assert.ok(await evalJS("document.querySelector('.living-book-host .physical-content').textContent.length>0"));
+await evalJS("document.querySelector('[data-hero-full-book]').click()");
 await wait("location.search.includes('story=ja28')&&!document.querySelector('#reader').hidden");
 if(required){
  await command('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});
@@ -169,7 +210,10 @@ if(required){
 }
 await command('Page.navigate',{url:new URL('?cosmos=2d&lang=en',origin).href});
 await command('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});
-await wait("document.querySelectorAll('.card').length>1");
+await wait("document.querySelectorAll('.card').length>1&&document.querySelector('.hero-book-cover')?.getBoundingClientRect().width>100");
+await auditNativeHeroCover(390);
+await evalJS("document.querySelector('[data-hero-flip=prev]').click()");
+await wait("document.querySelector('.living-book-host').dataset.page==='0'");
 assert.ok(await evalJS("document.documentElement.scrollWidth<=document.documentElement.clientWidth+1"));
 assert.ok(await evalJS("document.querySelector('.astrolabe').getBoundingClientRect().top>=document.querySelector('.manuscript').getBoundingClientRect().bottom"));
 assert.ok(await evalJS("document.querySelector('[data-hero-nav=next]').textContent.includes('Next book')"));

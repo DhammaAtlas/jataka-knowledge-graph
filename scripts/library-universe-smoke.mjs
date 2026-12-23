@@ -26,6 +26,11 @@ try{
    await ev(`if(document.documentElement.dataset.color!=='${mode}')document.querySelector('#mode').click()`);
    const rows=await contrast("#heritage-catalogue .parami-filter button,#heritage-catalogue .shelf-controls button,.heritage-shelf .indexed-label,.heritage-shelf .queue-label,.heritage-shelf [data-cover-title],.heritage-shelf [data-cover-number]");
    assert.ok(rows.length>80&&rows.every(x=>x.ratio>=4.5),JSON.stringify(rows.filter(x=>!(x.ratio>=4.5))));
+   const physical=await ev(`(()=>{const cards=[...document.querySelectorAll('#rail .tray button,.heritage-shelf[data-layout="shelf"] .shelf-cover-identity')];return cards.map(x=>{const r=x.getBoundingClientRect(),status=x.querySelector('.volume-status,.indexed-label,.queue-label');return{w:r.width,h:r.height,statusBackground:getComputedStyle(status).backgroundColor,hasStatus:!!status.textContent.trim(),contentFits:x.scrollHeight<=x.clientHeight+2,textFits:[...x.querySelectorAll('.volume-title,[data-cover-title]')].every(t=>t.scrollWidth<=t.clientWidth+2),text:x.textContent.trim().slice(0,40)}})})()`);
+   assert.ok(physical.length>=50&&physical.every(x=>x.w>=110&&x.w<=126&&x.h>=159&&x.h>x.w&&x.hasStatus&&x.contentFits&&x.textFits&&x.statusBackground==='rgba(0, 0, 0, 0)'),JSON.stringify(physical.filter(x=>!(x.w>=110&&x.w<=126&&x.h>=159&&x.h>x.w&&x.hasStatus&&x.contentFits&&x.textFits&&x.statusBackground==='rgba(0, 0, 0, 0)'))));
+   const railContrast=await contrast('#rail .tray .volume-number,#rail .tray .volume-title,#rail .tray .volume-status');
+   assert.ok(railContrast.length>10&&railContrast.every(x=>x.ratio>=4.5),JSON.stringify(railContrast.filter(x=>!(x.ratio>=4.5))));
+   assert.ok(await ev("document.querySelector('.heritage-shelf .shelf-ready .shelf-cover-identity').tagName==='A'&&document.querySelector('.heritage-shelf .shelf-pending .shelf-cover-identity').tagName==='BUTTON'&&!document.querySelector('.heritage-shelf .shelf-pending a[href*=story]')"));
    assert.ok(await ev('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));
    if(mode==='dark'&&lang==='si'){await ev("document.querySelector('#library').scrollIntoView({block:'start',behavior:'instant'})");await shot('Jataka-Run3-Library-'+width);}
    await ev("document.querySelector('[data-parami=dana]').click()");
@@ -77,7 +82,7 @@ try{
    await ev("document.querySelector('#volume button').click();document.querySelector('[data-universe-control]').click();");
    await wait("document.documentElement.dataset.view==='cosmos'");
    await ev("document.querySelector('[data-cosmos-mode=\"3d\"]').click();document.querySelector('.views a[href=\"#library\"]').click()");
-   results.push({width,lang,mode,libraryContrast:Math.min(...rows.map(x=>x.ratio)),universeContrast:Math.min(...r2.map(x=>x.ratio)),exactCatalogue:550,queued:520,verifiedThreadEdges:10,receiptLinks:true,overflow:false});
+   results.push({width,lang,mode,uprightBooks:physical.length,railContrast:Math.min(...railContrast.map(x=>x.ratio)),libraryContrast:Math.min(...rows.map(x=>x.ratio)),universeContrast:Math.min(...r2.map(x=>x.ratio)),exactCatalogue:550,queued:520,verifiedThreadEdges:10,receiptLinks:true,overflow:false});
   }
  }
  assert.deepEqual(errors,[],'Native runtime exceptions');

@@ -503,28 +503,28 @@ assert.equal(await evalJS("document.querySelector('#puskola-book').dataset.scene
 await command('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'no-preference'}]});
 await evalJS("localStorage.setItem('jc:ja28:page','-1');localStorage.setItem('jc:ja28:leaf','0')");
 await command('Page.navigate',{url:new URL('?story=ja28&lang=en#reader',origin).href});
-await wait("document.querySelector('.physical-book-host[data-engine=stpageflip]')?.dataset.page==='0'");
-await evalJS("document.querySelector('.physical-book-host').scrollIntoView({block:'center',behavior:'instant'})");
-const corner=await evalJS("(()=>{const r=document.querySelector('.physical-cover').getBoundingClientRect();return {x:r.right-6,y:r.bottom-6,width:r.width};})()");
+await wait("document.querySelector('#reader .physical-book-host[data-engine=stpageflip]')?.dataset.page==='0'");
+await evalJS("document.querySelector('#reader .physical-book-host').scrollIntoView({block:'center',behavior:'instant'})");
+const corner=await evalJS("(()=>{const r=document.querySelector('#reader .physical-cover').getBoundingClientRect();return {x:r.right-6,y:r.bottom-6,width:r.width};})()");
 await command('Input.dispatchMouseEvent',{type:'mouseMoved',x:corner.x,y:corner.y});
 await command('Input.dispatchMouseEvent',{type:'mousePressed',x:corner.x,y:corner.y,button:'left',buttons:1,clickCount:1});
 for(let i=1;i<=8;i++){await command('Input.dispatchMouseEvent',{type:'mouseMoved',x:corner.x-corner.width*1.15*i/8,y:corner.y-20*i/8,buttons:1,button:'left'});await new Promise(r=>setTimeout(r,30));}
 await command('Input.dispatchMouseEvent',{type:'mouseReleased',x:corner.x-corner.width*1.15,y:corner.y-20,button:'left',clickCount:1});
-await wait("Number(document.querySelector('.physical-book-host').dataset.page)>0");
-assert.ok(await evalJS("document.querySelector('.stf__block')"));
+await wait("Number(document.querySelector('#reader .physical-book-host').dataset.page)>0");
+assert.ok(await evalJS("document.querySelector('#reader .stf__block')"));
 await evalJS("document.querySelector('#puskola-book select').value='1';document.querySelector('#puskola-book select').dispatchEvent(new Event('change'))");
 await wait("document.querySelector('#puskola-book').dataset.scene==='care'");
-const before=await evalJS("Number(document.querySelector('.physical-book-host').dataset.page)");
+const before=await evalJS("Number(document.querySelector('#reader .physical-book-host').dataset.page)");
 await evalJS("document.querySelector('#puskola-book').focus()");
 await command('Input.dispatchKeyEvent',{type:'keyDown',key:'ArrowRight',code:'ArrowRight',windowsVirtualKeyCode:39,nativeVirtualKeyCode:39});
-await wait("Number(document.querySelector('.physical-book-host').dataset.page)>"+before);
+await wait("Number(document.querySelector('#reader .physical-book-host').dataset.page)>"+before);
 for(const width of [1280,1920,390]){
  await command('Emulation.setDeviceMetricsOverride',{width,height:844,deviceScaleFactor:1,mobile:width===390});
  await new Promise(r=>setTimeout(r,250));
  assert.ok(await evalJS('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));
  assert.ok(await evalJS("(()=>{const r=document.querySelector('#reader').getBoundingClientRect();return Math.abs(r.left-(document.documentElement.clientWidth-r.right))<3;})()"));
- assert.ok(await evalJS("(()=>{const pages=[...document.querySelectorAll('.physical-text')];return pages.length>0&&pages.every(p=>{const old=p.style.display;p.style.display='block';const ok=p.clientHeight>0&&p.scrollHeight<=p.clientHeight+2&&getComputedStyle(p).overflowY==='hidden';p.style.display=old;return ok})})()"));
- assert.ok(await evalJS("(()=>{const r=document.querySelector('.physical-book-stage').getBoundingClientRect();return Math.abs(r.left-(document.documentElement.clientWidth-r.right))<3})()"));
+ assert.ok(await evalJS("(()=>{const pages=[...document.querySelectorAll('#reader .physical-text')];return pages.length>0&&pages.every(p=>{const old=p.style.display;p.style.display='block';const ok=p.clientHeight>0&&p.scrollHeight<=p.clientHeight+2&&getComputedStyle(p).overflowY==='hidden';p.style.display=old;return ok})})()"));
+ assert.ok(await evalJS("(()=>{const r=document.querySelector('#reader .physical-book-stage').getBoundingClientRect();return Math.abs(r.left-(document.documentElement.clientWidth-r.right))<3})()"));
 }
 await evalJS("document.querySelector('[data-reader-prev]').click()");
 await wait("location.search.includes('story=ja27')&&document.querySelector('.summary-book .physical-book-host')");
@@ -567,15 +567,15 @@ await command('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-mot
 await evalJS("localStorage.setItem('jc:ja1:summary-scene','-1');localStorage.setItem('jc:ja1:summary-part','0');localStorage.setItem('jc:ja28:page','-1');localStorage.setItem('jc:ja28:leaf','0')");
 for(const ref of ['ja1','ja28']){
  await command('Page.navigate',{url:new URL('?story='+ref+'&lang=si',origin).href});
- await wait("document.querySelector('.physical-cover [data-cover-number]')");
+ await wait("document.querySelector('#reader .physical-cover [data-cover-number]')");
  const row=(await(await fetch(new URL('stories.json',origin))).json()).stories.find(s=>s.id===ref);
- assert.equal(await evalJS("document.querySelector('.physical-cover [data-cover-heading]').textContent"),'පන්සිය පනස් ජාතක පොත');
- assert.equal(await evalJS("document.querySelector('.physical-cover [data-cover-number]').textContent"),'අංක '+String(row.sinhalaNumber).padStart(3,'0'));
- assert.equal(await evalJS("document.querySelector('.physical-cover [data-cover-title]').textContent"),row.title.si);
- assert.ok(await evalJS("!/(JA[0-9]+|PANSIYA PANAS|JĀTAKA ·)/.test(document.querySelector('.physical-cover').textContent)"));
+ assert.equal(await evalJS("document.querySelector('#reader .physical-cover [data-cover-heading]').textContent"),'පන්සිය පනස් ජාතක පොත');
+ assert.equal(await evalJS("document.querySelector('#reader .physical-cover [data-cover-number]').textContent"),'අංක '+String(row.sinhalaNumber).padStart(3,'0'));
+ assert.equal(await evalJS("document.querySelector('#reader .physical-cover [data-cover-title]').textContent"),row.title.si);
+ assert.ok(await evalJS("!/(JA[0-9]+|PANSIYA PANAS|JĀTAKA ·)/.test(document.querySelector('#reader .physical-cover').textContent)"));
  await evalJS("document.querySelector('#lang').click()");
- await wait("document.querySelector('.physical-cover [data-cover-heading]')?.textContent==='THE JĀTAKA TALES'");
- assert.equal(await evalJS("document.querySelector('.physical-cover [data-cover-number]').textContent"),ref.toUpperCase());
+ await wait("document.querySelector('#reader .physical-cover [data-cover-heading]')?.textContent==='THE JĀTAKA TALES'");
+ assert.equal(await evalJS("document.querySelector('#reader .physical-cover [data-cover-number]').textContent"),ref.toUpperCase());
 }
 await command('Page.navigate',{url:new URL('?lang=si&cosmos=2d',origin).href});
 await wait("document.querySelector('.shelf-toggle')");
