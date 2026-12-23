@@ -35,39 +35,36 @@
   },
   "ui_release": {
     "status": "verified_main_and_both_hosts",
-    "scope": "JA8 and JA9 independent editorial artwork in the living hardcover and summary-only reader",
-    "commit": "dc2fde50d63c62475b725e45b9e67353083a6065",
-    "tree": "8ed5ed153057c2962d2bb62544a2cab991b00fce",
-    "pr": 18,
-    "feature_ci": 51313736372,
-    "pr_ci": 51313759243,
-    "main_ci": 51318801129,
-    "pages_ci": 51318801240,
-    "tests_passed": 109,
-    "native_suites_passed": 6,
+    "scope": "Puskola Run 4 Scholar Desk, JA28 only; exact facsimile/canonical/provisional/independent commentary separation and four draft-only proof lines",
+    "commit": "e2428d7a7cf0f817d73f204f3bd9ac5297f19a25",
+    "tree": "8d1b59f9993b4cb714a7392cf891cd6645284324",
+    "pr": 19,
+    "feature_ci": 51324045954,
+    "pr_ci": 51324054042,
+    "main_ci": 51324849646,
+    "pages_ci": 51324849618,
+    "tests_passed": 113,
+    "native_suites_passed": 7,
     "native_artwork_cases": 32,
-    "illustrated_new_stories": [
-      "ja8",
-      "ja9"
-    ],
+    "illustrated_new_stories": [],
     "artwork_registry_entries": 14,
-    "new_art_released": 2,
+    "new_art_released": 0,
     "new_archival_alternatives_released": 0,
-    "new_art_bytes": 291522,
-    "pages_verified_urls": 55,
-    "pages_exact_urls": 55,
-    "site_version": 46,
-    "site_version_id": "appgprj_6b28e49e6fec8191976c976419363f86~appgver_521e9fbdb7a88191952f95fa7a0fe5d2",
-    "site_source": "3998149e5604cd324b8c297c0728976c0f87e249",
-    "site_deployment": "appgdep_6b2bae7defc8819196fb958942e17852",
-    "deployed_at": "2026-12-23T11:20:40.535662+00:00",
-    "site_verified_urls": 55,
-    "site_exact_urls": 53,
+    "new_art_bytes": 0,
+    "pages_verified_urls": 57,
+    "pages_exact_urls": 57,
+    "site_version": 47,
+    "site_version_id": "appgprj_6b28e49e6fec8191976c976419363f86~appgver_4b78210360bc8191b6296871a840bacf",
+    "site_source": "487530af4fedd8cbafe49ee14bf529d491645bfc",
+    "site_deployment": "appgdep_6b2bb5ecc83c819189c41cfd78e1b797",
+    "deployed_at": "2026-12-23T11:52:24.582765+00:00",
+    "site_verified_urls": 57,
+    "site_exact_urls": 55,
     "site_html_hosting_script_normalizations": 2,
-    "site_archive_sha256": "ff058b342da9fdcdd7c2feb28422643318262a70473b09e6fd100508016e2c91",
-    "site_archive_storage_sha256": "b39f87304668c357f24e358df5cd3d275e9489f3ef2fccdd7ce4995ce7611164",
-    "static_asset_manifest_sha256": "a8386964267daa51c25ecc87eaba63adff80b5076e917b021232a3ec1c0ade6b",
-    "live_route_report_sha256": "61e908bce746d5424a296824199752f4ec78565392ff3e8868dc1331b7d8fafb",
+    "site_archive_sha256": "71d9bcb9549f70ef6be2872505631967ff13914b35847f18e90b85e9c4b471bf",
+    "site_archive_storage_sha256": "901ef2e9a8166f8e86a68b1bee34d8275dacfcf8fe120c7f0c90165530c24697",
+    "static_asset_manifest_sha256": "37eebd81a3c67a1062a79053cbc147ffb03f36c1d84b13560dede4ec9101a132",
+    "live_route_report_sha256": "a101b5920545aaa4a2ba4262ebf058742e76e416d3a7fcb2523c525f938f8cd1",
     "verification_report_sha256": "af2babb1fb8aaf43136959f8dfd0d661d72261286d2959b8a7309dfed47a79d0",
     "illustration_index_sha256": "87abbd3b2f971c65cc9d5fcdae98d898aee50b1a7422641f3bf50e1c438a801c",
     "source_data_changed": false,
@@ -80,36 +77,34 @@
     "live_story_artwork": 9,
     "remaining_story_art_gaps": 21,
     "live_browser": {
-      "story": "ja9",
-      "language": "si",
-      "viewport": [
-        1363,
-        936
+      "story": "ja28",
+      "language_start": "si",
+      "language_end": "en",
+      "width": 1363,
+      "height": 936,
+      "proof_line": "138:13",
+      "source_page": 138,
+      "facsimile_dimensions": [
+        1550,
+        2260
       ],
-      "page": 2,
-      "image_path": "./illustrations/ja9/ja9-first-grey-hair-mural.webp",
-      "image_visible": true,
-      "image_size": [
-        960,
-        640
-      ],
-      "localized_art_disclosure": true,
-      "commentary_paragraphs": [
-        5
-      ],
-      "source_link": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja9.html",
-      "historical_evidence_claim": false,
-      "full_book": false,
-      "overflow": false,
-      "uncovered_ja10": {
-        "actual_navigation": true,
-        "summary_only": true,
-        "unrelated_images": 0,
-        "artwork_disclosure": false,
-        "overflow": false
-      }
+      "facsimile_loaded": true,
+      "crop_viewbox": "15 779 1405 51",
+      "source_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+      "facsimile_sha256": "16180b37f0bd90069cb60be369d1adf99e6cac556ae40b44122542fe977f8d8a",
+      "draft_metadata_verified": true,
+      "issue_submitted": false,
+      "proof_preserved_on_language_switch": true,
+      "reader_return": true,
+      "reader_return_page": "2 / 16",
+      "overflow": false
     },
-    "native_checks": "32 actual illustration cases across eight stories at 1440px/390px in si/en, hero and reader, visible settled page, same-story source/asset, summary-only, uncovered JA10 fallback. All five baseline suites retained."
+    "native_checks": "8 Scholar cases 1440/390 × SI/EN × day/night with four exact crop pins, contrast above 4.5:1, source page synchronization, draft metadata only, language persistence, zero overflow and return to reader. All 6 existing native suites incl 32 illustration cases retained.",
+    "native_scholar_cases": 8,
+    "native_scholar_minimum_contrast": {
+      "dark": 8.138057652610945,
+      "light": 7.693375143589208
+    }
   },
   "staged_roadmap": {
     "new_story_ingestion_paused": true,
@@ -133,7 +128,7 @@
         "status": "separate_candidate_pending_release"
       }
     ],
-    "next_stage": "puskola_ui_run_4_scholar_desk_then_independent_artwork_batch",
+    "next_stage": "independent_artwork_ja10_ja11_then_remaining_reviewed_art_and_JA12_source_pin",
     "scheduled_interval_minutes": 30,
     "scheduled_minutes": [
       15,
@@ -161,8 +156,10 @@
       },
       {
         "run": 4,
-        "status": "pending",
-        "scope": "scholar reading desk and exact OCR proof workflow"
+        "status": "verified_release",
+        "scope": "scholar reading desk and exact OCR proof workflow",
+        "commit": "e2428d7a7cf0f817d73f204f3bd9ac5297f19a25",
+        "site_version": 47
       }
     ],
     "living_hardcover": {
@@ -814,6 +811,84 @@
         "horizontal_overflow": false
       },
       "native_checks": "24 actual illustration cases across six stories at 1440px/390px in si/en, hero and reader, visible settled page, exact same-story asset/source, summary-only, uncovered JA8 no unrelated image. All five baseline suites retained."
+    },
+    {
+      "status": "verified_main_and_both_hosts",
+      "scope": "JA8 and JA9 independent editorial artwork in the living hardcover and summary-only reader",
+      "commit": "dc2fde50d63c62475b725e45b9e67353083a6065",
+      "tree": "8ed5ed153057c2962d2bb62544a2cab991b00fce",
+      "pr": 18,
+      "feature_ci": 51313736372,
+      "pr_ci": 51313759243,
+      "main_ci": 51318801129,
+      "pages_ci": 51318801240,
+      "tests_passed": 109,
+      "native_suites_passed": 6,
+      "native_artwork_cases": 32,
+      "illustrated_new_stories": [
+        "ja8",
+        "ja9"
+      ],
+      "artwork_registry_entries": 14,
+      "new_art_released": 2,
+      "new_archival_alternatives_released": 0,
+      "new_art_bytes": 291522,
+      "pages_verified_urls": 55,
+      "pages_exact_urls": 55,
+      "site_version": 46,
+      "site_version_id": "appgprj_6b28e49e6fec8191976c976419363f86~appgver_521e9fbdb7a88191952f95fa7a0fe5d2",
+      "site_source": "3998149e5604cd324b8c297c0728976c0f87e249",
+      "site_deployment": "appgdep_6b2bae7defc8819196fb958942e17852",
+      "deployed_at": "2026-12-23T11:20:40.535662+00:00",
+      "site_verified_urls": 55,
+      "site_exact_urls": 53,
+      "site_html_hosting_script_normalizations": 2,
+      "site_archive_sha256": "ff058b342da9fdcdd7c2feb28422643318262a70473b09e6fd100508016e2c91",
+      "site_archive_storage_sha256": "b39f87304668c357f24e358df5cd3d275e9489f3ef2fccdd7ce4995ce7611164",
+      "static_asset_manifest_sha256": "a8386964267daa51c25ecc87eaba63adff80b5076e917b021232a3ec1c0ade6b",
+      "live_route_report_sha256": "61e908bce746d5424a296824199752f4ec78565392ff3e8868dc1331b7d8fafb",
+      "verification_report_sha256": "af2babb1fb8aaf43136959f8dfd0d661d72261286d2959b8a7309dfed47a79d0",
+      "illustration_index_sha256": "87abbd3b2f971c65cc9d5fcdae98d898aee50b1a7422641f3bf50e1c438a801c",
+      "source_data_changed": false,
+      "ocr_uncertainty_changed": false,
+      "indexed": 30,
+      "queued": 520,
+      "provisional_full_readers": 1,
+      "fully_certified_full_books": 0,
+      "summary_only": 29,
+      "live_story_artwork": 9,
+      "remaining_story_art_gaps": 21,
+      "live_browser": {
+        "story": "ja9",
+        "language": "si",
+        "viewport": [
+          1363,
+          936
+        ],
+        "page": 2,
+        "image_path": "./illustrations/ja9/ja9-first-grey-hair-mural.webp",
+        "image_visible": true,
+        "image_size": [
+          960,
+          640
+        ],
+        "localized_art_disclosure": true,
+        "commentary_paragraphs": [
+          5
+        ],
+        "source_link": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja9.html",
+        "historical_evidence_claim": false,
+        "full_book": false,
+        "overflow": false,
+        "uncovered_ja10": {
+          "actual_navigation": true,
+          "summary_only": true,
+          "unrelated_images": 0,
+          "artwork_disclosure": false,
+          "overflow": false
+        }
+      },
+      "native_checks": "32 actual illustration cases across eight stories at 1440px/390px in si/en, hero and reader, visible settled page, same-story source/asset, summary-only, uncovered JA10 fallback. All five baseline suites retained."
     }
   ],
   "puskola_run_2": {
@@ -906,12 +981,27 @@
     "new_scene_images_released": 8,
     "separate_registry_candidate": {
       "published": false,
-      "story_specific_artwork_stories_if_approved": 11,
-      "original_story_specific_candidate": [
+      "story_specific_artwork_stories_if_approved": 17,
+      "live_story_specific_artwork_stories": 9,
+      "next_original_art_batch": [
         "ja10",
         "ja11"
       ],
-      "private_candidate_unit_tests_passed": 110,
+      "subsequent_private_batches": [
+        [
+          "ja13",
+          "ja14"
+        ],
+        [
+          "ja15",
+          "ja16"
+        ],
+        [
+          "ja17",
+          "ja18"
+        ]
+      ],
+      "ja12_requires_separate_character_receipt_release": true,
       "integration_required": true
     },
     "live_art_registry_entries": 14,
@@ -1335,5 +1425,78 @@
       }
     },
     "native_checks": "32 actual illustration cases across eight stories at 1440px/390px in si/en, hero and reader, visible settled page, same-story source/asset, summary-only, uncovered JA10 fallback. All five baseline suites retained."
+  },
+  "puskola_run_4": {
+    "status": "verified_main_and_both_hosts",
+    "scope": "Puskola Run 4 Scholar Desk, JA28 only; exact facsimile/canonical/provisional/independent commentary separation and four draft-only proof lines",
+    "commit": "e2428d7a7cf0f817d73f204f3bd9ac5297f19a25",
+    "tree": "8d1b59f9993b4cb714a7392cf891cd6645284324",
+    "pr": 19,
+    "feature_ci": 51324045954,
+    "pr_ci": 51324054042,
+    "main_ci": 51324849646,
+    "pages_ci": 51324849618,
+    "tests_passed": 113,
+    "native_suites_passed": 7,
+    "native_artwork_cases": 32,
+    "illustrated_new_stories": [],
+    "artwork_registry_entries": 14,
+    "new_art_released": 0,
+    "new_archival_alternatives_released": 0,
+    "new_art_bytes": 0,
+    "pages_verified_urls": 57,
+    "pages_exact_urls": 57,
+    "site_version": 47,
+    "site_version_id": "appgprj_6b28e49e6fec8191976c976419363f86~appgver_4b78210360bc8191b6296871a840bacf",
+    "site_source": "487530af4fedd8cbafe49ee14bf529d491645bfc",
+    "site_deployment": "appgdep_6b2bb5ecc83c819189c41cfd78e1b797",
+    "deployed_at": "2026-12-23T11:52:24.582765+00:00",
+    "site_verified_urls": 57,
+    "site_exact_urls": 55,
+    "site_html_hosting_script_normalizations": 2,
+    "site_archive_sha256": "71d9bcb9549f70ef6be2872505631967ff13914b35847f18e90b85e9c4b471bf",
+    "site_archive_storage_sha256": "901ef2e9a8166f8e86a68b1bee34d8275dacfcf8fe120c7f0c90165530c24697",
+    "static_asset_manifest_sha256": "37eebd81a3c67a1062a79053cbc147ffb03f36c1d84b13560dede4ec9101a132",
+    "live_route_report_sha256": "a101b5920545aaa4a2ba4262ebf058742e76e416d3a7fcb2523c525f938f8cd1",
+    "verification_report_sha256": "af2babb1fb8aaf43136959f8dfd0d661d72261286d2959b8a7309dfed47a79d0",
+    "illustration_index_sha256": "87abbd3b2f971c65cc9d5fcdae98d898aee50b1a7422641f3bf50e1c438a801c",
+    "source_data_changed": false,
+    "ocr_uncertainty_changed": false,
+    "indexed": 30,
+    "queued": 520,
+    "provisional_full_readers": 1,
+    "fully_certified_full_books": 0,
+    "summary_only": 29,
+    "live_story_artwork": 9,
+    "remaining_story_art_gaps": 21,
+    "live_browser": {
+      "story": "ja28",
+      "language_start": "si",
+      "language_end": "en",
+      "width": 1363,
+      "height": 936,
+      "proof_line": "138:13",
+      "source_page": 138,
+      "facsimile_dimensions": [
+        1550,
+        2260
+      ],
+      "facsimile_loaded": true,
+      "crop_viewbox": "15 779 1405 51",
+      "source_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+      "facsimile_sha256": "16180b37f0bd90069cb60be369d1adf99e6cac556ae40b44122542fe977f8d8a",
+      "draft_metadata_verified": true,
+      "issue_submitted": false,
+      "proof_preserved_on_language_switch": true,
+      "reader_return": true,
+      "reader_return_page": "2 / 16",
+      "overflow": false
+    },
+    "native_checks": "8 Scholar cases 1440/390 × SI/EN × day/night with four exact crop pins, contrast above 4.5:1, source page synchronization, draft metadata only, language persistence, zero overflow and return to reader. All 6 existing native suites incl 32 illustration cases retained.",
+    "native_scholar_cases": 8,
+    "native_scholar_minimum_contrast": {
+      "dark": 8.138057652610945,
+      "light": 7.693375143589208
+    }
   }
 }

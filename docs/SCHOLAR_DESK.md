@@ -1,6 +1,6 @@
 # Jātaka Cosmos · Scholar Desk
 
-**Candidate implementation: JA28 only.** This optional research table complements, rather than replaces, the existing Puskola page-turning book. It is not a new story, a certified transcription or a deployment record. Exact release and acceptance status belongs in the run and UI/UX review logs only after verification.
+**Verified live implementation: JA28 only (Site v47 and GitHub Pages, PR #19).** This optional research table complements, rather than replaces, the existing Puskola page-turning book. It is not a new story, a certified transcription or a deployment record. Exact release and acceptance status belongs in the run and UI/UX review logs only after verification.
 
 - Enter from the existing JA28 full-text provisional reader via **Scholar desk**. The reader is preserved behind it, including page position, bookmark and original Verify 1 Line modal. JA1 and other summary-only books do not receive the desk.
 - Left: the exact already-published 1928 280-DPI facsimile image with accessible fit/2×/3×/4× zoom and lexical line locator. Image panning stays inside the pane. Source image SHA and original PDF SHA, URL and printed/PDF pages are shown.
@@ -23,4 +23,4 @@ No additional facsimile file is published. The strip is a clipped SVG viewBox ov
 
 ## Acceptance gates
 
-The four unit tests assert exact source proof rows and image hashes, fail-closed crop pin validation, full bounded scene coverage, and draft-only structured corrections. The native Chromium smoke exercises desktop 1440px and mobile 390px in English/Sinhala and day/night; validates line synchronisation, zoom clipping, exact receipt and proposal metadata, minimum WCAG AA contrast, no horizontal page overflow, language persistence, and return to the physical reader. Existing source verifier, tests, reader and Cosmos smoke suites remain unchanged. Treat CI and both live hosts as pending until they have actually passed.
+The four unit tests assert exact source proof rows and image hashes, fail-closed crop pin validation, full bounded scene coverage, and draft-only structured corrections. The native Chromium smoke exercises desktop 1440px and mobile 390px in English/Sinhala and day/night; validates line synchronisation, zoom clipping, exact receipt and proposal metadata, minimum WCAG AA contrast, no horizontal page overflow, language persistence, and return to the physical reader. Existing source verifier, tests, reader and Cosmos smoke suites remain unchanged. All exact feature, PR, main, Pages and both live host checks passed; 113 unit tests, eight native Scholar cases, four pinned crop strips, 57/57 URLs per host. See the release log.
