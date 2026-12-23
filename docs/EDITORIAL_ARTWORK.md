@@ -18,8 +18,8 @@ remain unchanged.
 | JA9 | King contemplates first grey hair in his palm | 5 |
 | JA10 | Ascetic rests on mat; teacher explains happiness to visiting king | 8, 10, 11 |
 | JA11 | Lakkhaṇa guides herd safely through forest by night | 10 |
-| JA13 (candidate) | Doe warns mountain stag at forest edge near village | 3–4 |
-| JA14 (candidate) | Wind-deer released and returns toward the forest | 13, 15 |
+| JA13 | Doe warns mountain stag at forest edge near village | 3–4 |
+| JA14 | Wind-deer released and returns toward the forest | 13, 15 |
 | JA28 | Existing illustrated care scene / full reader scenes | Existing pinned scenes |
 
 The ten released 960×640 WebPs total 1,577,770 bytes. The two candidate
@@ -78,13 +78,11 @@ the separate eight-case Scholar Desk suite.
 
 **Verified v48 release:** 11/30 story-specific artwork, 19 live gaps. 115 tests, 40 native art cases and all eight Scholar cases, both hosts59/59 verified.
 
-**Candidate JA13/JA14 (not live):** 13/30 artwork stories and 17 gaps,
-JA12 deliberately uncovered because no exact existing character paragraph
-pin anchors its proposed scene. This candidate expands the same matrix to
-48 native art cases plus the explicitly verified JA12 Sinhala catalogue
-016 fallback, retains all eight native Scholar Desk cases, and requires
-complete feature/PR/main CI plus both deployment verifications before any
-live claim. The exact legacy JA14 receipt is the sole missing-count
+**Verified v49 JA13/JA14 release:** 13/30 artwork stories and 17 gaps,
+JA12 remains deliberately uncovered in production; a separate exact
+character-receipt candidate must pass its independent release gate. The released matrix includes 48 native art cases plus the explicitly
+verified JA12 Sinhala catalogue 016 fallback and all eight Scholar Desk
+cases. Exact feature/PR/main CI and both deployments passed. The exact legacy JA14 receipt is the sole missing-count
 exception: the existing `sc2016-ja14-content-v1` archive normalizer
 checks title, edition, page markers and exactly 16 paragraphs; the art
 scope requires JA14, the exact URL and pin URL, confirmed fingerprint and
@@ -92,3 +90,6 @@ SHA-256. An absent count can resolve to 16 only for that receipt. A
 different story, URL, pin URL, fingerprint, digest, or explicit count
 other than 16 fails closed; the source verifier and exact paragraph
 character anchor checks remain unchanged. No source or OCR flag edits.
+
+
+**Verified v49 release:** 13/30 story-specific artwork, 17 live gaps. 117 tests, 48 native art cases and all eight Scholar cases, both hosts61/61 verified.

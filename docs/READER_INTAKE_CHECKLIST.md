@@ -29,3 +29,5 @@ This counts only actual local story artwork, not a decorative title page, cover,
 **Current readiness Site v47:** JA28 Scholar Desk works with four unchanged uncertainties and pinned crop references; 9/30 story artwork, 21 live gaps,29 summary-only. No source certification claimed.
 
 **Current scope v48:** 11/30 source-grounded illustrations live, 19 gaps. No new full reader or OCR certification; existing four JA28 flags unchanged.
+
+**Current scope v49:** 13/30 source-grounded illustrations live, 17 gaps. No new full reader or OCR certification; existing four JA28 flags unchanged.

@@ -35,41 +35,41 @@
   },
   "ui_release": {
     "status": "verified_main_and_both_hosts",
-    "scope": "JA10 and JA11 independent original source-grounded editorial illustrations, preserve Scholar Desk",
-    "commit": "339a15a54067aa255188a7785f7bbe8b0a6644de",
-    "tree": "e7b4d9d0857d43923234672a144e65200458178e",
-    "pr": 20,
-    "feature_ci": 51329651673,
-    "pr_ci": 51329733902,
-    "main_ci": 51331626262,
-    "pages_ci": 51331625930,
-    "tests_passed": 115,
+    "scope": "JA13 and JA14 independent original source-grounded editorial illustrations, preserve Scholar Desk",
+    "commit": "13e2d28ec288aea300e79d181ec2b3401ffa4534",
+    "tree": "3152f8564df27450f78cd358f1e17980a2842d0a",
+    "pr": 21,
+    "feature_ci": 51336433996,
+    "pr_ci": 51336462574,
+    "main_ci": 51337369495,
+    "pages_ci": 51337369419,
+    "tests_passed": 117,
     "native_suites_passed": 7,
-    "native_artwork_cases": 40,
+    "native_artwork_cases": 48,
     "illustrated_new_stories": [
-      "ja10",
-      "ja11"
+      "ja13",
+      "ja14"
     ],
-    "artwork_registry_entries": 16,
+    "artwork_registry_entries": 18,
     "new_art_released": 2,
     "new_archival_alternatives_released": 0,
-    "new_art_bytes": 293022,
-    "pages_verified_urls": 59,
-    "pages_exact_urls": 59,
-    "site_version": 48,
-    "site_version_id": "appgprj_6b28e49e6fec8191976c976419363f86~appgver_2ce5f42eeac4819191890a40bc3d5452",
-    "site_source": "f48ec676373c261e5a939ad3c69cf74cb509df4b",
-    "site_deployment": "appgdep_6b2bbe814d9c8191828accfc1ec83934",
-    "deployed_at": "2026-12-23T12:29:01.478843+00:00",
-    "site_verified_urls": 59,
-    "site_exact_urls": 57,
+    "new_art_bytes": 295164,
+    "pages_verified_urls": 61,
+    "pages_exact_urls": 61,
+    "site_version": 49,
+    "site_version_id": "appgprj_6b28e49e6fec8191976c976419363f86~appgver_e44fab0b360c819184c18c56dd971f78",
+    "site_source": "d936b50a1b9236fdfed0e09324f7a2c4be578896",
+    "site_deployment": "appgdep_6b2bc5b576948191b48159bb04e107e7",
+    "deployed_at": "2026-12-23T12:59:44.950654+00:00",
+    "site_verified_urls": 61,
+    "site_exact_urls": 59,
     "site_html_hosting_script_normalizations": 2,
-    "site_archive_sha256": "990762f9a5fa5039b791824b2bc6d16515a4d8486f0df3a14d3cf85228a75487",
-    "site_archive_storage_sha256": "bfde28057322922eb37dc11592d6a69909313099b7a9c36da4afdbe5549a6414",
-    "static_asset_manifest_sha256": "37a2815a3943308046cc653921351d2f904f653cbad468d0605b4ffab333d900",
-    "live_route_report_sha256": "4839c656bf79dceb8c74adc3b004569c6b1b989b0457b7b4cd45638360c4232e",
+    "site_archive_sha256": "d79beed6571c9e153808ab8231394db1374cf399aeb2030136a546fd9be73d9e",
+    "site_archive_storage_sha256": "38520d2febe46546bc69d0b5104e1f7a50c7ef43206ad680906bc8cbb4cc1885",
+    "static_asset_manifest_sha256": "efdb137c7bb1a9684b4fd4a14db43a696f071563b345e795f5d335415d4bd70d",
+    "live_route_report_sha256": "44dfd6b4e81fe7158f43c42f21a9aae631938345188d9764ae278b8c81f30975",
     "verification_report_sha256": "af2babb1fb8aaf43136959f8dfd0d661d72261286d2959b8a7309dfed47a79d0",
-    "illustration_index_sha256": "d037edb26586eb2851ab173984dd5d397b172e198d2865d2e10843e6a09239d2",
+    "illustration_index_sha256": "5b59817f19dcd8a7ecb5c6f733cd70ba8c465188bed5a88519ce91ab4841ec74",
     "source_data_changed": false,
     "ocr_uncertainty_changed": false,
     "indexed": 30,
@@ -77,12 +77,16 @@
     "provisional_full_readers": 1,
     "fully_certified_full_books": 0,
     "summary_only": 29,
-    "live_story_artwork": 11,
-    "remaining_story_art_gaps": 19,
+    "live_story_artwork": 13,
+    "remaining_story_art_gaps": 17,
     "live_browser": {
       "stories": [
-        "ja10",
-        "ja11"
+        "ja13",
+        "ja14"
+      ],
+      "sinhala_catalogue": [
+        17,
+        18
       ],
       "locale": "si",
       "viewport": [
@@ -97,12 +101,12 @@
         640
       ],
       "source_urls": [
-        "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja10.html",
-        "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja11.html"
+        "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja13.html",
+        "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja14.html"
       ],
-      "summary": "Actual SI reader 1363×936 turned JA10 to page2/4, both 960×640 exact artwork images loaded and visible in their own story, bilingual provenance disclosure and commentary source links matched, next-story action selected JA11 and page turn displayed its distinct image, both summary-only; no full reader or overflow"
+      "summary": "Actual SI reader 1363×936 in family reading mode, JA13 USJ017 pageturn visible distinct 960×640 doe warning art and exact ja13 commentary source, adjacent JA14 USJ018 pageturn visible distinct deer return and exact ja14 source. Both summary-only, no full-reader promotion or overflow."
     },
-    "native_checks": "40 actual illustrations across ten stories at 1440/390 × EN/SI, exact same-story asset and receipt, true uncovered JA12 USJ016 negative fallback, all prior baseline suites and 8 Scholar cases unchanged.",
+    "native_checks": "48 actual illustrations across ten stories at 1440/390 × EN/SI, exact same-story asset and receipt, true uncovered JA12 USJ016 negative fallback, all prior baseline suites and 8 Scholar cases unchanged.",
     "native_scholar_cases": 8,
     "native_scholar_minimum_contrast": {
       "dark": 8.138057652610945,
@@ -131,7 +135,7 @@
         "status": "separate_candidate_pending_release"
       }
     ],
-    "next_stage": "independent_JA13_JA14_art_and_JA12_separate_source_pin",
+    "next_stage": "independent_JA15_JA16_art_and_JA12_separate_source_pin",
     "scheduled_interval_minutes": 30,
     "scheduled_minutes": [
       15,
@@ -172,12 +176,12 @@
     },
     "editorial_artwork": {
       "status": "verified_release",
-      "commit": "339a15a54067aa255188a7785f7bbe8b0a6644de",
-      "site_version": 48,
-      "live_story_artwork": 11,
+      "commit": "13e2d28ec288aea300e79d181ec2b3401ffa4534",
+      "site_version": 49,
+      "live_story_artwork": 13,
       "next_candidate": [
-        "ja13",
-        "ja14"
+        "ja15",
+        "ja16"
       ]
     }
   },
@@ -965,6 +969,82 @@
         "dark": 8.138057652610945,
         "light": 7.693375143589208
       }
+    },
+    {
+      "status": "verified_main_and_both_hosts",
+      "scope": "JA10 and JA11 independent original source-grounded editorial illustrations, preserve Scholar Desk",
+      "commit": "339a15a54067aa255188a7785f7bbe8b0a6644de",
+      "tree": "e7b4d9d0857d43923234672a144e65200458178e",
+      "pr": 20,
+      "feature_ci": 51329651673,
+      "pr_ci": 51329733902,
+      "main_ci": 51331626262,
+      "pages_ci": 51331625930,
+      "tests_passed": 115,
+      "native_suites_passed": 7,
+      "native_artwork_cases": 40,
+      "illustrated_new_stories": [
+        "ja10",
+        "ja11"
+      ],
+      "artwork_registry_entries": 16,
+      "new_art_released": 2,
+      "new_archival_alternatives_released": 0,
+      "new_art_bytes": 293022,
+      "pages_verified_urls": 59,
+      "pages_exact_urls": 59,
+      "site_version": 48,
+      "site_version_id": "appgprj_6b28e49e6fec8191976c976419363f86~appgver_2ce5f42eeac4819191890a40bc3d5452",
+      "site_source": "f48ec676373c261e5a939ad3c69cf74cb509df4b",
+      "site_deployment": "appgdep_6b2bbe814d9c8191828accfc1ec83934",
+      "deployed_at": "2026-12-23T12:29:01.478843+00:00",
+      "site_verified_urls": 59,
+      "site_exact_urls": 57,
+      "site_html_hosting_script_normalizations": 2,
+      "site_archive_sha256": "990762f9a5fa5039b791824b2bc6d16515a4d8486f0df3a14d3cf85228a75487",
+      "site_archive_storage_sha256": "bfde28057322922eb37dc11592d6a69909313099b7a9c36da4afdbe5549a6414",
+      "static_asset_manifest_sha256": "37a2815a3943308046cc653921351d2f904f653cbad468d0605b4ffab333d900",
+      "live_route_report_sha256": "4839c656bf79dceb8c74adc3b004569c6b1b989b0457b7b4cd45638360c4232e",
+      "verification_report_sha256": "af2babb1fb8aaf43136959f8dfd0d661d72261286d2959b8a7309dfed47a79d0",
+      "illustration_index_sha256": "d037edb26586eb2851ab173984dd5d397b172e198d2865d2e10843e6a09239d2",
+      "source_data_changed": false,
+      "ocr_uncertainty_changed": false,
+      "indexed": 30,
+      "queued": 520,
+      "provisional_full_readers": 1,
+      "fully_certified_full_books": 0,
+      "summary_only": 29,
+      "live_story_artwork": 11,
+      "remaining_story_art_gaps": 19,
+      "live_browser": {
+        "stories": [
+          "ja10",
+          "ja11"
+        ],
+        "locale": "si",
+        "viewport": [
+          1363,
+          936
+        ],
+        "visible": true,
+        "summary_only": true,
+        "overflow": false,
+        "dimensions": [
+          960,
+          640
+        ],
+        "source_urls": [
+          "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja10.html",
+          "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja11.html"
+        ],
+        "summary": "Actual SI reader 1363×936 turned JA10 to page2/4, both 960×640 exact artwork images loaded and visible in their own story, bilingual provenance disclosure and commentary source links matched, next-story action selected JA11 and page turn displayed its distinct image, both summary-only; no full reader or overflow"
+      },
+      "native_checks": "40 actual illustrations across ten stories at 1440/390 × EN/SI, exact same-story asset and receipt, true uncovered JA12 USJ016 negative fallback, all prior baseline suites and 8 Scholar cases unchanged.",
+      "native_scholar_cases": 8,
+      "native_scholar_minimum_contrast": {
+        "dark": 8.138057652610945,
+        "light": 7.693375143589208
+      }
     }
   ],
   "puskola_run_2": {
@@ -1043,29 +1123,32 @@
   },
   "artwork_readiness": {
     "indexed_stories": 30,
-    "story_specific_artwork_stories": 11,
+    "story_specific_artwork_stories": 13,
     "unique_existing_scene_art": 4,
     "existing_ja28_scenes": 6,
-    "summary_only_without_story_art": 19,
-    "new_assets_released": 12,
+    "summary_only_without_story_art": 17,
+    "new_assets_released": 14,
     "prepared_scene_sources": [
       "ja1",
       "ja3"
     ],
     "illustration_is_not_source_evidence": true,
     "optional_archival_plate_preparations_private": 0,
-    "new_scene_images_released": 10,
+    "new_scene_images_released": 12,
     "separate_registry_candidate": {
       "published": false,
-      "story_specific_artwork_stories_if_approved": 23,
+      "story_specific_artwork_stories_if_approved": 29,
       "next_original_art_batch": [
-        "ja13",
-        "ja14"
+        "ja15",
+        "ja16"
       ],
       "ja12_requires_separate_character_receipt_release": true,
-      "integration_required": true
+      "integration_required": true,
+      "private_conditional_artwork_stories_if_ja12_receipts_approved": 30,
+      "unconditional_private_candidate_stories": 29,
+      "live_story_specific_artwork_stories": 13
     },
-    "live_art_registry_entries": 16,
+    "live_art_registry_entries": 18,
     "archival_alternatives_released": 2
   },
   "private_source_qa_candidates": {
@@ -1630,6 +1713,86 @@
       "summary": "Actual SI reader 1363×936 turned JA10 to page2/4, both 960×640 exact artwork images loaded and visible in their own story, bilingual provenance disclosure and commentary source links matched, next-story action selected JA11 and page turn displayed its distinct image, both summary-only; no full reader or overflow"
     },
     "native_checks": "40 actual illustrations across ten stories at 1440/390 × EN/SI, exact same-story asset and receipt, true uncovered JA12 USJ016 negative fallback, all prior baseline suites and 8 Scholar cases unchanged.",
+    "native_scholar_cases": 8,
+    "native_scholar_minimum_contrast": {
+      "dark": 8.138057652610945,
+      "light": 7.693375143589208
+    }
+  },
+  "editorial_artwork_ja13_ja14_release": {
+    "status": "verified_main_and_both_hosts",
+    "scope": "JA13 and JA14 independent original source-grounded editorial illustrations, preserve Scholar Desk",
+    "commit": "13e2d28ec288aea300e79d181ec2b3401ffa4534",
+    "tree": "3152f8564df27450f78cd358f1e17980a2842d0a",
+    "pr": 21,
+    "feature_ci": 51336433996,
+    "pr_ci": 51336462574,
+    "main_ci": 51337369495,
+    "pages_ci": 51337369419,
+    "tests_passed": 117,
+    "native_suites_passed": 7,
+    "native_artwork_cases": 48,
+    "illustrated_new_stories": [
+      "ja13",
+      "ja14"
+    ],
+    "artwork_registry_entries": 18,
+    "new_art_released": 2,
+    "new_archival_alternatives_released": 0,
+    "new_art_bytes": 295164,
+    "pages_verified_urls": 61,
+    "pages_exact_urls": 61,
+    "site_version": 49,
+    "site_version_id": "appgprj_6b28e49e6fec8191976c976419363f86~appgver_e44fab0b360c819184c18c56dd971f78",
+    "site_source": "d936b50a1b9236fdfed0e09324f7a2c4be578896",
+    "site_deployment": "appgdep_6b2bc5b576948191b48159bb04e107e7",
+    "deployed_at": "2026-12-23T12:59:44.950654+00:00",
+    "site_verified_urls": 61,
+    "site_exact_urls": 59,
+    "site_html_hosting_script_normalizations": 2,
+    "site_archive_sha256": "d79beed6571c9e153808ab8231394db1374cf399aeb2030136a546fd9be73d9e",
+    "site_archive_storage_sha256": "38520d2febe46546bc69d0b5104e1f7a50c7ef43206ad680906bc8cbb4cc1885",
+    "static_asset_manifest_sha256": "efdb137c7bb1a9684b4fd4a14db43a696f071563b345e795f5d335415d4bd70d",
+    "live_route_report_sha256": "44dfd6b4e81fe7158f43c42f21a9aae631938345188d9764ae278b8c81f30975",
+    "verification_report_sha256": "af2babb1fb8aaf43136959f8dfd0d661d72261286d2959b8a7309dfed47a79d0",
+    "illustration_index_sha256": "5b59817f19dcd8a7ecb5c6f733cd70ba8c465188bed5a88519ce91ab4841ec74",
+    "source_data_changed": false,
+    "ocr_uncertainty_changed": false,
+    "indexed": 30,
+    "queued": 520,
+    "provisional_full_readers": 1,
+    "fully_certified_full_books": 0,
+    "summary_only": 29,
+    "live_story_artwork": 13,
+    "remaining_story_art_gaps": 17,
+    "live_browser": {
+      "stories": [
+        "ja13",
+        "ja14"
+      ],
+      "sinhala_catalogue": [
+        17,
+        18
+      ],
+      "locale": "si",
+      "viewport": [
+        1363,
+        936
+      ],
+      "visible": true,
+      "summary_only": true,
+      "overflow": false,
+      "dimensions": [
+        960,
+        640
+      ],
+      "source_urls": [
+        "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja13.html",
+        "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja14.html"
+      ],
+      "summary": "Actual SI reader 1363×936 in family reading mode, JA13 USJ017 pageturn visible distinct 960×640 doe warning art and exact ja13 commentary source, adjacent JA14 USJ018 pageturn visible distinct deer return and exact ja14 source. Both summary-only, no full-reader promotion or overflow."
+    },
+    "native_checks": "48 actual illustrations across ten stories at 1440/390 × EN/SI, exact same-story asset and receipt, true uncovered JA12 USJ016 negative fallback, all prior baseline suites and 8 Scholar cases unchanged.",
     "native_scholar_cases": 8,
     "native_scholar_minimum_contrast": {
       "dark": 8.138057652610945,

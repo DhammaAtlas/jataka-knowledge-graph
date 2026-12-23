@@ -104,3 +104,5 @@ After every verified release, update the dashboard and per-story counts directly
 **Scholar Desk v47 (PR #19):** optional JA28 research and four flagged OCR line proofs; all source and graph metrics unchanged, 9/30 illustrated,29 summary-only, zero certified full books. Both hosts57/57 verified.
 
 **Art v48:** JA10/11 released,11/30 illustrated,19 gaps. Source/graph/OCR unchanged, all 29 summary-only retained.
+
+**Art v49:** JA13/14 released,13/30 illustrated,17 gaps. Source/graph/OCR unchanged, all 29 summary-only retained.
