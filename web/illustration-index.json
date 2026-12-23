@@ -2036,6 +2036,174 @@
           }
         }
       }
+    },
+    "ja25": {
+      "cover": "mural",
+      "entries": {
+        "mural": {
+          "kind": "ai_editorial_illustration",
+          "path": "illustrations/ja25/ja25-another-ford-mural.webp",
+          "asset": {
+            "sha256": "10238bcd9cbcb30523c069fce18ceb5e7cc6819895352a73a25564313fa2d864",
+            "bytes": 172664,
+            "width": 960,
+            "height": 640
+          },
+          "title": {
+            "si": "වෙනත් තොටුපළක් යෝජනා කිරීම",
+            "en": "Suggesting another ford"
+          },
+          "alt": {
+            "si": "ගං ඉවුරේ සිටින අශ්ව පාලකයා හා අශ්වයා අසලින් ඇමැතිවරයා වෙනත් තොටුපළක් දෙසට අත දිගු කරයි.",
+            "en": "On the riverbank the minister gestures toward another ford as the groom stands beside the horse."
+          },
+          "caption": {
+            "si": "රජුගේ අශ්වයා සුපුරුදු තොටුපළේ නෑමට අකමැති වූ විට නුවණැති ඇමැතිවරයා හේතුව විමසා වෙනත් තොටුපළකට ගෙනයන ලෙස අශ්ව පාලකයාට උපදෙස් දෙයි.",
+            "en": "When the royal horse refuses the usual bathing place, the wise minister investigates why and advises the groom to take the horse to another ford."
+          },
+          "label": {
+            "en": "AI illustration · not historical evidence",
+            "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+            "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+          },
+          "disclaimer": {
+            "en": "Modern editorial illustration of the commentary narrative; not an ancient image, historical evidence, or a facsimile of the Sinhala text. Visual details are artistic interpretation. The artwork shows the calm moment when another ford is suggested.",
+            "si": "අටුවා කතාව පදනම් කරගත් නූතන චිත්‍රයකි. පුරාණ සිතුවමක්, ඓතිහාසික සාක්ෂියක් හෝ සිංහල පාඨයේ ඡායා පිටපතක් නොවේ. රූපමය විස්තර කලාත්මක අර්ථකථනයකි. මෙය වෙනත් තොටුපළකට යාම යෝජනා කරන සන්සුන් අවස්ථාවයි."
+          },
+          "attribution": {
+            "origin": "Built-in OpenAI ImageGen, original editorial art, generated 2026-12-23 UTC; no source image copied",
+            "baseline_commit": "dc2fde50d63c62475b725e45b9e67353083a6065",
+            "generated_png": {
+              "sha256": "c3ab1074829452dd93bc309e24f87fd7987a20f392563a93f817471af18f5f11",
+              "bytes": 3955896,
+              "width": 1536,
+              "height": 1024
+            },
+            "optimization": "Pillow RGB, Lanczos 960x640, WebP quality 75 / method 6",
+            "prompt": "Use case: illustration-story. Original Jātaka Cosmos family-friendly book illustration for canonical JA25 Titthajātaka (Sinhala catalogue 025), based on source-pinned Chalmers 1895 archived paragraphs 17–18: a royal horse is unwilling to enter the usual ford, his groom reports it, and a wise minister investigates and suggests trying another ford. Show the peaceful riverside scene: a beautiful healthy horse with natural four-hooved anatomy stands calmly on a dry bank, its groom holding loose ordinary lead while a wise adult minister gestures toward a different shallow bend in the river. Modest simple clothing, no force, no pulling, no whip, no distress or harm, no battle or armor. Two people and one horse only, lush banks and water, clear visual emphasis on attentive problem-solving. Original Sri Lankan Kandyan temple mural-inspired hand-painted style, fine ochre contours and graceful flattened perspective, antique terracotta, muted jade, warm ivory mineral colours, floral liyawela border. Landscape 3:2, legible at 960 px. No text/watermark or copied ancient fresco; modern editorial interpretation of tradition, not claim of a historical place, person or costume."
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja25.html",
+            "source_sha256": "2ae7da86e22a0f79dd8df0082c5354d4930a4b6f1f66a6eb5ef85b0661fb72b9",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 17,
+                "sha256": "89003ef6694372a143e4219113dffc13d6e4a2c409ce86f9c947da842daae9a5"
+              },
+              {
+                "ordinal": 18,
+                "sha256": "ebf29ffd489487438956bb4e42dc4553ef1f7e665aad32d238a779727b40b34b"
+              }
+            ],
+            "crosscheck": {
+              "kind": "existing_character_evidence",
+              "anchors": [
+                {
+                  "paragraph": 17,
+                  "character_ids": [
+                    "horse-ja25",
+                    "groom-ja25"
+                  ]
+                },
+                {
+                  "paragraph": 18,
+                  "character_ids": [
+                    "minister-ja25"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "ja26": {
+      "cover": "mural",
+      "entries": {
+        "mural": {
+          "kind": "ai_editorial_illustration",
+          "path": "illustrations/ja26/ja26-gentle-company-mural.webp",
+          "asset": {
+            "sha256": "654e9ba799f31f6149c87dacbc2f324b5e9da165a447a99e11fcfa44acfd05c6",
+            "bytes": 178534,
+            "width": 960,
+            "height": 640
+          },
+          "title": {
+            "si": "යහපත් ඇසුරෙන් ඇතිවන මෘදු බව",
+            "en": "Gentleness through good company"
+          },
+          "alt": {
+            "si": "ඇත්හලේ සන්සුන්ව සිටින ඇතා අසල යහපත් අමුත්තෝ වාඩි වී කතා කරති. ඇමැතිවරයා පසෙකින් සිටී.",
+            "en": "A calm elephant stands in an open stall near seated wise visitors conversing; the minister stands beside them."
+          },
+          "caption": {
+            "si": "යහපත් අය ඇතා අසල ඉවසීම, මෛත්‍රිය හා කරුණාව ගැන කතා කිරීමට ඇමැතිවරයා සැලැස්වීය. ඇතා යළි මෘදු ගති ඇති වූ බව අටුවාවේ කියැවේ.",
+            "en": "The minister arranges for good people to speak nearby about patience, kindness and mercy; the commentary says the elephant becomes gentle again."
+          },
+          "label": {
+            "en": "AI illustration · not historical evidence",
+            "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+            "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+          },
+          "disclaimer": {
+            "en": "Modern editorial illustration of the commentary narrative; not an ancient image, historical evidence, or a facsimile of the Sinhala text. Visual details are artistic interpretation. Only the constructive conversation is depicted; earlier harmful events are not shown.",
+            "si": "අටුවා කතාව පදනම් කරගත් නූතන චිත්‍රයකි. පුරාණ සිතුවමක්, ඓතිහාසික සාක්ෂියක් හෝ සිංහල පාඨයේ ඡායා පිටපතක් නොවේ. රූපමය විස්තර කලාත්මක අර්ථකථනයකි. මෙහි දැක්වෙන්නේ යහපත් සංවාදය පමණි. පෙර සිදුවූ හානිකර සිදුවීම් නිරූපණය නොකෙරේ."
+          },
+          "attribution": {
+            "origin": "Built-in OpenAI ImageGen, original editorial art, generated 2026-12-23 UTC; no source image copied",
+            "baseline_commit": "dc2fde50d63c62475b725e45b9e67353083a6065",
+            "generated_png": {
+              "sha256": "9fcf6ac872d0fe54c678138ec00b2fa5db2051e706e09cb54057f16e28bee368",
+              "bytes": 3885666,
+              "width": 1536,
+              "height": 1024
+            },
+            "optimization": "Pillow RGB, Lanczos 960x640, WebP quality 75 / method 6",
+            "prompt": "Use case: illustration-story. Original Jātaka Cosmos family-friendly illustration for canonical JA26 Mahiḷāmukhajātaka, Sinhala catalogue 026, based on Chalmers 1895 archive paragraphs 5 and 8. In this traditional narrative, the king's formerly gentle elephant has become influenced by harmful speech. A wise minister arranges for good people, sages and brahmins to take seats in the elephant’s stall and talk about kindness, patience and mercy; hearing this the elephant becomes gentle again. Show ONLY the constructive conversation: a calm adult Asian elephant with anatomically natural trunk, four legs and ears stands peacefully inside a spacious open-sided sheltered royal elephant stall, two or three modestly clothed seated adult wise visitors speaking quietly to each other nearby on mats, a wise minister stands at a respectful distance coordinating their visit. All expressions serene, no contact with elephant required. No chains, weapons, robbers, violent expression, aggression, injury, deaths, fear or historical reenactment. Spacious wooden posts and shade, greenery beyond, original Sri Lankan Kandyan temple mural-inspired hand-painted artistry, flattened composition, fine ochre outlines, warm terracotta, muted jade, ivory and soft greys, floral liyawela border. Landscape 3:2 legible at 960px, no text/watermark, not a copied ancient fresco. Modern interpretation of the narrative, not historical or zoological evidence."
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja26.html",
+            "source_sha256": "7d864b96289c75dac92dec458fe0e206177bab1854a096e6ee71f8bc631e1514",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 5,
+                "sha256": "78a638ff5ac4f4cd44aab79db3c85cb316496fab8e16f598c249d3871d989b28"
+              },
+              {
+                "ordinal": 8,
+                "sha256": "5c9ed359cdcced30680aa37076734cdbbfd1f57760dc3c4f432e364b010ab670"
+              }
+            ],
+            "crosscheck": {
+              "kind": "existing_character_evidence",
+              "anchors": [
+                {
+                  "paragraph": 5,
+                  "character_ids": [
+                    "elephant-ja26"
+                  ]
+                },
+                {
+                  "paragraph": 8,
+                  "character_ids": [
+                    "minister-ja26",
+                    "wise-visitors-ja26"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
     }
   }
 }
