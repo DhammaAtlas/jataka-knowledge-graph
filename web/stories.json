@@ -1744,7 +1744,12 @@
             "si": "මුව දෙන වෙනුවට තමා ඉදිරිපත් කළ එක් මුව රංචුවක නායකයා.",
             "en": "The herd leader who offers to take the doe’s place."
           },
-          "source": "commentary"
+          "source": "commentary",
+          "locator": "Chalmers I, story 12, archived commentary paragraph 23.",
+          "evidence": {
+            "paragraph": 23,
+            "sha256": "313af353d3a13ea427a5091614a7c4f8b4ef4d1be8034e9ec0dad43fc2757e35"
+          }
         },
         {
           "id": "branch-deer",
@@ -1756,7 +1761,12 @@
             "si": "ගැබිනි මුව දෙනගේ ඉල්ලීම ප්‍රතික්ෂේප කළ අනෙක් රංචුවේ නායකයා.",
             "en": "The other herd leader, who refuses the pregnant doe’s request."
           },
-          "source": "commentary"
+          "source": "commentary",
+          "locator": "Chalmers I, story 12, archived commentary paragraph 23.",
+          "evidence": {
+            "paragraph": 23,
+            "sha256": "313af353d3a13ea427a5091614a7c4f8b4ef4d1be8034e9ec0dad43fc2757e35"
+          }
         },
         {
           "id": "pregnant-doe",
@@ -1768,7 +1778,12 @@
             "si": "අනතුරට ලක් වීමට පෙර සහනයක් ඉල්ලා සිටි මුව දෙන.",
             "en": "The doe who asks for relief when her turn comes."
           },
-          "source": "commentary"
+          "source": "commentary",
+          "locator": "Chalmers I, story 12, archived commentary paragraph 23.",
+          "evidence": {
+            "paragraph": 23,
+            "sha256": "313af353d3a13ea427a5091614a7c4f8b4ef4d1be8034e9ec0dad43fc2757e35"
+          }
         },
         {
           "id": "brahmadatta",
@@ -1780,7 +1795,12 @@
             "si": "නිග්‍රෝධගේ ක්‍රියාව දුටු පසු ක්‍රමයෙන් ආරක්ෂාව පුළුල් කළ රජු.",
             "en": "The king who broadens protection after witnessing Banyan’s action."
           },
-          "source": "commentary"
+          "source": "commentary",
+          "locator": "Chalmers I, story 12, archived commentary paragraph 26.",
+          "evidence": {
+            "paragraph": 26,
+            "sha256": "b2624d4c64510893c70502c026f195d61ea88acfc75730875b36f4613789595e"
+          }
         }
       ],
       "verse": {
