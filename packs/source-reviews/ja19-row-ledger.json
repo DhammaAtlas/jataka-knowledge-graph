@@ -1,0 +1,464 @@
+{
+  "schema_version": 1,
+  "story_id": "ja19",
+  "title": "The Vowed Offering",
+  "source_status": "complete bounded visual triage, not certified transcription; summary-only",
+  "source_url": "https://tipitaka.lk/library/1878",
+  "source_pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+  "source_ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+  "source_ocr_rows_sha256": "78e3c6d9de9e207223890b5e75266c895c7bda219d5d39c191fadc2e81795d49",
+  "private_metadata_sha256": "9d3f4bb39d8472d8b6db3b6f6746bf87f6d48281e1054600ac6ae06812b2ab9f",
+  "row_hashes_sha256": "3efaa5ca2a8b042bb552c3650844eb9099b333bc4003f3ff1b263b4dd85add89",
+  "render_dpi": 280,
+  "scope": {
+    "start": "120:34",
+    "end": "121:27",
+    "next_heading_exclusive": "121:28"
+  },
+  "page_image_hashes_280dpi": {
+    "120": "9e239fad1fc3cab3929068497f16ad4c719b57063836cbecdabf7ad3a697a7bd",
+    "121": "c77c71e2fac99e2fc6156c07842f1218381dee80a095cd606193a253cd74eb65"
+  },
+  "verified_pali_sha256": "97eb8d98f95230e0009ad1fa1b62dcdf3ccb1140f8612ffeec27a22242aa6df1",
+  "canonical_stanza_refs": [
+    "ja19:1.1",
+    "ja19:1.2",
+    "ja19:1.3",
+    "ja19:1.4"
+  ],
+  "other_keys": [
+    "ja19:0.1",
+    "ja19:0.2",
+    "ja19:0.3",
+    "ja19:0.4",
+    "ja19:2.1"
+  ],
+  "commentary_sha256": "d0b2fcf2038c9f84141042a008f85a8732b2e5f5eca84187e1d032f77c201d6d",
+  "commentary_paragraphs": 7,
+  "paragraph_pins_verified": [
+    {
+      "character_id": "merchants-ja19",
+      "paragraph": 1,
+      "sha256": "f551f250807e2fc93edb2bba01293ceaf65a3c44f210e992833b39c9958db4e7"
+    },
+    {
+      "character_id": "monks-ja19",
+      "paragraph": 2,
+      "sha256": "06ab3600ee27f49285a2d02a7557902a3dee15e47d934d2fdce7d1e23e6ec466"
+    },
+    {
+      "character_id": "village-headman-ja19",
+      "paragraph": 4,
+      "sha256": "eeccae6a69417afc71c118f25a8f7f4176bf9106596a824104086fd8873db887"
+    },
+    {
+      "character_id": "tree-spirit-ja19",
+      "paragraph": 4,
+      "sha256": "eeccae6a69417afc71c118f25a8f7f4176bf9106596a824104086fd8873db887"
+    }
+  ],
+  "catalogue_sha256": "014d739513ac2a9cb8b321e001b2452266aa078d8bb628690cfcee338380dbaa",
+  "catalogue_number": 13,
+  "catalogue_url": "https://dr.lib.sjp.ac.lk/handle/123456789/2163",
+  "rows_count": 32,
+  "provisional_lexical_support_count": 12,
+  "uncertain_narrative_count": 18,
+  "non_narrative_count": 0,
+  "boundary_count": 2,
+  "narrative_count": 30,
+  "fully_certified_rows": 0,
+  "all_narrative_rows_pending": true,
+  "ready_for_full_reader": false,
+  "proposed_correction_count": 0,
+  "proposed_row_count": 0,
+  "proposal_boundary_rows": [],
+  "proposal_non_narrative_rows": [],
+  "limitations": "Quote-free metadata only, no raw OCR, correction strings, scans or narrative text. All narrative rows pending final specialist and reuse-rights review.",
+  "rows": [
+    {
+      "ref": "120:34",
+      "bbox": [
+        487,
+        2152,
+        1172,
+        2234
+      ],
+      "ocr_confidence": 0.964,
+      "raw_ocr_row_sha256": "c0cf22cac42211e13bf03d85561420d48853b21965128311289428120a055f38",
+      "classification": "title_boundary"
+    },
+    {
+      "ref": "120:35",
+      "bbox": [
+        226,
+        2419,
+        1579,
+        2485
+      ],
+      "ocr_confidence": 0.971,
+      "raw_ocr_row_sha256": "4f42f48065c36377c953fb357a83763c7a87d06ef7733bccfdecab4bc0f16d56",
+      "classification": "uncertain_glyphs_or_joins"
+    },
+    {
+      "ref": "120:36",
+      "bbox": [
+        91,
+        2489,
+        1583,
+        2550
+      ],
+      "ocr_confidence": 0.969,
+      "raw_ocr_row_sha256": "81c8c9a15449020e9f8eb47ef8a38277c973e620c50cde76fc9d4da3babcd109",
+      "classification": "provisional_lexical_support"
+    },
+    {
+      "ref": "120:37",
+      "bbox": [
+        86,
+        2548,
+        1578,
+        2611
+      ],
+      "ocr_confidence": 0.979,
+      "raw_ocr_row_sha256": "2b6f022011ba94e5429ecbcf04b321cdcd138b1597606708bf89521f9f556b31",
+      "classification": "uncertain_glyphs_or_joins"
+    },
+    {
+      "ref": "121:0",
+      "bbox": [
+        161,
+        394,
+        1662,
+        451
+      ],
+      "ocr_confidence": 0.964,
+      "raw_ocr_row_sha256": "3bf7839440d4d5e95403b3ec8b1c1790b9058f00e582003061016f8958c92425",
+      "classification": "uncertain_glyphs_or_joins"
+    },
+    {
+      "ref": "121:1",
+      "bbox": [
+        162,
+        461,
+        1653,
+        517
+      ],
+      "ocr_confidence": 0.963,
+      "raw_ocr_row_sha256": "55e30e95718085598f12bdac688d63088e879042d6546af9872e2d5425deaac0",
+      "classification": "uncertain_glyphs_or_joins"
+    },
+    {
+      "ref": "121:2",
+      "bbox": [
+        152,
+        525,
+        1657,
+        582
+      ],
+      "ocr_confidence": 0.962,
+      "raw_ocr_row_sha256": "17721666652c0dc47125719a9fa1ed3dad79752093f4de0ad1c5177bcfbb8420",
+      "classification": "provisional_lexical_support"
+    },
+    {
+      "ref": "121:3",
+      "bbox": [
+        162,
+        589,
+        1657,
+        646
+      ],
+      "ocr_confidence": 0.991,
+      "raw_ocr_row_sha256": "4aa502b53d9e51f9690d7981f91fb85705e98796c5f535617930f897f950bb4f",
+      "classification": "provisional_lexical_support"
+    },
+    {
+      "ref": "121:4",
+      "bbox": [
+        180,
+        655,
+        1652,
+        712
+      ],
+      "ocr_confidence": 0.976,
+      "raw_ocr_row_sha256": "571b7ba8b73008ae0caf944688f6d9d73bc8d1c170e873c7bc66cf2f76543985",
+      "classification": "provisional_lexical_support"
+    },
+    {
+      "ref": "121:5",
+      "bbox": [
+        161,
+        720,
+        1653,
+        778
+      ],
+      "ocr_confidence": 0.968,
+      "raw_ocr_row_sha256": "d9963dd9498b9817f118f081563838a9f793e50d3e8afd8a4667f638036b3c1d",
+      "classification": "uncertain_glyphs_or_joins"
+    },
+    {
+      "ref": "121:6",
+      "bbox": [
+        166,
+        785,
+        1652,
+        842
+      ],
+      "ocr_confidence": 0.963,
+      "raw_ocr_row_sha256": "b4ddebf41b6261ee4fab7cc9a306bc6462eec97f8c73acfaa24f552ac363410c",
+      "classification": "provisional_lexical_support"
+    },
+    {
+      "ref": "121:7",
+      "bbox": [
+        162,
+        857,
+        1648,
+        913
+      ],
+      "ocr_confidence": 0.97,
+      "raw_ocr_row_sha256": "ac7395ff2f683885a174c18594018c5b9f6a00028e1d8ce06fa1191890ac9798",
+      "classification": "uncertain_glyphs_or_joins"
+    },
+    {
+      "ref": "121:8",
+      "bbox": [
+        166,
+        920,
+        1648,
+        975
+      ],
+      "ocr_confidence": 0.981,
+      "raw_ocr_row_sha256": "3f0e65b76d78ff1e2a2a7398f597b233908c001f20338e9b6216023043ecfae5",
+      "classification": "provisional_lexical_support"
+    },
+    {
+      "ref": "121:9",
+      "bbox": [
+        167,
+        982,
+        1249,
+        1035
+      ],
+      "ocr_confidence": 0.977,
+      "raw_ocr_row_sha256": "53b06d8a4527e5a059c798a850fc74e5763b204fb742699d41f8dda0ab43d6c8",
+      "classification": "uncertain_glyphs_or_joins"
+    },
+    {
+      "ref": "121:10",
+      "bbox": [
+        298,
+        1076,
+        1652,
+        1133
+      ],
+      "ocr_confidence": 0.978,
+      "raw_ocr_row_sha256": "a3e52aa77822315edca6b3e9509ed79c2cb0cb2b6574c21c14a0a97aec5554d4",
+      "classification": "uncertain_glyphs_or_joins"
+    },
+    {
+      "ref": "121:11",
+      "bbox": [
+        166,
+        1138,
+        1652,
+        1200
+      ],
+      "ocr_confidence": 0.972,
+      "raw_ocr_row_sha256": "c662d89340428f48018c4230702db820fdf4f1b2b1aaa1e931415e36fbfa7242",
+      "classification": "uncertain_glyphs_or_joins"
+    },
+    {
+      "ref": "121:12",
+      "bbox": [
+        167,
+        1196,
+        1652,
+        1260
+      ],
+      "ocr_confidence": 0.961,
+      "raw_ocr_row_sha256": "7b962e337d62a14f874655d598dec9d7b5e422ed045e0d2f0f38c8ce8fca3fca",
+      "classification": "uncertain_glyphs_or_joins"
+    },
+    {
+      "ref": "121:13",
+      "bbox": [
+        162,
+        1256,
+        1647,
+        1320
+      ],
+      "ocr_confidence": 0.976,
+      "raw_ocr_row_sha256": "c86d8936f28d4934e261e6dac5b5cba5411eb9b36f5a4863d1d2c563d2c50166",
+      "classification": "uncertain_glyphs_or_joins"
+    },
+    {
+      "ref": "121:14",
+      "bbox": [
+        176,
+        1314,
+        1652,
+        1376
+      ],
+      "ocr_confidence": 0.98,
+      "raw_ocr_row_sha256": "56f672880594a39f83a5e5f127241552e30b8f0fc1e4c642d0abe269dbc84bec",
+      "classification": "uncertain_glyphs_or_joins"
+    },
+    {
+      "ref": "121:15",
+      "bbox": [
+        167,
+        1375,
+        1652,
+        1429
+      ],
+      "ocr_confidence": 0.987,
+      "raw_ocr_row_sha256": "c716503d53b7c392fa5eb2045d8a74d0ad777cb07e70e032d33866ccb6bfbad1",
+      "classification": "provisional_lexical_support"
+    },
+    {
+      "ref": "121:16",
+      "bbox": [
+        172,
+        1434,
+        1647,
+        1491
+      ],
+      "ocr_confidence": 0.955,
+      "raw_ocr_row_sha256": "4f6e297a5ebf11103d19fed83d2b97b8dd49e584ba387496c6f40ad8dd5c47f9",
+      "classification": "uncertain_glyphs_or_joins"
+    },
+    {
+      "ref": "121:17",
+      "bbox": [
+        167,
+        1491,
+        1647,
+        1551
+      ],
+      "ocr_confidence": 0.976,
+      "raw_ocr_row_sha256": "548c37512ca486bd22040acd30bff33727df11fb4413687d28c5a613968d3704",
+      "classification": "provisional_lexical_support"
+    },
+    {
+      "ref": "121:18",
+      "bbox": [
+        176,
+        1549,
+        1652,
+        1607
+      ],
+      "ocr_confidence": 0.987,
+      "raw_ocr_row_sha256": "a92cf3d3caee50eefbffcd908b6d89dd3f192d05a64a609e009f880be294111f",
+      "classification": "uncertain_glyphs_or_joins"
+    },
+    {
+      "ref": "121:19",
+      "bbox": [
+        176,
+        1607,
+        1647,
+        1664
+      ],
+      "ocr_confidence": 0.987,
+      "raw_ocr_row_sha256": "22eb4880b5779fe4384f9d2b04b7c2d83fdedca4a241bc001cb633f5223a9905",
+      "classification": "uncertain_glyphs_or_joins"
+    },
+    {
+      "ref": "121:20",
+      "bbox": [
+        167,
+        1663,
+        1647,
+        1722
+      ],
+      "ocr_confidence": 0.988,
+      "raw_ocr_row_sha256": "13b4bc305aab2d1bde86d22ec680f30491d0ece81d8f8966760e350a4a458e1a",
+      "classification": "provisional_lexical_support"
+    },
+    {
+      "ref": "121:21",
+      "bbox": [
+        162,
+        1722,
+        1643,
+        1778
+      ],
+      "ocr_confidence": 0.973,
+      "raw_ocr_row_sha256": "7e3fbea28a519030f635dd49d12e8a05ca7c99d453800cda5a093eba43bb2579",
+      "classification": "provisional_lexical_support"
+    },
+    {
+      "ref": "121:22",
+      "bbox": [
+        172,
+        1780,
+        1642,
+        1836
+      ],
+      "ocr_confidence": 0.962,
+      "raw_ocr_row_sha256": "e389d915af266b68eb846ac54f0e18df790a442cd60104674a50f36b8cb39d6f",
+      "classification": "uncertain_glyphs_or_joins"
+    },
+    {
+      "ref": "121:23",
+      "bbox": [
+        171,
+        1837,
+        1647,
+        1896
+      ],
+      "ocr_confidence": 0.986,
+      "raw_ocr_row_sha256": "0c166a76a55e55d2233005112d025e2687e6aa9d34dfd22a450748511c92b2f3",
+      "classification": "provisional_lexical_support"
+    },
+    {
+      "ref": "121:24",
+      "bbox": [
+        172,
+        1897,
+        1647,
+        1954
+      ],
+      "ocr_confidence": 0.98,
+      "raw_ocr_row_sha256": "2f1bec3cf8241f8b7ee651648108dc48fa8c54d5c41da4d3a73388501e468e8a",
+      "classification": "uncertain_glyphs_or_joins"
+    },
+    {
+      "ref": "121:25",
+      "bbox": [
+        162,
+        1956,
+        859,
+        2014
+      ],
+      "ocr_confidence": 0.981,
+      "raw_ocr_row_sha256": "edf01bacf5584673140519d23ae21cc88d6b89d0b09bfef93753dd424e849f9a",
+      "classification": "provisional_lexical_support"
+    },
+    {
+      "ref": "121:26",
+      "bbox": [
+        260,
+        2025,
+        1653,
+        2084
+      ],
+      "ocr_confidence": 0.975,
+      "raw_ocr_row_sha256": "4f869f64ab40f48767e6e8619004fdd0003e316ed7c064567b07d0a8bb9013f0",
+      "classification": "uncertain_glyphs_or_joins"
+    },
+    {
+      "ref": "121:27",
+      "bbox": [
+        161,
+        2083,
+        1400,
+        2147
+      ],
+      "ocr_confidence": 0.951,
+      "raw_ocr_row_sha256": "916ef8b0ca8e624c28ec435045a1ef933e68d5c3523de372691c6ab691934bbf",
+      "classification": "closing_boundary"
+    }
+  ],
+  "proposals": []
+}
