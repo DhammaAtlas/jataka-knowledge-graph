@@ -8,7 +8,7 @@ const book=await(await fetch(new URL('books/ja28.json',base))).json();
 const tab=(await(await fetch(new URL('json',debug))).json()).find(t=>t.type==='page');
 const ws=new WebSocket(tab.webSocketDebuggerUrl);await new Promise(r=>ws.addEventListener('open',r,{once:true}));let seq=0;
 const cmd=(method,params={})=>new Promise((res,rej)=>{let id=++seq;const cb=e=>{const m=JSON.parse(e.data);if(m.id!==id)return;ws.removeEventListener('message',cb);m.error?rej(Error(m.error.message)):res(m.result);};ws.addEventListener('message',cb);ws.send(JSON.stringify({id,method,params}));});
-const ev=async expression=>{const r=await cmd('Runtime.evaluate',{expression,returnByValue:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.text);return r.result.value;};
+const ev=async expression=>{const r=await cmd('Runtime.evaluate',{expression,returnByValue:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.exception?.description??r.exceptionDetails.text);return r.result.value;};
 async function wait(p){for(let i=0;i<100;i++){if(await ev(p))return;await new Promise(r=>setTimeout(r,100));}throw Error('Timeout: '+p);}
 const errors=[];ws.addEventListener('message',e=>{const m=JSON.parse(e.data);if(m.method==='Runtime.exceptionThrown')errors.push(m.params.exceptionDetails.text);});
 await cmd('Runtime.enable');await cmd('Page.enable');

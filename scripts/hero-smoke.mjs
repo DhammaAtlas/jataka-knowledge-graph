@@ -11,7 +11,7 @@ function command(method,params={}){return new Promise((resolve,reject)=>{
  const id=++seq,listen=e=>{const m=JSON.parse(e.data);if(m.id!==id)return;socket.removeEventListener('message',listen);m.error?reject(Error(m.error.message)):resolve(m.result);};
  socket.addEventListener('message',listen);socket.send(JSON.stringify({id,method,params}));
 });}
-const evalJS=async expression=>{const r=await command('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.text);return r.result.value;};
+const evalJS=async expression=>{const r=await command('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.exception?.description??r.exceptionDetails.text);return r.result.value;};
 async function wait(p){for(let i=0;i<100;i++){if(await evalJS(p))return;await new Promise(r=>setTimeout(r,150));}throw Error('Timed out waiting for '+p);}
 await command('Page.enable');
 const errors=[];

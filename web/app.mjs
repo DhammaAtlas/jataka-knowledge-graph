@@ -413,6 +413,7 @@ function feature(){
  badges.lastChild.replaceWith(E('a','SHA-256 · '+receipt.sha256.slice(0,8)+'…',{class:'stamp',href:receipt.url,target:'_blank',rel:'noopener'}));
  $('#totals').textContent='✓ '+(si?'සත්‍යාපිත කතා ':'Verified stories ')+report.verified_stories+' / 550 · '+(si?'පාලි පාඨ ඛණ්ඩ ':'Pāli segments ')+report.exact_pali_segments+' · '+(si?'මූලාශ්‍ර ':'Sources ')+report.source_receipts;
  info.append(E('h2',name),badges,E('p',isFull?(si?'සම්පූර්ණ පාඨය · පිටපත් පිරික්සමින්':'Full text · transcription review'):(si?'සාරාංශය පමණි':'Summary only'),{class:'hero-preview-quality'}));
+ info.append(E('progress',null,{class:'living-coverage-meter',value:report.verified_stories,max:550,'aria-label':t('verified')}));
  const row=E('div',null,{class:'featured-book-row'});row.append(stage,info);
  const actions=E('div',null,{class:'manuscript-actions'});
  const nav=E('div',null,{class:'hero-preview-nav'});

@@ -6,7 +6,7 @@ const tab=(await(await fetch(new URL('json',debug))).json()).find(t=>t.type==='p
 const ws=new WebSocket(tab.webSocketDebuggerUrl);await new Promise(r=>ws.addEventListener('open',r,{once:true}));
 let id=0;
 const cmd=(method,params={})=>new Promise((resolve,reject)=>{const n=++id,listener=e=>{const m=JSON.parse(e.data);if(m.id!==n)return;ws.removeEventListener('message',listener);m.error?reject(Error(m.error.message)):resolve(m.result);};ws.addEventListener('message',listener);ws.send(JSON.stringify({id:n,method,params}));});
-const ev=async expression=>{const r=await cmd('Runtime.evaluate',{expression,returnByValue:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.text);return r.result.value;};
+const ev=async expression=>{const r=await cmd('Runtime.evaluate',{expression,returnByValue:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.exception?.description??r.exceptionDetails.text);return r.result.value;};
 async function wait(predicate){for(let i=0;i<80;i++){if(await ev(predicate))return;await new Promise(r=>setTimeout(r,150));}throw Error('Timed out: '+predicate);}
 await cmd('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'no-preference'}]});
 const results=[];

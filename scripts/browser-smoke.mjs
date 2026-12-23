@@ -14,7 +14,7 @@ const command=(method,params={})=>new Promise((resolve,reject)=>{
  socket.addEventListener('message',listener);socket.send(JSON.stringify({id,method,params}));
 });
 const evalJS=async expression=>{
- const r=await command('Runtime.evaluate',{expression,returnByValue:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.text);return r.result.value;
+ const r=await command('Runtime.evaluate',{expression,returnByValue:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.exception?.description??r.exceptionDetails.text);return r.result.value;
 };
 const wait=async p=>{
  for(let i=0;i<50;i++){
