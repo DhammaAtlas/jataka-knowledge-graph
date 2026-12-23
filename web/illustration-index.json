@@ -1246,6 +1246,165 @@
           }
         }
       }
+    },
+    "ja15": {
+      "cover": "mural",
+      "entries": {
+        "mural": {
+          "kind": "ai_editorial_illustration",
+          "path": "illustrations/ja15/ja15-mother-asks-teacher-mural.webp",
+          "asset": {
+            "sha256": "11eda11cf1a15251b3839f2a5b69694f939eec2c91afdf6c68c018daf02ba093",
+            "bytes": 162080,
+            "width": 960,
+            "height": 640
+          },
+          "title": {
+            "si": "මුව මවගේ ඉල්ලීම",
+            "en": "The mother deer’s request"
+          },
+          "alt": {
+            "si": "වනයේ සිටින මුව මව හා ඇගේ පැටවා ගුරු මුවා දෙස බලා සිටිති.",
+            "en": "In the forest, a mother deer and her fawn face the teacher stag."
+          },
+          "caption": {
+            "si": "මුව මව තම සොහොයුරා වෙත පැටවා රැගෙන ගොස් ඌට වනයේ ආරක්ෂා වීමට උගන්වන්නැයි ඉල්ලයි. ගුරු මුවා පාඩමට වේලාවක් නියම කරයි.",
+            "en": "A mother deer brings her youngster to her brother and asks him to teach the youngster how to stay safe. The teacher sets a time for the lesson."
+          },
+          "label": {
+            "en": "AI illustration · not historical evidence",
+            "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+            "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+          },
+          "disclaimer": {
+            "en": "Modern editorial illustration of the commentary narrative; not an ancient image, historical evidence, or a facsimile of the Sinhala text. Visual details are artistic interpretation. The scene depicts only the first meeting, not the missed lessons or the subsequent harm.",
+            "si": "අටුවා කතාව පදනම් කරගත් නූතන චිත්‍රයකි. පුරාණ සිතුවමක්, ඓතිහාසික සාක්ෂියක් හෝ සිංහල පාඨයේ ඡායා පිටපතක් නොවේ. රූපමය විස්තර කලාත්මක අර්ථකථනයකි. මෙහි දැක්වෙන්නේ මුල් හමුවීමයි. පැටවා පාඩම ඉගෙන ගත් බවක් හෝ පසුව සිදුවන අනතුරක් නිරූපණය නොවේ."
+          },
+          "attribution": {
+            "origin": "Built-in OpenAI ImageGen, original editorial art, generated 2026-12-23 UTC; no source image copied",
+            "baseline_commit": "dc2fde50d63c62475b725e45b9e67353083a6065",
+            "generated_png": {
+              "sha256": "530146b20716c9601b45a50782ed074d5a63719915075522efadbf5074184b87",
+              "bytes": 3880933,
+              "width": 1536,
+              "height": 1024
+            },
+            "optimization": "Pillow RGB, Lanczos 960x640, WebP quality 75 / method 6",
+            "prompt": "Use case: illustration-story. Original Sri Lankan temple-mural-inspired family storybook painting for JA15 Kharādiyajātaka, Chalmers 1895 archived paragraph 4, safe initial scene: mother doe brings her fawn before her brother, the wise stag teacher, to ask him to teach the fawn. All three deer must have completely natural animal anatomy: FOUR natural deer legs ending in dark hooves, absolutely NO anthropomorphic human hands, arms, fingers, human clothing, upright stance, or extra limbs. Natural deer posture: mother stands on all four hooves beside her fawn with head slightly turned toward the adult stag, who stands calmly on all four hooves facing them. The fawn stands between mother and stag. Express the introduction only through natural eye contact and head posture; no raised limb. No classes or lessons depicted, no hunting, violence, snares, harm, distress. Beautiful asymmetrical leafy forest clearing, richly restrained ochre, muted jade, terracotta, ivory, flat graceful outlines, traditional Kandyan temple mural-inspired aesthetics and liyawela floral border, 3:2 landscape, readable at 960px, no text/watermark. Not historical evidence, modern editorial art and no copied fresco."
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja15.html",
+            "source_sha256": "1157f4127a6a5e7a88bf030c79a22b888128cead06ad37f35ef69ff2ec743880",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 4,
+                "sha256": "2238e35469ba5f6f513ea467d1d16e50acc0d8c4038995cde4a5f76d0d75cafa"
+              }
+            ],
+            "crosscheck": {
+              "kind": "existing_character_evidence",
+              "anchors": [
+                {
+                  "paragraph": 4,
+                  "character_ids": [
+                    "mother-deer-ja15",
+                    "teacher-deer-ja15",
+                    "young-deer-ja15"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "ja16": {
+      "cover": "mural",
+      "entries": {
+        "mural": {
+          "kind": "ai_editorial_illustration",
+          "path": "illustrations/ja16/ja16-return-to-mother-mural.webp",
+          "asset": {
+            "sha256": "3c658e015aa77bafa4c52e129cddd556c4421eb31aacc7cf7887c0dd0ad52c7b",
+            "bytes": 178648,
+            "width": 960,
+            "height": 640
+          },
+          "title": {
+            "si": "මව වෙත ආපසු යන මුව පැටවා",
+            "en": "The young deer returns to his mother"
+          },
+          "alt": {
+            "si": "වනයේ මඟක් ඔස්සේ මුව පැටවා තම මව වෙත වේගයෙන් දුවගෙන එයි.",
+            "en": "The young deer bounds along a forest path toward his mother."
+          },
+          "caption": {
+            "si": "පාඩම ඉගෙන ගත් මුව පැටවා උගුලෙන් මිදී වේගයෙන් තම මව වෙත ආපසු යයි.",
+            "en": "Having learnt the lesson, the young deer escapes and speeds back to his mother."
+          },
+          "label": {
+            "en": "AI illustration · not historical evidence",
+            "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+            "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+          },
+          "disclaimer": {
+            "en": "Modern editorial illustration of the commentary narrative; not an ancient image, historical evidence, or a facsimile of the Sinhala text. Visual details are artistic interpretation. The scene depicts only the safe final movement back to his mother.",
+            "si": "අටුවා කතාව පදනම් කරගත් නූතන චිත්‍රයකි. පුරාණ සිතුවමක්, ඓතිහාසික සාක්ෂියක් හෝ සිංහල පාඨයේ ඡායා පිටපතක් නොවේ. රූපමය විස්තර කලාත්මක අර්ථකථනයකි. මෙහි දැක්වෙන්නේ ආරක්ෂිතව මව වෙත යන අවසාන අවස්ථාව පමණි."
+          },
+          "attribution": {
+            "origin": "Built-in OpenAI ImageGen, original editorial art, generated 2026-12-23 UTC; no source image copied",
+            "baseline_commit": "dc2fde50d63c62475b725e45b9e67353083a6065",
+            "generated_png": {
+              "sha256": "87633612eff64068b39efa736dc34c66345d229dc61e8ea3ba620553a560ea2a",
+              "bytes": 3941860,
+              "width": 1536,
+              "height": 1024
+            },
+            "optimization": "Pillow RGB, Lanczos 960x640, WebP quality 75 / method 6",
+            "prompt": "Use case: illustration-story. Original Jātaka Cosmos storybook artwork for JA16 Tipallatthamigajātaka, based on exact Chalmers 1895 archived paragraph 15, which says the young stag escapes and speeds back to his mother. Show only safe happy final movement: a small young stag bounds freely left to right along a sunlit forest trail toward an adult mother doe who waits at the far right of a clearing, facing her returning youngster. Young stag is physically separate from mother, clearly in motion returning to her; do not depict an actual embrace or invented dialogue. Exactly two deer, both have natural deer anatomy, four legs ending in hooves and natural deer heads, never human hands or extra limbs. No teacher present, no hunter, no traps, ropes, harm, weapons, wounds, or frightening action. Original Sri Lankan Kandyan temple mural-inspired craftsmanship, flat clear composition, beautiful forest with a small open sweep of ground for movement, warm gold, restrained terracotta, muted jade, parchment ivory, fine hand-painted linework and floral liyawela frame. Landscape 3:2 composition, readable at 960 pixels, no text or watermark. Modern editorial representation of traditional commentary, not a historical claim or copied ancient fresco."
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja16.html",
+            "source_sha256": "0e194269525117bf79cce4b0e82d373e28c0436ec70ab2a1d9fb783448e8eabd",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 11,
+                "sha256": "98e764af3532ff2736c98d5911f59720067a1dc811a8276831acb36946ef7592"
+              },
+              {
+                "ordinal": 15,
+                "sha256": "262b44ff51c434f0efe4b97c378a1728b99a5ad88a32947bdf3a5c71d6284dbd"
+              }
+            ],
+            "crosscheck": {
+              "kind": "existing_character_evidence",
+              "anchors": [
+                {
+                  "paragraph": 11,
+                  "character_ids": [
+                    "teacher-deer-ja16",
+                    "mother-deer-ja16"
+                  ]
+                },
+                {
+                  "paragraph": 15,
+                  "character_ids": [
+                    "young-deer-ja16"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
     }
   }
 }

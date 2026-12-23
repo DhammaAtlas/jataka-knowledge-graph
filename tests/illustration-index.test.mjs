@@ -9,13 +9,13 @@ const corpus=await read('web/stories.json'),index=await read('web/illustration-i
 test('source and art byte receipts match independently pinned source content',async()=>{assert.ok(await auditIllustrations(corpus,index));});
 test('strict story ownership, localized alt, and explicit archival credit; no corpus status promotion',()=>{
  const original=structuredClone(corpus);validateIllustrationIndex(index,corpus.stories);
- for(const id of ['ja1','ja3','ja4','ja5','ja6','ja7','ja8','ja9','ja10','ja11','ja13','ja14','ja28'])for(const lang of ['si','en']){
+ for(const id of ['ja1','ja3','ja4','ja5','ja6','ja7','ja8','ja9','ja10','ja11','ja13','ja14','ja15','ja16','ja28'])for(const lang of ['si','en']){
   const art=resolveIllustration(index,id,lang);assert.ok(art.path.startsWith('./illustrations/'+id+'/'));assert.ok(art.alt);assert.ok(art.caption);assert.ok(art.credit);
   assert.equal(art.kind,'ai_editorial_illustration');
   if(['ja1','ja3'].includes(id)){const archive=resolveIllustration(index,id,lang,{variant:'archival'});assert.equal(archive.kind,'archival_editorial_illustration');assert.ok(archive.source.includes('gutenberg.org'));assert.ok(art.sceneCaption);}
   assert.notEqual(art.alt,resolveIllustration(index,id,lang==='si'?'en':'si').alt);
  }
- for(const story of corpus.stories.filter(s=>!['ja1','ja3','ja4','ja5','ja6','ja7','ja8','ja9','ja10','ja11','ja13','ja14','ja28'].includes(s.id)))assert.equal(resolveIllustration(index,story.id,'si'),null);
+ for(const story of corpus.stories.filter(s=>!['ja1','ja3','ja4','ja5','ja6','ja7','ja8','ja9','ja10','ja11','ja13','ja14','ja15','ja16','ja28'].includes(s.id)))assert.equal(resolveIllustration(index,story.id,'si'),null);
  assert.equal(resolveIllustration(index,'ja1','en',{variant:'missing'}),null);assert.equal(resolveIllustration(index,'ja1','en',{scene:'care'}),null);assert.equal(resolveIllustration(index,'ja28','en',{scene:'teaching'}).path,'./illustrations/ja28/frame.webp');
  assert.equal(Object.keys(bookIndex).join(','),'ja28');assert.equal(report.full_book_audit.full_verified_stories,0);assert.equal(report.full_book_audit.summary_only_stories,corpus.stories.length-1);assert.deepEqual(corpus,original);
 });
@@ -156,4 +156,19 @@ test('JA14 legacy scope is strictly bound to that exact story, fingerprint, SHA,
  const exact=structuredClone(corpus.stories);
  exact.find(s=>s.id==='ja14').sources.find(s=>s.kind==='commentary').archive_paragraph_count=16;
  assert.equal(validateIllustrationIndex(index,exact),index);
+});
+
+test('JA15 initial lesson arrangement and JA16 safe return preserve exact scene anchors',async()=>{
+ for(const [id,anchors] of [['ja15',[[4,['mother-deer-ja15','teacher-deer-ja15','young-deer-ja15']]]],['ja16',[[11,['teacher-deer-ja16','mother-deer-ja16']],[15,['young-deer-ja16']]]]]){
+  const e=index.stories[id].entries.mural,s=corpus.stories.find(s=>s.id===id);
+  assert.deepEqual(e.grounding.paragraphs.map(p=>p.ordinal),anchors.map(a=>a[0]));
+  for(const [ordinal,actors] of anchors){assert.deepEqual(e.grounding.crosscheck.anchors.find(a=>a.paragraph===ordinal).character_ids,actors);
+   assert.ok(actors.every(actor=>e.grounding.paragraphs.find(p=>p.ordinal===ordinal).sha256===s.characters.find(c=>c.id===actor).evidence.sha256));}
+  assert.equal(e.asset.width,960);assert.equal(e.asset.height,640);assert.ok(e.asset.bytes<180000&&e.caption.si&&e.caption.en);
+ }
+ const wrong=structuredClone(index);wrong.stories.ja15.entries.mural.grounding.crosscheck.anchors[0].character_ids=['monk-ja15'];
+ await assert.rejects(auditIllustrations(corpus,wrong),/narrative scene locator differs/);
+ const wrong16=structuredClone(index);wrong16.stories.ja16.entries.mural.grounding.crosscheck.anchors[1].character_ids=['mother-deer-ja16'];
+ await assert.rejects(auditIllustrations(corpus,wrong16),/narrative scene locator differs/);
+ assert.equal(resolveIllustration(index,'ja12','si'),null);
 });
