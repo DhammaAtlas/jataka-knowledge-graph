@@ -115,3 +115,5 @@ Current verified Run 3 UI release: [9c2e942](https://github.com/DhammaAtlas/jata
 **Verified v55:** JA25/JA26 artwork complete; 25/30 independent story artworks. Next separately verified art pair (JA27/JA316 candidate), or JA12 only after its distinct source-receipt gate. Keep all four JA28 OCR flags, Scholar Desk and ingestion pause.
 
 **Verified v56:** JA27/JA316 artwork complete; 27/30 independent story artworks. Next separately verified art pair (JA407/JA547 candidate), or JA12 only after its distinct source-receipt gate. Keep all four JA28 OCR flags, Scholar Desk and ingestion pause.
+
+**Verified v57:** JA407/JA547 artwork complete; 29/30 independent story artworks. Sole held JA12 USJ016 requires a separate, exact actor paragraph-receipt metadata release first, followed only after its live gate by the independently checked artwork. Keep all four JA28 OCR flags, Scholar Desk and ingestion pause.

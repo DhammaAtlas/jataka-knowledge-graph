@@ -38,9 +38,9 @@ remain unchanged.
 | JA407 | King cares for the monkey leader after his protective act | 2 |
 | JA547 | Yakkhas compassionately shorten the journey for the children; symbolic portrayal | 302 |
 
-The twenty-six released 960×640 original WebPs for summary stories total
-4,173,364 bytes. The two JA407/JA547 candidate originals add 299,168 bytes
-(twenty-eight originals total 4,472,532 bytes if approved); the two archival
+The twenty-eight released 960×640 original WebPs for summary stories total
+4,472,532 bytes, including the latest JA407/JA547 originals (299,168 bytes);
+the two archival
 storybook alternatives (JA1 and JA3) add 22,708 bytes. No artwork is
 reused for another story. The registry carries source URLs, archive
 SHA-256 and exact paragraph SHA-256, asset SHA-256, dimensions and byte
@@ -174,15 +174,13 @@ passed, exact feature/PR/main/Pages CI green; both hosts 75/75 URLs verified.
 JA316 is Sinhala catalogue 308, not 316. No source files, OCR uncertainty
 flags, queue or reading status changed.
 
-**JA407/JA547 release candidate (not yet live):** 29/30 indexed stories have
-independent source-grounded artwork; JA12 remains the sole held gap. Both
-new 960×640 editorial WebPs total 299,168 bytes, exact existing archive
-paragraph and art asset receipts with localized captions. JA407 is verified
-USJ396, JA547 is USJ541 (not matching canonical numbers). JA547 artwork
-is a non-graphic symbolic interpretation of the compassion verse in ¶302,
-not full-text certification or a claim about the entire narrative. Prior
-27 records unchanged. Registry 34 entries; 112 responsive native art cases
-plus genuine JA12 USJ016 decorative fallback; all eight Scholar Desk cases
-retained. Strict JA14 archive scope unchanged. Exact feature, PR, main,
-Pages and live gates required before publication. No source, OCR flags,
-graph, queue or reading-status edits.
+**Verified v57 JA407/JA547 release:** 29/30 story-specific artwork, one
+remaining gap. Both new 960×640 editorial WebPs total 299,168 bytes.
+Prior 27 story records are unchanged. JA407 uses exact paragraph 2;
+JA547 uses paragraph 302. The registry audits 34 entries, and the responsive
+bilingual native art matrix passed 112 cases plus genuine JA12 Sinhala
+catalogue 016 fallback. All eight Scholar Desk cases and 125 unit tests
+passed, exact feature/PR/main/Pages CI green; both hosts 77/77 URLs verified.
+JA407 is Sinhala catalogue 396; JA547 is 541. JA547 image is symbolic
+compassion at ¶302, not full-text evidence. JA12 remains the sole held gap.
+No source files, OCR uncertainty flags, queue or reading status changed.
