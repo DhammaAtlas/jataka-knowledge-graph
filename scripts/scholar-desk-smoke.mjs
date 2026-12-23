@@ -7,7 +7,17 @@ const socket=new WebSocket(tabs.find(t=>t.type==='page').webSocketDebuggerUrl);
 await new Promise(r=>socket.addEventListener('open',r,{once:true}));let seq=0;
 function cmd(method,params={}){return new Promise((resolve,reject)=>{const id=++seq;const listen=e=>{const p=JSON.parse(e.data);if(p.id!==id)return;socket.removeEventListener('message',listen);p.error?reject(Error(p.error.message)):resolve(p.result);};socket.addEventListener('message',listen);socket.send(JSON.stringify({id,method,params}));});}
 const ev=async expression=>{const r=await cmd('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(JSON.stringify(r.exceptionDetails));return r.result.value;};
-async function wait(expr){for(let i=0;i<100;i++){if(await ev(expr))return;await new Promise(r=>setTimeout(r,120));}throw Error('Timeout: '+expr);}
+async function wait(expr){for(let i=0;i<100;i++){try{if(await ev(expr))return;}catch(err){if(!/Execution context was destroyed|Cannot find context with specified id|Cannot find default execution context/i.test(err.message))throw err;}await new Promise(r=>setTimeout(r,120));}throw Error('Timeout: '+expr);}
+let navigation=0;
+async function navigateFresh(path,ready){
+ // Page.navigate resolves when navigation starts, not when the old DOM is
+ // replaced. A same-URL reload can satisfy reader selectors from the PREVIOUS
+ // dark/light case. Require a different document and exact navigation URL.
+ const previous=await ev('performance.timeOrigin'),url=new URL(path,origin);
+ url.searchParams.set('_scholar_smoke',String(++navigation));
+ await cmd('Page.navigate',{url:url.href});
+ await wait(`performance.timeOrigin!==${JSON.stringify(previous)}&&location.href===${JSON.stringify(url.href)}&&document.readyState==='complete'&&(${ready})`);
+}
 const errors=[];socket.addEventListener('message',e=>{const {method,params}=JSON.parse(e.data);if(method==='Runtime.exceptionThrown'||(method==='Runtime.consoleAPICalled'&&params.type==='error'))errors.push(params);});
 await cmd('Page.enable');await cmd('Runtime.enable');await cmd('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});
 const b=await(await fetch(new URL('books/ja28.json',origin))).json();
@@ -16,11 +26,11 @@ const rects=['35 404 1395 41','35 492 1395 39','35 1145 1395 43','15 779 1405 51
 const results=[];
 for(const width of [1440,390])for(const lang of ['si','en'])for(const mode of ['dark','light']){
  await cmd('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width===390});
- await cmd('Page.navigate',{url:new URL('?story=ja28&lang='+lang+'&cosmos=2d#reader',origin).href});
- await wait("document.querySelector('[data-scholar-launch]')");
+ const path='?story=ja28&lang='+lang+'&cosmos=2d#reader';
+ await navigateFresh(path,"document.querySelector('[data-scholar-launch]')");
  await ev(`localStorage.setItem('jc:color',${JSON.stringify(mode)});localStorage.setItem('jc:ja28:paper','day');localStorage.setItem('jc:ja28:page','-1');localStorage.setItem('jc:ja28:leaf','0')`);
- await cmd('Page.navigate',{url:new URL('?story=ja28&lang='+lang+'&cosmos=2d#reader',origin).href});
- await wait("document.querySelector('[data-scholar-launch]')&&document.querySelector('#puskola-book .physical-book-host[data-engine=static]')");
+ assert.equal(await ev("localStorage.getItem('jc:color')"),mode);
+ await navigateFresh(path,`document.documentElement.dataset.color===${JSON.stringify(mode)}&&document.documentElement.lang===${JSON.stringify(lang)}&&document.querySelector('[data-scholar-launch]')&&document.querySelector('#puskola-book .physical-book-host[data-engine=static]')`);
  assert.equal(await ev("document.documentElement.dataset.color"),mode);
  await ev("document.querySelector('[data-scholar-launch]').click()");
  await wait("document.querySelector('[data-scholar-desk]')&&document.querySelector('[data-scholar-facsimile]')?.naturalWidth>0");
@@ -61,16 +71,17 @@ for(const width of [1440,390])for(const lang of ['si','en'])for(const mode of ['
  // Explicit deep link is preserved by switching UI language and source text
  // remains exact. This does not alter the physical reader's stored page.
  await ev("(()=>{const x=document.querySelector('[data-scholar-lines]');x.value='138:13';x.dispatchEvent(new Event('change'));})()");
+ const switched=lang==='si'?'en':'si';
  await ev("document.querySelector('#lang').click()");
- await wait("document.querySelector('[data-scholar-selected]')?.dataset.scholarSelected==='138:13'");
+ await wait(`document.documentElement.lang===${JSON.stringify(switched)}&&document.querySelector('[data-scholar-desk] h3')?.textContent===${JSON.stringify(switched==='si'?'පර්යේෂණ මේසය':'Scholar desk')}&&document.querySelector('[data-scholar-selected]')?.dataset.scholarSelected==='138:13'`);
  assert.equal(await ev("new URL(location.href).searchParams.get('proof')"),'138:13');
  await ev("document.querySelector('[data-scholar-close]').click()");
  await wait("!document.querySelector('[data-scholar-desk]')&&document.querySelector('#puskola-book .physical-book-host')?.dataset.engine==='static'");
  assert.ok(await ev("!new URL(location.href).searchParams.has('desk')&&getComputedStyle(document.querySelector('#puskola-book .physical-book-host')).display!=='none'"));
- results.push({width,lang,mode,lines:4,sourceCrops:4,minContrast:Math.min(...contrast.map(r=>r.ratio)),draftOnly:true,overflow:false});
+ const result={width,lang,mode,lines:4,sourceCrops:4,minContrast:Math.min(...contrast.map(r=>r.ratio)),draftOnly:true,overflow:false};
+ results.push(result);console.log('Scholar case passed: '+JSON.stringify(result));
 }
-await cmd('Page.navigate',{url:new URL('?story=ja1&lang=si&desk=scholar&cosmos=2d#reader',origin).href});
-await wait("document.querySelector('#reader .summary-book')");
+await navigateFresh('?story=ja1&lang=si&desk=scholar&cosmos=2d#reader',"document.querySelector('#reader .summary-book')");
 assert.ok(await ev("!document.querySelector('[data-scholar-launch]')&&!document.querySelector('[data-scholar-desk]')"));
 assert.deepEqual(errors,[]);
 console.log('Scholar desk verification: '+JSON.stringify(results));socket.close();
