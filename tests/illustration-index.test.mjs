@@ -4,18 +4,21 @@ import {readFile} from 'node:fs/promises';
 import {validateIllustrationIndex,resolveIllustration} from '../web/illustration-model.mjs';
 import {auditIllustrations} from '../scripts/illustration-audit.mjs';
 import {bookIndex} from '../web/puskola-book.mjs';
+import {publicCatalogue} from '../scripts/export-catalogue.mjs';
+import {catalogueSlots,coverIdentity} from '../web/heritage-model.mjs';
 const read=async path=>JSON.parse(await readFile(new URL('../'+path,import.meta.url),'utf8'));
 const corpus=await read('web/stories.json'),index=await read('web/illustration-index.json'),report=await read('graph/verification_report.json');
+const noJa12Index=()=>{const clone=structuredClone(index);delete clone.stories.ja12;return clone;};
 test('source and art byte receipts match independently pinned source content',async()=>{assert.ok(await auditIllustrations(corpus,index));});
 test('strict story ownership, localized alt, and explicit archival credit; no corpus status promotion',()=>{
  const original=structuredClone(corpus);validateIllustrationIndex(index,corpus.stories);
- for(const id of ['ja1','ja3','ja4','ja5','ja6','ja7','ja8','ja9','ja10','ja11','ja13','ja14','ja15','ja16','ja17','ja18','ja19','ja20','ja21','ja22','ja23','ja24','ja25','ja26','ja27','ja28','ja316','ja407','ja547'])for(const lang of ['si','en']){
+ for(const id of ['ja1','ja3','ja4','ja5','ja6','ja7','ja8','ja9','ja10','ja11','ja12','ja13','ja14','ja15','ja16','ja17','ja18','ja19','ja20','ja21','ja22','ja23','ja24','ja25','ja26','ja27','ja28','ja316','ja407','ja547'])for(const lang of ['si','en']){
   const art=resolveIllustration(index,id,lang);assert.ok(art.path.startsWith('./illustrations/'+id+'/'));assert.ok(art.alt);assert.ok(art.caption);assert.ok(art.credit);
   assert.equal(art.kind,'ai_editorial_illustration');
   if(['ja1','ja3'].includes(id)){const archive=resolveIllustration(index,id,lang,{variant:'archival'});assert.equal(archive.kind,'archival_editorial_illustration');assert.ok(archive.source.includes('gutenberg.org'));assert.ok(art.sceneCaption);}
   assert.notEqual(art.alt,resolveIllustration(index,id,lang==='si'?'en':'si').alt);
  }
- for(const story of corpus.stories.filter(s=>!['ja1','ja3','ja4','ja5','ja6','ja7','ja8','ja9','ja10','ja11','ja13','ja14','ja15','ja16','ja17','ja18','ja19','ja20','ja21','ja22','ja23','ja24','ja25','ja26','ja27','ja28','ja316','ja407','ja547'].includes(s.id)))assert.equal(resolveIllustration(index,story.id,'si'),null);
+ for(const story of corpus.stories.filter(s=>!['ja1','ja3','ja4','ja5','ja6','ja7','ja8','ja9','ja10','ja11','ja12','ja13','ja14','ja15','ja16','ja17','ja18','ja19','ja20','ja21','ja22','ja23','ja24','ja25','ja26','ja27','ja28','ja316','ja407','ja547'].includes(s.id)))assert.equal(resolveIllustration(index,story.id,'si'),null);
  assert.equal(resolveIllustration(index,'ja1','en',{variant:'missing'}),null);assert.equal(resolveIllustration(index,'ja1','en',{scene:'care'}),null);assert.equal(resolveIllustration(index,'ja28','en',{scene:'teaching'}).path,'./illustrations/ja28/frame.webp');
  assert.equal(Object.keys(bookIndex).join(','),'ja28');assert.equal(report.full_book_audit.full_verified_stories,0);assert.equal(report.full_book_audit.summary_only_stories,corpus.stories.length-1);assert.deepEqual(corpus,original);
 });
@@ -109,7 +112,7 @@ test('uncovered decorative fallback uses the verified Sinhala catalogue slot, ne
  const fallback=corpus.stories.find(s=>s.id==='ja12'),catalogue=await read('packs/catalogue/catalogue.json');
  assert.equal(fallback.sinhalaNumber,16);assert.equal(catalogue.sinhala_catalogue[15].crosswalk.status,'existing_verified');
  assert.equal(catalogue.sinhala_catalogue[15].crosswalk.pali_id,'ja12');
- assert.equal(resolveIllustration(index,fallback.id,'si'),null);assert.equal(resolveIllustration(index,fallback.id,'en'),null);
+ assert.equal(resolveIllustration(noJa12Index(),fallback.id,'si'),null);assert.equal(resolveIllustration(noJa12Index(),fallback.id,'en'),null);
  assert.ok(index.stories.ja10&&index.stories.ja11);
 });
 
@@ -125,7 +128,7 @@ test('JA13 and JA14 art use exact existing character paragraph pins',async()=>{
  }
  const wrong=structuredClone(index);wrong.stories.ja14.entries.mural.grounding.crosscheck.anchors[1].character_ids=['sanjaya-ja14'];
  await assert.rejects(auditIllustrations(corpus,wrong),/narrative scene locator differs/);
- assert.equal(resolveIllustration(index,'ja12','si'),null);
+ assert.equal(resolveIllustration(noJa12Index(),'ja12','si'),null);
 });
 test('JA14 legacy scope is strictly bound to that exact story, fingerprint, SHA, URL and 16 paragraphs',()=>{
  validateIllustrationIndex(index,corpus.stories);
@@ -170,7 +173,7 @@ test('JA15 initial lesson arrangement and JA16 safe return preserve exact scene 
  await assert.rejects(auditIllustrations(corpus,wrong),/narrative scene locator differs/);
  const wrong16=structuredClone(index);wrong16.stories.ja16.entries.mural.grounding.crosscheck.anchors[1].character_ids=['mother-deer-ja16'];
  await assert.rejects(auditIllustrations(corpus,wrong16),/narrative scene locator differs/);
- assert.equal(resolveIllustration(index,'ja12','si'),null);
+ assert.equal(resolveIllustration(noJa12Index(),'ja12','si'),null);
 });
 
 test('JA17 reconciliation and JA18 riverbank inquiry preserve exact character anchors',async()=>{
@@ -185,7 +188,7 @@ test('JA17 reconciliation and JA18 riverbank inquiry preserve exact character an
   const wrong=structuredClone(index);wrong.stories[id].entries.mural.grounding.crosscheck.anchors[0].character_ids=[actor];
   await assert.rejects(auditIllustrations(corpus,wrong),/narrative scene locator differs/);
  }
- assert.equal(resolveIllustration(index,'ja12','si'),null);
+ assert.equal(resolveIllustration(noJa12Index(),'ja12','si'),null);
 });
 
 test('canonical JA19 and JA20 art uses story IDs, not Sinhala catalogue numbering, with exact character anchors',async()=>{
@@ -204,7 +207,7 @@ test('canonical JA19 and JA20 art uses story IDs, not Sinhala catalogue numberin
   const wrong=structuredClone(index);wrong.stories[id].entries.mural.grounding.crosscheck.anchors[0].character_ids=[actor];
   await assert.rejects(auditIllustrations(corpus,wrong),/narrative scene locator differs/);
  }
- assert.equal(resolveIllustration(index,'ja12','si'),null);
+ assert.equal(resolveIllustration(noJa12Index(),'ja12','si'),null);
 });
 
 test('canonical JA21 and JA22 art preserves non-equivalent catalogue numbering and exact scene anchors',async()=>{
@@ -221,7 +224,7 @@ test('canonical JA21 and JA22 art preserves non-equivalent catalogue numbering a
   const wrong=structuredClone(index);wrong.stories[id].entries.mural.grounding.crosscheck.anchors[0].character_ids=[actor];
   await assert.rejects(auditIllustrations(corpus,wrong),/narrative scene locator differs/);
  }
- assert.equal(resolveIllustration(index,'ja12','si'),null);
+ assert.equal(resolveIllustration(noJa12Index(),'ja12','si'),null);
 });
 
 test('JA23 mercy and JA24 two-horse preparation use canonical IDs and exact existing anchors',async()=>{
@@ -239,7 +242,7 @@ test('JA23 mercy and JA24 two-horse preparation use canonical IDs and exact exis
   const wrong=structuredClone(index);wrong.stories[id].entries.mural.grounding.crosscheck.anchors[0].character_ids=[actor];
   await assert.rejects(auditIllustrations(corpus,wrong),/narrative scene locator differs/);
  }
- assert.equal(resolveIllustration(index,'ja12','si'),null);
+ assert.equal(resolveIllustration(noJa12Index(),'ja12','si'),null);
 });
 
 test('JA25 change of bathing place and JA26 good company bind exact scene anchors',async()=>{
@@ -255,7 +258,7 @@ test('JA25 change of bathing place and JA26 good company bind exact scene anchor
   const wrong=structuredClone(index);wrong.stories[id].entries.mural.grounding.crosscheck.anchors[0].character_ids=[actor];
   await assert.rejects(auditIllustrations(corpus,wrong),/narrative scene locator differs/);
  }
- assert.equal(resolveIllustration(index,'ja12','si'),null);
+ assert.equal(resolveIllustration(noJa12Index(),'ja12','si'),null);
 });
 
 test('JA27 feeding reunion and JA316 solitary lunar observation use exact existing scene anchors',async()=>{
@@ -276,7 +279,7 @@ test('JA27 feeding reunion and JA316 solitary lunar observation use exact existi
  g.paragraphs.unshift({ordinal:2,sha256:'e42253240d0db5b49fed94778ad00bc0995dd06eccf04780a3970b2356884dd9'});
  g.crosscheck.anchors.unshift({paragraph:2,character_ids:['hare','otter','jackal','monkey']});
  await assert.rejects(auditIllustrations(corpus,unsupported),/narrative scene locator differs/);
- assert.equal(resolveIllustration(index,'ja12','si'),null);
+ assert.equal(resolveIllustration(noJa12Index(),'ja12','si'),null);
 });
 
 test('JA407 calm care and JA547 symbolic journey illustrations have narrowly scoped exact actor evidence',async()=>{
@@ -294,5 +297,36 @@ test('JA407 calm care and JA547 symbolic journey illustrations have narrowly sco
   await assert.rejects(auditIllustrations(corpus,wrong),/narrative scene locator differs/);
  }
  const remaining=corpus.stories.filter(s=>!index.stories[s.id]).map(s=>s.id);
- assert.deepEqual(remaining,['ja12']);assert.equal(resolveIllustration(index,'ja12','si'),null);
+ assert.deepEqual(remaining,[]);assert.equal(resolveIllustration(noJa12Index(),'ja12','si'),null);
+});
+
+test('conditional JA12 art accepts only the independently reviewed actor paragraph receipt; old unpinned corpus and altered anchor fail',async()=>{
+ const entry=index.stories.ja12.entries.mural,story=corpus.stories.find(s=>s.id==='ja12');
+ assert.equal(story.sinhalaNumber,16);
+ assert.deepEqual(entry.grounding.paragraphs,[{ordinal:23,sha256:'313af353d3a13ea427a5091614a7c4f8b4ef4d1be8034e9ec0dad43fc2757e35'}]);
+ assert.deepEqual(entry.grounding.crosscheck.anchors,[{paragraph:23,character_ids:['banyan-deer','pregnant-doe']}]);
+ assert.ok(await auditIllustrations(corpus,index));
+ // Reconstruct pre-review actor metadata in synthetic corpus, not a new source.
+ const unpinned=structuredClone(corpus);
+ for(const actor of unpinned.stories.find(s=>s.id==='ja12').characters){delete actor.locator;delete actor.evidence;}
+ await assert.rejects(auditIllustrations(unpinned,index),/narrative scene locator differs from verified character receipt/);
+ const wrong=structuredClone(index);wrong.stories.ja12.entries.mural.grounding.crosscheck.anchors[0].character_ids=['brahmadatta'];
+ await assert.rejects(auditIllustrations(corpus,wrong),/narrative scene locator differs/);
+ const changed=structuredClone(corpus);changed.stories.find(s=>s.id==='ja12').characters[0].evidence.sha256='0'.repeat(64);
+ await assert.rejects(auditIllustrations(changed,index),/narrative scene locator differs/);
+ assert.equal(entry.asset.width,960);assert.equal(entry.asset.height,640);assert.ok(entry.asset.bytes<180000);
+ assert.ok(entry.alt.si&&entry.alt.en&&entry.caption.si&&entry.caption.en);
+ assert.equal(Object.keys(index.stories).length,corpus.stories.length);
+ assert.equal(resolveIllustration(noJa12Index(),'ja12','si'),null);
+ assert.equal(resolveIllustration(index,'ja999','si'),null);
+});
+
+test('real queued USJ550 has source-pinned catalogue metadata but no verified Pali identity or artwork',async()=>{
+ const catalogue=publicCatalogue(await read('packs/catalogue/catalogue.json'),corpus.stories);
+ const row=catalogue.rows[549];assert.equal(row.number,550);assert.equal(row.status,'queued');assert.equal(row.story_id,null);
+ assert.match(row.usj.sha256,/^[a-f0-9]{64}$/);assert.match(row.sinhala_index.sha256,/^[a-f0-9]{64}$/);
+ const slot=catalogueSlots(corpus.stories,catalogue)[549];assert.equal(slot.story,null);
+ assert.equal(coverIdentity(slot,'si').number,'අංක 550');assert.equal(coverIdentity(slot,'en').number,'Catalogue 550');
+ for(const lang of ['si','en']){assert.equal(resolveIllustration(index,row.story_id,lang),null);assert.equal(resolveIllustration(index,'ja550',lang),null);}
+ assert.equal(catalogue.metrics.queued,520);assert.equal(Object.keys(index.stories).length,catalogue.metrics.indexed);
 });

@@ -2507,6 +2507,80 @@
           }
         }
       }
+    },
+    "ja12": {
+      "cover": "mural",
+      "entries": {
+        "mural": {
+          "kind": "ai_editorial_illustration",
+          "path": "illustrations/ja12/ja12-banyan-listens-to-doe-mural.webp",
+          "asset": {
+            "sha256": "f53a33b20786a728c516d84f1efa6252e7ed3551a7412378c4206bd0778add90",
+            "bytes": 156912,
+            "width": 960,
+            "height": 640
+          },
+          "title": {
+            "si": "නිග්‍රෝධ මුවාගේ කරුණාව",
+            "en": "Banyan Deer’s compassion"
+          },
+          "alt": {
+            "si": "වනයේ මුව දෙනක් නිග්‍රෝධ මුවා දෙස බලා සිටින අතර ඔහු සන්සුන්ව හිස පහත් කර ඇයට සවන් දෙයි.",
+            "en": "A doe faces Banyan Deer in a forest clearing as he lowers his head to listen compassionately."
+          },
+          "caption": {
+            "si": "ගැබිනි මුව දෙන නිග්‍රෝධ මුවා වෙත පැමිණ තම දුෂ්කරතාව පවසයි. නිග්‍රෝධ මුවා ඇයට සහනය ලබා දීමට එකඟ වෙයි.",
+            "en": "The pregnant doe tells Banyan Deer about her difficulty, and he agrees to give her relief."
+          },
+          "label": {
+            "en": "AI illustration · not historical evidence",
+            "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+            "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+          },
+          "disclaimer": {
+            "en": "Modern editorial illustration of the commentary narrative; not an ancient image, historical evidence, or a facsimile of the Sinhala text. Visual details are artistic interpretation. Only the compassionate dialogue in paragraph 23 is depicted; no other deer, later events, or harm are shown.",
+            "si": "අටුවා කතාව පදනම් කරගත් නූතන චිත්‍රයකි. පුරාණ සිතුවමක්, ඓතිහාසික සාක්ෂියක් හෝ සිංහල පාඨයේ ඡායා පිටපතක් නොවේ. රූපමය විස්තර කලාත්මක අර්ථකථනයකි. මෙහි දැක්වෙන්නේ 23 වැනි ඡේදයේ කරුණාවන්ත සංවාදය පමණි. වෙනත් මුවන් හෝ පසුව සිදුවන හානියක් නිරූපණය නොකෙරේ."
+          },
+          "attribution": {
+            "origin": "Built-in OpenAI ImageGen, original editorial art, generated 2026-12-23 UTC; no source image copied",
+            "baseline_commit": "dc2fde50d63c62475b725e45b9e67353083a6065",
+            "generated_png": {
+              "sha256": "0dc862b63515c04522d1e3e4c5a0652b5139a532fd4f491f15518720e811ea0a",
+              "bytes": 3916828,
+              "width": 1536,
+              "height": 1024
+            },
+            "optimization": "Pillow RGB, Lanczos 960x640, WebP quality 75 / method 6",
+            "prompt": "Use case: illustration-story. Original Jātaka Cosmos family-friendly storybook illustration for canonical JA12 Nigrodhamigajātaka (Sinhala catalogue 016), based on verified Chalmers 1895 archived paragraph 23: a pregnant doe asks the kind Banyan Deer for help after her request was refused elsewhere, and he agrees to relieve her. Show ONLY the calm compassionate meeting before any later event. Two naturally proportioned adult deer, same earthy tawny-gold colour palette, one mature antlered stag and one adult doe with gently rounded abdomen, standing on four normal hooved legs, facing each other peacefully beneath leafy tree in a clear woodland glade. The stag lowers his head gently toward the doe, and she looks towards him as if speaking; no other deer or people, no anthropomorphic human hands, no clothing, no contrasting light/dark moral hierarchy, no crown or supernatural halo, no imagined royal meeting. No threat, sacrifice, trap, weapon, execution block, hunting, wounds, distress, harm, or death. This is only the kind response in the commentary, not a historical event. Original Sri Lankan Kandyan temple mural-inspired hand-painted craftsmanship, graceful flattened perspective, fine ochre outlines, antique terracotta, muted jade greenery and warm ivory mineral pigments, refined floral liyawela border. Landscape 3:2 clear at 960px, no text or watermark, no copied ancient fresco or claim of actual species or site."
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja12.html",
+            "source_sha256": "9112ab9a4b86e215aeaf241124d3825d809e3ea87dad9851813d7ad87053e449",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 23,
+                "sha256": "313af353d3a13ea427a5091614a7c4f8b4ef4d1be8034e9ec0dad43fc2757e35"
+              }
+            ],
+            "crosscheck": {
+              "kind": "existing_character_evidence",
+              "anchors": [
+                {
+                  "paragraph": 23,
+                  "character_ids": [
+                    "banyan-deer",
+                    "pregnant-doe"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
     }
   }
 }

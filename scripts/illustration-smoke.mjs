@@ -11,7 +11,7 @@ const ev=async expression=>{const r=await cmd('Runtime.evaluate',{expression,ret
 async function wait(p){for(let i=0;i<120;i++){try{if(await ev(p))return;}catch(e){if(!/Execution context was destroyed|Cannot find context with specified id|Inspected target navigated|Cannot read properties of null|Cannot access 'document'/.test(e.message))throw e;}await new Promise(r=>setTimeout(r,100));}throw Error('Timeout: '+p);}
 const errors=[];ws.addEventListener('message',e=>{const m=JSON.parse(e.data);if(m.method==='Runtime.exceptionThrown')errors.push(m.params.exceptionDetails.text);});
 await cmd('Runtime.enable');await cmd('Page.enable');const results=[];
-const ids=['ja1','ja3','ja4','ja5','ja6','ja7','ja8','ja9','ja10','ja11','ja13','ja14','ja15','ja16','ja17','ja18','ja19','ja20','ja21','ja22','ja23','ja24','ja25','ja26','ja27','ja316','ja407','ja547'];
+const ids=['ja1','ja3','ja4','ja5','ja6','ja7','ja8','ja9','ja10','ja11','ja12','ja13','ja14','ja15','ja16','ja17','ja18','ja19','ja20','ja21','ja22','ja23','ja24','ja25','ja26','ja27','ja316','ja407','ja547'];
 const selector=(s)=>JSON.stringify(s);
 let navigation=0;
 async function navigateFresh(path,ready){
@@ -69,10 +69,26 @@ try{
  // rail is Sinhala catalogue order, NOT the numeric part of a Pāli ID.
  // JA12 is USJ 016; assert the exact generated crosswalk before selecting it.
  const fallback=stories.stories.find(s=>s.id==='ja12');
- assert.ok(fallback&&!registry.stories[fallback.id]&&fallback.sinhalaNumber===16);
+ assert.ok(fallback&&registry.stories[fallback.id]&&fallback.sinhalaNumber===16);
  const slot=catalogue.rows.find(r=>r.number===fallback.sinhalaNumber);
  assert.equal(slot.story_id,fallback.id);assert.equal(slot.status,'indexed');
+ // Final indexed art means absence can only be tested with an isolated synthetic response.
+ // Preserve the actual catalogue mapping and fresh navigation checks.
+ const fixture=structuredClone(registry);delete fixture.stories[fallback.id];
+ const fixtureBody=Buffer.from(JSON.stringify(fixture),'utf8').toString('base64');
+ const registryUrl=new URL('illustration-index.json',base).href;
+ let intercepted=0,fixtureError=null;
+ const onPaused=event=>{const message=JSON.parse(event.data);if(message.method!=='Fetch.requestPaused')return;
+   const {requestId,request}=message.params;
+   if(request.url!==registryUrl){cmd('Fetch.continueRequest',{requestId}).catch(e=>{fixtureError=e;});return;}
+   intercepted++;cmd('Fetch.fulfillRequest',{requestId,responseCode:200,responseHeaders:[{name:'Content-Type',value:'application/json; charset=utf-8'}],body:fixtureBody}).catch(e=>{fixtureError=e;});
+ };
+ ws.addEventListener('message',onPaused);
+ await cmd('Network.enable');await cmd('Network.setCacheDisabled',{cacheDisabled:true});
+ await cmd('Fetch.enable',{patterns:[{urlPattern:registryUrl,requestStage:'Request'}]});
+ try {
  await navigateFresh('?lang=si&cosmos=2d',"document.querySelector('#rail input[type=range]')&&document.querySelector('.living-book-host')?.dataset.engine==='stpageflip'");
+ assert.equal(await ev("document.querySelector('#featured .artwork-notes')?.dataset.artworkStory"),'ja28','Other real artwork remains available in synthetic missing-JA12 fixture');
  await ev(`(()=>{const r=document.querySelector('#rail input[type=range]');r.value=${selector(String(fallback.sinhalaNumber))};r.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#rail .range button').click();})()`);
  await wait(`document.querySelector('.hero-book-cover')?.dataset.featuredStory===${selector(fallback.id)}&&document.querySelector('.living-book-host')?.dataset.engine==='stpageflip'`);
  assert.equal(await ev("document.querySelector('.hero-book-cover [data-cover-number]').textContent"),'අංක 016');
@@ -80,6 +96,34 @@ try{
  await ev("document.querySelector('[data-hero-full-book]').click()");
  await wait(`location.search.includes('story='+${selector(fallback.id)})&&document.querySelector('#reader .summary-book .physical-book-host')?.dataset.engine==='stpageflip'`);
  assert.ok(await ev("!document.querySelector('#reader .summary-book .artwork-notes,#reader .summary-book figure[data-artwork-story]')&&document.querySelector('#reader .summary-book .decorative-lotus')"));
- assert.equal(results.length,112);for(const id of ids)assert.equal(results.filter(r=>r.id===id).length,4);
- assert.deepEqual(errors,[]);console.log(JSON.stringify({cases:results.length,results,uncoveredStoryRejected:true,fallback:{paliId:fallback.id,sinhalaCatalogue:fallback.sinhalaNumber},errors}));
+  assert.ok(intercepted>0&&!fixtureError,'Synthetic missing-art response was intercepted');
+ } finally {
+  await cmd('Fetch.disable');ws.removeEventListener('message',onPaused);await cmd('Network.setCacheDisabled',{cacheDisabled:false});
+ }
+ // Genuine unindexed catalogue entry (not a synthetic source, and not a Pāli ID).
+ // USJ 550 is title-only. Verify the generated crosswalk and test real rail controls.
+ const queued=catalogue.rows.find(r=>r.number===550);
+ assert.ok(queued&&queued.status==='queued'&&queued.story_id===null&&queued.usj?.sha256&&queued.sinhala_index?.sha256);
+ assert.ok(!stories.stories.some(s=>s.sinhalaNumber===queued.number));
+ const queuedChecks=[];
+ for(const [width,lang] of [[1440,'en'],[390,'si']]){
+  await cmd('Emulation.setDeviceMetricsOverride',{width,height:844,deviceScaleFactor:1,mobile:width===390});
+  await navigateFresh('?lang='+lang+'&cosmos=2d',`document.documentElement.lang===${selector(lang)}&&document.querySelector('#rail input[type=range]')&&document.querySelector('.living-book-host')?.dataset.engine==='stpageflip'`);
+  const before=await ev("document.querySelector('.hero-book-cover').dataset.featuredStory");
+  assert.ok(before&&registry.stories[before]);
+  await ev(`(()=>{const r=document.querySelector('#rail input[type=range]');r.value=${selector(String(queued.number))};r.dispatchEvent(new Event('input',{bubbles:true}));})()`);
+  assert.ok(await ev("document.querySelector('#rail [data-volume=\"550\"]').classList.contains('pending')"));
+  await ev("document.querySelector('#rail .range button').click()");
+  await wait("document.querySelector('#volume').open");
+  const actual=await ev("(()=>{const d=document.querySelector('#volume');return {title:d.querySelector('h2').textContent,text:d.textContent,links:[...d.querySelectorAll('a')].map(a=>a.getAttribute('href')),art:d.querySelectorAll('figure,img,[data-artwork-story],.artwork-notes').length,readerHidden:document.querySelector('#reader').hidden,story:new URL(location.href).searchParams.get('story'),featured:document.querySelector('.hero-book-cover').dataset.featuredStory}})()");
+  assert.ok(actual.title.startsWith(lang==='si'?'අංක 550':'Catalogue 550'));
+  assert.ok(actual.text.includes(lang==='si'?'දැනට නාමාවලියේ මාතෘකාව පමණි.':'Catalogue title only.'));
+  assert.deepEqual(actual.links,[lang==='si'?queued.sinhala_index.url:queued.usj.url]);
+  assert.equal(actual.art,0);assert.equal(actual.readerHidden,true);assert.equal(actual.story,null);assert.equal(actual.featured,before);
+  assert.ok(!actual.links.some(l=>/[?&]story=/.test(l)));
+  await ev("document.querySelector('#volume button').click()");await wait("!document.querySelector('#volume').open");
+  queuedChecks.push({number:queued.number,width,lang,realCatalogue:true,noArt:true,noReader:true});
+ }
+ assert.equal(results.length,116);for(const id of ids)assert.equal(results.filter(r=>r.id===id).length,4);
+ assert.deepEqual(errors,[]);console.log(JSON.stringify({cases:results.length,results,uncoveredStoryRejected:true,syntheticUncoveredStoryRejected:true,queuedChecks,fallback:{paliId:fallback.id,sinhalaCatalogue:fallback.sinhalaNumber},errors}));
 }finally{ws.close();}
