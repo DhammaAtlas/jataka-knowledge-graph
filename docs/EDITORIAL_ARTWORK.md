@@ -28,9 +28,9 @@ remain unchanged.
 | JA20 | Monkey king examines tracks at a lake | 4, 7 |
 | JA28 | Existing illustrated care scene / full reader scenes | Existing pinned scenes |
 
-The sixteen released 960×640 original WebPs for summary stories total
-2,521,404 bytes. The two JA19/JA20 candidate originals add 326,638 bytes
-(eighteen originals total 2,848,042 bytes if approved); the two archival
+The eighteen released 960×640 original WebPs for summary stories total
+2,848,042 bytes, including the latest JA19/JA20 originals (326,638 bytes);
+the two archival
 storybook alternatives (JA1 and JA3) add 22,708 bytes. No artwork is
 reused for another story. The registry carries source URLs, archive
 SHA-256 and exact paragraph SHA-256, asset SHA-256, dimensions and byte
@@ -118,12 +118,11 @@ bilingual native art matrix passed 64 cases plus JA12 Sinhala catalogue
 exact feature/PR/main/Pages CI green; both hosts 65/65 URLs verified.
 No source files, OCR uncertainty flags, queue or reading status changed.
 
-**JA19/JA20 release candidate (not yet live):** 19/30 indexed stories have
-independent source-grounded artwork, 11 remaining gaps. Both candidate
-960×640 editorial WebPs total 326,638 bytes, exact existing paragraph and
-art asset receipts with localized captions. Prior 17 records unchanged.
-Registry 24 entries; 72 responsive native art cases plus genuine JA12
-USJ016 decorative fallback; all eight Scholar Desk cases retained.
-Strict JA14 archive scope unchanged. Exact feature, PR, main, Pages and
-live gates required before publication. No source, OCR flags, graph,
-queue or reading-status edits.
+**Verified v52 JA19/JA20 release:** 19/30 story-specific artwork, 11
+remaining gaps. Both new 960×640 editorial WebPs total 326,638 bytes.
+Prior 17 story records are unchanged. JA19 uses exact paragraph 4;
+JA20 uses paragraphs 4 and 7. The registry audits 24 entries, and the responsive
+bilingual native art matrix passed 72 cases plus JA12 Sinhala catalogue
+016 fallback. All eight Scholar Desk cases and 120 unit tests passed,
+exact feature/PR/main/Pages CI green; both hosts 67/67 URLs verified.
+No source files, OCR uncertainty flags, queue or reading status changed.

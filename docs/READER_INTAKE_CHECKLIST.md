@@ -30,4 +30,4 @@ This counts only actual local story artwork, not a decorative title page, cover,
 
 **Current scope v48:** 11/30 source-grounded illustrations live, 19 gaps. No new full reader or OCR certification; existing four JA28 flags unchanged.
 
-**Current scope v51:** 17/30 source-grounded illustrations live, 13 gaps. No new full reader or OCR certification; existing four JA28 flags unchanged.
+**Current scope v52:** 19/30 source-grounded illustrations live, 11 gaps. No new full reader or OCR certification; existing four JA28 flags unchanged.
