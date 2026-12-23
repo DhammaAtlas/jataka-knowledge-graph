@@ -89,7 +89,7 @@ function select(id,focus=true){
  fullReading=null;
  if(readLocator(id,corpus.stories)===null)return;
  selected=id;character=null;viewMode='book';
- const url=new URL(location.href);url.searchParams.set('story',id);url.searchParams.delete('view');url.hash='reader';history.pushState({},'',url);
+ const url=new URL(location.href);url.searchParams.set('story',id);url.searchParams.delete('view');for(const key of ['desk','deskScene','deskPage','proof'])url.searchParams.delete(key);url.hash='reader';history.pushState({},'',url);
  safeSet('recent',id);draw();
  if(focus)focusReader();
 }
@@ -175,7 +175,7 @@ function drawShelf(all){
  host.append(controls,grid);
 }
 function linkFor(story,caption){
- const u=new URL(location.href);u.searchParams.set('story',story.id);u.searchParams.delete('view');u.hash='reader';
+ const u=new URL(location.href);u.searchParams.set('story',story.id);u.searchParams.delete('view');for(const key of ['desk','deskScene','deskPage','proof'])u.searchParams.delete(key);u.hash='reader';
  const a=E('a',caption,{href:u.href});
  a.onclick=ev=>{if(ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.altKey)return;ev.preventDefault();select(story.id);};
  return a;
@@ -196,7 +196,7 @@ function focusReader(){
 }
 function closeReader(){
  selected=null;character=null;fullReading=null;viewMode='book';
- const url=new URL(location.href);url.searchParams.delete('story');url.searchParams.delete('view');url.hash='library';history.pushState({},'',url);draw();
+ const url=new URL(location.href);url.searchParams.delete('story');url.searchParams.delete('view');for(const key of ['desk','deskScene','deskPage','proof'])url.searchParams.delete(key);url.hash='library';history.pushState({},'',url);draw();
  $('#library').scrollIntoView({block:'start',behavior:'instant'});$('#query').focus({preventScroll:true});
 }
 function reader(){

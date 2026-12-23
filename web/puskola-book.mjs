@@ -1,5 +1,6 @@
 import {physicalBook} from './physical-book.mjs';
 import {makeCorrectionButton} from './proofreading.mjs';
+import {renderScholarDesk} from './scholar-desk.mjs';
 /** Independent source editions; narrative, canonical stanza and editorial reading remain separate. */
 export const bookIndex={ja28:'books/ja28.json'};
 export function sceneIndex(book,value){const n=Number(value);return Number.isInteger(n)&&n>=0&&n<book.scenes.length?n:0;}
@@ -86,8 +87,34 @@ export function renderBook(book,story,{lang,font,get,set,onScene}){
    previous.disabled=meta.index===0;next.disabled=meta.index===meta.count-1;paintMark();paintEvidence(book.scenes[active]);onScene?.(active);
  }});
  nav.append(toc,mark,theme,full,find,results);footer.append(previous,counter,progress,next);root.append(mast,nav,bookView.host,footer,sourcePanel);
+ // Scholar mode exists only for this existing source-complete provisional
+ // volume. The normal physical reader and its original Verify 1 Line modal
+ // remain mounted, preserving exact reading position, page turns and flags.
+ let desk=null;
+ const launch=button(si?'පර්යේෂණ මේසය ↗':'Scholar desk ↗',()=>openDesk(),{class:'scholar-launch','data-scholar-launch':'','aria-expanded':'false','aria-controls':'scholar-desk'});
+ mast.append(launch);
+ function deskURL(state){
+  const url=new URL(location.href);
+  for(const k of ['desk','deskScene','deskPage','proof'])url.searchParams.delete(k);
+  if(state){url.searchParams.set('desk','scholar');url.searchParams.set('deskScene',state.scene);url.searchParams.set('deskPage',state.page);url.searchParams.set('proof',state.line);}
+  history.replaceState({},'',url);
+ }
+ function closeDesk(){
+  desk?.remove();desk=null;root.dataset.scholar='closed';launch.setAttribute('aria-expanded','false');deskURL(null);
+  bookView.relayout();requestAnimationFrame(()=>launch.focus({preventScroll:true}));
+ }
+ function openDesk(initial=null){
+  if(desk)return;
+  const state=initial??{scene:active>=0?book.scenes[active].id:undefined};
+  desk=renderScholarDesk(book,story,{lang,initial:state,onState:deskURL,onClose:closeDesk});
+  if(!desk)return;
+  desk.id='scholar-desk';root.append(desk);root.dataset.scholar='open';launch.setAttribute('aria-expanded','true');
+  if(initial===null)requestAnimationFrame(()=>desk?.querySelector('[data-scholar-close]')?.focus());
+ }
+ const url=new URL(location.href);
+ if(url.searchParams.get('desk')==='scholar')openDesk({scene:url.searchParams.get('deskScene'),page:url.searchParams.get('deskPage'),line:url.searchParams.get('proof')});
  toc.onchange=()=>bookView.goScene(Number(toc.value));
- root.addEventListener('keydown',ev=>{if(ev.defaultPrevented||['INPUT','SELECT','BUTTON','A','TEXTAREA'].includes(ev.target.tagName))return;if(ev.key==='ArrowLeft'||ev.key==='ArrowRight'){ev.preventDefault();bookView.turn(ev.key==='ArrowLeft'?-1:1);}});
+ root.addEventListener('keydown',ev=>{if(root.dataset.scholar==='open'||ev.defaultPrevented||['INPUT','SELECT','BUTTON','A','TEXTAREA'].includes(ev.target.tagName))return;if(ev.key==='ArrowLeft'||ev.key==='ArrowRight'){ev.preventDefault();bookView.turn(ev.key==='ArrowLeft'?-1:1);}});
  find.oninput=()=>{const q=find.value.trim().toLocaleLowerCase();results.replaceChildren();if(!q)return;const matches=book.scenes.map((s,i)=>[s,i]).filter(([s])=>[s.sinhala_draft,s.title.si,s.title.en,...s.english_paragraphs.map(p=>book.source_en.paragraphs[p-1])].some(x=>x.toLocaleLowerCase().includes(q)));if(!matches.length)results.append(e('span',w.no));for(const [s,i]of matches)results.append(button(s.title[lang],()=>{bookView.goScene(i);find.value='';results.replaceChildren();}));};
  root.dispose=bookView.dispose;root.relayout=bookView.relayout;requestAnimationFrame(bookView.mount);return root;
 }

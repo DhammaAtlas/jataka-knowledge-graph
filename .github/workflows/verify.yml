@@ -42,3 +42,4 @@ jobs:
           node scripts/hero-smoke.mjs
           node scripts/library-universe-smoke.mjs
           node scripts/illustration-smoke.mjs
+          node scripts/scholar-desk-smoke.mjs
