@@ -35,41 +35,41 @@
   },
   "ui_release": {
     "status": "verified_main_and_both_hosts",
-    "scope": "JA15 and JA16 independent original source-grounded editorial illustrations, preserve Scholar Desk",
-    "commit": "cb7ba9837e7127b42fccf759b35fb49e4794d80a",
-    "tree": "f2874ae8b25db35362fc9e989bece286cc749253",
-    "pr": 22,
-    "feature_ci": 51342471571,
-    "pr_ci": 51342508873,
-    "main_ci": 51343273452,
-    "pages_ci": 51343273456,
-    "tests_passed": 118,
+    "scope": "JA17 and JA18 independent original source-grounded editorial illustrations, preserve Scholar Desk",
+    "commit": "5c7699c45cabac700ceab50881179d50920da523",
+    "tree": "95389803890289b63ecc3424c3daa9938105580b",
+    "pr": 23,
+    "feature_ci": 51349905225,
+    "pr_ci": 51349932009,
+    "main_ci": 51353714286,
+    "pages_ci": 51353714292,
+    "tests_passed": 119,
     "native_suites_passed": 7,
-    "native_artwork_cases": 56,
+    "native_artwork_cases": 64,
     "illustrated_new_stories": [
-      "ja15",
-      "ja16"
+      "ja17",
+      "ja18"
     ],
-    "artwork_registry_entries": 20,
+    "artwork_registry_entries": 22,
     "new_art_released": 2,
     "new_archival_alternatives_released": 0,
-    "new_art_bytes": 340728,
-    "pages_verified_urls": 63,
-    "pages_exact_urls": 63,
-    "site_version": 50,
-    "site_version_id": "appgprj_6b28e49e6fec8191976c976419363f86~appgver_ba4b45f44ee48191bbc0d90f2914675e",
-    "site_source": "8f5abbfd49d2a0bc0ac520035f80b0565cc93365",
-    "site_deployment": "appgdep_6b2bd0af73fc8191b1173b3834ba7923",
-    "deployed_at": "2026-12-23T13:46:35.897457+00:00",
-    "site_verified_urls": 63,
-    "site_exact_urls": 61,
+    "new_art_bytes": 307742,
+    "pages_verified_urls": 65,
+    "pages_exact_urls": 65,
+    "site_version": 51,
+    "site_version_id": "appgprj_6b28e49e6fec8191976c976419363f86~appgver_31dd701785cc819192809a55a4c27a7f",
+    "site_source": "712385b65346a0c1434d128b188a08e9847a9a45",
+    "site_deployment": "appgdep_6b2bd90011708191abfefd35e3212470",
+    "deployed_at": "2026-12-23T14:22:03.967678+00:00",
+    "site_verified_urls": 65,
+    "site_exact_urls": 63,
     "site_html_hosting_script_normalizations": 2,
-    "site_archive_sha256": "918025f0b38516e08203356dcd1227ca62df4b8cb0b9f7fc9a9b65c2ab18131d",
-    "site_archive_storage_sha256": "70352699fd114d8f2f6e664839c2348052aaea27d02f7ea272e3773548a8be78",
-    "static_asset_manifest_sha256": "050e0a68738a43ad4a009e84265ad9724408d80a30da203f9d66fdeb28942d65",
-    "live_route_report_sha256": "bdb0bcd3e149c815a4301148db256a37c39acaf503f7943ff986991728205823",
+    "site_archive_sha256": "0f944398a12c85ddc60b5ddb2270852fb5d39108888e0ef7bf32737161eb012e",
+    "site_archive_storage_sha256": "4e600b88ebcd0b5391bc32b0619d927662fe8901a00cc29cf87093be5006ce05",
+    "static_asset_manifest_sha256": "a005b569b8624650613668309d11f232b8572276338feff1760f542b5081600c",
+    "live_route_report_sha256": "ef62fcdc376233978b0cd760b1c358bd0a455c177a582c938d25031402e6124e",
     "verification_report_sha256": "af2babb1fb8aaf43136959f8dfd0d661d72261286d2959b8a7309dfed47a79d0",
-    "illustration_index_sha256": "d1ae260bc3c898ee3ff11313d04a357de9a397656bb37998140f90bb1f03f3af",
+    "illustration_index_sha256": "bc7fb1c92c70f1db09553771f90aee6f86e6807923f5a0067025d4943ce73db2",
     "source_data_changed": false,
     "ocr_uncertainty_changed": false,
     "indexed": 30,
@@ -77,16 +77,16 @@
     "provisional_full_readers": 1,
     "fully_certified_full_books": 0,
     "summary_only": 29,
-    "live_story_artwork": 15,
-    "remaining_story_art_gaps": 15,
+    "live_story_artwork": 17,
+    "remaining_story_art_gaps": 13,
     "live_browser": {
       "stories": [
-        "ja15",
-        "ja16"
+        "ja17",
+        "ja18"
       ],
       "sinhala_catalogue": [
-        19,
-        20
+        12,
+        21
       ],
       "locale": "si",
       "viewport": [
@@ -101,22 +101,22 @@
         640
       ],
       "source_urls": [
-        "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja15.html",
-        "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja16.html"
+        "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja17.html",
+        "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja18.html"
       ],
-      "summary": "Actual SI reader at 1363×936: JA15 USJ019 page 2/4 showed the distinct, loaded 960×640 mother asks teacher illustration, exact archive ¶4 in art details, and same JA15 source link; adjacent JA16 USJ020 page 2/4 showed distinct return-to-mother art and exact archive ¶11,15. Both summary-only, explicitly editorial AI art, not historical evidence; no horizontal overflow."
+      "summary": "Actual Sinhala managed browser 1363×936: canonical JA17 USJ012 page 2/4 had visible loaded 960×640 hermit reconciling lion and tiger art; art details exact commentary ¶5,7 and JA17 archive URL. Direct JA18 selection from visible catalogue (not numerically adjacent) opened USJ021 page 2/4, distinct loaded 960×640 goat and students at river illustration, exact ¶4 archive link, no graphic harm. Both real page turns, modern story summary and labelled AI editorial artwork, not historical evidence; no horizontal overflow."
     },
-    "native_checks": "56 actual artwork cases (14 summary stories × 1440/390 × EN/SI), exact same-story asset and receipt, true uncovered JA12 USJ016 negative fallback, all prior baseline suites and 8 Scholar cases unchanged.",
+    "native_checks": "64 actual artwork cases (16 summary stories × 1440/390 × EN/SI), exact same-story asset and receipt, true uncovered JA12 USJ016 negative fallback, all prior baseline suites and 8 Scholar cases unchanged.",
     "native_scholar_cases": 8,
-    "feature_job": 158616976057,
-    "pr_job": 158617099101,
-    "main_job": 158619743379,
-    "pages_job": 158619744471,
-    "site_font_mime_note": "Four WOFF2 files served application/octet-stream; all font bytes exact; Pages WOFF2 MIME font/woff2.",
-    "site_archive_bytes": 5023394,
-    "site_archive_storage_bytes": 6563840,
-    "static_asset_files": 62,
-    "static_asset_bytes": 6510615,
+    "feature_job": 158642579427,
+    "pr_job": 158642675100,
+    "main_job": 158655663534,
+    "pages_job": 158655664021,
+    "site_font_mime_note": "Both hosts delivered byte-exact fonts; 4 Site WOFF2 MIME values: application/octet-stream; Pages: font/woff2.",
+    "site_archive_bytes": 5331544,
+    "site_archive_storage_bytes": 6881280,
+    "static_asset_files": 64,
+    "static_asset_bytes": 6829817,
     "previous_v49_native_scholar_minimum_contrast": {
       "dark": 8.138057652610945,
       "light": 7.693375143589208
@@ -1132,32 +1132,32 @@
   },
   "artwork_readiness": {
     "indexed_stories": 30,
-    "story_specific_artwork_stories": 15,
+    "story_specific_artwork_stories": 17,
     "unique_existing_scene_art": 4,
     "existing_ja28_scenes": 6,
-    "summary_only_without_story_art": 15,
-    "new_assets_released": 16,
+    "summary_only_without_story_art": 13,
+    "new_assets_released": 18,
     "prepared_scene_sources": [
       "ja1",
       "ja3"
     ],
     "illustration_is_not_source_evidence": true,
     "optional_archival_plate_preparations_private": 0,
-    "new_scene_images_released": 14,
+    "new_scene_images_released": 16,
     "separate_registry_candidate": {
       "published": false,
       "story_specific_artwork_stories_if_approved": 29,
       "next_original_art_batch": [
-        "ja17",
-        "ja18"
+        "ja19",
+        "ja20"
       ],
       "ja12_requires_separate_character_receipt_release": true,
       "integration_required": true,
       "private_conditional_artwork_stories_if_ja12_receipts_approved": 30,
       "unconditional_private_candidate_stories": 29,
-      "live_story_specific_artwork_stories": 15
+      "live_story_specific_artwork_stories": 17
     },
-    "live_art_registry_entries": 20,
+    "live_art_registry_entries": 22,
     "archival_alternatives_released": 2
   },
   "private_source_qa_candidates": {
@@ -1892,6 +1892,95 @@
     "site_archive_storage_bytes": 6563840,
     "static_asset_files": 62,
     "static_asset_bytes": 6510615,
+    "previous_v49_native_scholar_minimum_contrast": {
+      "dark": 8.138057652610945,
+      "light": 7.693375143589208
+    }
+  },
+  "editorial_artwork_ja17_ja18_release": {
+    "status": "verified_main_and_both_hosts",
+    "scope": "JA17 and JA18 independent original source-grounded editorial illustrations, preserve Scholar Desk",
+    "commit": "5c7699c45cabac700ceab50881179d50920da523",
+    "tree": "95389803890289b63ecc3424c3daa9938105580b",
+    "pr": 23,
+    "feature_ci": 51349905225,
+    "pr_ci": 51349932009,
+    "main_ci": 51353714286,
+    "pages_ci": 51353714292,
+    "tests_passed": 119,
+    "native_suites_passed": 7,
+    "native_artwork_cases": 64,
+    "illustrated_new_stories": [
+      "ja17",
+      "ja18"
+    ],
+    "artwork_registry_entries": 22,
+    "new_art_released": 2,
+    "new_archival_alternatives_released": 0,
+    "new_art_bytes": 307742,
+    "pages_verified_urls": 65,
+    "pages_exact_urls": 65,
+    "site_version": 51,
+    "site_version_id": "appgprj_6b28e49e6fec8191976c976419363f86~appgver_31dd701785cc819192809a55a4c27a7f",
+    "site_source": "712385b65346a0c1434d128b188a08e9847a9a45",
+    "site_deployment": "appgdep_6b2bd90011708191abfefd35e3212470",
+    "deployed_at": "2026-12-23T14:22:03.967678+00:00",
+    "site_verified_urls": 65,
+    "site_exact_urls": 63,
+    "site_html_hosting_script_normalizations": 2,
+    "site_archive_sha256": "0f944398a12c85ddc60b5ddb2270852fb5d39108888e0ef7bf32737161eb012e",
+    "site_archive_storage_sha256": "4e600b88ebcd0b5391bc32b0619d927662fe8901a00cc29cf87093be5006ce05",
+    "static_asset_manifest_sha256": "a005b569b8624650613668309d11f232b8572276338feff1760f542b5081600c",
+    "live_route_report_sha256": "ef62fcdc376233978b0cd760b1c358bd0a455c177a582c938d25031402e6124e",
+    "verification_report_sha256": "af2babb1fb8aaf43136959f8dfd0d661d72261286d2959b8a7309dfed47a79d0",
+    "illustration_index_sha256": "bc7fb1c92c70f1db09553771f90aee6f86e6807923f5a0067025d4943ce73db2",
+    "source_data_changed": false,
+    "ocr_uncertainty_changed": false,
+    "indexed": 30,
+    "queued": 520,
+    "provisional_full_readers": 1,
+    "fully_certified_full_books": 0,
+    "summary_only": 29,
+    "live_story_artwork": 17,
+    "remaining_story_art_gaps": 13,
+    "live_browser": {
+      "stories": [
+        "ja17",
+        "ja18"
+      ],
+      "sinhala_catalogue": [
+        12,
+        21
+      ],
+      "locale": "si",
+      "viewport": [
+        1363,
+        936
+      ],
+      "visible": true,
+      "summary_only": true,
+      "overflow": false,
+      "dimensions": [
+        960,
+        640
+      ],
+      "source_urls": [
+        "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja17.html",
+        "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja18.html"
+      ],
+      "summary": "Actual Sinhala managed browser 1363×936: canonical JA17 USJ012 page 2/4 had visible loaded 960×640 hermit reconciling lion and tiger art; art details exact commentary ¶5,7 and JA17 archive URL. Direct JA18 selection from visible catalogue (not numerically adjacent) opened USJ021 page 2/4, distinct loaded 960×640 goat and students at river illustration, exact ¶4 archive link, no graphic harm. Both real page turns, modern story summary and labelled AI editorial artwork, not historical evidence; no horizontal overflow."
+    },
+    "native_checks": "64 actual artwork cases (16 summary stories × 1440/390 × EN/SI), exact same-story asset and receipt, true uncovered JA12 USJ016 negative fallback, all prior baseline suites and 8 Scholar cases unchanged.",
+    "native_scholar_cases": 8,
+    "feature_job": 158642579427,
+    "pr_job": 158642675100,
+    "main_job": 158655663534,
+    "pages_job": 158655664021,
+    "site_font_mime_note": "Both hosts delivered byte-exact fonts; 4 Site WOFF2 MIME values: application/octet-stream; Pages: font/woff2.",
+    "site_archive_bytes": 5331544,
+    "site_archive_storage_bytes": 6881280,
+    "static_asset_files": 64,
+    "static_asset_bytes": 6829817,
     "previous_v49_native_scholar_minimum_contrast": {
       "dark": 8.138057652610945,
       "light": 7.693375143589208
