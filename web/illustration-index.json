@@ -2360,6 +2360,153 @@
           }
         }
       }
+    },
+    "ja407": {
+      "cover": "mural",
+      "entries": {
+        "mural": {
+          "kind": "ai_editorial_illustration",
+          "path": "illustrations/ja407/ja407-king-cares-for-monkey-mural.webp",
+          "asset": {
+            "sha256": "41ff4f895330581176193293ef94e8640a89e582f60c46c23c7fabaa90167807",
+            "bytes": 148774,
+            "width": 960,
+            "height": 640
+          },
+          "title": {
+            "si": "වඳුරු නායකයාට රජුගේ සැලකිල්ල",
+            "en": "The king cares for the monkey leader"
+          },
+          "alt": {
+            "si": "ගං ඉවුරක ඇඳක් මත කහ පැහැති රෙද්දක් පිට මත තබා සිටින වඳුරු නායකයා අසල රජු පහත් අසුනක හිඳ කතා කරයි.",
+            "en": "By a river, a resting monkey has a yellow cloth over his back while the king sits on a low seat and speaks with him."
+          },
+          "caption": {
+            "si": "වඳුරු නායකයා තම රැළ ආරක්ෂා කළ බව දුටු රජු ඔහුට සැලකිලි දක්වා ඇඳක් මත තබා පහත් අසුනක හිඳ ඔහුට කතා කරයි.",
+            "en": "Having seen the monkey leader protect his troop, the king cares for him, has him laid on a bed and sits nearby on a low seat to speak."
+          },
+          "label": {
+            "en": "AI illustration · not historical evidence",
+            "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+            "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+          },
+          "disclaimer": {
+            "en": "Modern editorial illustration of the commentary narrative; not an ancient image, historical evidence, or a facsimile of the Sinhala text. Visual details are artistic interpretation. Only the calm moment of care is depicted; the preceding injury and danger are not shown.",
+            "si": "අටුවා කතාව පදනම් කරගත් නූතන චිත්‍රයකි. පුරාණ සිතුවමක්, ඓතිහාසික සාක්ෂියක් හෝ සිංහල පාඨයේ ඡායා පිටපතක් නොවේ. රූපමය විස්තර කලාත්මක අර්ථකථනයකි. මෙහි දැක්වෙන්නේ සැලකිල්ල දක්වන සන්සුන් අවස්ථාව පමණි. පෙර සිදුවූ අනතුර නිරූපණය නොවේ."
+          },
+          "attribution": {
+            "origin": "Built-in OpenAI ImageGen, original editorial art, generated 2026-12-23 UTC; no source image copied",
+            "baseline_commit": "dc2fde50d63c62475b725e45b9e67353083a6065",
+            "generated_png": {
+              "sha256": "3e632e6955919056a837a0b7cf874f9192c7ee830a6dc6470ce11470d8a38344",
+              "bytes": 3771846,
+              "width": 1536,
+              "height": 1024
+            },
+            "optimization": "Pillow RGB, Lanczos 960x640, WebP quality 75 / method 6",
+            "prompt": "Use case: illustration-story. Original Jātaka Cosmos family-friendly art for canonical JA407 Mahākapijātaka (Sinhala catalogue 396), exact Francis and Neil 1897 archived paragraph 2: after witnessing the monkey leader protect his troop, the human king takes care of him, has a yellow robe put on his back, gives him a bed, sits on a low seat beside him and speaks. Depict ONLY this quiet compassionate conversation. A single peacefully resting natural monkey on a simple low cushioned bed beside a riverbank, with a small warm yellow cloth draped over its back as explicitly described; entirely natural monkey anatomy, no human limbs or symbolic religious identity. A respectfully seated human king on a low simple stool near the monkey, leaning slightly forward, listening and speaking calmly. No other animals, guards, bows, weapons, rope, bridge reenactment, wounds, injury, illness signs, distress, pain or death. A shaded leafy riverbank and a quiet large tree, no actual location claim. Original Sri Lankan Kandyan temple mural-inspired hand-painted style, flattened perspective, fine ochre outline, antique terracotta, soft jade and ivory mineral pigments, elegant liyawela floral border. Landscape 3:2 clear at 960px, no lettering, watermark, copied fresco or claim of historical evidence. Modern nonhistorical editorial interpretation of traditional commentary."
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja407.html",
+            "source_sha256": "696761f0c458f5009119e5d76e9dc9f53d8543e61109dca8160dd57842b7de4c",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 2,
+                "sha256": "cf77cb29edb026cc73dae83e178ebf3e17348d8984401da179bbff7be5e596f1"
+              }
+            ],
+            "crosscheck": {
+              "kind": "existing_character_evidence",
+              "anchors": [
+                {
+                  "paragraph": 2,
+                  "character_ids": [
+                    "monkey-king",
+                    "human-king"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "ja547": {
+      "cover": "mural",
+      "entries": {
+        "mural": {
+          "kind": "ai_editorial_illustration",
+          "path": "illustrations/ja547/ja547-compassionate-shortened-journey-mural.webp",
+          "asset": {
+            "sha256": "b667d46caeed4d647138242d8a05cfffcf8e95a1817270ee9b3c2f74b7a0e53d",
+            "bytes": 150394,
+            "width": 960,
+            "height": 640
+          },
+          "title": {
+            "si": "කරුණාවෙන් කෙටි වූ ගමන",
+            "en": "The journey shortened through compassion"
+          },
+          "alt": {
+            "si": "සංකේතාත්මක සිතුවමක මනුෂ්‍ය ස්වරූපයෙන් නිරූපිත යක්ෂයෝ වන මඟක් අසල සිටිති. ඈතින් ජනාවාසයක් පෙනේ.",
+            "en": "In a symbolic picture, humanlike representations of yakkhas stand beside a woodland path leading toward a distant settlement."
+          },
+          "caption": {
+            "si": "අටුවාවේ 302 වැනි ඡේදයේ ගාථාව අනුව යක්ෂයෝ දරුවන්ට අනුකම්පා කොට ගමන කෙටි කළහ. එම කරුණාව මෙහි සංකේතාත්මකව දැක්වේ.",
+            "en": "In the traditional verse at commentary paragraph 302, the yakkhas shorten the journey out of compassion for the children. This illustration represents that kindness symbolically."
+          },
+          "label": {
+            "en": "AI illustration · not historical evidence",
+            "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+            "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+          },
+          "disclaimer": {
+            "en": "Modern editorial illustration of the commentary narrative; not an ancient image, historical evidence, or a facsimile of the Sinhala text. Visual details are artistic interpretation. This is a symbolic representation of the verse, not a map or reconstruction of a historical route. The forms of the yakkhas, path and settlement are artistic interpretation. No members of the family or later episodes are depicted.",
+            "si": "අටුවා කතාව පදනම් කරගත් නූතන චිත්‍රයකි. පුරාණ සිතුවමක්, ඓතිහාසික සාක්ෂියක් හෝ සිංහල පාඨයේ ඡායා පිටපතක් නොවේ. රූපමය විස්තර කලාත්මක අර්ථකථනයකි. මෙය ගාථාවේ අදහස සංකේතවත් කරන චිත්‍රයකි. යක්ෂයන්ගේ ස්වරූපය, මඟ සහ ජනාවාසය කලාත්මක නිරූපණය මිස ඓතිහාසික සිතියමක් නොවේ. පවුලේ සාමාජිකයන් හෝ පසුව සිදුවන දේ නිරූපණය නොවේ."
+          },
+          "attribution": {
+            "origin": "Built-in OpenAI ImageGen, original editorial art, generated 2026-12-23 UTC; no source image copied",
+            "baseline_commit": "dc2fde50d63c62475b725e45b9e67353083a6065",
+            "generated_png": {
+              "sha256": "a5b81fbaf7363ea3ad509ff7acb9dc37625bbad1d21bc0abff674705b770830f",
+              "bytes": 3792087,
+              "width": 1536,
+              "height": 1024
+            },
+            "optimization": "Pillow RGB, Lanczos 960x640, WebP quality 75 / method 6",
+            "prompt": "Use case: illustration-story. Original Jātaka Cosmos illustration for canonical JA547 Vessantarajātaka (Sinhala catalogue 541), confined to the exact peaceful verse in Cowell and Rouse 1907 archived paragraph 302, corresponding to the selected Pāli stanza ja547:224.1–224.4: yakkhas compassionately shorten the family's journey to Ceta that day. Create a symbolic, nonliteral editorial illustration of the benevolent supernatural helpers and the shortened woodland journey, not a reconstruction of any historic route or specific human action. Show two gentle stylized humanlike traditional forest spirits in simple attire, standing quietly beside a winding golden woodland path with a small peaceful settlement far in the distance under a warm late-afternoon sky. The visual treatment is consciously symbolic: the short luminous path means assistance and compassion. No family, children, prince, queen, Jujaka, child removal, restraints, frightening creatures, harm, fire, injury or suffering, battle or sacrifice. No exact supernatural appearance or human identity claimed. No maps, arrows, or geography labels. Original Sri Lankan Kandyan temple mural-inspired flattened composition, fine ochre linework, antique terracotta, muted jade, warm ivory mineral pigments, decorative liyawela frame. Landscape 3:2 readable at 960px; no text or watermark, not a copy of an ancient fresco. Modern artistic interpretation of one verse, not historical evidence."
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja547.html",
+            "source_sha256": "240eba384c1b750da76d46db3fe90f09d0cc4fb4b049306e2bf26a5380281f31",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 302,
+                "sha256": "c9050c23692ef74530bfb7c1a2c7f2faf1a2ebe03726b07f1ea9987ebd316ad6"
+              }
+            ],
+            "crosscheck": {
+              "kind": "existing_character_evidence",
+              "anchors": [
+                {
+                  "paragraph": 302,
+                  "character_ids": [
+                    "yakkhas"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
     }
   }
 }
