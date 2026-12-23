@@ -175,7 +175,8 @@ async function auditNativeHeroCover(width){
  await command('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'no-preference'}]});
  await wait("document.querySelector('.living-book-host[data-engine=stpageflip]')?.dataset.page==='0'");
  await evalJS("document.querySelector('.living-book-host').scrollIntoView({block:'center',behavior:'instant'})");
- const corner=await evalJS("(()=>{const c=document.querySelector('.hero-book-cover .living-corner'),r=c.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2;return {x,y,width:c.closest('.hero-book-cover').getBoundingClientRect().width,hit:document.elementFromPoint(x,y)===c};})()");
+ await wait("document.querySelector('.living-corner-control:not([hidden])')?.getBoundingClientRect().width>=20");
+ const corner=await evalJS("(()=>{const c=document.querySelector('.living-corner-control'),r=c.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2;return {x,y,width:document.querySelector('.hero-book-cover').getBoundingClientRect().width,hit:document.elementFromPoint(x,y)===c};})()");
  assert.ok(corner.hit,JSON.stringify(corner));
  const left=Math.max(2,corner.x-corner.width*1.15);
  if(width===390){
@@ -188,7 +189,11 @@ async function auditNativeHeroCover(width){
   for(let i=1;i<=8;i++){await command('Input.dispatchMouseEvent',{type:'mouseMoved',x:corner.x+(left-corner.x)*i/8,y:corner.y-20*i/8,buttons:1,button:'left'});await new Promise(r=>setTimeout(r,30));}
   await command('Input.dispatchMouseEvent',{type:'mouseReleased',x:left,y:corner.y-20,button:'left',clickCount:1});
  }
+ await wait("document.querySelector('.living-book-host').dataset.cornerGesture==='accepted'");
  await wait("Number(document.querySelector('.living-book-host').dataset.page)>0");
+ const turnMode=await evalJS("document.querySelector('.living-book-host').dataset.cornerTurn");
+ assert.ok(['animated','engine-fallback'].includes(turnMode),'Expected real StPageFlip turn, got '+turnMode);
+ console.log('Native cover gesture '+width+'px: '+turnMode);
  assert.ok(await evalJS("!location.search.includes('story=')&&document.querySelector('#reader').hidden"));
  await command('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});
  await wait("document.querySelector('.living-book-host[data-engine=static]')");
