@@ -2204,6 +2204,162 @@
           }
         }
       }
+    },
+    "ja27": {
+      "cover": "mural",
+      "entries": {
+        "mural": {
+          "kind": "ai_editorial_illustration",
+          "path": "illustrations/ja27/ja27-friends-reunited-mural.webp",
+          "asset": {
+            "sha256": "7862fbba7534247c9e08693708d1b153743b3bd4936038fe930f090ee4b91d52",
+            "bytes": 160744,
+            "width": 960,
+            "height": 640
+          },
+          "title": {
+            "si": "මිතුරන් දෙදෙනා යළි හමුවීම",
+            "en": "The two friends are reunited"
+          },
+          "alt": {
+            "si": "ඇත්හලේ සන්සුන්ව සිටින ඇතා තම කුඩා සුනඛ මිතුරා බිම තැබූ ආහාර භාජනයකින් කන අයුරු බලා සිටී.",
+            "en": "A calm elephant in an open stall watches his small dog friend eating from a dish on the ground."
+          },
+          "caption": {
+            "si": "බල්ලා යළි ඇතා වෙත පැමිණි පසු ඇතා තම මිතුරා පළමුව ආහාර ගන්නා අයුරු බලා සිට පසුව තම ආහාරය ද ගනී.",
+            "en": "After the dog returns, the elephant watches his friend eat first and then takes his own food."
+          },
+          "label": {
+            "en": "AI illustration · not historical evidence",
+            "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+            "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+          },
+          "disclaimer": {
+            "en": "Modern editorial illustration of the commentary narrative; not an ancient image, historical evidence, or a facsimile of the Sinhala text. Visual details are artistic interpretation. The safe shared feeding moment is depicted, not the earlier separation or the dog being lifted.",
+            "si": "අටුවා කතාව පදනම් කරගත් නූතන චිත්‍රයකි. පුරාණ සිතුවමක්, ඓතිහාසික සාක්ෂියක් හෝ සිංහල පාඨයේ ඡායා පිටපතක් නොවේ. රූපමය විස්තර කලාත්මක අර්ථකථනයකි. මිතුරන් යළි ආහාර ගන්නා අවස්ථාව පමණක් නිරූපණය වේ."
+          },
+          "attribution": {
+            "origin": "Built-in OpenAI ImageGen, original editorial art, generated 2026-12-23 UTC; no source image copied",
+            "baseline_commit": "dc2fde50d63c62475b725e45b9e67353083a6065",
+            "generated_png": {
+              "sha256": "b7a7952c6bcf69891bb97c29520589d8d5d7bbb81050eefef04b840152c857ce",
+              "bytes": 3886256,
+              "width": 1536,
+              "height": 1024
+            },
+            "optimization": "Pillow RGB, Lanczos 960x640, WebP quality 75 / method 6",
+            "prompt": "Use case: illustration-story. Original family-friendly Jātaka Cosmos narrative illustration for canonical JA27 Abhiṇhajātaka (Sinhala catalogue 027), exact Chalmers 1895 commentary paragraphs 5 and 8: royal elephant and dog are close companions; after the dog's return the elephant safely sets him on ground, watches him eat first and then eats his own food. Depict ONLY the calm reunion after the dog has been set on the ground: one large gentle Asian elephant stands relaxed in a spacious open-sided elephant shelter with wooden posts and greenery, watching his small dog friend on the ground eating a little rice from a low dish, the elephant has its trunk relaxed near its own food. Natural animal anatomy entirely: dog four paws, elephant four feet and gentle trunk, no human animal hands, no human clothing, no ropes/chains, restraint, lifting, stunts, grief, pain or injury. The emotional focus is friendship and peaceful return. Original Sri Lankan Kandyan temple mural-inspired hand-painted style, warm ochre contours, antique terracotta, soft jade, ivory mineral pigments, elegant floral liyawela border. Landscape 3:2 and legible at 960 px, no text or watermark, no copied ancient fresco or historical location or species claim. Modern editorial illustration of traditional commentary."
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja27.html",
+            "source_sha256": "8f3e3029ee1e4cb3b86c3318f7b8493ad6512e2c528254f619cd7282345265ac",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 5,
+                "sha256": "1a3a332bd92e4c14f5fb5804354811298546763ec82e67a4ddc6c7c60881a499"
+              },
+              {
+                "ordinal": 8,
+                "sha256": "7180cbe8c415ec9b07ce29410c4f9ac1abfd23107e242822226e2c3d0bc25022"
+              }
+            ],
+            "crosscheck": {
+              "kind": "existing_character_evidence",
+              "anchors": [
+                {
+                  "paragraph": 5,
+                  "character_ids": [
+                    "elephant-ja27"
+                  ]
+                },
+                {
+                  "paragraph": 8,
+                  "character_ids": [
+                    "dog-ja27"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "ja316": {
+      "cover": "mural",
+      "entries": {
+        "mural": {
+          "kind": "ai_editorial_illustration",
+          "path": "illustrations/ja316/ja316-hare-observes-moon-mural.webp",
+          "asset": {
+            "sha256": "38a98c54dc5c2701e64f4f6b952a8c4de583c805998773491c3913a664722a28",
+            "bytes": 146806,
+            "width": 960,
+            "height": 640
+          },
+          "title": {
+            "si": "සඳ දෙස බලන නුවණැති හාවා",
+            "en": "The wise hare observes the moon"
+          },
+          "alt": {
+            "si": "රාත්‍රියේ වනයේ සිටින හාවෙක් සන්සුන්ව අහසේ සඳ දෙස බලා සිටී.",
+            "en": "A solitary hare in a night-time forest calmly looks up at the moon."
+          },
+          "caption": {
+            "si": "සඳ දෙස බැලූ නුවණැති හාවා පසුදින පොහොය දිනයක් බව දැන ගනී.",
+            "en": "Looking at the moon, the wise hare recognizes that the following day will be an observance day."
+          },
+          "label": {
+            "en": "AI illustration · not historical evidence",
+            "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+            "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+          },
+          "disclaimer": {
+            "en": "Modern editorial illustration of the commentary narrative; not an ancient image, historical evidence, or a facsimile of the Sinhala text. Visual details are artistic interpretation. Only the hare’s observation of the moon in paragraph 3 is depicted, not the gathering of the four friends or a later episode.",
+            "si": "අටුවා කතාව පදනම් කරගත් නූතන චිත්‍රයකි. පුරාණ සිතුවමක්, ඓතිහාසික සාක්ෂියක් හෝ සිංහල පාඨයේ ඡායා පිටපතක් නොවේ. රූපමය විස්තර කලාත්මක අර්ථකථනයකි. මෙහි නිරූපිත වන්නේ තුන්වැනි ඡේදයේ හාවා සඳ දෙස බලන අවස්ථාව පමණි. යහළුවන් හතරදෙනාගේ හමුවීම හෝ පසු සිදුවීම් නොවේ."
+          },
+          "attribution": {
+            "origin": "Built-in OpenAI ImageGen, original editorial art, generated 2026-12-23 UTC; no source image copied",
+            "baseline_commit": "dc2fde50d63c62475b725e45b9e67353083a6065",
+            "generated_png": {
+              "sha256": "75aeceab289f5fa855675dfc7427c565cb779481cfeb7a7a014be220394a95ab",
+              "bytes": 3686710,
+              "width": 1536,
+              "height": 1024
+            },
+            "optimization": "Pillow RGB, Lanczos 960x640, WebP quality 75 / method 6",
+            "prompt": "Use case: illustration-story. Original Jātaka Cosmos illustration for canonical JA316 Sasapaṇḍitajātaka (Sinhala catalogue 308), source-pinned Francis and Neil 1897 archived paragraph 3, exact hare observation: the wise hare looks at the sky and moon and recognises that the next day will be a holy day. Depict ONLY that peaceful moment, one solitary natural golden-brown hare on grassy forest floor looking up toward a luminous plain moon above the trees. Hare with natural four-legged animal anatomy, long ears, face in profile looking upward; no human limbs, clothing, or other animals or humans, and no hare motif inside the moon. No fires, burning coals, flames, sacrifice, self-harm, injury, fear, supernatural events, or other narrative moments. Quiet night woodland, soft moonlight, deep indigo sky, leafy jade-green forest, warm ochre, terracotta, ivory mineral pigments, original Sri Lankan Kandyan temple mural-inspired flat graceful composition, hand-painted layered craft, fine contours and decorative liyawela floral border. Landscape 3:2 readable at960px, no text/watermark, no claim of historical location or copied ancient fresco. Modern nonhistorical editorial interpretation of the traditional commentary."
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja316.html",
+            "source_sha256": "4f720f050afb25b32749670164c994b06e4aa189451f352a32ef9174285c4c54",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 3,
+                "sha256": "01903c6a2d58986962ef7cedf0b05f5c9178fea8df425ec0f41534830a77ae32"
+              }
+            ],
+            "crosscheck": {
+              "kind": "existing_character_evidence",
+              "anchors": [
+                {
+                  "paragraph": 3,
+                  "character_ids": [
+                    "hare"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
     }
   }
 }

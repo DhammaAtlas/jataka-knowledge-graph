@@ -32,11 +32,13 @@ remain unchanged.
 | JA24 | Charioteer harnesses two horse brothers | 3 |
 | JA25 | Horse is led to another ford | 17, 18 |
 | JA26 | Gentle company for the elephant | 5, 8 |
+| JA27 | Elephant waits for reunited dog friend to eat first | 5, 8 |
 | JA28 | Existing illustrated care scene / full reader scenes | Existing pinned scenes |
+| JA316 | Hare observes the moon and recognizes the approaching observance day | 3 |
 
 The twenty-four released 960×640 original WebPs for summary stories total
-3,865,814 bytes, including the latest JA25/JA26 originals (351,198 bytes);
-the two archival
+3,865,814 bytes. The two JA27/JA316 candidate originals add 307,550 bytes
+(twenty-six originals total 4,173,364 bytes if approved); the two archival
 storybook alternatives (JA1 and JA3) add 22,708 bytes. No artwork is
 reused for another story. The registry carries source URLs, archive
 SHA-256 and exact paragraph SHA-256, asset SHA-256, dimensions and byte
@@ -159,3 +161,13 @@ bilingual native art matrix passed 96 cases plus JA12 Sinhala catalogue
 016 fallback. All eight Scholar Desk cases and 123 unit tests passed,
 exact feature/PR/main/Pages CI green; both hosts 73/73 URLs verified.
 No source files, OCR uncertainty flags, queue or reading status changed.
+
+**JA27/JA316 release candidate (not yet live):** 27/30 indexed stories have
+independent source-grounded artwork, three remaining gaps. Both candidate
+960×640 editorial WebPs total 307,550 bytes, exact existing paragraph and
+art asset receipts with localized captions. Prior 25 records unchanged.
+Registry 32 entries; 104 responsive native art cases plus genuine JA12
+USJ016 decorative fallback; all eight Scholar Desk cases retained.
+Strict JA14 archive scope unchanged; JA316 is verified Sinhala catalogue
+308, not 316. Exact feature, PR, main, Pages and live gates required
+before publication. No source, OCR flags, graph, queue or reading-status edits.
