@@ -102,3 +102,5 @@ After every verified release, update the dashboard and per-story counts directly
 **Editorial artwork v46 (PR #18):** JA8 and JA9 two further images; 9/30 actual story-specific art, 21 gaps. All source and graph metrics unchanged, 29 summary-only, JA28 provisional full reader and four uncertainty flags retained. Both hosts 55/55 verified.
 
 **Scholar Desk v47 (PR #19):** optional JA28 research and four flagged OCR line proofs; all source and graph metrics unchanged, 9/30 illustrated,29 summary-only, zero certified full books. Both hosts57/57 verified.
+
+**Art v48:** JA10/11 released,11/30 illustrated,19 gaps. Source/graph/OCR unchanged, all 29 summary-only retained.

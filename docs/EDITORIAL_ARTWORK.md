@@ -16,12 +16,12 @@ remain unchanged.
 | JA7 | King accepts his son, safe concluding scene | 9, 13 |
 | JA8 | King remembers his teacher beneath a white canopy; abridged account | 2 |
 | JA9 | King contemplates first grey hair in his palm | 5 |
-| JA10 (candidate) | Ascetic rests on mat; teacher explains happiness to visiting king | 8, 10, 11 |
-| JA11 (candidate) | Lakkhaṇa guides herd safely through forest by night | 10 |
+| JA10 | Ascetic rests on mat; teacher explains happiness to visiting king | 8, 10, 11 |
+| JA11 | Lakkhaṇa guides herd safely through forest by night | 10 |
 | JA28 | Existing illustrated care scene / full reader scenes | Existing pinned scenes |
 
 The eight previously released 960×640 WebPs total 1,284,748 bytes; the
-two JA10/JA11 candidate assets add 293,022 bytes (ten originals total
+two newly released JA10/JA11 assets add 293,022 bytes (ten originals total
 1,577,770 bytes), and the two archival storybook alternatives (JA1 and
 JA3) add 22,708 bytes. No artwork is
 reused for another story. The registry carries source URLs, archive
@@ -73,3 +73,6 @@ live gates passed for v46 (109 tests, 32 native illustration cases,
 to 40 native cases plus the verified decorative fallback while retaining
 the separate eight-case Scholar Desk suite. CI and both public-host checks
 remain mandatory before reporting the candidate live.
+
+
+**Verified v48 release:** 11/30 story-specific artwork, 19 live gaps. 115 tests, 40 native art cases and all eight Scholar cases, both hosts59/59 verified.

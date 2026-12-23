@@ -27,3 +27,5 @@ This counts only actual local story artwork, not a decorative title page, cover,
 **Current readiness, Site v46:** story-specific illustration 9/30 (JA1, JA3–9, JA28), 21 gaps, 29 summary-only and one provisional full reader unchanged. Native 32-case illustration and live 55/55 gates passed; artwork is not source certification.
 
 **Current readiness Site v47:** JA28 Scholar Desk works with four unchanged uncertainties and pinned crop references; 9/30 story artwork, 21 live gaps,29 summary-only. No source certification claimed.
+
+**Current scope v48:** 11/30 source-grounded illustrations live, 19 gaps. No new full reader or OCR certification; existing four JA28 flags unchanged.

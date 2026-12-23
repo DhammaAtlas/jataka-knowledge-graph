@@ -97,3 +97,5 @@ Current verified Run 3 UI release: [9c2e942](https://github.com/DhammaAtlas/jata
 **Verified editorial artwork v46:** nine of 30 indexed stories now have source-grounded editorial art. Separate scholar desk Run4 next; JA10/JA11 private art and JA12 source-pin candidate are not live.
 
 **Verified Puskola Run 4 v47:** Scholar Desk and four exact draft-only crop proofs live, all 113 tests and native matrix passed. Next independent art JA10/JA11; JA12 separate source-pinned actor candidate, subsequent private art batches. No intake status changes.
+
+**Verified v48:** JA10/JA11 artwork complete; next JA13/JA14, then independent JA12 metadata and art gate; preserve Scholar Desk and ingestion pause.
