@@ -1405,6 +1405,164 @@
           }
         }
       }
+    },
+    "ja17": {
+      "cover": "mural",
+      "entries": {
+        "mural": {
+          "kind": "ai_editorial_illustration",
+          "path": "illustrations/ja17/ja17-hermit-reconciles-friends-mural.webp",
+          "asset": {
+            "sha256": "65df29f758ea79c74768c4384b1365df2db8d7f317f3d31b05b6dc30b516950f",
+            "bytes": 161260,
+            "width": 960,
+            "height": 640
+          },
+          "title": {
+            "si": "දෙමිතුරන් සමගි කළ තවුසා",
+            "en": "The hermit reconciles the two friends"
+          },
+          "alt": {
+            "si": "ගුහාවක් අසල තවුසා වාඩි වී දෙපස සන්සුන්ව වැතිර සිටින සිංහයාට සහ කොටියාට කරුණු පැහැදිලි කරයි.",
+            "en": "A seated hermit explains to a lion and a tiger resting calmly on either side, near a cave."
+          },
+          "caption": {
+            "si": "සිංහයා සහ කොටියා සීතල දැනෙන කාලය ගැන එකඟ නොවී තවුසාගෙන් විමසති. තවුසා දෙමිතුරන් සමගි කරයි.",
+            "en": "The lion and tiger disagree about when it feels cold and consult the hermit, who reconciles the two friends."
+          },
+          "label": {
+            "en": "AI illustration · not historical evidence",
+            "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+            "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+          },
+          "disclaimer": {
+            "en": "Modern editorial illustration of the commentary narrative; not an ancient image, historical evidence, or a facsimile of the Sinhala text. Visual details are artistic interpretation. The animal forms and landscape are artistic interpretation.",
+            "si": "අටුවා කතාව පදනම් කරගත් නූතන චිත්‍රයකි. පුරාණ සිතුවමක්, ඓතිහාසික සාක්ෂියක් හෝ සිංහල පාඨයේ ඡායා පිටපතක් නොවේ. රූපමය විස්තර කලාත්මක අර්ථකථනයකි. සතුන්ගේ ස්වරූපය සහ භූ දර්ශනය කලාත්මක නිරූපණයකි."
+          },
+          "attribution": {
+            "origin": "Built-in OpenAI ImageGen, original editorial art, generated 2026-12-23 UTC; no source image copied",
+            "baseline_commit": "dc2fde50d63c62475b725e45b9e67353083a6065",
+            "generated_png": {
+              "sha256": "6dbdc6690afc2ed4857e2a124c6850e1fd2c1c285cfe543fcc406129d45f3760",
+              "bytes": 3899672,
+              "width": 1536,
+              "height": 1024
+            },
+            "optimization": "Pillow RGB, Lanczos 960x640, WebP quality 75 / method 6",
+            "prompt": "Use case: illustration-story. Original family-friendly Jātaka Cosmos illustration for JA17 Mālutajātaka, based on Chalmers 1895 archive paragraphs 5 and 7: a lion and a tiger consult a hermit about when it feels cold; the wise hermit settles their disagreement and restores friendship. Show a seated modestly robed woodland ascetic at center, open hands calmly explaining, a peaceful adult lion with a natural mane to one side and a naturally striped adult tiger to the other, both resting attentively on the ground like friends. Exactly two animals, entirely natural feline anatomy, no human animal hands, no extra legs, no anthropomorphic clothing; no aggression or fighting. A cave mouth in rocky hill behind leafy forest clearing, bent foliage gently suggests wind, no scientific diagram, astronomical symbolism or speech bubbles. Original Sri Lankan Kandyan temple mural-inspired art, warm ochre linework, antique terracotta, muted green jade, ivory mineral pigment and fine hand-painted textures, lyrical floral liyawela border, landscape 3:2 readable at 960 pixels. No text or watermark. Modern editorial interpretation of the traditional commentary, not historical evidence, no actual location/portrait claim or copied mural."
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja17.html",
+            "source_sha256": "265d140d092d9ac596061cf75fbd827ce2f195cf47275545e048b604e7b2e1cf",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 5,
+                "sha256": "8ae4dcadd874f462ed7414424d40f3c2f4df83f9bba283501454e07afc3ab264"
+              },
+              {
+                "ordinal": 7,
+                "sha256": "efb44777dcac68711e59509cc4f706dd0578e9d26756daa64878f3696937bc37"
+              }
+            ],
+            "crosscheck": {
+              "kind": "existing_character_evidence",
+              "anchors": [
+                {
+                  "paragraph": 5,
+                  "character_ids": [
+                    "lion-ja17",
+                    "tiger-ja17"
+                  ]
+                },
+                {
+                  "paragraph": 7,
+                  "character_ids": [
+                    "hermit-ja17"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "ja18": {
+      "cover": "mural",
+      "entries": {
+        "mural": {
+          "kind": "ai_editorial_illustration",
+          "path": "illustrations/ja18/ja18-students-question-goat-mural.webp",
+          "asset": {
+            "sha256": "6a2e2827f3d764e17c67d732993c70b209bb3b1bc1c4d00f4e5939bb891d86f8",
+            "bytes": 146482,
+            "width": 960,
+            "height": 640
+          },
+          "title": {
+            "si": "එළුවාට සිසුන් කළ විමසීම",
+            "en": "The students question the goat"
+          },
+          "alt": {
+            "si": "ගං ඉවුරක සිටින සිසුන් එළුවා දෙස හැරී විමසන අතර එළුවා හිස පහත් කරගෙන සිටී.",
+            "en": "On a riverbank, students turn to question a goat whose head is lowered."
+          },
+          "caption": {
+            "si": "ගං ඉවුරේදී එළුවා සිනාසී පසුව හඬයි. බමුණා ගැන උපන් කරුණාව නිසා ඌ හඬන අතර, ඒ ගැන සිසුහු එළුවාගෙන් විමසති.",
+            "en": "On the riverbank, the goat laughs and then cries out of compassion for the brahmin; the students ask why it laughed and cried."
+          },
+          "label": {
+            "en": "AI illustration · not historical evidence",
+            "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+            "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+          },
+          "disclaimer": {
+            "en": "Modern editorial illustration of the commentary narrative; not an ancient image, historical evidence, or a facsimile of the Sinhala text. Visual details are artistic interpretation. Only the students’ inquiry is depicted; the later harm is not shown.",
+            "si": "අටුවා කතාව පදනම් කරගත් නූතන චිත්‍රයකි. පුරාණ සිතුවමක්, ඓතිහාසික සාක්ෂියක් හෝ සිංහල පාඨයේ ඡායා පිටපතක් නොවේ. රූපමය විස්තර කලාත්මක අර්ථකථනයකි. මෙහි දැක්වෙන්නේ සිසුන් විමසන අවස්ථාවයි. පසුව සිදුවන අනතුර නිරූපණය නොකෙරේ."
+          },
+          "attribution": {
+            "origin": "Built-in OpenAI ImageGen, original editorial art, generated 2026-12-23 UTC; no source image copied",
+            "baseline_commit": "dc2fde50d63c62475b725e45b9e67353083a6065",
+            "generated_png": {
+              "sha256": "28af3302681a7504dfc9ff6e677ed125bcaaa3cd2cbd1d8c73d4cb303f5b88d1",
+              "bytes": 3787410,
+              "width": 1536,
+              "height": 1024
+            },
+            "optimization": "Pillow RGB, Lanczos 960x640, WebP quality 75 / method 6",
+            "prompt": "Use case: illustration-story. Original Jātaka Cosmos storybook illustration for JA18 Matakabhattajātaka, exact Chalmers 1895 archived paragraph 4: after taking a goat to the river, the young brahmin students see it laugh and then cry and ask the compassionate goat why. Depict ONLY the quiet moment of the students' inquiry by a riverbank, three modestly clothed attentive young adult students respectfully sitting or kneeling a little distance from one white or cream goat with a natural four-hooved anatomy, lowered head and gentle sorrowful expression; no human gestures or clothing on the goat. Natural animal posture, no exaggerated weeping or harm. Calm flowing river and trees, neither sacred ritual nor later fatal accident shown. NO knives, weapons, ropes, sacrifice altar, lightning, rock impact, injuries, blood or fear. Original Sri Lankan Kandyan temple mural-inspired hand-painted composition, flat graceful figures, fine ochre lines, antique terracotta, jade green, ivory parchment pigment, floral liyawela border; landscape 3:2 readable at 960px. No text, watermark, actual historical location claim, or copied ancient mural. Modern editorial interpretation of traditional commentary."
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja18.html",
+            "source_sha256": "af4e75073b16b1a216427cac7636c4e184f2fd8fec0ab71bef9df84b739807f4",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 4,
+                "sha256": "5e0c44f14540c6a80c0740ecbf1f725d5beff6995f742074bb5022c034b0537c"
+              }
+            ],
+            "crosscheck": {
+              "kind": "existing_character_evidence",
+              "anchors": [
+                {
+                  "paragraph": 4,
+                  "character_ids": [
+                    "goat-ja18",
+                    "students-ja18"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
     }
   }
 }

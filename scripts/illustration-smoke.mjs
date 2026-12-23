@@ -11,7 +11,7 @@ const ev=async expression=>{const r=await cmd('Runtime.evaluate',{expression,ret
 async function wait(p){for(let i=0;i<120;i++){try{if(await ev(p))return;}catch(e){if(!/Execution context was destroyed|Cannot find context with specified id|Inspected target navigated|Cannot read properties of null|Cannot access 'document'/.test(e.message))throw e;}await new Promise(r=>setTimeout(r,100));}throw Error('Timeout: '+p);}
 const errors=[];ws.addEventListener('message',e=>{const m=JSON.parse(e.data);if(m.method==='Runtime.exceptionThrown')errors.push(m.params.exceptionDetails.text);});
 await cmd('Runtime.enable');await cmd('Page.enable');const results=[];
-const ids=['ja1','ja3','ja4','ja5','ja6','ja7','ja8','ja9','ja10','ja11','ja13','ja14','ja15','ja16'];
+const ids=['ja1','ja3','ja4','ja5','ja6','ja7','ja8','ja9','ja10','ja11','ja13','ja14','ja15','ja16','ja17','ja18'];
 const selector=(s)=>JSON.stringify(s);
 let navigation=0;
 async function navigateFresh(path,ready){
@@ -80,6 +80,6 @@ try{
  await ev("document.querySelector('[data-hero-full-book]').click()");
  await wait(`location.search.includes('story='+${selector(fallback.id)})&&document.querySelector('#reader .summary-book .physical-book-host')?.dataset.engine==='stpageflip'`);
  assert.ok(await ev("!document.querySelector('#reader .summary-book .artwork-notes,#reader .summary-book figure[data-artwork-story]')&&document.querySelector('#reader .summary-book .decorative-lotus')"));
- assert.equal(results.length,56);for(const id of ids)assert.equal(results.filter(r=>r.id===id).length,4);
+ assert.equal(results.length,64);for(const id of ids)assert.equal(results.filter(r=>r.id===id).length,4);
  assert.deepEqual(errors,[]);console.log(JSON.stringify({cases:results.length,results,uncoveredStoryRejected:true,fallback:{paliId:fallback.id,sinhalaCatalogue:fallback.sinhalaNumber},errors}));
 }finally{ws.close();}

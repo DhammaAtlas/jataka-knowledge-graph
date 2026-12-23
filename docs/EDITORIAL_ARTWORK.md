@@ -22,12 +22,14 @@ remain unchanged.
 | JA14 | Wind-deer released and returns toward the forest | 13, 15 |
 | JA15 | Mother asks the teacher to instruct her young deer | 4 |
 | JA16 | Young deer returns safely to his mother | 11, 15 |
+| JA17 | Hermit reconciles the lion and tiger | 5, 7 |
+| JA18 | Students question a laughing and crying goat by the river | 4 |
 | JA28 | Existing illustrated care scene / full reader scenes | Existing pinned scenes |
 
-The ten released 960×640 WebPs total 1,577,770 bytes. The two candidate
-JA13/JA14 originals add 295,164 bytes (twelve originals total 1,872,934
-bytes); the two archival storybook alternatives (JA1 and JA3) add
-22,708 bytes. No artwork is
+The fourteen released 960×640 original WebPs for summary stories total
+2,213,662 bytes. The two JA17/JA18 candidate originals add 307,742 bytes
+(sixteen originals total 2,521,404 bytes if approved); the two archival
+storybook alternatives (JA1 and JA3) add 22,708 bytes. No artwork is
 reused for another story. The registry carries source URLs, archive
 SHA-256 and exact paragraph SHA-256, asset SHA-256, dimensions and byte
 length, original-image metadata, bilingual story title, accessible alt
@@ -104,3 +106,12 @@ responsive bilingual native art matrix passed 56 cases plus JA12 Sinhala
 catalogue 016 fallback. All eight Scholar Desk cases and 118 unit tests
 passed, exact feature/PR/main/Pages CI green; both hosts 63/63 URLs verified.
 No source files, OCR uncertainty flags, queue or reading status changed.
+
+**JA17/JA18 release candidate (not yet live):** 17/30 indexed stories have
+independent source-grounded art, 13 remaining gaps. Two new editorial 960×640
+WebPs total 307,742 bytes, using exact existing archive paragraph receipts and
+localized captions. Prior 15 artwork records unchanged. Registry 22 entries;
+64 responsive native artwork cases plus the verified JA12 USJ016 decorative
+fallback, eight Scholar Desk cases retained. Exact JA14 source restriction
+unchanged. Full feature, PR, main, Pages and live gates required. No source,
+OCR uncertainty, queue or reading-status edits.
