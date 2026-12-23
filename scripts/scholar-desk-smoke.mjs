@@ -43,10 +43,10 @@ for(const width of [1440,390])for(const lang of ['si','en'])for(const mode of ['
   assert.equal(await ev("document.querySelector('[data-scholar-current]').textContent"),row.reading);
   assert.equal(await ev("document.querySelector('[data-scholar-facsimile]').getAttribute('src')"),'./'+fac.path);
   assert.equal(await ev("document.querySelector('[data-scholar-proposal]').value"),row.reading);
-  await ev("document.querySelector('.scholar-zoom [data-zoom=3]').click()");
+  await ev("document.querySelector('.scholar-zoom [data-zoom=\"3\"]').click()");
   assert.equal(await ev("document.querySelector('[data-scholar-viewport]').dataset.zoom"),'3');
   assert.ok(await ev("document.querySelector('[data-scholar-viewport]').scrollWidth>document.querySelector('[data-scholar-viewport]').clientWidth&&document.documentElement.scrollWidth<=document.documentElement.clientWidth+1"));
-  await ev("document.querySelector('.scholar-zoom [data-zoom=1]').click()");
+  await ev("document.querySelector('.scholar-zoom [data-zoom=\"1\"]').click()");
   await ev("(()=>{const a=document.querySelector('[data-scholar-proposal]');a.value+=' †';a.dispatchEvent(new Event('input'));const n=document.querySelector('[data-scholar-note]');n.value='Review only';n.dispatchEvent(new Event('input'));})()");
   const draft=new URL(await ev("document.querySelector('[data-scholar-draft]').href"));
   assert.equal(draft.pathname,'/DhammaAtlas/jataka-knowledge-graph/issues/new');
