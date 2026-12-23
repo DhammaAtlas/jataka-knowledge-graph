@@ -657,6 +657,75 @@
       "english_archive_paragraphs_reverified": 282,
       "canonical_verse_segments_reverified": 64,
       "canonical_nonverse_segments_reverified": 82
+    },
+    "ja17_ja19_release": {
+      "status": "verified_main_and_unchanged_both_hosts",
+      "commit": "5873c2292de7885807e482280d795a9e1daa5e90",
+      "tree": "dde7de3228fde45793fc57226796cd915789a4a2",
+      "pr": 35,
+      "completed_at": "2026-12-23T23:27:21.672512+00:00",
+      "ci": {
+        "feature": {
+          "status": "success",
+          "run": 51461980715,
+          "job": 159029353051
+        },
+        "pr": {
+          "status": "success",
+          "run": 51461988845,
+          "job": 159029380456
+        },
+        "main": {
+          "status": "success",
+          "run": 51463112738,
+          "job": 159033194429
+        },
+        "pages": {
+          "status": "success",
+          "run": 51463112758,
+          "job": 159033195200
+        }
+      },
+      "tests_passed": 139,
+      "audit_sha256": {
+        "ja17": "6862704529c91d5277940db68b1a91254e327a99b840ad62a55a6bf468420989",
+        "ja18": "01f3545972bd39cfc6e9080953f007c384cd3e14022950807ec6bccd826289ef",
+        "ja19": "ca68a79cf903a713c0dd412b95b49f04f2e02e898f8d41792c7536d81a3ccf12"
+      },
+      "visual_rows_inspected": 146,
+      "provisional_lexical_support_rows": 53,
+      "uncertain_narrative_rows": 81,
+      "nontext_rows": 6,
+      "edition_boundary_rows": 6,
+      "unaccepted_proposed_corrections": 0,
+      "distinct_proposal_rows": 0,
+      "proposals_recorded": 0,
+      "all_narrative_rows_pending": true,
+      "certified_transcription_rows": 0,
+      "english_archive_paragraphs_reverified": 26,
+      "canonical_verse_segments_reverified": 12,
+      "canonical_nonverse_segments_reverified": 15,
+      "reader_ready": false,
+      "published_story_scope": "summary_only",
+      "site_version_unchanged": 59,
+      "site_redeployed": false,
+      "public_static_assets_unchanged": 77,
+      "public_static_bytes_unchanged": 9017012,
+      "public_routes_accounted": 156,
+      "route_proof_sha256": "f92d633dffc3bd20cdeecfbc5d4966018897049e4a043bb7e4acc97c4bde456f",
+      "source_report_sha256": "24b098ff0809a7e242126270a030fd2262fcbe78d3c74288d027fdcbe76ac3b0"
+    },
+    "cumulative_after_ja17_ja19": {
+      "audited_summary_only_stories": 18,
+      "visual_rows_inspected": 2102,
+      "provisionally_supported_rows": 807,
+      "uncertain_rows": 1191,
+      "nontext_rows": 70,
+      "edition_boundary_rows": 34,
+      "certified_transcription_rows": 0,
+      "english_archive_paragraphs_reverified": 308,
+      "canonical_verse_segments_reverified": 76,
+      "canonical_nonverse_segments_reverified": 97
     }
   },
   "stage_1_release": {

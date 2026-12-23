@@ -25,8 +25,8 @@
 | Original JA28 Sinhala lines visually compared | 75/75 |
 | Released source preparation awaiting proofreading | JA1 + JA3: 407 Sinhala OCR rows, 52 English paragraphs, 8 canonical Pāli lines |
 | Released source-audit batch coverage (not reader-ready) | JA4 + JA5 + JA6: 588 further Sinhala OCR rows, 87 English paragraphs, 12 canonical Pāli lines, 15 nonverse keys |
-| Cumulative visual audit coverage across fifteen audited stories | 1,956 rows: 754 provisional lexical-support, 1,110 pending/uncertain, 64 non-narrative, 28 edition boundaries; 0 certified transcription rows |
-| Cumulative exact witness checks across fifteen audited stories | 282 English paragraphs, 64 canonical Pāli verse IDs, 82 nonverse IDs |
+| Cumulative visual audit coverage across eighteen audited stories | 2,102 rows: 807 provisional lexical-support, 1,191 pending/uncertain, 70 non-narrative, 34 edition boundaries; 0 certified transcription rows |
+| Cumulative exact witness checks across eighteen audited stories | 308 English paragraphs, 76 canonical Pāli verse IDs, 97 nonverse IDs |
 | JA4 visual triage (verified metadata release) | 314/314: 93 provisional, 209 uncertain, 10 nontext, 2 boundaries |
 | JA5 visual triage (verified metadata release) | 116/116: 25 provisional, 86 uncertain, 3 nontext, 2 boundaries |
 | JA6 visual triage (verified metadata release) | 158/158: 18 provisional, 136 uncertain, 2 nontext, 2 boundaries |
@@ -36,6 +36,7 @@
 | JA10 visual triage (verified audit) | 82/82: 72 narrative pending (12 rows with 14 unaccepted proposed corrections), 8 nontext, 2 boundaries; 0 certified |
 | JA11–JA13 visual triage (verified audit) | 453/453: 324 provisional lexical-support, 109 uncertain narrative, 14 nontext, 6 boundaries; 53 unaccepted proposals on 50 rows; 0 certified |
 | JA14–JA16 visual triage (verified audit) | 255/255: 126 provisional lexical-support, 118 uncertain narrative, 5 nontext, 6 boundaries; 7 unaccepted proposals on 7 rows (five narrative, one title, one non-narrative header); 0 certified |
+| JA17–JA19 visual triage (verified audit) | 146/146: 53 provisional lexical-support, 81 uncertain narrative, 6 nontext, 6 boundaries; 0 proposals recorded, 0 certified |
 | JA1 full visual row triage (not reader) | 310/310 inspected; 89 provisional, 210 uncertain, 9 nontext, 2 edition boundaries; 0 certified |
 | JA3 provisional visual comparison (audit, not reader) | 97/97 OCR rows inspected; 25 provisionally supported, 70 uncertain, 2 nontext; 0 certified transcription rows |
 
@@ -170,3 +171,18 @@ All 433 narrative rows require specialist adjudication. Two proposal rows are ti
 All 244 narrative rows require specialist adjudication. The seven JA14 proposals are unaccepted: five narrative, one title boundary and one non-narrative running header. No proposal recorded in JA15 or JA16 does not mean those rows are certified. The exact pre-existing source receipts verify 40 bounded English paragraphs, 12 Pāli verse IDs and 15 nonverse IDs. Current character paragraph pins remain JA14 13,12,15,1; JA15 4,4,4,1; JA16 15,11,11,15,1. No raw OCR, proposed readings, scans, source content, graph relationships, queue changes or artwork changes published. Zero certified transcription rows; each story remains summary-only. Cumulative 15 summary-only audits: **1,956 inspected rows** (754 provisional lexical-support, 1,110 pending/uncertain, 64 non-narrative, 28 boundaries), 282 English archive paragraphs, 64 canonical Pāli verse IDs and 82 nonverse IDs. Source certification and reuse-rights review remain open; existing 30/30 artwork and provisional JA28's four OCR flags are unchanged. Latest UI release remains v59.
 
 [JA14 audit](JA14_SOURCE_REVIEW.md) · [JA15 audit](JA15_SOURCE_REVIEW.md) · [JA16 audit](JA16_SOURCE_REVIEW.md).
+
+## Verified JA17–JA19 source-quality audit (23 December 2026; metadata only)
+
+[PR #35](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/35), exact code `5873c2292de7885807e482280d795a9e1daa5e90`, tree `dde7de3228fde45793fc57226796cd915789a4a2`. feature 51461980715/job159029353051, pr 51461988845/job159029380456, main 51463112738/job159033194429, pages 51463112758/job159033195200 passed. 139 local tests without skips, exact unchanged verification report and 77 static files (9,017,012 bytes). All exact feature, PR and main CI gates passed without retry. No new Site deployment; Site v59 remains unchanged. Both-host public route recheck verified all 156 URLs: 78 Pages exact, 76 Site direct exact, one root strict hosting-script normalization and one same-origin index redirect to that exact normalized root. Completed 2026-12-23T23:27:21.672512+00:00, route proof SHA-256 `f92d633dffc3bd20cdeecfbc5d4966018897049e4a043bb7e4acc97c4bde456f`.
+
+| Existing story | Bounded PDF rows | Provisional lexical support | Uncertain narrative | Non-narrative | Boundaries | Unaccepted proposals |
+|---|---:|---:|---:|---:|---:|---:|
+| JA17 / USJ012 (118:0–118:40) | 41 | 15 | 21 | 3 | 2 | 0 recorded |
+| JA18 / USJ021 (119:0–120:31) | 73 | 26 | 42 | 3 | 2 | 0 recorded |
+| JA19 / USJ013 (120:34–121:27) | 32 | 12 | 18 | 0 | 2 | 0 recorded |
+| **Total** | **146** | **53** | **81** | **6** | **6** | **0 recorded** |
+
+All 134 narrative rows require specialist adjudication. No proposal recorded does not mean those rows are certified or free of source uncertainty. The exact pre-existing source receipts verify 26 bounded English paragraphs, 12 Pāli verse IDs and 15 nonverse IDs. Current character paragraph pins remain JA17 5,5,7,1,1; JA18 4,4,7,8; JA19 1,2,4,4. Canonical and Sinhala catalogue numbering differ by edition and are not rewritten. No raw OCR, proposed readings, scans, source content, graph relationships, queue changes or artwork changes published. Zero certified transcription rows; each story remains summary-only. Cumulative 18 summary-only audits: **2,102 inspected rows** (807 provisional lexical-support, 1,191 pending/uncertain, 70 non-narrative, 34 boundaries), 308 English archive paragraphs, 76 canonical Pāli verse IDs and 97 nonverse IDs. Source certification and reuse-rights review remain open; existing 30/30 artwork and provisional JA28's four OCR flags are unchanged. Latest UI release remains v59.
+
+[JA17 audit](JA17_SOURCE_REVIEW.md) · [JA18 audit](JA18_SOURCE_REVIEW.md) · [JA19 audit](JA19_SOURCE_REVIEW.md).
