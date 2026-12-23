@@ -1563,6 +1563,163 @@
           }
         }
       }
+    },
+    "ja19": {
+      "cover": "mural",
+      "entries": {
+        "mural": {
+          "kind": "ai_editorial_illustration",
+          "path": "illustrations/ja19/ja19-banyan-spirit-teaches-mural.webp",
+          "asset": {
+            "sha256": "db5bbda91c3eda166ba0662e094c703cfb5d39b5d7c7dfbd169a6a336fd5bbe2",
+            "bytes": 163064,
+            "width": 960,
+            "height": 640
+          },
+          "title": {
+            "si": "නුග ගසේ දෙවියාගේ අවවාදය",
+            "en": "The banyan tree spirit’s counsel"
+          },
+          "alt": {
+            "si": "නුග ගසේ දෙබලක සිටින මනුෂ්‍ය ස්වරූපයෙන් සිතුවම් කළ දෙවියා ගමේ ප්‍රධානියාට කරුණු පවසයි.",
+            "en": "A humanlike depiction of the tree spirit stands in the banyan fork and speaks to the village headman below."
+          },
+          "caption": {
+            "si": "පොරොන්දුවෙන් නිදහස් වීමට නුග ගස වෙත පැමිණි ගමේ ප්‍රධානියාට ගසේ දෙවියා ගාථාවකින් පිළිතුරු දෙයි.",
+            "en": "The village headman comes to the banyan tree seeking release from his vow; the tree spirit answers in verse."
+          },
+          "label": {
+            "en": "AI illustration · not historical evidence",
+            "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+            "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+          },
+          "disclaimer": {
+            "en": "Modern editorial illustration of the commentary narrative; not an ancient image, historical evidence, or a facsimile of the Sinhala text. Visual details are artistic interpretation. The spirit’s humanlike form is artistic interpretation. The preceding harm is not depicted.",
+            "si": "අටුවා කතාව පදනම් කරගත් නූතන චිත්‍රයකි. පුරාණ සිතුවමක්, ඓතිහාසික සාක්ෂියක් හෝ සිංහල පාඨයේ ඡායා පිටපතක් නොවේ. රූපමය විස්තර කලාත්මක අර්ථකථනයකි. දෙවියාගේ මනුෂ්‍ය ස්වරූපය කලාත්මක නිරූපණයකි. ඊට පෙර සිදු වූ ජීවිත හානිය මෙහි නොදැක්වේ."
+          },
+          "attribution": {
+            "origin": "Built-in OpenAI ImageGen, original editorial art, generated 2026-12-23 UTC; no source image copied",
+            "baseline_commit": "dc2fde50d63c62475b725e45b9e67353083a6065",
+            "generated_png": {
+              "sha256": "2b8157f1fb4ecab7e0a8426f38d0e4616bac0d7ecd2f31aa049365bf50f94ff7",
+              "bytes": 3755671,
+              "width": 1536,
+              "height": 1024
+            },
+            "optimization": "Pillow RGB, Lanczos 960x640, WebP quality 75 / method 6",
+            "prompt": "Use case: illustration-story. Original Jātaka Cosmos storybook illustration for canonical JA19 Āyācitabhattajātaka (Sinhala catalogue 013), based on Chalmers 1895 archived paragraph 4. A village headman seeks release from a vow made to the banyan-tree spirit; the spirit, STANDING in the fork of the banyan tree, responds in verse. Depict the calm instructive dialogue: village elder kneels at ground level listening with hands joined; gentle humanlike deity stands upright, both feet carefully placed on the sturdy broad fork of the banyan's lower trunk, one open hand as a teaching gesture. It is not seated or levitating. This humanlike appearance is artistic interpretation of traditional commentary. No sacrificial ritual, altar, animal, food offerings, blade, injury or harm. Old spreading banyan tree with hanging aerial roots and modest village dwellings in distant background, rich original Sri Lankan Kandyan temple mural-inspired flat style, fine ochre linework, muted jade, antique terracotta and warm ivory painted pigments, floral liyawela frame. Landscape 3:2, readable at 960px, no letters, watermark, historical location claim or copied fresco."
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja19.html",
+            "source_sha256": "d0b2fcf2038c9f84141042a008f85a8732b2e5f5eca84187e1d032f77c201d6d",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 4,
+                "sha256": "eeccae6a69417afc71c118f25a8f7f4176bf9106596a824104086fd8873db887"
+              }
+            ],
+            "crosscheck": {
+              "kind": "existing_character_evidence",
+              "anchors": [
+                {
+                  "paragraph": 4,
+                  "character_ids": [
+                    "village-headman-ja19",
+                    "tree-spirit-ja19"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "ja20": {
+      "cover": "mural",
+      "entries": {
+        "mural": {
+          "kind": "ai_editorial_illustration",
+          "path": "illustrations/ja20/ja20-monkey-king-tracks-mural.webp",
+          "asset": {
+            "sha256": "2dd1e81b5c076b388745332441c9f6be38b35f3a29db9f4cc702ab6f4ee68031",
+            "bytes": 163574,
+            "width": 960,
+            "height": 640
+          },
+          "title": {
+            "si": "පා සටහන් පරීක්ෂා කරන වඳුරු නායකයා",
+            "en": "The monkey king examines the tracks"
+          },
+          "alt": {
+            "si": "වඳුරු නායකයා පොකුණු ඉවුරේ පා සටහන් පරීක්ෂා කරන අතර අනෙක් වඳුරෝ ගොඩබිම රැඳී සිටිති.",
+            "en": "The monkey king looks closely at tracks on the lake bank while other monkeys wait on dry ground."
+          },
+          "caption": {
+            "si": "වඳුරෝ දිය නොබී නායකයා එනතුරු රැඳී සිටිති. නායකයා දියට ගිය පා සටහන් පමණක් දැක රැළට අනතුර ගැන අනතුරු අඟවයි.",
+            "en": "The monkeys wait without drinking. Seeing tracks leading into the lake but none returning, their leader warns the troop of danger."
+          },
+          "label": {
+            "en": "AI illustration · not historical evidence",
+            "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+          },
+          "credit": {
+            "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+            "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+          },
+          "disclaimer": {
+            "en": "Modern editorial illustration of the commentary narrative; not an ancient image, historical evidence, or a facsimile of the Sinhala text. Visual details are artistic interpretation. A small group symbolizes the much larger troop. The subsequent supernatural episode is not depicted.",
+            "si": "අටුවා කතාව පදනම් කරගත් නූතන චිත්‍රයකි. පුරාණ සිතුවමක්, ඓතිහාසික සාක්ෂියක් හෝ සිංහල පාඨයේ ඡායා පිටපතක් නොවේ. රූපමය විස්තර කලාත්මක අර්ථකථනයකි. වඳුරන් කිහිපදෙනෙකු මගින් විශාල රැළ සංකේතවත් කර ඇත. පසුව සිදුවන ආශ්චර්යමත් සිදුවීම මෙහි නිරූපණය නොවේ."
+          },
+          "attribution": {
+            "origin": "Built-in OpenAI ImageGen, original editorial art, generated 2026-12-23 UTC; no source image copied",
+            "baseline_commit": "dc2fde50d63c62475b725e45b9e67353083a6065",
+            "generated_png": {
+              "sha256": "1ea4e1040c4848cc0e8d080671cc24d1bced6dd2a451232b99f9586aac7cf863",
+              "bytes": 3801676,
+              "width": 1536,
+              "height": 1024
+            },
+            "optimization": "Pillow RGB, Lanczos 960x640, WebP quality 75 / method 6",
+            "prompt": "Use case: illustration-story. Original family-friendly Jātaka Cosmos book illustration for canonical JA20 Naḷapānajātaka (Sinhala catalogue 022), based on exact Chalmers 1895 archived paragraphs 4 and 7: the monkeys wisely wait on the bank rather than drinking from unfamiliar lake, and their leader scrutinizes tracks leading into the water with none visibly returning, then warns his troop. Show only the safe investigation scene, before any supernatural episode. One natural adult monkey crouches on dry sandy bank, looking closely at a few small animal footprints directed toward the water; a small peaceful group of other monkeys waits sitting together several steps farther inland, observing their leader. All monkeys anatomically natural with monkey hands and tails, no crowns, no human clothes, no extra limbs. Lake with calm blue-green water and tall reeds, dry path foreground, lush tropical foliage, no animal in water, no ogre, no supernatural spectacle, no drinking or danger. A small group symbolizes larger troop, not literal count. Original Sri Lankan Kandyan temple mural-inspired flat composition, graceful linework, antique terracotta, jade and ochre warm mineral pigments, ivory highlights, hand-painted textures and delicate floral liyawela border. Landscape 3:2 readable at 960px, no lettering or watermark. Modern editorial illustration of traditional commentary, not historical evidence, no actual location or species claim or copied fresco."
+          },
+          "grounding": {
+            "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja20.html",
+            "source_sha256": "fc5a55e1bed35047804c0742d6283d4d797e7d9d2297d0a28823299e2ad115d4",
+            "fingerprint": "sc2016-story-content-v1",
+            "paragraphs": [
+              {
+                "ordinal": 4,
+                "sha256": "bfbafcdba97a99e92f1d7f4f18c8642dd1a6f2e8bcc787d30cfd388c6b915d1a"
+              },
+              {
+                "ordinal": 7,
+                "sha256": "0f236b92ba977b8f40953d548d51d13dd3aac8ad37b085b953fb92bbceb06385"
+              }
+            ],
+            "crosscheck": {
+              "kind": "existing_character_evidence",
+              "anchors": [
+                {
+                  "paragraph": 4,
+                  "character_ids": [
+                    "monkey-troop-ja20"
+                  ]
+                },
+                {
+                  "paragraph": 7,
+                  "character_ids": [
+                    "monkey-king-ja20"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
     }
   }
 }
