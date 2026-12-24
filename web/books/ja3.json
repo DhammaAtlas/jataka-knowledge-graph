@@ -1,0 +1,341 @@
+{
+  "schema_version": 1,
+  "id": "ja3",
+  "quality": "full_english_modern_sinhala_draft",
+  "source_en": {
+    "title": "Robert Chalmers (trans.), E. B. Cowell (ed.), The Jātaka, vol. I (Cambridge, 1895)",
+    "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja3.html",
+    "sha256": "458ec4cf27e546b6f8d487317609d2c349c1959f92ba809d93ab0a6e957416ac",
+    "archive": {
+      "title": "3. Serivanija Jātaka",
+      "pages": [
+        111,
+        112,
+        113
+      ],
+      "englishPages": [
+        13,
+        14
+      ],
+      "paragraphs": [
+        "“If in this faith.” This lesson too was taught by the Blessed One while at Savatthi, also about a Brother who gave up persevering.",
+        "For, when the man was brought by the Brethren exactly as in the foregoing case, the Master said, “You, Brother, who after devoting yourself to this glorious doctrine which bestows Path and Fruit, are giving up persevering, will suffer long, like the hawker of Seri who lost a golden bowl worth a hundred thousand pieces.”",
+        "The Brethren asked the Blessed One to explain this to them. The Blessed One made clear a thing concealed from them by re-birth.",
+        "Once on a time in the kingdom of Seri, five aeons ago, the Bodhisatta dealt in pots and pans, and was called ‘the Serivan.’ In the company of another dealer in the same wares, a greedy fellow who was also known as ‘the Serivan,’ he came across the river Telavaha and entered the city of Andhapura. Apportioning the streets between the two of them, he set about hawking his wares round the streets of his district, and the other did the same in his district.",
+        "Now in that city there was a decayed family. Once they had been rich merchants, but by the time of our story they had lost all the sons and brothers and all their wealth. The sole survivors were a girl and her grandmother, and they got their living by working for hire. Nevertheless, they had got in their house the golden bowl out of which in the old days the great merchant, the head of the family, used to eat; but it had been thrown among the pots and pans, and having been long out of use, was grimed over with dirt, so that the two women did not know that it was gold. To the door of their house came the greedy hawker on his round, crying, “Waterpots to sell! Waterpots to sell!” And the damsel, when she knew be was there, said to her grandmother, “Oh, do buy me a trinket, grandmother.”",
+        "“We’re very poor, dear; what can we offer in exchange for it?” “Why here’s this bowl which is no good to us. Let us change that for it.”",
+        "The old woman had the hawker brought in and seated, and gave him the bowl, saying, “Take this, sir, and be so good as to give your sister something or other in exchange.”",
+        "The hawker took the bowl in his hand, turned it over, and, suspecting it was gold, scratched a line on the back of it with a needle, whereby he knew for certain that it was real gold. Then, thinking that he would get the pot without giving anything whatever for it to the women, he cried, “What’s the value of this, pray? Why it isn’t worth half a farthing!” And therewithal he threw the bowl on the ground, rose up from his seat, and left the house. Now, as it had been agreed between the two hawkers that the one might try the streets which the other had already been into, the Bodhisatta came into that same street and appeared at the door of the house, crying, “Waterpots to sell!” Once again the damsel made the same request of her grandmother; and the old woman, replied, “My dear, the first hawker threw our bowl on the ground and flung out of the house. What have we got left to offer now?”",
+        "“Oh, but that hawker was a harsh-spoken man, grandmother dear; whilst this one looks a nice man and speaks kindly. Very likely he would take it.” “Call him in then.” So he came into the house, and they gave him a seat and put the bowl into his hands. Seeing that the bowl was gold, he said, “Mother, this howl is worth a hundred thousand pieces; I haven’t its value with me.”",
+        "“Sir, the first hawker who came here said that it was not worth half a farthing; so he threw it to the ground and went away. It must have been the efficacy of your own goodness which has turned the bowl into gold. Take it; give us something or other for it; and go your way.” At the time the Bodhisatta had 500 pieces of money and a stock worth as much more. The whole of this he gave to them, saying, “Let me retain my scales, my bag, and eight pieces of money.” And with their consent he took these with him, and departed with all speed to the river-side where he gave his eight coins to the boatman and jumped into the boat. Subsequently that greedy hawker had come back to the house, and had asked them to bring out their bowl, saying he would give them something or other for it. But the old woman flew out at him with these words, “You made out that our golden bowl which is worth a hundred thousand pieces was not worth even a half-farthing. But there came an upright hawker (your master, I take it), who gave us a thousand pieces for it and took the bowl away.”",
+        "Hereupon he exclaimed, “He has robbed me of a golden bowl worth a full hundred thousand pieces; he has caused me a terrible loss.” And intense sorrow came upon him, so that he lost command over himself and became like one distraught. His money and goods he flung away at the door of the house; he threw off his upper and under cloths; and, armed with the beam of his scales as a club, he tracked the Bodhisatta down to the river-side. Finding the latter already crossing, he shouted to the boatman to put back, but the Bodhisatta told him not to do so. As the other stood there gazing and gazing at the retreating Bodhisatta, intense sorrow seized upon him, His heart grew hot; blood gushed from his lips; and his heart cracked like the mud at the bottom of a tank, which the sun has dried up. Through the hatred which he had contracted against the Bodhisatta, he perished then and there. (This was the first time Devadatta conceived a grudge against the Bodhisatta.) The Bodhisatta, after a life spent in charity and other good works, passed away to fare according to his deserts.",
+        "When the Supreme Buddha had ended this lesson, he, the All-Knowing One himself, uttered this stanza—",
+        "If in this faith you prove remiss, and fail To win the goal whereto its teachings lead, —Then, like the hawker called ‘the Serivan,’ Full long you’ll rue the prize your folly lost.",
+        "After having thus delivered his discourse in such a way as to lead up to Arahatship, the Master expounded the Four Truths, at the close whereof the fainthearted Brother was established in that highest Fruit of all, which is Arahatship.",
+        "And, after telling the two stories, the Master made the connexion linking them both together, and identified the Birth by saying in conclusion, “In those days Devadatta was the foolish hawker; and I myself was the wise and good hawker.”"
+      ]
+    },
+    "rights": "1895 public-domain translation; bounded historical witness, not an editorial retelling."
+  },
+  "modern_sinhala": {
+    "status": "complete_modern_translation_draft_ai_reviewed_not_certified",
+    "source_sha256": "458ec4cf27e546b6f8d487317609d2c349c1959f92ba809d93ab0a6e957416ac",
+    "label": {
+      "si": "1895 ඉංග්‍රීසි සංස්කරණය ඇසුරෙන් කළ නව සිංහල පරිවර්තන කෙටුම්පතකි. මෙය 1928 සිංහල මුල් පොතේ වචනයෙන් වචනයට පිටපතක් නොවේ.",
+      "en": "New Sinhala translation draft from the 1895 English edition, not a transcription of the historical Sinhala print."
+    },
+    "paragraphs": [
+      {
+        "n": 1,
+        "si": "“මේ දහම තුළ යම් හෙයකින්…” යන මේ දේශනාව ද භාග්‍යවතුන් වහන්සේ සැවැත්නුවර වැඩ සිටියදී වීර්යය අත්හැර දැමූ භික්ෂුවක් අරබයා දේශනා කළ සේක.",
+        "source_paragraph_sha256": "26dcb9fdd2e8d26278429fbf496f022d6c28c63a46334ab09d0408701f5a5fe9"
+      },
+      {
+        "n": 2,
+        "si": "පෙර කථාවේදී මෙන්ම සෙසු භික්ෂූන් වහන්සේලා එම භික්ෂුව ශාස්තෘන් වහන්සේ වෙත කැඳවාගෙන ආ විට, උන්වහන්සේ මෙසේ වදාළ සේක. “මහණ, මාර්ග ඵල ලබා දෙන මේ උතුම් ධර්මයට කැප වී සිටියදී දැන් වීර්යය අත්හරින ඔබ, මුදල් ඒකක ලක්ෂයක් වටිනා රන් පාත්‍රයක් අහිමි කරගත් සේරි වෙළෙන්දා මෙන් දිගු කලක් දුක් විඳිනු ඇත.”",
+        "source_paragraph_sha256": "111c95a1655a7b616a8628d46b3258543284d33435669fa168ef75b6e68cc3ac"
+      },
+      {
+        "n": 3,
+        "si": "මෙය පැහැදිලි කර දෙන මෙන් භික්ෂූන් වහන්සේලා භාග්‍යවතුන් වහන්සේගෙන් ඉල්ලා සිටියහ. එවිට උන්වහන්සේ නැවත ඉපදීම හේතුවෙන් ඔවුන්ට සැඟවී තිබුණු සිද්ධියක් ප්‍රකාශ කළ සේක.",
+        "source_paragraph_sha256": "8f76e8f5ff5da8f2a9ed5770800f257115fbc580fb75cc76dbbcfcaecb76eb4a"
+      },
+      {
+        "n": 4,
+        "si": "පෙර කල්ප පහකට ඉහත සේරි රාජ්‍යයෙහි බෝසතාණන් වහන්සේ භාජන වෙළඳාම් කළ අතර සේරිවාණිජ නමින් හැඳින්වුණහ. එම භාජනම වෙළඳාම් කළ, සේරිවාණිජ නමින්ම හැඳින්වුණු තණ්හාධික වෙනත් වෙළෙන්දෙකු සමඟ උන්වහන්සේ තේලවාහ ගඟ තරණය කර අන්ධපුර නගරයට ඇතුළු වූහ. දෙදෙනා නගරයේ වීදි බෙදාගෙන තම තමන්ට අයත් වීදිවල භාණ්ඩ රැගෙන වෙළඳාමේ යෙදුණහ.",
+        "source_paragraph_sha256": "7c33d97159c7c621b6fbb4c75a823d67b15a6e3800d28f9d9d1a20a0a37cdf00"
+      },
+      {
+        "n": 5,
+        "si": "එම නගරයෙහි පිරිහී ගිය පවුලක් විය. පෙර ඔවුහු ධනවත් වෙළෙන්දෝ වූහ. එහෙත් මේ කථාව සිදුවන කාලය වන විට ඔවුන්ගේ පුතුන් හා සොහොයුරෝ සියලු දෙනාත් ධනයත් අහිමි වී තිබිණි. ඉතිරි වූයේ දැරියක් හා ඇගේ මිත්තණිය පමණි. ඔවුහු කුලී වැඩ කර ජීවත් වූහ. එසේ වුවද පවුලේ ප්‍රධානියා වූ ධනවත් වෙළෙන්දා පෙර ආහාර ගත් රන් පාත්‍රය ඔවුන්ගේ නිවසේ තිබිණි. එය අනෙක් භාජන අතර දමා දිගු කලක් භාවිත නොකළ බැවින් කුණු වැසී තිබුණේය. එය රන්වලින් සාදන ලද්දක් බව දෙදෙනාම නොදත්හ. තණ්හාධික වෙළෙන්දා “දිය කළ විකුණනවා! දිය කළ විකුණනවා!” යැයි හඬ නඟමින් එම නිවසේ දොරකඩට පැමිණියේය. ඔහු පැමිණ ඇති බව දැනගත් දැරිය, “අනේ ආච්චියේ, මට කුඩා ආභරණයක් අරන් දෙන්න” යැයි මිත්තණියට කීවාය.",
+        "source_paragraph_sha256": "721ea873f05607e857fbe16f6fc41bfa1ec9f49120da749e2f41979bfa95d2a7"
+      },
+      {
+        "n": 6,
+        "si": "“දුවේ, අපි හරිම දුප්පත්නේ. ඒ වෙනුවට දෙන්න අපට මොනවාද තියෙන්නේ?” “මේ අපට වැඩක් නැති පාත්‍රය තියෙනවානේ. ඒක දීලා ගනිමු.”",
+        "source_paragraph_sha256": "14eb53dd1ed6eec69fb45ab5a4f78e671de62297ce56e81c909f9d395292946b"
+      },
+      {
+        "n": 7,
+        "si": "මහලු ස්ත්‍රිය වෙළෙන්දා නිවසට කැඳවා අසුන් ගන්වා පාත්‍රය ඔහුට දෙමින්, “මහත්තයෝ, මේක අරගෙන ඒ වෙනුවට මේ ඔබේ සහෝදරියට මොනවා හරි දෙන්න” යැයි කීවාය.",
+        "source_paragraph_sha256": "5ba6626052a00a308e0eaa226c5382b2608635d0de459184c1a3d1e5547b0bf2"
+      },
+      {
+        "n": 8,
+        "si": "වෙළෙන්දා පාත්‍රය අතට ගෙන පෙරළා බලා එය රන් දැයි සැක කළේය. ඉඳිකටුවකින් එහි පිටුපස සීරීමෙන් එය සැබෑ රන් බව නිශ්චිතව දැනගත්තේය. ස්ත්‍රීන් දෙදෙනාට කිසිවක් නොදී පාත්‍රය ලබාගත හැකි යැයි සිතා “මේකේ ඇති වටිනාකම මොකක්ද? ෆාර්තිං එකකින් අඩක්වත් වටින්නේ නැහැ!” යැයි කීවේය. පාත්‍රය බිම දමා අසුනින් නැඟිට නිවසින් පිටව ගියේය. දෙදෙනා අතර අනෙකා ගොස් තිබූ වීදිවල පසුව වෙළඳාම් කළ හැකි බවට එකඟතාවක් තිබූ නිසා, බෝසතාණන් වහන්සේ එම වීදියටම පැමිණ “දිය කළ විකුණනවා!” යැයි හඬ නඟමින් නිවසේ දොරකඩට ආහ. දැරිය යළිත් පෙර සේම මිත්තණියගෙන් ඉල්ලා සිටියාය. මහලු ස්ත්‍රිය “දුවේ, පළමුව ආ වෙළෙන්දා අපේ පාත්‍රය බිමට දමා කෝපයෙන් ගෙයින් පිටව ගියා. දැන් ඒ වෙනුවට අපට දෙන්න ඉතිරිව ඇත්තේ මොනවාද?” යැයි ඇසුවාය.",
+        "source_paragraph_sha256": "d367776c53ba61b452aa27113cd4807ff5dea2321e8c43bde12503ddf6b7b66c"
+      },
+      {
+        "n": 9,
+        "si": "“ඒ වෙළෙන්දා රළු කතා කරන කෙනෙක්නේ ආච්චියේ. මේ කෙනා හොඳ කෙනෙක් වගෙයි. කරුණාවෙන් කතා කරනවා. සමහරවිට එයා ඒක ගනීවි.” “එහෙනම් එයාට ඇතුළට කතා කරන්න.” බෝසතාණන් වහන්සේ නිවසට පැමිණි පසු ඔවුහු අසුනක් ලබා දී පාත්‍රය උන්වහන්සේ අතට දුන්හ. එය රන් පාත්‍රයක් බව දැක “මෑණියනි, මේ පාත්‍රය මුදල් ඒකක ලක්ෂයක් වටිනවා. ඒ තරම් වටිනාකමක් මා අතේ නැහැ” යැයි උන්වහන්සේ කීහ.",
+        "source_paragraph_sha256": "03d4ce1fb519c81a6e7323dca2b3f79adca3df22c3a2757338387b2be4a809b3"
+      },
+      {
+        "n": 10,
+        "si": "“මහත්තයෝ, මෙතැනට මුලින් ආ වෙළෙන්දා කීවේ මේක ෆාර්තිං එකකින් අඩක්වත් වටින්නේ නැහැ කියලා. ඒක බිම දමලා ගියා. ඔබේම යහපත්කමේ බලයෙන් මේ පාත්‍රය රන් බවට පත්වුණා විය යුතුයි. ඒක අරගෙන අපට මොනවා හරි දීලා යන්න.” ඒ වෙලාවේ බෝසතාණන් වහන්සේ ළඟ මුදල් ඒකක පන්සියයක් හා එපමණම වටිනා භාණ්ඩ තොගයක් තිබිණි. ඒ සියල්ල ඔවුන්ට දී “මගේ තරාදියත් මල්ලත් මුදල් ඒකක අටකුත් මා ළඟ තබාගන්න ඉඩ දෙන්න” යැයි කීහ. ඔවුන්ගේ කැමැත්ත ඇතිව එම දේ රැගෙන ඉක්මනින් ගං ඉවුරට ගොස්, ඔරුකරුට කාසි අට දී ඔරුවට නැඟුණහ. ඉන් පසු තණ්හාධික වෙළෙන්දා නැවතත් නිවසට පැමිණ, පාත්‍රය ගෙන එන ලෙසත් එය වෙනුවට කිසිවක් දෙන්නම් කියාත් ඔවුන්ට කීවේය. එහෙත් මහලු ස්ත්‍රිය කෝපයෙන් “මුදල් ඒකක ලක්ෂයක් වටිනා අපේ රන් පාත්‍රය ෆාර්තිං එකකින් අඩක්වත් වටින්නේ නැහැ කියලා ඔබ කිව්වා. එහෙත් අවංක වෙළෙන්දෙක් ආවා — ඔහු ඔබේ ස්වාමියා වෙන්න ඇති කියලා මම හිතනවා — අපට මුදල් ඒකක දහසක් දීලා පාත්‍රය අරගෙන ගියා” යැයි කීවාය.",
+        "source_paragraph_sha256": "608335e4086752c72c6f6b4a262acb0f4f5c7f147bac314f6d4949afef78d1b6"
+      },
+      {
+        "n": 11,
+        "si": "එවිට ඔහු “මුදල් ඒකක ලක්ෂයක්ම වටිනා රන් පාත්‍රයක් ඔහු මගෙන් කොල්ලකෑවා! මට විශාල පාඩුවක් සිදු කළා!” යැයි කෑ ගැසුවේය. දැඩි ශෝකයක් ඇති වී ඔහුට තමාව පාලනය කරගත නොහැකිව වියරුවෙන් මෙන් හැසිරුණේය. නිවසේ දොරකඩට මුදල් හා භාණ්ඩ විසි කර, උඩු හා යටි වස්ත්‍ර ඉවත දමා, තරාදියේ දණ්ඩ මුගුරක් ලෙස ගෙන ගං ඉවුර දක්වා බෝසතාණන් වහන්සේ සොයා ගියේය. උන්වහන්සේ ඒ වන විටත් ගඟ තරණය කරමින් සිටින බව දැක ඔරුකරුට ආපසු හරවන ලෙස හඬ ගැසුවේය. එහෙත් බෝසතාණන් වහන්සේ එසේ නොකරන ලෙස ඔරුකරුට කීහ. ඉවතට යන බෝසතාණන් වහන්සේ දෙස නැවත නැවත බලා සිටි ඔහු දැඩි ශෝකයට පත්විය. හදවත උණුසුම් විය; තොල්වලින් ලේ ගලා ගියේය. හිරු එළියෙන් වියළී ගිය වැවක පතුලේ මඩ පැළී යන්නා සේ ඔහුගේ හදවත පැළී ගියේය. බෝසතාණන් වහන්සේ කෙරෙහි ඇති කරගත් වෛරය හේතුවෙන් ඔහු එතැනදීම මිය ගියේය. (දේවදත්ත බෝසතාණන් වහන්සේ කෙරෙහි වෛරයක් ඇති කරගත් පළමු අවස්ථාව මෙය බව අටුවා කථාව කියයි.) බෝසතාණන් වහන්සේ දාන හා වෙනත් යහපත් ක්‍රියාවන්හි යෙදෙමින් දිවි ගෙවා, අවසානයේ මිය ගොස් තමන් කළ කර්මයට අනුරූප වූ ගතියකට පැමිණියහ.",
+        "source_paragraph_sha256": "5b84871178633267526b3954afa7111533f23a6d3c18f7bd97a9f5640e8af892"
+      },
+      {
+        "n": 12,
+        "si": "සම්මා සම්බුදුරජාණන් වහන්සේ මෙම දේශනාව අවසන් කළ පසු සර්වඥයන් වහන්සේම මේ ගාථාව වදාළ සේක.",
+        "source_paragraph_sha256": "a4d386917165290eb22fcde9df61fa68ecda9caff438806d316f4e4bede25b0e"
+      },
+      {
+        "n": 13,
+        "si": "මේ දහම තුළ ඔබ අලස වී, එහි ඉගැන්වීම් මඟ පෙන්වන අරමුණ දිනීමට අසමත් වුවහොත්, සේරිවාණිජ නම් වෙළෙන්දා මෙන් තම අනුවණකමින් අහිමි කරගත් වටිනා ප්‍රතිලාභය ගැන දිගු කලක් පසුතැවෙනු ඇත.",
+        "source_paragraph_sha256": "9a0c8cc9f665bea9aea24ff1c1bde7fd21c451eaa39356a6f1531b4847bc4ca3"
+      },
+      {
+        "n": 14,
+        "si": "මෙසේ අරහත්භාවයට මඟ පෙන්වන අයුරින් දේශනාව පවත්වා ශාස්තෘන් වහන්සේ චතුරාර්ය සත්‍යය විස්තර කළ සේක. එය අවසානයේ වීර්යය අත්හැර සිටි භික්ෂුව සියලු ඵල අතුරින් උසස්ම ඵලය වූ අර්හත් ඵලයෙහි පිහිටියේය.",
+        "source_paragraph_sha256": "ede677fb4ab478b8baaad9a42ef3f59fcf2ead8ceb2959152be90450ed64d8ff"
+      },
+      {
+        "n": 15,
+        "si": "කථා දෙකම වදාළ පසු ශාස්තෘන් වහන්සේ ඒ දෙක එකිනෙකට සම්බන්ධ කර, ජාතකය මෙසේ හඳුන්වා දුන් සේක. “එකල අනුවණ වෙළෙන්දා දේවදත්තය. ප්‍රඥාවන්ත, යහපත් වෙළෙන්දා වූයේ මම ම ය.”",
+        "source_paragraph_sha256": "4e1616a4d1f32ec5a474f9c41b3eb15d5567e8df197c00ad2e206dee174ff8bd"
+      }
+    ],
+    "notes": [
+      "The English edition's paragraph 13 is its English verse rendering; canonical Pāli and its independent verified citation remain separate.",
+      "The 1895 English archive contains apparent scan typos ‘be’ in paragraph 5 and ‘howl’ in paragraph 9; draft renders contextual meaning, without changing source text.",
+      "The translation retains the narrative's monetary denominations without converting values to a modern currency. No modern geographical identification is asserted.",
+      "No claim that this is the 1928 historic Sinhala story; historic OCR 25 provisional / 70 uncertain / 2 nontext remains unchanged.",
+      "Independent AI bilingual paragraph review checked all 15 paragraphs and corrected three fidelity issues. Not a certified human-reviewed translation."
+    ]
+  },
+  "source_si": {
+    "title": "බුද්ධවංශ සහිත පන්සිය පණස් ජාතක පොත - 1928",
+    "url": "https://tipitaka.lk/library/1878",
+    "year": 1928,
+    "pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+    "ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+    "scope": {
+      "start": [
+        77,
+        16
+      ],
+      "end": [
+        79,
+        30
+      ],
+      "next_heading": [
+        79,
+        32
+      ]
+    },
+    "review": {
+      "rows": 97,
+      "provisional": 25,
+      "uncertain": 70,
+      "nontext": 2,
+      "certified": 0
+    },
+    "status": "link_only_ocr_needs_manual_review"
+  },
+  "verse": {
+    "text": "“Idha ce naṁ virādhesi,\nsaddhammassa niyāmataṁ;\nCiraṁ tvaṁ anutappesi,\nserivāyaṁva vāṇijo”ti.",
+    "ref": "ja3:1.1",
+    "segments": [
+      {
+        "ref": "ja3:1.1",
+        "text": "“Idha ce naṁ virādhesi, "
+      },
+      {
+        "ref": "ja3:1.2",
+        "text": "saddhammassa niyāmataṁ; "
+      },
+      {
+        "ref": "ja3:1.3",
+        "text": "Ciraṁ tvaṁ anutappesi, "
+      },
+      {
+        "ref": "ja3:1.4",
+        "text": "serivāyaṁva vāṇijo”ti. "
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "occasion",
+      "title": {
+        "si": "දේශනාවේ නිමිත්ත",
+        "en": "The occasion"
+      },
+      "english_paragraphs": [
+        1,
+        2,
+        3
+      ],
+      "artwork": []
+    },
+    {
+      "id": "merchants",
+      "title": {
+        "si": "සේරි වෙළෙන්දෝ",
+        "en": "The two merchants"
+      },
+      "english_paragraphs": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "artwork": []
+    },
+    {
+      "id": "greed",
+      "title": {
+        "si": "තණ්හාධික වෙළෙන්දා",
+        "en": "The greedy merchant"
+      },
+      "english_paragraphs": [
+        8
+      ],
+      "artwork": []
+    },
+    {
+      "id": "honesty",
+      "title": {
+        "si": "අවංක වෙළෙන්දා සහ රන් බඳුන",
+        "en": "The honest merchant and the golden bowl"
+      },
+      "english_paragraphs": [
+        9,
+        10
+      ],
+      "artwork": [
+        "mural",
+        "archival"
+      ]
+    },
+    {
+      "id": "consequence",
+      "title": {
+        "si": "වෛරයේ ප්‍රතිඵලය",
+        "en": "The consequence"
+      },
+      "english_paragraphs": [
+        11
+      ],
+      "artwork": []
+    },
+    {
+      "id": "teaching",
+      "title": {
+        "si": "ගාථාව සහ සමෝධානය",
+        "en": "Verse and traditional identification"
+      },
+      "english_paragraphs": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "artwork": []
+    }
+  ],
+  "cover_image": "illustrations/ja3/ja3-golden-bowl-mural.webp",
+  "artwork": {
+    "archival": {
+      "kind": "archival_editorial_illustration",
+      "path": "illustrations/ja3/ja3-babbitt-young-1912-p017.webp",
+      "asset": {
+        "sha256": "21c5b2cd19a6173d5c3bd3e446ccd708613246eac446177f407764f152369dcb",
+        "bytes": 9668,
+        "width": 500,
+        "height": 276
+      },
+      "alt": {
+        "en": "Black silhouette of the honest merchant bending forward and showing a bowl to an elderly woman and a young girl.",
+        "si": "මහලු කාන්තාවකට සහ දැරියකට ඉදිරියට නැමී බඳුනක් පෙන්වන අවංක වෙළෙන්දාගේ කළු සෙවණැලි රූපයකි."
+      },
+      "label": {
+        "en": "1912 illustration · not historical evidence",
+        "si": "1912 චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+      },
+      "credit": {
+        "en": "Ellsworth Young · 1912 · p. 17",
+        "si": "එල්ස්වර්ත් යං · 1912 · පි. 17"
+      },
+      "grounding": {
+        "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja3.html",
+        "source_sha256": "458ec4cf27e546b6f8d487317609d2c349c1959f92ba809d93ab0a6e957416ac",
+        "fingerprint": "sc2016-story-content-v1",
+        "paragraphs": [
+          {
+            "ordinal": 9,
+            "sha256": "03d4ce1fb519c81a6e7323dca2b3f79adca3df22c3a2757338387b2be4a809b3"
+          },
+          {
+            "ordinal": 10,
+            "sha256": "608335e4086752c72c6f6b4a262acb0f4f5c7f147bac314f6d4949afef78d1b6"
+          }
+        ]
+      }
+    },
+    "mural": {
+      "kind": "ai_editorial_illustration",
+      "path": "illustrations/ja3/ja3-golden-bowl-mural.webp",
+      "asset": {
+        "sha256": "27b5b6d0793484b0dfc73d8c862bbcbaaf202d2307f439c7ede345c1d6c53dd9",
+        "bytes": 161900,
+        "width": 960,
+        "height": 640
+      },
+      "alt": {
+        "si": "අවංක වෙළෙන්දා මහලු මිත්තණියට සහ ඇගේ මිණිබිරියට රන් බඳුන පෙන්වයි. කාසි හා වෙළෙඳ භාණ්ඩ ඔවුන් ඉදිරියේ ඇත.",
+        "en": "An honest hawker presents a golden bowl before an elderly grandmother and granddaughter, with coins and merchandise nearby."
+      },
+      "label": {
+        "en": "AI illustration · not historical evidence",
+        "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+      },
+      "credit": {
+        "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+        "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+      },
+      "grounding": {
+        "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja3.html",
+        "source_sha256": "458ec4cf27e546b6f8d487317609d2c349c1959f92ba809d93ab0a6e957416ac",
+        "fingerprint": "sc2016-story-content-v1",
+        "paragraphs": [
+          {
+            "ordinal": 9,
+            "sha256": "03d4ce1fb519c81a6e7323dca2b3f79adca3df22c3a2757338387b2be4a809b3"
+          },
+          {
+            "ordinal": 10,
+            "sha256": "608335e4086752c72c6f6b4a262acb0f4f5c7f147bac314f6d4949afef78d1b6"
+          }
+        ]
+      }
+    }
+  },
+  "relations": []
+}

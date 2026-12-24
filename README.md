@@ -4,7 +4,7 @@ A Sinhala-first explorer for discovering Jātaka stories, exploring story charac
 
 [Live ChatGPT Site](https://jataka-cosmos.laceypigeon64.chatgpt.site/) · [GitHub Pages](https://dhammaatlas.github.io/jataka-knowledge-graph/) · [AI review log](docs/UI_UX_REVIEW_LOG.md) · [Full UI/UX review pack](docs/FULL_UI_UX_REVIEW_PACK.md) · [Staged roadmap](docs/ROADMAP.md) · [Data coverage dashboard](docs/DATA_COVERAGE.md)
 
-## Current data coverage (22 December 2026)
+## Current code coverage (24 December 2026)
 
 | Metric | Coverage |
 |---|---:|
@@ -14,7 +14,11 @@ A Sinhala-first explorer for discovering Jātaka stories, exploring story charac
 | Exact Pāli segments / pinned source receipts | 126 / 90 |
 | Story-scoped commentary appearances / paragraph pinned | 142 / 138 |
 | Fully verified complete books | 0 |
-| Source-complete provisional reader / summary-only | 1 / 29 |
+| Source-complete provisional historical Sinhala reader | 1 (JA28) |
+| Complete English edition / new complete Sinhala translation draft | 2 / 1 (JA3) |
+| Summary-only readers | 28 |
+
+**Reader release scope:** JA3 adds the entire 1895 English edition (15 paragraphs) and a new, separately labelled Sinhala translation draft (15 paragraphs), not the 1928 Sinhala text. All 70 unresolved historic OCR rows remain flagged; the old source is link-only. JA28’s original source/facsimile and four unresolved readings are unchanged. The currently verified public release remains v59 until the JA3 release passes CI and both public-host checks.
 
 The [data coverage log](docs/DATA_COVERAGE.md) contains all 30 per-story rows, source scope and progress. Catalogue titles are not verified narratives.
 

@@ -20,7 +20,9 @@
 | Explicitly reviewed edition alignment | 1 |
 | Fully verified complete books | 0 |
 | Source-complete provisional full reader | 1 (JA28; four unresolved Sinhala readings) |
-| Indexed summary-only stories awaiting full reader upgrade | 29 |
+| Complete English narrative readers | 2 (JA28 + JA3 in this code candidate) |
+| Complete new Sinhala translation draft, not historic transcription | 1 (JA3) |
+| Indexed summary-only stories awaiting full reader upgrade | 28 (code candidate) |
 | Indexed stories with independent editorial art (Site v59) | 30/30 (0 gaps among indexed stories) |
 | Original JA28 Sinhala lines visually compared | 75/75 |
 | Released source preparation awaiting proofreading | JA1 + JA3: 407 Sinhala OCR rows, 52 English paragraphs, 8 canonical Pāli lines |
@@ -39,7 +41,7 @@
 | JA17–JA19 visual triage (verified audit) | 146/146: 53 provisional lexical-support, 81 uncertain narrative, 6 nontext, 6 boundaries; 0 proposals recorded, 0 certified |
 | JA20–JA22 visual triage (verified audit) | 226/226: 81 provisional lexical-support, 121 uncertain narrative, 18 nontext, 6 boundaries; 0 proposals recorded, 0 certified |
 | JA1 full visual row triage (not reader) | 310/310 inspected; 89 provisional, 210 uncertain, 9 nontext, 2 edition boundaries; 0 certified |
-| JA3 provisional visual comparison (audit, not reader) | 97/97 OCR rows inspected; 25 provisionally supported, 70 uncertain, 2 nontext; 0 certified transcription rows |
+| JA3 historic Sinhala visual comparison (not reader-ready) | 97/97 OCR rows inspected; 25 provisionally supported, 70 uncertain, 2 nontext; 0 certified transcription rows |
 
 All 550 catalogue rows are discoverable, but only 30 can open a source-linked story. Catalogue titles are not interchangeable identity proof. The 84 strict title candidates are unverified and not published as verified crosswalks.
 

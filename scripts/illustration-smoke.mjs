@@ -20,7 +20,7 @@ async function navigateFresh(path,ready){
  await cmd('Page.navigate',{url:url.href});
  await wait(`performance.timeOrigin!==${selector(previous)}&&location.href===${selector(url.href)}&&document.readyState==='complete'&&(${ready})`);
 }
-async function inspect(host,story,lang,entry){
+async function inspect(host,story,lang,entry,{coverImages=0}={}){
  const sel=selector(host);
  // StPageFlip reports the new page index before its curl finishes and
  // can briefly leave cloned leaves hidden. Wait for the actual visible,
@@ -28,7 +28,7 @@ async function inspect(host,story,lang,entry){
  const settled=`(()=>{const h=document.querySelector(${sel});return Number(h?.dataset.page)>0&&[...h.querySelectorAll('figure[data-artwork-story]')].some(f=>{const i=f.querySelector('img'),r=f.getBoundingClientRect(),l=f.closest('.physical-leaf');return i.complete&&i.naturalWidth>0&&r.width>0&&r.height>0&&getComputedStyle(f).visibility!=='hidden'&&getComputedStyle(l).display!=='none'&&l.clientHeight>0&&l.scrollHeight<=l.clientHeight+3})})()`;
  try{await wait(settled);}catch(error){throw Error('Artwork did not settle in visible paper: '+JSON.stringify({story:story.id,lang,host,metrics:await ev(`(()=>{let h=document.querySelector(${sel});return {viewport:[innerWidth,innerHeight],page:h?.dataset.page,leaves:[...h?.querySelectorAll('figure[data-artwork-story]')??[]].map(f=>{let l=f.closest('.physical-leaf');return {rect:f.getBoundingClientRect().toJSON(),visibility:getComputedStyle(f).visibility,display:getComputedStyle(l).display,scroll:l.scrollHeight,client:l.clientHeight}})}})()`)}),{cause:error});}
  const state=await ev(`(()=>{const h=document.querySelector(${sel}),figures=[...h.querySelectorAll('figure[data-artwork-story]')];return {engine:h.dataset.engine,page:Number(h.dataset.page),images:figures.map(f=>({story:f.dataset.artworkStory,kind:f.dataset.artworkKind,src:f.querySelector('img').getAttribute('src'),width:f.querySelector('img').naturalWidth,height:f.querySelector('img').naturalHeight,alt:f.querySelector('img').alt,caption:f.querySelector('figcaption').textContent})),coverImages:h.querySelectorAll('.physical-cover img').length,visible:figures.some(f=>{const r=f.getBoundingClientRect(),s=getComputedStyle(f),l=f.closest('.physical-leaf');return r.width>0&&r.height>0&&s.visibility!=='hidden'&&getComputedStyle(l).display!=='none'&&l.scrollHeight<=l.clientHeight+3}),overflow:document.documentElement.scrollWidth>document.documentElement.clientWidth+1};})()`);
- assert.equal(state.engine,'stpageflip');assert.ok(state.page>0&&state.visible&&!state.overflow,JSON.stringify(state));assert.equal(state.coverImages,0);
+ assert.equal(state.engine,'stpageflip');assert.ok(state.page>0&&state.visible&&!state.overflow,JSON.stringify(state));assert.equal(state.coverImages,coverImages);
  assert.ok(state.images.length>0);for(const a of state.images){assert.equal(a.story,story.id);assert.equal(a.kind,entry.kind);assert.equal(a.src,'./'+entry.path);assert.equal(a.alt,entry.alt[lang]);assert.equal(a.caption,entry.label[lang]);}
  assert.ok(state.images.some(a=>a.width===entry.asset.width&&a.height===entry.asset.height),'No loaded, correctly sized source artwork');
 }
@@ -48,7 +48,7 @@ try{
    // URLs intentionally hide/collapse the home stage.
    await ev(`(()=>{const r=document.querySelector('#rail input[type=range]');r.value=${selector(String(story.sinhalaNumber))};r.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#rail .range button').click();})()`);
    await wait(`document.querySelector('.hero-book-cover')?.dataset.featuredStory===${selector(id)}&&document.querySelector('.living-book-host')?.dataset.engine==='stpageflip'`);
-   assert.ok(await ev("document.querySelector('#reader').hidden&&document.querySelector('.hero-preview-quality').textContent.trim()==="+selector(lang==='si'?'සාරාංශය පමණි':'Summary only')));
+   assert.ok(await ev("document.querySelector('#reader').hidden&&document.querySelector('.hero-preview-quality').textContent.trim()==="+selector(id==='ja3'?(lang==='si'?'සම්පූර්ණ කතාව · නව සිංහල පරිවර්තනය (කෙටුම්පත)':'Complete English · new Sinhala translation draft'):(lang==='si'?'සාරාංශය පමණි':'Summary only'))));
    assert.equal(await ev("document.querySelector('.living-book-host').dataset.page"),'0');
    assert.equal(await ev("document.querySelectorAll('.hero-book-cover .liyawela').length"),4);
    await ev("document.querySelector('.living-book-host').focus()");
@@ -57,6 +57,16 @@ try{
    assert.ok(await ev("document.querySelector('#reader').hidden&&!location.search.includes('story=')"));
    await notes('#featured .artwork-notes',story,lang,entry);
    await ev("document.querySelector('[data-hero-full-book]').click()");
+   if(id==='ja3'){
+    await wait("location.search.includes('story=ja3')&&document.querySelector('[data-reader-edition=ja3-modern-translation] .physical-book-host')?.dataset.engine==='stpageflip'");
+    assert.ok(await ev("!document.querySelector('#reader .summary-book')&&document.querySelector('[data-edition-disclosure]').textContent.includes('1928')"));
+    await ev("(()=>{const t=document.querySelector('#puskola-book select');t.value='3';t.dispatchEvent(new Event('change'));})()");
+    await wait("document.querySelector('#puskola-book').dataset.scene==='honesty'");
+    await inspect('#reader #puskola-book .physical-book-host',story,lang,record.entries.archival,{coverImages:1});
+    assert.equal(await ev("document.querySelector('#puskola-book .physical-cover img').getAttribute('src')"),'./'+entry.path);
+    assert.ok(await ev("document.querySelector('[data-historic-review]')?.dataset.historicReview==='70'&&Array.from(document.querySelectorAll('.puskola-source-margin a')).some(a=>a.href==='https://tipitaka.lk/library/1878')"));
+    results.push({id,width,lang,hero:true,fullModernReader:true,exactImage:true,summaryOnly:false,disclosures:true});continue;
+   }
    await wait("location.search.includes('story="+id+"')&&document.querySelector('#reader .summary-book .physical-book-host')?.dataset.engine==='stpageflip'");
    assert.ok(await ev("!document.querySelector('#puskola-book')"));
    if(await ev("document.querySelector('#reader .summary-book .physical-book-host').dataset.page==='0'"))await ev("document.querySelector('#reader .summary-book .puskola-footer button:last-child').click()");

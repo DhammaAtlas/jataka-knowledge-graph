@@ -23,15 +23,23 @@
       "sinhala_catalog_no": 3,
       "status": "verified_pilot",
       "quality_flags": [
-        "summary_only",
-        "missing_translation",
-        "missing_illustrations",
+        "historical_sinhala_transcription_needs_review",
+        "modern_sinhala_translation_draft_needs_specialist_review",
         "missing_graph_edges"
       ],
       "text_status": {
-        "si": "editorial_summary",
-        "en": "editorial_summary",
-        "pi": "exact_selected_stanza"
+        "si": "complete_modern_translation_draft_not_historical",
+        "en": "complete_1895_edition",
+        "pi": "exact_selected_stanza",
+        "historical_si": "link_only_needs_manual_review"
+      },
+      "reader_status": "complete_english_modern_sinhala_draft",
+      "historical_sinhala_review": {
+        "rows": 97,
+        "provisional": 25,
+        "uncertain": 70,
+        "nontext": 2,
+        "certified": 0
       }
     },
     {

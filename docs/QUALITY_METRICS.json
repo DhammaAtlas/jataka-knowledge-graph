@@ -11,10 +11,31 @@
   "full_book_audit": {
     "reference_story": "ja28",
     "full_verified_stories": 0,
-    "full_english_edition": 1,
+    "full_english_edition": 2,
+    "modern_sinhala_draft_complete": 1,
     "complete_sinhala_facsimile": 1,
     "sinhala_transcription_needs_manual_review": 1,
-    "summary_only_stories": 29,
+    "summary_only_stories": 28,
+    "modern_translation_reader": {
+      "story": "ja3",
+      "quality": "full_english_modern_sinhala_draft",
+      "complete_english_paragraphs": 15,
+      "modern_sinhala_draft_paragraphs": 15,
+      "canonical_pali_lines": 4,
+      "source_english_sha256": "458ec4cf27e546b6f8d487317609d2c349c1959f92ba809d93ab0a6e957416ac",
+      "modern_sinhala_draft_sha256": "9993ee9d5acdbb76a385649a95db98cdc60aac64efdf91b6fede85eb12f6ec80",
+      "historic_sinhala": {
+        "rows": 97,
+        "provisional": 25,
+        "uncertain": 70,
+        "nontext": 2,
+        "certified": 0
+      },
+      "historic_sinhala_transcription_certified": false,
+      "historic_source_link_only": true,
+      "illustrations": 2,
+      "source_scope": "1895 Chalmers archive complete paragraphs 1–15, pp.13–14; new Sinhala translation draft independently AI reviewed, not 1928 text. Historical PDF 77:16–79:30 remains link-only."
+    },
     "illustrated_scenes": 6,
     "unique_ai_illustrations": 4,
     "complete_english_paragraphs": 8,
@@ -3005,5 +3026,23 @@
     "paragraph_pinned_delta": 0,
     "site_canonical_html_alias_redirects": 1,
     "ci_retry_note": "Initial PR JA547 publisher HTML/PDF failed closed; independent exact publisher verification and full local verifier passed. First retry verified source and build but Chrome CDP never started; next unchanged retry all gates green. Main Pages initially failed same exact source witness; unchanged retry succeeded. Direct /index.html route canonicalized by 307 to same-origin root; strict terminal original-byte normalization verified separately. No thresholds, pins or sources changed."
+  },
+  "ja3_reader_candidate": {
+    "status": "source_linked_full_reader_candidate",
+    "public_deployment_status": "pending_exact_ci_and_both_host_verification",
+    "historical_sinhala_certification": 0,
+    "summary_only_remaining": 28,
+    "published_baseline": "v59 until verified",
+    "preceding_main_remediation": {
+      "commit": "53d84266e1341f637914fea24456c820e3d77ff9",
+      "feature_ci": 51553845693,
+      "pr_ci": 51553862625,
+      "main_ci": 51555189744,
+      "main_retry_job": 159364999818,
+      "main_result": "success",
+      "pages_ci": 51555189750,
+      "same_static_files": 77,
+      "same_source_report_sha256": "24b098ff0809a7e242126270a030fd2262fcbe78d3c74288d027fdcbe76ac3b0"
+    }
   }
 }
