@@ -7,6 +7,7 @@ import {createHash} from 'node:crypto';
 const base=process.env.JATAKA_URL??'http://127.0.0.1:4198/';
 const debug=process.env.JATAKA_CDP??'http://127.0.0.1:4199/';
 const expected={
+ ja6:"44b329df7f9024ca1ef49db9c02c0b4f47d9cea0cca606be180141349cba8001",
  ja5:"a9c1f214516566309d188851f4d2eff09ff9f911c762883bb8786e30b69b443a",
  ja4:'a6ce57a65c32fceca6bf528b0d37011d98fdbbde61b260ec7500094a36dd256d',
  ja1:'46465fd9ec68f5cc1d922d8aa6fcc0523cf31ffff90c981f7ea51e2a9f867dd2',
@@ -62,7 +63,7 @@ try{
    assert.deepEqual(network.slice(start).map(x=>[x.id,x.canonical]),[['ja3',true]],'only the selected canonical reader may load');
    await click('[data-reader-lang="true"]');await wait('document.documentElement.lang==="si"&&document.querySelector("#puskola-book .physical-book-host")');
    await sleep(150);assert.equal(network.length,start+1,'language swap fetched an already loaded book again');
-   await close();await choose('ja6',false);await sleep(150);assert.equal(network.length,start+1,'summary-only story fetched full book or unrelated file');
+   await close();await choose('ja7',false);await sleep(150);assert.equal(network.length,start+1,'summary-only story fetched full book or unrelated file');
    await close();await choose('ja3',true);assert.equal(network.length,start+1,'reopening cached story fetched it again');
    await close();await choose('ja28',true);await wait('document.querySelector("#puskola-book .physical-book-host[data-engine=static]")');
    assert.deepEqual(network.slice(start).map(x=>[x.id,x.canonical]),[['ja3',true],['ja28',true]]);
@@ -77,6 +78,9 @@ try{
    await close();await choose('ja5',true);await wait('document.querySelector("#puskola-book[data-reader-edition=ja5-modern-translation]")');
    assert.deepEqual(network.slice(start).map(x=>[x.id,x.canonical]),[['ja3',true],['ja28',true],['ja1',true],['ja4',true],['ja5',true]]);
    await click('[data-reader-lang="true"]');await wait('document.documentElement.lang==="si"&&document.querySelector("#puskola-book[data-reader-edition=ja5-modern-translation]")');await sleep(150);assert.equal(network.length,start+5);
+   await close();await choose('ja6',true);await wait('document.querySelector("#puskola-book[data-reader-edition=ja6-modern-translation]")');
+   assert.deepEqual(network.slice(start).map(x=>[x.id,x.canonical]),[['ja3',true],['ja28',true],['ja1',true],['ja4',true],['ja5',true],['ja6',true]]);
+   await click('[data-reader-lang="true"]');await wait('document.documentElement.lang==="en"&&document.querySelector("#puskola-book[data-reader-edition=ja6-modern-translation]")');await sleep(150);assert.equal(network.length,start+6);
    results.push({width,homeRequests:0,selectedCanonicalRequests:network.slice(start),summaryRequests:0,languageReloads:0,legacyAliasByteExact:true});
    await close();
  }

@@ -209,3 +209,7 @@ See [JA1 full reader](docs/JA1_READER.md): 37 exact public-domain English paragr
 - 159 local Node checks (fresh JA12 witness), 5 OCR tests, exact source, build, feature, PR, main/native and Pages success. Native 8/8 JA5 EN/SI reader cases (1440/390, day/night), exact text, no overflow, min contrast 13.429; lazy loader cold/summary/language zero unwanted payloads, one per JA1/JA3/JA4/JA5/JA28, exact aliases and retry proof.
 - Static 89 files / 9,577,435 bytes; 180 public route responses accounted (Pages 90 exact; Site 88 exact, 2 strict recognized host HTML suffix; 1 index alias). Actual public JA5 Sinhala/English and prior reader checks verified. Startup stories.json, JA1/3/4/28 and artwork remain byte-identical. Report `8715e7eecf66a41f9685187031d19c4eccb768630336f1750ab335c176b4bbe6`; inventory `b7a7fd8ca874b3a4da1f195d8b17d4edb3485ae29587aa1a6406d4109138634c`.
 - Coverage: 30 indexed / 550, 520 awaiting crosswalk/ingestion; 30/30 illustrated; 5 complete English readers, 4 modern Sinhala drafts, 1 source-complete provisional historic reader, 25 summary-only, zero fully certified. 84 title-match candidates staged only.
+
+### JA6 next reader candidate
+
+[JA6 reader evidence](docs/JA6_READER.md): 23 archived English paragraphs, separately labelled modern Sinhala draft, existing illustration, and exact selected canonical stanza. Historic Sinhala remains link-only (158 reviewed rows, 136 uncertain, zero certified). Release only after exact native checks and both public hosts pass; existing published readers are preserved.
