@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "id": "ja11",
+  "status": "source_prepared_modern_draft_only",
+  "source_en": {
+    "title": "Robert Chalmers (trans.), E.B. Cowell (ed.), The Jātaka, vol. I (Cambridge, 1895)",
+    "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja11.html",
+    "sha256": "6ea336a680063cd5c2414948fce81d9c710552186052264ce497c3745526b880",
+    "archive": {
+      "title": "11. Lakkhana Jātaka",
+      "pages": [
+        143,
+        144,
+        145
+      ],
+      "englishPages": [
+        35,
+        36
+      ],
+      "paragraphs": [
+        "“The upright man.”—This story was told by the Master in the Bamboo-grove near Rajagaha about Devadatta. The story of Devadatta will be related, up to the date of the Abhimara-employment, in the Khandahala-jataka; up to the date of his dismissal from the office of Treasurer, in the Cullahamsa-jataka; and, up to the date of his being swallowed up by the earth, in the Sixteenth Book in the Samudda-vanija-jataka .",
+        "For, on the occasion now in question, Devadatta, through failing to carry the Five Points which he had pressed for, had made a schism in the Brotherhood and had gone off with five hundred Brethren to dwell at Gaya-sisa. Now, these Brethren came to a riper knowledge; and the Master, knowing this, called the two chief disciples and said, “Sariputta, your five hundred pupils who were perverted by Devadatta’s teaching and went off with him, have now come to a riper knowledge. Go thither with a number of the Brethren, preach the Truth to them, enlighten these wanderers respecting the Paths and the Fruits, and bring them back with you.”",
+        "They went thither, preached the Truth, enlightened them respecting the Paths and the Fruits, and next day at dawn came back again with those Brethren to the Bamboo-grove. And whilst Sariputta was standing there after saluting the Blessed One on his return, the Brethren spoke thus to him in praise of the Elder Sariputta, “Sir, very bright was the glory of our elder brother, the Captain of the Truth, as he returned with a following of five hundred Brethren; whereas Devadatta has lost all his following.”",
+        "“This is not the only time, Brethren, when glory has been Sariputta’s on his return with a following of his kinsfolk; like glory was his too in bygone days. So too this is not the only time when Devadatta has lost his following; he lost it also in bygone days.”",
+        "The Brethren asked the Blessed One to explain this to them. The Blessed One made clear what had been concealed by re-birth.",
+        "Once on a time in the city of Rajagaha in the kingdom of Magadha there ruled a certain king of Magadha, in whose days the Bodhisatta came to life as a stag. Growing up, he dwelt in the forest as the leader of a herd of a thousand deer. He had two young ones named Luckie and Blackie. When he grew old, he handed his charge over to his two sons, placing five hundred deer under the care of each of them. And so now these two young stags were in charge of the herd.",
+        "Towards harvest-time in Magadha, when the crops stand thick in the fields, it is dangerous for the deer in the forests round. Anxious to kill the creatures that devour their crops, the peasants dig pitfalls, fix stakes, set stone-traps, and plant snares and other gins; so that many deer are slain.",
+        "Accordingly, when the Bodhisatta marked that it was crop-time, he sent for his two sons and said to them, “My children, it is now the time when crops stand thick in the fields, and many deer meet their death at this season. We who are old will make shift to stay in one spot; but you will retire each with your herd to the mountainous tracts in the forest and come back when the crops have been carried.” “Very good,” said his two sons, and departed with their herds, as their father bade.",
+        "Now the men who live along the route, know quite well the times at which deer take to the hills and return thence. And lying in wait in hiding-places here and there along the route, they shoot and kill numbers of them. The dullard Blackie, ignorant of the times to travel and the times to halt, kept his deer on the march early and late, both at dawn and in the gloaming, approaching the very confines of the villages. And the peasants, in ambush or in the open, destroyed numbers of his herd. Having thus by his crass folly worked the destruction of all these, it was with a very few survivors that he reached the forest.",
+        "Luckie on the other hand, being wise and astute and full of resource, never so much as approached the confines of a village. He did not travel by day, or even in the dawn or gloaming. Only in the dead of night did he move; and the result was that he reached the forest without losing a single head of his deer.",
+        "Four months they stayed in the forest, not leaving the hills till the crops were carried. On the homeward way Blackie by repeating his former folly lost the rest of his herd and returned solitary and alone; whereas Luckie had not lost one of his herd, but had brought back the whole five hundred deer, when he appeared before his parents. As he saw his two sons returning, the Bodhisatta framed this stanza in concert with the herd of deer—",
+        "The upright kindly man bath his reward. Mark Luckie leading back his troop of kin, While here comes Blackie shorn of all his herd.",
+        "Such was the Bodhisatta’s welcome to his son; and after living to a good old age, he passed away to fare according to his deserts.",
+        "At the close of his lesson, when the Master had repeated that Sariputta’s glory and Devadatta’s loss had both had a parallel in bygone days, he shewed the connexion linking the two stories together and identified the Birth, by saying, “Devadatta was the Blackie of those days; his followers were Blackie’s following; Sariputta was the Luckie of those days, and his following the Buddha’s followers; Rahula’s mother was the mother of those days; and I myself was the father.”"
+      ]
+    },
+    "rights": "1895 public-domain translation; bounded historical witness, not an editorial retelling."
+  },
+  "source_pali": {
+    "url": "https://suttacentral.net/ja11/pli/ms",
+    "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja11_root-pli-ms.json",
+    "sha256": "f4b0f804e39e4a8e0d900b538f2c400198bbb7fa4668162145ad392b4edf5397",
+    "license": "CC0-1.0",
+    "verse_segments": [
+      {
+        "ref": "ja11:1.1",
+        "text": "“Hoti sīlavataṁ attho, "
+      },
+      {
+        "ref": "ja11:1.2",
+        "text": "paṭisanthāravuttinaṁ; "
+      },
+      {
+        "ref": "ja11:1.3",
+        "text": "Lakkhaṇaṁ passa āyantaṁ, "
+      },
+      {
+        "ref": "ja11:1.4",
+        "text": "ñātisaṅghapurakkhataṁ; "
+      },
+      {
+        "ref": "ja11:1.5",
+        "text": "Atha passasimaṁ kāḷaṁ, "
+      },
+      {
+        "ref": "ja11:1.6",
+        "text": "suvihīnaṁva ñātibhī”ti. "
+      }
+    ],
+    "nonverse_segments": [
+      {
+        "ref": "ja11:0.1",
+        "text": "Jātaka "
+      },
+      {
+        "ref": "ja11:0.2",
+        "text": "Ekakanipāta "
+      },
+      {
+        "ref": "ja11:0.3",
+        "text": "Sīlavagga "
+      },
+      {
+        "ref": "ja11:0.4",
+        "text": "1. Lakkhaṇamigajātaka "
+      },
+      {
+        "ref": "ja11:2.1",
+        "text": "Lakkhaṇamigajātakaṁ paṭhamaṁ. "
+      }
+    ]
+  },
+  "source_si": {
+    "title": "බුද්ධවංශ සහිත පන්සිය පණස් ජාතක පොත - 1928",
+    "url": "https://tipitaka.lk/library/1878",
+    "year": 1928,
+    "pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+    "ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+    "ocr_header_bytes": 4180,
+    "pdf_pages": 914,
+    "rights": "Underlying anonymous premodern Sinhala narrative in the 1928 printing; no modern publisher annotations or USJ text copied.",
+    "scope": {
+      "start": {
+        "page": 100,
+        "line": 15
+      },
+      "end": {
+        "page": 102,
+        "line": 28
+      },
+      "next_heading": {
+        "page": 102,
+        "line": 31
+      }
+    },
+    "review": {
+      "rows": 91,
+      "provisional": 59,
+      "uncertain": 27,
+      "nontext": 3,
+      "boundaries": 2,
+      "certified": 0
+    },
+    "source_ocr_rows_sha256": "0bb8e4b668b7d76efef24a97368b87aabd8db75265dc05430ae3996dd9679818",
+    "row_hashes_sha256": "f4a865b7a4972db8d4d7fdc615e12589ac9b7e223c6e81b0b2476149614ef23d",
+    "visual_boundary_review": {
+      "status": "boundaries_and_rows_triaged_not_proofread",
+      "dpi": 280,
+      "pages": [
+        100,
+        101,
+        102
+      ],
+      "note": "Existing ledger: 59 provisional lexical-support lines, 27 uncertain narrative, 3 non-narrative, 2 boundaries; 14 unaccepted proposals on 11 rows including a title boundary. All 86 narrative rows pending; zero certified."
+    },
+    "scope_note": "Existing 280 DPI source review ledger unchanged; link-only historical source, no raw OCR, corrections or facsimile redistributed. Provisional lexical support is not verified historical transcription.",
+    "status": "link_only_ocr_needs_manual_review"
+  },
+  "quality": {
+    "historic_sinhala_verified": false,
+    "english_complete": true,
+    "canonical_stanza_verified": true
+  }
+}

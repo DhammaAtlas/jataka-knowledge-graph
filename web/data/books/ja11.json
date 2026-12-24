@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "id": "ja11",
+  "quality": "full_english_modern_sinhala_draft",
+  "source_en": {
+    "title": "Robert Chalmers (trans.), E.B. Cowell (ed.), The Jātaka, vol. I (Cambridge, 1895)",
+    "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja11.html",
+    "sha256": "6ea336a680063cd5c2414948fce81d9c710552186052264ce497c3745526b880",
+    "archive": {
+      "title": "11. Lakkhana Jātaka",
+      "pages": [
+        143,
+        144,
+        145
+      ],
+      "englishPages": [
+        35,
+        36
+      ],
+      "paragraphs": [
+        "“The upright man.”—This story was told by the Master in the Bamboo-grove near Rajagaha about Devadatta. The story of Devadatta will be related, up to the date of the Abhimara-employment, in the Khandahala-jataka; up to the date of his dismissal from the office of Treasurer, in the Cullahamsa-jataka; and, up to the date of his being swallowed up by the earth, in the Sixteenth Book in the Samudda-vanija-jataka .",
+        "For, on the occasion now in question, Devadatta, through failing to carry the Five Points which he had pressed for, had made a schism in the Brotherhood and had gone off with five hundred Brethren to dwell at Gaya-sisa. Now, these Brethren came to a riper knowledge; and the Master, knowing this, called the two chief disciples and said, “Sariputta, your five hundred pupils who were perverted by Devadatta’s teaching and went off with him, have now come to a riper knowledge. Go thither with a number of the Brethren, preach the Truth to them, enlighten these wanderers respecting the Paths and the Fruits, and bring them back with you.”",
+        "They went thither, preached the Truth, enlightened them respecting the Paths and the Fruits, and next day at dawn came back again with those Brethren to the Bamboo-grove. And whilst Sariputta was standing there after saluting the Blessed One on his return, the Brethren spoke thus to him in praise of the Elder Sariputta, “Sir, very bright was the glory of our elder brother, the Captain of the Truth, as he returned with a following of five hundred Brethren; whereas Devadatta has lost all his following.”",
+        "“This is not the only time, Brethren, when glory has been Sariputta’s on his return with a following of his kinsfolk; like glory was his too in bygone days. So too this is not the only time when Devadatta has lost his following; he lost it also in bygone days.”",
+        "The Brethren asked the Blessed One to explain this to them. The Blessed One made clear what had been concealed by re-birth.",
+        "Once on a time in the city of Rajagaha in the kingdom of Magadha there ruled a certain king of Magadha, in whose days the Bodhisatta came to life as a stag. Growing up, he dwelt in the forest as the leader of a herd of a thousand deer. He had two young ones named Luckie and Blackie. When he grew old, he handed his charge over to his two sons, placing five hundred deer under the care of each of them. And so now these two young stags were in charge of the herd.",
+        "Towards harvest-time in Magadha, when the crops stand thick in the fields, it is dangerous for the deer in the forests round. Anxious to kill the creatures that devour their crops, the peasants dig pitfalls, fix stakes, set stone-traps, and plant snares and other gins; so that many deer are slain.",
+        "Accordingly, when the Bodhisatta marked that it was crop-time, he sent for his two sons and said to them, “My children, it is now the time when crops stand thick in the fields, and many deer meet their death at this season. We who are old will make shift to stay in one spot; but you will retire each with your herd to the mountainous tracts in the forest and come back when the crops have been carried.” “Very good,” said his two sons, and departed with their herds, as their father bade.",
+        "Now the men who live along the route, know quite well the times at which deer take to the hills and return thence. And lying in wait in hiding-places here and there along the route, they shoot and kill numbers of them. The dullard Blackie, ignorant of the times to travel and the times to halt, kept his deer on the march early and late, both at dawn and in the gloaming, approaching the very confines of the villages. And the peasants, in ambush or in the open, destroyed numbers of his herd. Having thus by his crass folly worked the destruction of all these, it was with a very few survivors that he reached the forest.",
+        "Luckie on the other hand, being wise and astute and full of resource, never so much as approached the confines of a village. He did not travel by day, or even in the dawn or gloaming. Only in the dead of night did he move; and the result was that he reached the forest without losing a single head of his deer.",
+        "Four months they stayed in the forest, not leaving the hills till the crops were carried. On the homeward way Blackie by repeating his former folly lost the rest of his herd and returned solitary and alone; whereas Luckie had not lost one of his herd, but had brought back the whole five hundred deer, when he appeared before his parents. As he saw his two sons returning, the Bodhisatta framed this stanza in concert with the herd of deer—",
+        "The upright kindly man bath his reward. Mark Luckie leading back his troop of kin, While here comes Blackie shorn of all his herd.",
+        "Such was the Bodhisatta’s welcome to his son; and after living to a good old age, he passed away to fare according to his deserts.",
+        "At the close of his lesson, when the Master had repeated that Sariputta’s glory and Devadatta’s loss had both had a parallel in bygone days, he shewed the connexion linking the two stories together and identified the Birth, by saying, “Devadatta was the Blackie of those days; his followers were Blackie’s following; Sariputta was the Luckie of those days, and his following the Buddha’s followers; Rahula’s mother was the mother of those days; and I myself was the father.”"
+      ]
+    },
+    "rights": "1895 public-domain translation; bounded historical witness, not an editorial retelling."
+  },
+  "modern_sinhala": {
+    "status": "complete_modern_translation_draft_ai_reviewed_not_certified",
+    "source_sha256": "6ea336a680063cd5c2414948fce81d9c710552186052264ce497c3745526b880",
+    "label": {
+      "si": "1895 ඉංග්‍රීසි සංස්කරණය ඇසුරෙන් කළ නව සිංහල පරිවර්තන කෙටුම්පතකි. මෙය 1928 සිංහල මුල් පොතේ වචනයෙන් වචනයට පිටපතක් නොවේ.",
+      "en": "New Sinhala translation draft from the 1895 English edition, not a transcription of the historical Sinhala print."
+    },
+    "paragraphs": [
+      {
+        "n": 1,
+        "source_paragraph_sha256": "398294028835a3e428620404621b0cdf78381b46fab5a9018723e12aaa780893",
+        "si": "“සෘජු ගති ඇති මිනිසා.” රජගහනුවර අසල වේළුවනයෙහි වැඩ සිටියදී ශාස්තෘන් වහන්සේ දේවදත්ත අරභයා මේ කතාව වදාළ සේක. දේවදත්තගේ කතාව අභිමාරයන් යෙදවූ අවස්ථාව දක්වා ඛණ්ඩහාල ජාතකයෙහිත්, ඔහු භාණ්ඩාගාරික තනතුරෙන් ඉවත් කළ අවස්ථාව දක්වා චුල්ලහංස ජාතකයෙහිත්, ඔහු පොළොව විසින් ගිලගත් අවස්ථාව දක්වා දහසයවැනි පොතෙහි සමුද්දවාණිජ ජාතකයෙහිත් විස්තර කරනු ලැබේ."
+      },
+      {
+        "n": 2,
+        "source_paragraph_sha256": "60cec11e6be1a45cfe4ff920af6c7799c919d9725e3c043f3d63b55ccf208ef3",
+        "si": "මෙහි සඳහන් අවස්ථාවේදී දේවදත්ත තමා දැඩිව ඉල්ලා සිටි කරුණු පහ පිළිගන්වා ගැනීමට අසමත් වී භික්ෂු සංඝයා අතර භේදයක් ඇති කර, භික්ෂූන් පන්සියදෙනෙකු සමඟ ගයාසීසයෙහි වාසය කිරීමට ගොස් සිටියේය. එම භික්ෂූහු වඩා මුහුකුරා ගිය ඥානයකට පැමිණියහ. මේ බව දැනගත් ශාස්තෘන් වහන්සේ අග්‍රශ්‍රාවකයන් දෙදෙනා කැඳවා, “සාරිපුත්තය, දේවදත්තගේ ඉගැන්වීමෙන් නොමඟ ගොස් ඔහු සමඟ පිටත්ව ගිය ඔබගේ ශිෂ්‍යයන් පන්සියදෙනා දැන් වඩා මුහුකුරා ගිය ඥානයකට පැමිණ සිටිති. භික්ෂූන් කිහිපදෙනෙකු සමඟ එහි ගොස් ඔවුන්ට ධර්මය දේශනා කරන්න. මෙසේ නොමඟ ගිය අයට මාර්ග හා ඵල පිළිබඳ අවබෝධ කරවා ඔවුන් ඔබ සමඟ ආපසු කැඳවාගෙන එන්න” යි වදාළ සේක."
+      },
+      {
+        "n": 3,
+        "source_paragraph_sha256": "ca693e9fd549c9d93d4062e10c1f49dad9d5116df0486416b913a8b8d21cb7b8",
+        "si": "ඔවුහු එහි ගොස් ධර්මය දේශනා කොට මාර්ග හා ඵල පිළිබඳ ඒ භික්ෂූන්ට අවබෝධ කරවා, පසුදා අලුයම එම භික්ෂූන් සමඟ වේළුවනයට යළි පැමිණියහ. ආපසු පැමිණ භාග්‍යවතුන් වහන්සේට වැඳ සාරිපුත්ත තෙරුන් වහන්සේ එහි සිටගෙන සිටියදී, භික්ෂූහු උන් වහන්සේ වර්ණනා කරමින් මෙසේ කීහ: “ස්වාමීනි, අපේ වැඩිමහල් සහෝදරයා වූ ධර්ම සේනාපතීන් වහන්සේ භික්ෂූන් පන්සියදෙනෙකු පිරිවරා ආපසු පැමිණි විට උන් වහන්සේගේ ශ්‍රී තේජස ඉතා ප්‍රභාමත් විය. එහෙත් දේවදත්තට තම මුළු පිරිසම අහිමි වී ඇත.”"
+      },
+      {
+        "n": 4,
+        "source_paragraph_sha256": "7bc3af1f6d8fdb1dc6ab254742cdbf2610ea37c73f9a972ba70c9cb761e1c3e2",
+        "si": "“මහණෙනි, සාරිපුත්ත තම ඥාතීන් පිරිවරා ආපසු පැමිණි විට ශ්‍රී සම්පත්තියට පත් වූයේ මේ පළමුවැනි වතාවට නොවේ. පෙර කාලයේද එවැනිම ශ්‍රී සම්පත්තියක් ඔහුට හිමි විය. එසේම දේවදත්තට තම පිරිස අහිමි වූයේ මේ පළමුවැනි වතාවට නොවේ; පෙර කාලයේද ඔහුට ඒ පිරිස අහිමි විය.”"
+      },
+      {
+        "n": 5,
+        "source_paragraph_sha256": "44b19f60986093468af7fdd310ecd37b1b061a494875d3ef77f7a61615631717",
+        "si": "මේ කරුණ ඔවුන්ට පැහැදිලි කරන ලෙස භික්ෂූහු භාග්‍යවතුන් වහන්සේගෙන් ඉල්ලා සිටියහ. නැවත උපත නිසා ඔවුන්ට සැඟවී තිබූ කරුණ භාග්‍යවතුන් වහන්සේ පැහැදිලි කළ සේක."
+      },
+      {
+        "n": 6,
+        "source_paragraph_sha256": "a565de26f87e9aa390ae60233da25fc610a0845164e28bbecd88262e402ba127",
+        "si": "පෙර එක් කාලයක මගධ රාජ්‍යයේ රජගහනුවර එක්තරා මගධ රජෙක් රාජ්‍යය කළේය. ඔහුගේ කාලයේදී බෝධිසත්ත්වයෝ පිරිමි මුවෙකු ලෙස උපන්හ. වැඩිවියට පැමිණි උන් වහන්සේ මුවන් දහසක රංචුවකට නායකයා වී වනයෙහි ජීවත් වූහ. උන් වහන්සේට ලක්ඛණ හා කාළ නම් පැටවුන් දෙදෙනෙක් සිටියහ. වයස්ගත වූ විට උන් වහන්සේ තම වගකීම පුතුන් දෙදෙනාට පැවරූහ. එක් එක් කෙනාගේ රැකවරණයට මුවන් පන්සියදෙනා බැගින් තැබූහ. මෙසේ දැන් එම තරුණ පිරිමි මුවෝ දෙදෙනා මුව රංචුවේ භාරකරුවෝ වූහ."
+      },
+      {
+        "n": 7,
+        "source_paragraph_sha256": "c13e1a049ca37ceb2391b746f2c0dce259c3e2e3d6364c1e640fd3bb026a2057",
+        "si": "මගධ දේශයේ අස්වනු නෙළන කාලය ළං වෙත්ම කෙත්වල බෝග ඝනව වැඩී තිබෙන නිසා අවට වනාන්තරවල මුවන්ට අනතුරුදායක තත්ත්වයක් ඇති වේ. තම බෝග කා දමන සතුන් මැරීමට උනන්දු වන ගොවියෝ වළවල් හාරා, උල් කණු සිටුවා, ගල් උගුල් සකස් කර, මලපුඩු හා වෙනත් උගුල් තබති. එම නිසා බොහෝ මුවෝ මරණයට පත් වෙති."
+      },
+      {
+        "n": 8,
+        "source_paragraph_sha256": "4dc08e592774afb253e1549eda69dc5c978669cdf1bd02dda8931ac06358ee10",
+        "si": "එබැවින් බෝග වැඩෙන කාලය පැමිණ ඇති බව දුටු බෝධිසත්ත්වයෝ තම පුතුන් දෙදෙනා කැඳවා ඔවුන්ට මෙසේ කීහ: “මගේ දරුවනි, දැන් කෙත්වල බෝග ඝනව වැඩී තිබෙන කාලයයි. මේ කාලයේ බොහෝ මුවෝ මරණයට පත් වෙති. වයස්ගත අපි කෙසේ හෝ එකම ස්ථානයක රැඳී සිටින්නෙමු. එහෙත් ඔබ දෙදෙනා එක් එක්කෙනා තම තමන්ගේ රංචුවද සමඟ වනාන්තරයේ කඳුකර ප්‍රදේශවලට ගොස් අස්වනු නෙළා ඉවත් කළ පසු ආපසු එන්න.” “ඉතා හොඳයි” යි පුත්තු දෙදෙනා කීහ. පියා කී අයුරින් තම තමන්ගේ රංචු සමඟ පිටත්ව ගියහ."
+      },
+      {
+        "n": 9,
+        "source_paragraph_sha256": "8786ca29a71f7782cc3e5d958981daa73f9dca4dbdd8df83ab2325b29ba005af",
+        "si": "මුවන් කඳුකරයට යන වේලාවන්ද එතැනින් ආපසු එන වේලාවන්ද මාර්ගය අසල ජීවත් වන මිනිස්සු හොඳින් දනිති. මාර්ගය ඔස්සේ තැනින් තැන සැඟවී බලා සිටින ඔවුහු මුවන් විශාල ගණනකට විද මරා දමති. අනුවණ කාළ ගමන් කළ යුතු වේලාව හා නැවතී සිටිය යුතු වේලාව නොදැන, අලුයමත් සැඳෑ අඳුර වැටෙන වේලාවෙත් තම මුවන් ගමන් කරවූයේ ගම්මානවල මායිම් දක්වාම ළං වෙමිනි. ගොවියෝ සැඟවී සිට හෝ එළිමහනේ සිට හෝ ඔහුගේ රංචුවේ බොහෝ මුවන් විනාශ කළහ. මෙසේ තම මහත් මෝඩකම නිසා එම මුවන්ගේ විනාශය ඇති කළ ඔහු වනාන්තරයට ළඟා වූයේ දිවි ගලවාගත් ඉතා සුළු පිරිසක් සමඟය."
+      },
+      {
+        "n": 10,
+        "source_paragraph_sha256": "c11bee1bf1fa8edb27f20d933cfaaa70ff04f49bd6e4909a9793a76f20e0a336",
+        "si": "අනෙක් අතට නුවණැති, විචක්ෂණ හා උපායශීලී ලක්ඛණ ගමක මායිමකටවත් කිසිදා ළං වූයේ නැත. ඔහු දිවා කාලයේ ගමන් කළේ නැත; අලුයම හෝ සැඳෑ අඳුර වැටෙන කාලයේ පවා ගමන් කළේ නැත. ඔහු ගමන් කළේ මධ්‍යම රාත්‍රියේ ගැඹුරු අඳුරෙහි පමණි. එහි ප්‍රතිඵලය වූයේ ඔහු තම රංචුවේ එකම මුවෙකුවත් අහිමි නොකර වනාන්තරයට ළඟා වීමයි."
+      },
+      {
+        "n": 11,
+        "source_paragraph_sha256": "f0baf7b1b660857318a64f29a1b68450caf7fcf1f06ce312a5140bc6ea89ce7d",
+        "si": "ඔවුහු අස්වනු නෙළා ඉවත් කරන තුරු කඳුකරයෙන් පිට නොවී මාස හතරක් වනාන්තරයේ රැඳී සිටියහ. ආපසු ගමනේදී කාළ තම පෙර මෝඩකමම නැවත කිරීමෙන් රංචුවේ ඉතිරි මුවන් සියල්ලද අහිමි කරගෙන තනිවම ආපසු පැමිණියේය. එහෙත් ලක්ඛණ තම රංචුවේ එකම මුවෙකුවත් අහිමි නොකර, මුවන් පන්සියදෙනාම ආපසු කැඳවාගෙන තම දෙමාපියන් ඉදිරියට පැමිණියේය. තම පුතුන් දෙදෙනා ආපසු එනු දුටු බෝධිසත්ත්වයෝ මුව රංචුව සමඟ එක්ව මේ ගාථාව සකස් කළහ:"
+      },
+      {
+        "n": 12,
+        "source_paragraph_sha256": "9b0baeba9fc142b3257fcbc8bf05c6cca879f970fc99a9f293a8b8644483f582",
+        "si": "සෘජු හා කරුණාවන්ත මිනිසා තම ප්‍රතිලාභය ලබයි. තම ඥාති පිරිස ආපසු කැඳවාගෙන එන ලක්ඛණ දෙස බලන්න. එහෙත් මෙන්න, තම මුළු රංචුවම අහිමි වූ කාළ තනිව පැමිණෙයි."
+      },
+      {
+        "n": 13,
+        "source_paragraph_sha256": "0bba364227977ed849228d1fc9e16f7c455f3446fdca2ccd0a93e28c15926882",
+        "si": "බෝධිසත්ත්වයන් තම පුත්‍රයා පිළිගත්තේ මේ අයුරිනි. හොඳ දීර්ඝ ආයු කාලයක් ගෙවීමෙන් පසු උන් වහන්සේ මිය ගොස් තමන් කළ ක්‍රියාවලට අනුරූප වූ ගතියකට පැමිණියහ."
+      },
+      {
+        "n": 14,
+        "source_paragraph_sha256": "0ecfdab393be8b598c98b44d3c9b2fbd18531f38aaf31f0d3c49d0d6f2bcf761",
+        "si": "දේශනාව අවසානයේ සාරිපුත්තගේ ශ්‍රී සම්පත්තියට හා දේවදත්තගේ අහිමි වීමට පෙර කාලයේද සමාන සිදුවීම් පැවති බව නැවත සඳහන් කළ ශාස්තෘන් වහන්සේ කතා දෙක අතර සම්බන්ධය පෙන්වා මෙසේ ජාතක සමෝධානය කළ සේක: “එදා කාළ වූයේ දේවදත්තය. දේවදත්තගේ අනුගාමිකයෝ එදා කාළගේ පිරිස වූහ. එදා ලක්ඛණ වූයේ සාරිපුත්තය; එදා ලක්ඛණගේ පිරිස වූයේ බුදුන්ගේ අනුගාමිකයෝය. එදා මව වූයේ රාහුලගේ මවය. එදා පියා වූයේ මමය.”"
+      }
+    ],
+    "notes": [
+      "All fourteen exact Chalmers 1895 paragraphs; the narrative of the schism, rebirth and identifications is attributed traditional commentary, not verified history.",
+      "Paragraph 12 is Chalmers’s English rendering, not the separately displayed exact canonical Pāli stanza.",
+      "The 1928 historical print is link-only. All 86 narrative rows require specialist review (59 provisional lexical support, 27 uncertain); all fourteen proposed changes remain unaccepted, including a title-boundary proposal.",
+      "Independent AI bilingual review of all fourteen final paragraphs; not specialist or historic transcription certification."
+    ]
+  },
+  "source_si": {
+    "title": "බුද්ධවංශ සහිත පන්සිය පණස් ජාතක පොත - 1928",
+    "url": "https://tipitaka.lk/library/1878",
+    "year": 1928,
+    "pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+    "ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+    "scope": {
+      "start": [
+        100,
+        15
+      ],
+      "end": [
+        102,
+        28
+      ],
+      "next_heading": [
+        102,
+        31
+      ]
+    },
+    "review": {
+      "rows": 91,
+      "provisional": 59,
+      "uncertain": 27,
+      "nontext": 3,
+      "boundaries": 2,
+      "certified": 0
+    },
+    "status": "link_only_ocr_needs_manual_review"
+  },
+  "verse": {
+    "text": "“Hoti sīlavataṁ attho,\npaṭisanthāravuttinaṁ;\nLakkhaṇaṁ passa āyantaṁ,\nñātisaṅghapurakkhataṁ;\nAtha passasimaṁ kāḷaṁ,\nsuvihīnaṁva ñātibhī”ti.",
+    "ref": "ja11:1.1",
+    "segments": [
+      {
+        "ref": "ja11:1.1",
+        "text": "“Hoti sīlavataṁ attho, "
+      },
+      {
+        "ref": "ja11:1.2",
+        "text": "paṭisanthāravuttinaṁ; "
+      },
+      {
+        "ref": "ja11:1.3",
+        "text": "Lakkhaṇaṁ passa āyantaṁ, "
+      },
+      {
+        "ref": "ja11:1.4",
+        "text": "ñātisaṅghapurakkhataṁ; "
+      },
+      {
+        "ref": "ja11:1.5",
+        "text": "Atha passasimaṁ kāḷaṁ, "
+      },
+      {
+        "ref": "ja11:1.6",
+        "text": "suvihīnaṁva ñātibhī”ti. "
+      }
+    ],
+    "scope": "selected_complete_stanza"
+  },
+  "scenes": [
+    {
+      "id": "occasion",
+      "title": {
+        "si": "දේවදත්ත හා සැරියුත් තෙරුන්",
+        "en": "Devadatta and Sāriputta"
+      },
+      "english_paragraphs": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "artwork": []
+    },
+    {
+      "id": "deer",
+      "title": {
+        "si": "මුව රංචුව හා පුතුන් දෙදෙනා",
+        "en": "The deer herd and the two sons"
+      },
+      "english_paragraphs": [
+        6,
+        7,
+        8
+      ],
+      "artwork": []
+    },
+    {
+      "id": "journey",
+      "title": {
+        "si": "වනයට ගිය මුව රංචු",
+        "en": "The herds’ journey to the forest"
+      },
+      "english_paragraphs": [
+        9,
+        10
+      ],
+      "artwork": [
+        "mural"
+      ]
+    },
+    {
+      "id": "teaching",
+      "title": {
+        "si": "මුව රංචු ආපසු පැමිණීම හා ගාථාව",
+        "en": "Homecoming and stanza"
+      },
+      "english_paragraphs": [
+        11,
+        12
+      ],
+      "artwork": []
+    },
+    {
+      "id": "conclusion",
+      "title": {
+        "si": "නිමාව හා අටුවාවේ පෙරභව හඳුනාගැනීම්",
+        "en": "Conclusion and traditional identifications"
+      },
+      "english_paragraphs": [
+        13,
+        14
+      ],
+      "artwork": []
+    }
+  ],
+  "cover_image": "illustrations/ja11/ja11-night-herd-mural.webp",
+  "artwork": {
+    "mural": {
+      "kind": "ai_editorial_illustration",
+      "path": "illustrations/ja11/ja11-night-herd-mural.webp",
+      "asset": {
+        "sha256": "5fba0ebf2375b102584a9f4ca347474e197dc69c827de600873dd0af2df5c0c1",
+        "bytes": 148652,
+        "width": 960,
+        "height": 640
+      },
+      "alt": {
+        "si": "තරු සහ හඳ ඇති රාත්‍රියේ ලක්ඛණ මුවා වනාන්තර මඟක මුව රංචුවකට මඟ පෙන්වයි.",
+        "en": "Lakkhaṇa leads a group of deer through a leafy forest path beneath the moon and stars."
+      },
+      "label": {
+        "en": "AI illustration · not historical evidence",
+        "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+      },
+      "credit": {
+        "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+        "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+      },
+      "grounding": {
+        "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja11.html",
+        "source_sha256": "6ea336a680063cd5c2414948fce81d9c710552186052264ce497c3745526b880",
+        "fingerprint": "sc2016-story-content-v1",
+        "paragraphs": [
+          {
+            "ordinal": 10,
+            "sha256": "c11bee1bf1fa8edb27f20d933cfaaa70ff04f49bd6e4909a9793a76f20e0a336"
+          }
+        ],
+        "crosscheck": {
+          "kind": "existing_character_evidence",
+          "anchors": [
+            {
+              "paragraph": 10,
+              "character_ids": [
+                "lakkhana-deer"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "relations": []
+}

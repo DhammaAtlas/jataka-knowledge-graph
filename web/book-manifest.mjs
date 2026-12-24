@@ -538,6 +538,71 @@ export const bookManifest={
       "en": "The 1895 commentary and traditional identifications are separate from the canonical Pāli stanza. Attainments and rebirth are narrative, not verified historical events. The historical Sinhala print remains link-only."
     }
   }
+},
+ ja11:{
+  "path": "data/books/ja11.json",
+  "legacyPath": "books/ja11.json",
+  "bytes": 27267,
+  "sha256": "1470fa605fc300aa7fe8a89ebbe93d0d97282a1194f3a4e1815fa9bd875ebbe5",
+  "quality": "full_english_modern_sinhala_draft",
+  "adapter": "modern-draft",
+  "layers": {
+    "english": "complete_public_domain",
+    "pali": "canonical_pinned",
+    "sinhala": "modern_draft_historic_link_only"
+  },
+  "policy": {
+    "historic": {
+      "url": "https://tipitaka.lk/library/1878",
+      "pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+      "ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+      "scope": {
+        "start": [
+          100,
+          15
+        ],
+        "end": [
+          102,
+          28
+        ],
+        "next_heading": [
+          102,
+          31
+        ]
+      },
+      "review": {
+        "rows": 91,
+        "provisional": 59,
+        "uncertain": 27,
+        "nontext": 3,
+        "boundaries": 2,
+        "certified": 0
+      },
+      "status": "link_only_ocr_needs_manual_review"
+    },
+    "englishParagraphs": 14,
+    "artwork": {
+      "mural": "illustrations/ja11/ja11-night-herd-mural.webp"
+    },
+    "cover": "mural",
+    "verseParagraph": 12,
+    "teachingScene": "teaching",
+    "sceneArt": "mural",
+    "sourceCaption": "Chalmers 1895",
+    "sourceLink": {
+      "si": "1895 ඉංග්‍රීසි මුල් පිටපත ↗",
+      "en": "1895 English edition ↗"
+    },
+    "readerLabel": {
+      "si": "ලක්ඛණ මිග ජාතක සම්පූර්ණ කතාව",
+      "en": "Complete Lakkhaṇa narrative"
+    },
+    "englishDisclosure": "Complete 1895 English edition. Sinhala is a separately labelled new translation draft; the 1928 Sinhala source remains under review.",
+    "editionNote": {
+      "si": "1895 සංස්කරණයේ අටුවා කතාව හා කැනොනික පාලි ගාථාව වෙන වෙනම දක්වා ඇත. සංඝ භේදය හා පෙරභව හඳුනාගැනීම් අටුවා කතාවේ විස්තර මිස තහවුරු කළ ඓතිහාසික කරුණු නොවේ. 1928 මුල් සිංහල පොතේ සබැඳිය පමණි.",
+      "en": "The 1895 commentary and traditional identifications are separate from the canonical Pāli stanza. The schism account and rebirth identifications remain traditional narrative, not verified historical events. The historical Sinhala print remains link-only."
+    }
+  }
 }
 };
 const SHA=/^[a-f0-9]{64}$/;
