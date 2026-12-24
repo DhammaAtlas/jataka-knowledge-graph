@@ -250,6 +250,9 @@ function reader(){
  panel.replaceChildren(bookNav,heading,lanes,adj);
  if(bookIndex[story.id]){
   const mount=E('div',null,{class:'book-mount','data-book-story':story.id,'data-book-load-state':'pending'});panel.insertBefore(mount,lanes);
+  // Retain the independently pinned cover-art provenance for full modern readers,
+  // even before their paragraph payload arrives or a scene is selected.
+  if(bookEntry(story.id)?.adapter==='modern-draft'){const note=artworkNotes(story);if(note)panel.insertBefore(note,lanes);}
   const drawBook=book=>{if(selected!==story.id||!mount.isConnected)return;mount.replaceChildren(renderBook(book,story,{lang,font,get:safeGet,set:safeSet}));mount.dataset.bookLoadState='ready';atlas();};
   if(books.has(story.id))drawBook(books.get(story.id));
   else {
