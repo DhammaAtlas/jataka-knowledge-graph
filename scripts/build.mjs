@@ -1,3 +1,4 @@
+import {publishReaderAliases} from './book-assets.mjs';
 import {validateThreads} from '../web/samsara-thread.mjs';
 import {publicCatalogue} from './export-catalogue.mjs';
 import {auditReferenceBook} from './puskola-audit.mjs';
@@ -8,12 +9,13 @@ import {bindVerification} from '../web/museum-model.mjs';
 const root=new URL('../',import.meta.url);
 const corpus=validateCorpus(JSON.parse(await readFile(new URL('web/stories.json',root),'utf8')));
 const threads=validateThreads(JSON.parse(await readFile(new URL('web/samsara-threads.json',root),'utf8')),corpus.stories);
-const referenceBook=JSON.parse(await readFile(new URL('web/books/ja28.json',root),'utf8'));
+const referenceBook=JSON.parse(await readFile(new URL('web/data/books/ja28.json',root),'utf8'));
 await auditIllustrations(corpus,JSON.parse(await readFile(new URL('web/illustration-index.json',root),'utf8')));
 for(const t of threads)for(const r of t.stops.filter(x=>x.reader_scene)){if(!referenceBook.scenes.some(x=>x.id===r.reader_scene&&x.english_paragraphs.includes(r.paragraph)))throw Error('Thread reader scene mismatch');}
 const out=new URL('dist/',root);
 await rm(out,{recursive:true,force:true});await mkdir(out);
 await cp(new URL('web/',root),out,{recursive:true});
+await publishReaderAliases({web:new URL('web/',root),out,corpus});
 const report=new URL('graph/verification_report.json',root);
 const checked=JSON.parse(await readFile(report,'utf8'));bindVerification(corpus,checked);
 const reference=await auditReferenceBook(corpus);if(JSON.stringify(reference)!==JSON.stringify(checked.full_book_audit))throw Error('Reference-book audit mismatch');

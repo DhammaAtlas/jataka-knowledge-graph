@@ -4,7 +4,7 @@ import {readFile} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 import {scholarEvidence,scholarScene} from '../web/scholar-desk.mjs';
 import {correctionIssueURL} from '../web/proofreading.mjs';
-const book=JSON.parse(await readFile(new URL('../web/books/ja28.json',import.meta.url),'utf8'));
+const book=JSON.parse(await readFile(new URL('../web/data/books/ja28.json',import.meta.url),'utf8'));
 test('Scholar Desk uses exactly the four unresolved original rows, anchored scene and unchanged facsimile SHA-256',async()=>{
  const evidence=scholarEvidence(book);
  assert.deepEqual(evidence.map(x=>x.receipt.line_ref),['137:21','137:23','137:37','138:13']);

@@ -1,9 +1,10 @@
-import {validateJa3Book,renderJa3Book} from './ja3-reader.mjs';
+import {validateModernBook,renderModernBook} from './ja3-reader.mjs';
+import {bookIndex,bookEntry} from './book-manifest.mjs';
+export {bookIndex};
 import {physicalBook} from './physical-book.mjs';
 import {makeCorrectionButton} from './proofreading.mjs';
 import {renderScholarDesk} from './scholar-desk.mjs';
 /** Independent source editions; narrative, canonical stanza and editorial reading remain separate. */
-export const bookIndex={ja28:'books/ja28.json',ja3:'books/ja3.json'};
 export function sceneIndex(book,value){const n=Number(value);return Number.isInteger(n)&&n>=0&&n<book.scenes.length?n:0;}
 export function composeReviewedScenes(book){
  const proof=book.proofreading;
@@ -25,12 +26,17 @@ export function composeReviewedScenes(book){
  }
  return output;
 }
-export function validateBook(book,story){
- if(story.id==='ja3')return validateJa3Book(book,story);
- if(book?.schema_version!==1||book.id!==story.id||book.quality!=='full_coverage_ocr_needs_review')throw Error('Invalid reference book');
+export function validateBook(book,story,entry=bookEntry(story?.id)){
+ if(!entry||book?.schema_version!==1||book.id!==story?.id||book.quality!==entry.quality)throw Error('Invalid reference book');
+ if(entry.adapter==='modern-draft')return validateModernBook(book,story,entry);
+ const policy=entry.policy,enReceipt=story.sources.find(r=>r.kind==='commentary');
+ if(entry.adapter!=='historic-ocr'||!enReceipt||book.source_en?.url!==enReceipt.url||book.source_en.sha256!==enReceipt.sha256||
+   !/public.domain/i.test(book.source_en.rights??'')||book.source_en.paragraphs?.length!==policy.englishParagraphs||
+   JSON.stringify(book.verse)!==JSON.stringify(story.verse)||Object.entries(policy.historic).some(([k,v])=>book.source_si?.[k]!==v)||
+   book.proofreading?.reviewed_rows!==policy.reviewedRows||JSON.stringify(book.proofreading?.reviewed_lines?.filter(r=>r.status==='uncertain').map(r=>r.pdf_page+':'+r.ocr_line))!==JSON.stringify(policy.unresolved))throw Error('Invalid historical reader evidence');
  const en=book.scenes.flatMap(s=>s.english_paragraphs),si=book.scenes.flatMap(s=>s.sinhala_ranges.flatMap(r=>r.lines.map((_,i)=>r.pdf_page+':'+(r.start_line+i))));
  if(en.join(',')!==Array.from({length:book.source_en.paragraphs.length},(_,i)=>i+1).join(',')||new Set(si).size!==si.length||book.verse.text!==story.verse.text)throw Error('Book scope mismatch');
- if(book.scenes.some(s=>!s.sinhala_draft||!s.title.si||!s.title.en||!/^illustrations\/ja28\/[a-z]+\.webp$/.test(s.image)))throw Error('Incomplete scene');
+ if(book.scenes.some(s=>!s.sinhala_draft||!s.title.si||!s.title.en||!new RegExp('^illustrations/'+book.id+'/[a-z]+[.]webp$').test(s.image)))throw Error('Incomplete scene');
  const composed=composeReviewedScenes(book);for(const scene of book.scenes)if(scene.sinhala_draft!==composed[scene.id])throw Error('Reading differs from reviewed line source');
  for(const r of book.relations)if(!story.characters.some(c=>c.id===r.source)||!story.characters.some(c=>c.id===r.target)||!book.source_en.paragraphs[r.paragraph-1]?.includes(r.quote)||!book.scenes.some(s=>s.id===r.scene))throw Error('Invalid directed evidence');
  return book;
@@ -40,7 +46,9 @@ const words={
  en:{book:'Puskola Potha · Full narrative',chapter:'Scene',prev:'← Previous page',next:'Next page →',toc:'Contents',bookmark:'☆ Bookmark page',marked:'★ Bookmarked',day:'Day / night',fullscreen:'Full screen',source:'Open original pages ↗',original:'Printed source OCR lines',illustration:'AI-generated narrative illustration, not historical evidence.',canonical:'Canonical Pāli stanza',meaning:'Historical English rendering (Chalmers, 1895)',note:'Editorial reading',links:'Evidence-linked directed relationships',traditional:'Traditional commentary identification (not historical identity)',find:'Search within this book',translation:'1928 Sinhala edition – visually compared reading',english:'Complete 1895 Chalmers English translation',receipt:'Source receipt',no:'No matches',resume:'Resume reading',scenes:'scenes',draft:'Four unresolved readings: specialist review required'}
 };
 export function renderBook(book,story,{lang,font,get,set,onScene}){
- if(story.id==='ja3')return renderJa3Book(book,story,{lang,font,get,set,onScene});
+ const entry=bookEntry(story.id);if(!entry)throw Error('No released reader');
+ if(entry.adapter==='modern-draft')return renderModernBook(book,story,{lang,font,get,set,onScene},entry);
+ validateBook(book,story,entry);
  const w=words[lang],e=(tag,text,attrs={})=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;for(const [k,v]of Object.entries(attrs))n.setAttribute(k,v);return n;};
  const button=(text,fn,attrs={})=>{const b=e('button',text,{type:'button',...attrs});b.onclick=fn;return b;};
  const link=(text,url)=>e('a',text,{href:url,target:'_blank',rel:'noopener noreferrer'});

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {validateThreads,threadState} from '../web/samsara-thread.mjs';
 const read=async p=>JSON.parse(await readFile(new URL('../'+p,import.meta.url),'utf8'));
-const registry=await read('web/samsara-threads.json'),stories=(await read('web/stories.json')).stories,awaitableBook=await read('web/books/ja28.json');
+const registry=await read('web/samsara-threads.json'),stories=(await read('web/stories.json')).stories,awaitableBook=await read('web/data/books/ja28.json');
 test('48 explicit traditional commentary stops, canonical story-number order, no historical or chronology edges',()=>{
  const threads=validateThreads(registry,stories);assert.deepEqual(threads.map(t=>[t.id,t.stops.length]),[['bodhisatta',27],['ananda',11],['devadatta',6],['sariputta',4]]);
  assert.equal(threads.flatMap(t=>t.stops).length,48);

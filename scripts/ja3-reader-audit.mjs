@@ -4,7 +4,7 @@ import {attest,sha256} from './source-content.mjs';
 import {validateJa3Book} from '../web/ja3-reader.mjs';
 const root=new URL('../',import.meta.url);
 export async function auditJa3Reader(corpus,provided=null){
- const story=corpus.stories.find(s=>s.id==='ja3'),book=validateJa3Book(provided??JSON.parse(await readFile(new URL('web/books/ja3.json',root),'utf8')),story);
+ const story=corpus.stories.find(s=>s.id==='ja3'),book=validateJa3Book(provided??JSON.parse(await readFile(new URL('web/data/books/ja3.json',root),'utf8')),story);
  const en=story.sources.find(r=>r.kind==='commentary');
  assert.equal(attest(book.source_en.archive),en.sha256,'exact complete archived English edition');
  for(const row of book.modern_sinhala.paragraphs)assert.equal(row.source_paragraph_sha256,sha256(book.source_en.archive.paragraphs[row.n-1]),'translation source paragraph fingerprint');

@@ -6,7 +6,7 @@ import {validateBook} from '../web/puskola-book.mjs';
 const web=new URL('../web/',import.meta.url);
 export async function auditReferenceBook(corpus,commentary=null){
  const story=corpus.stories.find(x=>x.id==='ja28');
- const book=validateBook(JSON.parse(await readFile(new URL('books/ja28.json',web),'utf8')),story);
+ const book=validateBook(JSON.parse(await readFile(new URL('data/books/ja28.json',web),'utf8')),story);
  const rows=book.scenes.flatMap(s=>s.sinhala_ranges.flatMap(r=>r.lines.map((text,i)=>({page:r.pdf_page,line:r.start_line+i,text}))));
  const expected=[...Array.from({length:20},(_,i)=>'137:'+(i+20)),...Array.from({length:42},(_,i)=>'138:'+i),...Array.from({length:13},(_,i)=>'139:'+i)];
  assert.deepEqual(rows.map(r=>r.page+':'+r.line),expected,'Sinhala scope must cover every narrative line once');

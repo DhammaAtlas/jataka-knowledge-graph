@@ -44,7 +44,7 @@ test('JA3 visual audit is explicitly provisional, keeps all uncertainty and rema
  assert.equal(audit.checks.ready_for_full_reader,false);
  assert.equal(audit.checks.public_facsimile_reuse_rights_confirmed,false);
  const {bookIndex}=await import('../web/puskola-book.mjs');
- assert.equal(bookIndex.ja3,'books/ja3.json');
- const b=JSON.parse(await readFile(new URL('../web/books/ja3.json',import.meta.url),'utf8'));
+ assert.equal(bookIndex.ja3,'data/books/ja3.json');
+ const b=JSON.parse(await readFile(new URL('../web/data/books/ja3.json',import.meta.url),'utf8'));
  assert.equal(b.source_si.status,'link_only_ocr_needs_manual_review');assert.equal(b.source_si.review.certified,0);assert.equal(b.source_si.review.uncertain,70);assert.equal(b.modern_sinhala.status,'complete_modern_translation_draft_ai_reviewed_not_certified');
 });

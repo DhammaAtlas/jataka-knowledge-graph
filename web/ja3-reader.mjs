@@ -1,55 +1,67 @@
-// JA3 vertical slice only. The historical JA28 reader and its proofreading
-// gate remain independent. The later per-story architecture refactor is separate.
+// Source-separated modern draft adapter. Each released book supplies its own
+// pinned historic scope and edition-specific presentation through the manifest.
 import {physicalBook} from './physical-book.mjs';
+import {bookEntry} from './book-manifest.mjs';
 const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
-const seq=Array.from({length:15},(_,i)=>i+1);
-const historicalPin={
- url:'https://tipitaka.lk/library/1878',pdf_sha256:'cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390',
- ocr_sha256:'7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d',
- scope:{start:[77,16],end:[79,30],next_heading:[79,32]},review:{rows:97,provisional:25,uncertain:70,nontext:2,certified:0},status:'link_only_ocr_needs_manual_review'
-};
-export function validateJa3Book(book,story){
- const en=story.sources.find(r=>r.kind==='commentary'),archive=book?.source_en?.archive;
- if(story.id!=='ja3'||book?.id!=='ja3'||book.schema_version!==1||book.quality!=='full_english_modern_sinhala_draft'||
-   book.source_en.sha256!==en.sha256||book.source_en.url!==en.url||archive.title!==en.archive_title||
+const sha=/^[a-f0-9]{64}$/;
+const seq=n=>Array.from({length:n},(_,i)=>i+1);
+export function validateModernBook(book,story,entry){
+ const policy=entry?.policy,en=story?.sources?.find(r=>r.kind==='commentary'),archive=book?.source_en?.archive;
+ const expected=seq(policy?.englishParagraphs??0);
+ if(!policy||entry.adapter!=='modern-draft'||!en||book?.id!==story.id||book.schema_version!==1||book.quality!==entry.quality||
+   book.source_en.sha256!==en.sha256||book.source_en.url!==en.url||archive?.title!==en.archive_title||
+   !/public.domain/i.test(book.source_en.rights??'')||
    !same(archive.pages,en.archive_pali_markers)||!same(archive.englishPages,en.archive_english_markers)||
-   archive.paragraphs.length!==en.archive_paragraph_count||archive.paragraphs.some(x=>typeof x!=='string'||!x.trim())||
-   !same(book.scenes.flatMap(s=>s.english_paragraphs),seq)||new Set(book.scenes.map(s=>s.id)).size!==book.scenes.length||
-   !same(book.verse,story.verse)||book.modern_sinhala.status!=='complete_modern_translation_draft_ai_reviewed_not_certified'||
-   book.modern_sinhala.source_sha256!==en.sha256||!same(book.modern_sinhala.paragraphs.map(p=>p.n),seq)||
-   book.modern_sinhala.paragraphs.some(p=>typeof p.si!=='string'||!p.si.trim())||
-   book.relations.length!==0||Object.entries(historicalPin).some(([k,v])=>!same(book.source_si[k],v))||
-   !book.modern_sinhala.label?.si?.includes('1928')||!book.modern_sinhala.label?.en?.includes('not a transcription'))throw Error('Invalid source-separated JA3 reader');
- for(const s of book.scenes){
-   if(!s.id||!s.title.si||!s.title.en||!s.english_paragraphs.length||s.artwork.some(k=>!book.artwork[k]))throw Error('Invalid chapter');
+   !Array.isArray(archive.paragraphs)||archive.paragraphs.length!==en.archive_paragraph_count||archive.paragraphs.length!==expected.length||
+   archive.paragraphs.some(x=>typeof x!=='string'||!x.trim())||
+   !Array.isArray(book.scenes)||!same(book.scenes.flatMap(s=>s.english_paragraphs),expected)||new Set(book.scenes.map(s=>s.id)).size!==book.scenes.length||
+   !same(book.verse,story.verse)||book.modern_sinhala?.status!=='complete_modern_translation_draft_ai_reviewed_not_certified'||
+   book.modern_sinhala.source_sha256!==en.sha256||!same(book.modern_sinhala.paragraphs?.map(p=>p.n),expected)||
+   book.modern_sinhala.paragraphs.some(p=>typeof p.si!=='string'||!p.si.trim()||!sha.test(p.source_paragraph_sha256??''))||
+   !Array.isArray(book.relations)||book.relations.length!==0||!policy.historic||
+   Object.entries(policy.historic).some(([k,v])=>!same(book.source_si?.[k],v))||
+   book.source_si.status!=='link_only_ocr_needs_manual_review'||book.source_si.review?.certified!==0||
+   Object.hasOwn(book.source_si,'rows')||Object.hasOwn(book.source_si,'facsimiles')||
+   !book.modern_sinhala.label?.si?.includes(String(book.source_si.year))||!book.modern_sinhala.label?.en?.includes('not a transcription'))throw Error('Invalid source-separated modern reader');
+ const art=book.artwork;
+ if(!art||!policy.artwork||!same(Object.keys(art).sort(),Object.keys(policy.artwork).sort())||
+    book.cover_image!==art[policy.cover]?.path)throw Error('Invalid modern reader artwork');
+ for(const [k,path] of Object.entries(policy.artwork)){
+   const item=art[k];
+   if(item?.path!==path||!path.startsWith('illustrations/'+book.id+'/')||!sha.test(item.asset?.sha256??'')||
+      !['archival_editorial_illustration','ai_editorial_illustration'].includes(item.kind)||
+      !['width','height','bytes'].every(x=>Number.isSafeInteger(item.asset?.[x])&&item.asset[x]>0))throw Error('Invalid modern reader artwork');
  }
- if(book.cover_image!==book.artwork.mural.path||book.artwork.archival.path!=='illustrations/ja3/ja3-babbitt-young-1912-p017.webp'||book.artwork.mural.path!=='illustrations/ja3/ja3-golden-bowl-mural.webp')throw Error('Invalid JA3 artwork');
+ for(const s of book.scenes){
+   if(!s.id||!s.title?.si||!s.title?.en||!s.english_paragraphs.length||!Array.isArray(s.artwork)||s.artwork.some(k=>!Object.hasOwn(art,k)))throw Error('Invalid chapter');
+ }
  return book;
 }
+export function validateJa3Book(book,story){if(story?.id!=='ja3')throw Error('Invalid JA3 source');return validateModernBook(book,story,bookEntry('ja3'));}
 const e=(tag,text,attrs={})=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;for(const [k,v]of Object.entries(attrs))n.setAttribute(k,v);return n;};
 const btn=(text,fn,attrs={})=>{const b=e('button',text,{type:'button',...attrs});b.onclick=fn;return b;};
 const link=(text,url)=>e('a',text,{href:url,target:'_blank',rel:'noopener noreferrer'});
-export function renderJa3Book(book,story,{lang,get,set,onScene}){
- validateJa3Book(book,story);const si=lang==='si',key=book.id+':page',partKey=book.id+':leaf',nightKey=book.id+':paper',markKey=book.id+':bookmark';
+export function renderModernBook(book,story,{lang,get,set,onScene},entry=bookEntry(story.id)){
+ validateModernBook(book,story,entry);const policy=entry.policy;const si=lang==='si',key=book.id+':page',partKey=book.id+':leaf',nightKey=book.id+':paper',markKey=book.id+':bookmark';
  const t=(s,en)=>si?s:en;const texts=si?book.modern_sinhala.paragraphs.map(p=>p.si):book.source_en.archive.paragraphs;
- const root=e('section',null,{class:'puskola-book',id:'puskola-book','data-reader-edition':'ja3-modern-translation','aria-label':t('සෙරිවාණිජ සම්පූර්ණ කතාව','Complete Serivāṇija narrative'),tabindex:'0'});
+ const root=e('section',null,{class:'puskola-book',id:'puskola-book','data-reader-edition':book.id+'-modern-translation','aria-label':policy.readerLabel?.[lang]??story.title[lang],tabindex:'0'});
  let night=get(nightKey,'day')==='night',active=Number(get(key,'-1')),bookView;root.dataset.paper=night?'night':'day';
  const mast=e('div',null,{class:'puskola-mast'}),nav=e('div',null,{class:'puskola-controls'}),footer=e('div',null,{class:'puskola-footer'}),toc=e('select',null,{'aria-label':t('පටුන','Contents')}),find=e('input',null,{type:'search',placeholder:t('මේ පොත තුළ සොයන්න','Search within this book'),'aria-label':t('මේ පොත තුළ සොයන්න','Search within this book')}),results=e('div',null,{class:'puskola-results','aria-live':'polite'});
- const coverNote=t(book.modern_sinhala.label.si,'Complete 1895 English edition. Sinhala is a separately labelled new translation draft; the 1928 Sinhala source remains under review.');
+ const coverNote=t(book.modern_sinhala.label.si,policy.englishDisclosure??book.modern_sinhala.label.en);
  mast.append(e('h3',t('පුස්කොළ පොත · සම්පූර්ණ කතාව','Puskola Potha · Complete narrative')),e('p',story.title[lang],{class:'puskola-title'}),e('p',coverNote,{class:'puskola-status',role:'note','data-edition-disclosure':''}));
  book.scenes.forEach((s,i)=>toc.append(e('option',(i+1)+' · '+s.title[lang],{value:String(i)})));
  const chapters=book.scenes.map(s=>{
-   const blocks=s.english_paragraphs.map(n=>({text:texts[n-1],label:n===13?t('නව සිංහල අර්ථය · ගාථාව','Chalmers English verse'):s.title[lang],kind:'puskola-paragraph',lang}));
-   if(s.id==='teaching')blocks.push({text:book.verse.text,label:t('කැනොනික පාලි ගාථාව · '+book.verse.ref,'Canonical Pāli verse · '+book.verse.ref),kind:'puskola-verse',lang:'pi-Latn'});
-   const art=s.artwork.includes('archival')?book.artwork.archival:null;
-   return {title:s.title[lang],blocks,...(art?{image:'./'+art.path,imageAlt:art.alt[lang],imageCaption:art.label[lang],imageKind:art.kind,imageStory:'ja3',imageWidth:art.asset.width,imageHeight:art.asset.height}:{})};
+   const blocks=s.english_paragraphs.map(n=>({text:texts[n-1],label:n===policy.verseParagraph?t('නව සිංහල අර්ථය · ගාථාව','Chalmers English verse'):s.title[lang],kind:'puskola-paragraph',lang}));
+   if(s.id===policy.teachingScene)blocks.push({text:book.verse.text,label:t('කැනොනික පාලි ගාථාව · '+book.verse.ref,'Canonical Pāli verse · '+book.verse.ref),kind:'puskola-verse',lang:'pi-Latn'});
+   const art=s.artwork.includes(policy.archivalArt)?book.artwork[policy.archivalArt]:null;
+   return {title:s.title[lang],blocks,...(art?{image:'./'+art.path,imageAlt:art.alt[lang],imageCaption:art.label[lang],imageKind:art.kind,imageStory:book.id,imageWidth:art.asset.width,imageHeight:art.asset.height}:{})};
  });
  const margin=e('div',null,{class:'puskola-source-margin'}),sourcePanel=e('details',null,{class:'puskola-source-panel'});
  sourcePanel.append(e('summary',t('මූලාශ්‍ර හා සාක්ෂි','Source & evidence')),margin);
  const paintEvidence=scene=>{
-   margin.replaceChildren(e('p',coverNote,{class:'edition-note'}),e('p',t('1928 මුල් සිංහල මූලාශ්‍රය: 97 OCR පේළි, 25 තාවකාලික කියවීම්, 70 අවිනිශ්චිත, 2 පාඨ නොවන පේළි. සහතික කළ පේළි 0.','1928 historic Sinhala: 97 OCR rows; 25 provisional, 70 uncertain, 2 non-text, 0 certified.'),{class:'edition-note','data-historic-review':'70'}),link(t('1928 මූලාශ්‍රය ↗','1928 historic source ↗'),book.source_si.url),e('p','PDF 77:16–79:30',{class:'quiet'}),e('p','Chalmers 1895 · ¶ '+(scene?.english_paragraphs.join(', ')??'1–15')),link(t('1895 ඉංග්‍රීසි මුල් පිටපත ↗','1895 English edition ↗'),book.source_en.url),link(t('මුල් පාලි ගාථාව ↗','Canonical Pāli ↗'),story.sources.find(r=>r.kind==='pali').url));
-   if(si)margin.append(e('p','ෆාර්තිං යනු 1895 ඉංග්‍රීසි සංස්කරණයේ ව්‍යවහාර කළ මුදල් නාමයකි; නූතන මුදල් පරිවර්තනයක් නොවේ.',{class:'quiet'}));
-   else margin.append(e('p','Farthing is the English edition’s denomination, not a conversion into modern currency.',{class:'quiet'}));
+   const {review:r,scope,year}=book.source_si;
+   margin.replaceChildren(e('p',coverNote,{class:'edition-note'}),e('p',t(year+' මුල් සිංහල මූලාශ්‍රය: '+r.rows+' OCR පේළි, '+r.provisional+' තාවකාලික කියවීම්, '+r.uncertain+' අවිනිශ්චිත, '+r.nontext+' පාඨ නොවන පේළි. සහතික කළ පේළි '+r.certified+'.',year+' historic Sinhala: '+r.rows+' OCR rows; '+r.provisional+' provisional, '+r.uncertain+' uncertain, '+r.nontext+' non-text, '+r.certified+' certified.'),{class:'edition-note','data-historic-review':String(r.uncertain)}),link(t(year+' මූලාශ්‍රය ↗',year+' historic source ↗'),book.source_si.url),e('p','PDF '+scope.start.join(':')+'–'+scope.end.join(':'),{class:'quiet'}),e('p',(policy.sourceCaption??book.source_en.title)+' · ¶ '+(scene?.english_paragraphs.join(', ')??'1–'+policy.englishParagraphs)),link(policy.sourceLink?.[lang]??t('ඉංග්‍රීසි මුල් පිටපත ↗','English edition ↗'),book.source_en.url),link(t('මුල් පාලි ගාථාව ↗','Canonical Pāli ↗'),story.sources.find(r=>r.kind==='pali').url));
+   if(policy.editionNote?.[lang])margin.append(e('p',policy.editionNote[lang],{class:'quiet'}));
    if(scene?.artwork.length)for(const k of scene.artwork){const a=book.artwork[k];margin.append(e('p',a.label[lang]+' · '+a.credit[lang]),link(t('චිත්‍රය බලන්න ↗','View illustration ↗'),'./'+a.path));}
  };
  const counter=e('span',null,{class:'puskola-counter','aria-live':'polite'}),progress=e('progress',null,{max:'1',value:'0','aria-label':t('කියවීමේ ප්‍රගතිය','Reading progress')});
@@ -66,3 +78,5 @@ export function renderJa3Book(book,story,{lang,get,set,onScene}){
  root.addEventListener('keydown',ev=>{if(ev.defaultPrevented||['INPUT','SELECT','BUTTON','A','TEXTAREA'].includes(ev.target.tagName))return;if(ev.key==='ArrowLeft'||ev.key==='ArrowRight'){ev.preventDefault();bookView.turn(ev.key==='ArrowLeft'?-1:1);}});
  nav.append(toc,mark,theme,full,find,results);footer.append(prev,counter,progress,next);root.append(mast,nav,bookView.host,footer,sourcePanel);root.dispose=bookView.dispose;root.relayout=bookView.relayout;requestAnimationFrame(bookView.mount);return root;
 }
+
+export function renderJa3Book(book,story,options){validateJa3Book(book,story);return renderModernBook(book,story,options,bookEntry('ja3'));}

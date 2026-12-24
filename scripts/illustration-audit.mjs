@@ -33,7 +33,7 @@ export async function auditIllustrations(corpus,index,{read=readFile}={}){
   const story=corpus.stories.find(s=>s.id===storyId),receipt=story.sources.find(s=>s.kind==='commentary');
   let archive,book,pinnedOnly=false;
   if(storyId==='ja28'){
-   book=JSON.parse(await read(new URL('web/books/ja28.json',root),'utf8'));
+   book=JSON.parse(await read(new URL('web/data/books/ja28.json',root),'utf8'));
    archive={title:receipt.archive_title,pages:book.source_en.markers.pali,englishPages:book.source_en.markers.english,paragraphs:book.source_en.paragraphs};
    assert.deepEqual(Object.keys(record.scenes).sort(),book.scenes.map(s=>s.id).sort(),'scene map complete');
    for(const scene of book.scenes)assert.equal(record.entries[record.scenes[scene.id]].path,scene.image,'scene uses original matched art');

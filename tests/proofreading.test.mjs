@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {correctionReceipt,correctionIssueURL,correctionIssueBase} from '../web/proofreading.mjs';
-const book=JSON.parse(readFileSync(new URL('../web/books/ja28.json',import.meta.url)));
+const book=JSON.parse(readFileSync(new URL('../web/data/books/ja28.json',import.meta.url)));
 const uncertain=book.proofreading.reviewed_lines.filter(r=>r.status==='uncertain');
 test('all four unresolved proposals refer to exact raw OCR and immutable original PDF/facsimile hashes',()=>{
  const receipts=uncertain.map(r=>correctionReceipt(book,r));

@@ -1,0 +1,50 @@
+// Tiny static release registry. Only source-reviewed editions belong here.
+// A full-reader listing is not a certification of historic OCR.
+const historicPins={url:'https://tipitaka.lk/library/1878',
+ pdf_sha256:'cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390',
+ ocr_sha256:'7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d'};
+export const bookManifest={
+ ja28:{path:'data/books/ja28.json',legacyPath:'books/ja28.json',bytes:68862,sha256:'b4194e09436b83c6aed1cd4a4bb5d20320f57bf7af865c0c1f6181ec71b08c36',
+  quality:'full_coverage_ocr_needs_review',adapter:'historic-ocr',layers:{english:'complete_public_domain',pali:'canonical_pinned',sinhala:'historic_provisional_ocr'},
+  policy:{historic:historicPins,englishParagraphs:8,reviewedRows:75,unresolved:['137:21','137:23','137:37','138:13']}},
+ ja3:{path:'data/books/ja3.json',legacyPath:'books/ja3.json',bytes:31196,sha256:'5077d629bbe76b0289174756c7b384c672701e7383f5a133424ec850654e3dd5',
+  quality:'full_english_modern_sinhala_draft',adapter:'modern-draft',layers:{english:'complete_public_domain',pali:'canonical_pinned',sinhala:'modern_draft_historic_link_only'},
+  policy:{historic:{...historicPins,scope:{start:[77,16],end:[79,30],next_heading:[79,32]},review:{rows:97,provisional:25,uncertain:70,nontext:2,certified:0},status:'link_only_ocr_needs_manual_review'},
+   englishParagraphs:15,artwork:{archival:'illustrations/ja3/ja3-babbitt-young-1912-p017.webp',mural:'illustrations/ja3/ja3-golden-bowl-mural.webp'},cover:'mural',
+   verseParagraph:13,teachingScene:'teaching',archivalArt:'archival',
+   sourceCaption:'Chalmers 1895',sourceLink:{si:'1895 ඉංග්‍රීසි මුල් පිටපත ↗',en:'1895 English edition ↗'},
+   readerLabel:{si:'සෙරිවාණිජ සම්පූර්ණ කතාව',en:'Complete Serivāṇija narrative'},
+   englishDisclosure:'Complete 1895 English edition. Sinhala is a separately labelled new translation draft; the 1928 Sinhala source remains under review.',
+   editionNote:{si:'ෆාර්තිං යනු 1895 ඉංග්‍රීසි සංස්කරණයේ ව්‍යවහාර කළ මුදල් නාමයකි; නූතන මුදල් පරිවර්තනයක් නොවේ.',en:'Farthing is the English edition’s denomination, not a conversion into modern currency.'}}}
+};
+const SHA=/^[a-f0-9]{64}$/;
+const layersFor={ 'historic-ocr':{quality:'full_coverage_ocr_needs_review',sinhala:'historic_provisional_ocr'},
+ 'modern-draft':{quality:'full_english_modern_sinhala_draft',sinhala:'modern_draft_historic_link_only'}};
+export function validateBookManifest(manifest){
+ if(!manifest||typeof manifest!=='object'||Array.isArray(manifest))throw Error('Invalid full-reader registry');
+ for(const [id,entry] of Object.entries(manifest)){
+   const expected=Object.hasOwn(layersFor,entry?.adapter)?layersFor[entry.adapter]:null;
+   if(!/^ja[1-9]\d*$/.test(id)||!expected||entry.path!=='data/books/'+id+'.json'||entry.legacyPath!=='books/'+id+'.json'||
+      !SHA.test(entry.sha256??'')||!Number.isSafeInteger(entry.bytes)||entry.bytes<1||entry.bytes>5*1024*1024||
+      entry.quality!==expected.quality||entry.layers?.english!=='complete_public_domain'||entry.layers?.pali!=='canonical_pinned'||
+      entry.layers?.sinhala!==expected.sinhala||!Number.isSafeInteger(entry.policy?.englishParagraphs)||entry.policy.englishParagraphs<1||
+      !entry.policy.historic||!SHA.test(entry.policy.historic.pdf_sha256??'')||!SHA.test(entry.policy.historic.ocr_sha256??''))
+      throw Error('Invalid full-reader registry entry: '+id);
+   const p=entry.policy;
+   if(entry.adapter==='modern-draft'){
+     const r=p.historic.review,scope=p.historic.scope;
+     if(p.historic.status!=='link_only_ocr_needs_manual_review'||!r||r.certified!==0||
+        !['rows','provisional','uncertain','nontext'].every(k=>Number.isSafeInteger(r[k])&&r[k]>=0)||
+        r.rows!==r.provisional+r.uncertain+r.nontext||
+        !['start','end','next_heading'].every(k=>Array.isArray(scope?.[k])&&scope[k].length===2&&scope[k].every(Number.isSafeInteger))||
+        !p.artwork||!Object.hasOwn(p.artwork,p.cover)||Object.values(p.artwork).some(x=>typeof x!=='string'||!new RegExp('^illustrations/'+id+'/[a-z0-9_-]+[.]webp$').test(x)))
+       throw Error('Invalid modern-edition policy: '+id);
+   }else if(!Number.isSafeInteger(p.reviewedRows)||p.reviewedRows<1||!Array.isArray(p.unresolved)||new Set(p.unresolved).size!==p.unresolved.length||p.unresolved.some(x=>!/^\d+:\d+$/.test(x)))
+     throw Error('Invalid historical-edition policy: '+id);
+ }
+ return manifest;
+}
+function freeze(value){if(value&&typeof value==='object'&&!Object.isFrozen(value)){for(const v of Object.values(value))freeze(v);Object.freeze(value);}return value;}
+freeze(validateBookManifest(bookManifest));
+export const bookIndex=Object.freeze(Object.fromEntries(Object.entries(bookManifest).map(([id,e])=>[id,e.path])));
+export const bookEntry=(id,manifest=bookManifest)=>Object.hasOwn(manifest,id)?manifest[id]:null;

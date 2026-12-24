@@ -4,7 +4,9 @@ import {mountCosmos,navigateFeatured} from './hero-constellation.mjs';
 import {physicalBook} from './physical-book.mjs';
 import {validateIllustrationIndex,resolveIllustration} from './illustration-model.mjs';
 import {catalogueSlots,adjacentBooks,searchCatalogueSlots,coverIdentity} from './heritage-model.mjs';
-import {bookIndex,validateBook,renderBook} from './puskola-book.mjs';
+import {bookIndex,renderBook} from './puskola-book.mjs';
+import {bookEntry} from './book-manifest.mjs';
+import {createBookLoader} from './book-loader.mjs';
 import {bindVerification,filterLibrary,constellation} from './museum-model.mjs';
 import {orbitStep,projectAtlas,themesInOtherStories,commentaryLocator,characterSourceLinks} from './atlas-perspective.mjs';
 import {findStories,hasFamilyReader,readLocator,shapeGraph,validateCorpus} from './model.mjs';
@@ -34,7 +36,7 @@ let dark=safeGet('color','dark')==='dark', font=Number(safeGet('font','1.05'));
 if(!Number.isFinite(font)||font<.9||font>1.6)font=1.05;
 let corpus, report, verified, selected=null, character=null, theme='', fullReading=null,illustrationIndex=null;
 let threads=[],threadId='',threadIndex=0,threadPlayback=null;
-const books=new Map(); const pendingBooks=new Map();
+const books=createBookLoader();
 const familyWords={
  si:{note:'කියවීමට පෙර',partial:'පවුලේ අය සමඟ කියවීමට කෙටි කොටස',help:'මෙය කතාවේ කොටසක් පමණි. සම්පූර්ණ සාරාංශය නොවේ.',show:'සම්පූර්ණ සාරාංශය පෙන්වන්න',hide:'කෙටි කොටසට ආපසු යන්න',full:'සම්පූර්ණ සංස්කාරක සාරාංශය'},
  en:{note:'Before reading',partial:'Short excerpt for families',help:'This is only part of the story, not the complete summary.',show:'Show the full summary',hide:'Return to the short excerpt',full:'Full editorial summary'},
@@ -247,13 +249,12 @@ function reader(){
  prev.dataset.readerPrev='true';next.dataset.readerNext='true';bookNav.append(back,prev,next,click(si?'English':'සිංහල',()=>$('#lang').click(),{'data-reader-lang':'true'}),controls,click(si?'දිවා / රාත්‍රී':'Day / night',()=>$('#mode').click(),{'data-reader-theme':'true'}));
  panel.replaceChildren(bookNav,heading,lanes,adj);
  if(bookIndex[story.id]){
-  const mount=E('div',null,{class:'book-mount'});panel.insertBefore(mount,lanes);
-  const drawBook=book=>{if(selected!==story.id||!mount.isConnected)return;mount.replaceChildren(renderBook(book,story,{lang,font,get:safeGet,set:safeSet}));atlas();};
+  const mount=E('div',null,{class:'book-mount','data-book-story':story.id,'data-book-load-state':'pending'});panel.insertBefore(mount,lanes);
+  const drawBook=book=>{if(selected!==story.id||!mount.isConnected)return;mount.replaceChildren(renderBook(book,story,{lang,font,get:safeGet,set:safeSet}));mount.dataset.bookLoadState='ready';atlas();};
   if(books.has(story.id))drawBook(books.get(story.id));
   else {
    mount.textContent=lang==='si'?'පොත පූරණය වෙමින් පවතී…':'Loading book…';
-   if(!pendingBooks.has(story.id))pendingBooks.set(story.id,fetch('./'+bookIndex[story.id]).then(r=>{if(!r.ok)throw Error('book unavailable');return r.json();}).then(b=>{validateBook(b,story);books.set(story.id,b);return b;}).finally(()=>pendingBooks.delete(story.id)));
-   pendingBooks.get(story.id).then(drawBook).catch(()=>{if(mount.isConnected)mount.textContent=lang==='si'?'පොත ලබාගත නොහැක.':'Book unavailable; open the linked source.';});
+   books.load(story).then(drawBook).catch(()=>{if(!mount.isConnected||selected!==story.id)return;mount.dataset.bookLoadState='error';mount.replaceChildren(E('p',lang==='si'?'පොත ලබාගත නොහැක.':'Book unavailable; open the linked source.'),click(lang==='si'?'නැවත උත්සාහ කරන්න':'Retry book',()=>reader(),{'data-book-retry':''}));});
   }
  }else{
   const summary=E('section',null,{class:'summary-book'}),caption=E('p',t('summaryNote'),{class:'quiet',role:'note'}),pages=physicalBook({story,title:s(story.title),subtitle:t('pilotSummary'),lang,chapters:[{title:t('pilotSummary'),...chapterArtwork(story),blocks:[{text:s(story.familyExcerpt??story.summaries),label:t('pilotSummary')},{text:story.verse.text,label:t('verse'),lang:'pi-Latn'}]}],start:{scene:Number(safeGet(story.id+':summary-scene','-1')),part:Number(safeGet(story.id+':summary-part','0'))},onChange:page=>{safeSet(story.id+':summary-scene',String(page.scene));safeSet(story.id+':summary-part',String(page.part));counter.textContent=(si?'පිටුව ':'Page ')+(page.readingIndex??page.index+1)+' / '+(page.readingCount??page.count);prevPage.disabled=page.index===0;nextPage.disabled=page.index===page.count-1;}});
@@ -661,4 +662,4 @@ try{
  $('#status').textContent=t('error');$('#status').setAttribute('role','alert');console.error(error.message);
 }
 
-function readerQuality(id,language,context='list'){const si=language==='si';if(id==='ja3')return si?'සම්පූර්ණ කතාව · නව සිංහල පරිවර්තනය (කෙටුම්පත)':'Complete English · new Sinhala translation draft';if(!(id in bookIndex))return si?'සාරාංශය පමණි':'Summary only';if(context==='shelf')return si?'මුල් පාඨය · පිරික්සමින්':'Full text · review pending';return si?(context==='hero'?'සම්පූර්ණ පාඨය · පිටපත් පිරික්සමින්':'සම්පූර්ණ පාඨය · පිරික්සමින්'):'Full text · transcription review';}
+function readerQuality(id,language,context='list'){const si=language==='si';if(bookEntry(id)?.adapter==='modern-draft')return si?'සම්පූර්ණ කතාව · නව සිංහල පරිවර්තනය (කෙටුම්පත)':'Complete English · new Sinhala translation draft';if(!(id in bookIndex))return si?'සාරාංශය පමණි':'Summary only';if(context==='shelf')return si?'මුල් පාඨය · පිරික්සමින්':'Full text · review pending';return si?(context==='hero'?'සම්පූර්ණ පාඨය · පිටපත් පිරික්සමින්':'සම්පූර්ණ පාඨය · පිරික්සමින්'):'Full text · transcription review';}

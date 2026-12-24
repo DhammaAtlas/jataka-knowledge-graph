@@ -1,0 +1,90 @@
+// Browser-level regression for source-separated per-story lazy loading.
+// Counts actual CDP network requests, even when the browser cache is disabled.
+// This loader-specific path intentionally uses reduced motion (static book engine);
+// the existing separate native StPageFlip browser suites are unchanged.
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+const base=process.env.JATAKA_URL??'http://127.0.0.1:4198/';
+const debug=process.env.JATAKA_CDP??'http://127.0.0.1:4199/';
+const expected={
+ ja3:'5077d629bbe76b0289174756c7b384c672701e7383f5a133424ec850654e3dd5',
+ ja28:'b4194e09436b83c6aed1cd4a4bb5d20320f57bf7af865c0c1f6181ec71b08c36'
+};
+const hash=x=>createHash('sha256').update(x).digest('hex');
+for(const [id,sha] of Object.entries(expected)){
+ const [canonical,legacy]=await Promise.all(['data/books/','books/'].map(async path=>{const r=await fetch(new URL(path+id+'.json',base));assert.ok(r.ok,'missing reader route '+path+id);return Buffer.from(await r.arrayBuffer())}));
+ assert.equal(hash(canonical),sha,'canonical pinned payload changed');assert.equal(hash(legacy),sha,'legacy alias must be byte identical');assert.deepEqual(canonical,legacy);
+}
+const tabs=await(await fetch(new URL('json',debug))).json(),tab=tabs.find(t=>t.type==='page');assert.ok(tab);
+const socket=new WebSocket(tab.webSocketDebuggerUrl);await new Promise(r=>socket.addEventListener('open',r,{once:true}));
+let seq=0;const pending=new Map(),network=[],errors=[];
+socket.addEventListener('message',e=>{const p=JSON.parse(e.data);if(p.id){const req=pending.get(p.id);pending.delete(p.id);if(req)p.error?req.reject(Error(p.error.message)):req.resolve(p.result);}else if(p.method==='Network.requestWillBeSent'){
+ const path=new URL(p.params.request.url).pathname;
+ const m=/\/(data\/)?books\/(ja[0-9]+)\.json$/.exec(path);
+ if(m)network.push({path,id:m[2],canonical:Boolean(m[1]),requestId:p.params.requestId});
+}else if(p.method==='Runtime.exceptionThrown')errors.push(p.params.exceptionDetails.exception?.description??p.params.exceptionDetails.text);
+});
+const c=(method,params={})=>new Promise((resolve,reject)=>{const id=++seq;pending.set(id,{resolve,reject});socket.send(JSON.stringify({id,method,params}));});
+const ev=async expression=>{const r=await c('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.exception?.description??r.exceptionDetails.text);return r.result.value;};
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+async function wait(expression,attempts=150){for(let i=0;i<attempts;i++){if(await ev('Boolean('+expression+')'))return;await sleep(150);}throw Error('Timeout: '+expression+' | '+JSON.stringify(await ev('(()=>({url:location.href,lang:document.documentElement.lang,readerHidden:document.querySelector("#reader")?.hidden,mount:document.querySelector(".book-mount")?.dataset,engine:document.querySelector("#puskola-book .physical-book-host")?.dataset.engine}))()')));}
+const q=JSON.stringify;
+async function click(selector){
+ await wait('document.querySelector('+q(selector)+')');
+ const d=await c('DOM.getDocument'),n=await c('DOM.querySelector',{nodeId:d.root.nodeId,selector});assert.ok(n.nodeId);
+ await c('DOM.scrollIntoViewIfNeeded',{nodeId:n.nodeId});
+ let box;
+ for(let i=0;i<20;i++){box=await ev('(()=>{const e=document.querySelector('+q(selector)+'),r=e.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2;return{x,y,ok:r.width>0&&r.height>0&&e.contains(document.elementFromPoint(x,y))}})()');if(box.ok)break;await sleep(100);}
+ assert.ok(box?.ok,'visible click target '+selector);
+ for(const [type,buttons] of [['mouseMoved',0],['mousePressed',1],['mouseReleased',0]])await c('Input.dispatchMouseEvent',{type,x:box.x,y:box.y,buttons,...(type==='mouseMoved'?{}:{button:'left',clickCount:1})});
+}
+async function home(width){
+ await c('Emulation.setDeviceMetricsOverride',{width,height:844,deviceScaleFactor:1,mobile:width===390});
+ const old=await ev('performance.timeOrigin');
+ await c('Page.navigate',{url:new URL('?lang=en&_bookLoaderProof='+width,base).href});
+ await wait(`document.readyState==='complete'&&performance.timeOrigin!==${old}&&innerWidth===${width}&&document.querySelector('#reader').hidden&&document.querySelector('#cards a[href*="story=ja3"]')`);
+ await sleep(450);
+}
+async function choose(id,full){
+ await click('#cards a[href*="story='+id+'#reader"],#cards a[href*="story='+id+'&"]');
+ await wait('new URL(location.href).searchParams.get("story")==='+q(id)+'&&!document.querySelector("#reader").hidden&&'+(full?'document.querySelector(".book-mount[data-book-load-state=ready][data-book-story='+id+']")&&document.querySelector("#puskola-book .physical-book-host[data-engine=static]")':'document.querySelector("#reader .summary-book")'));
+}
+async function close(){await click('[data-reader-back="true"]');await wait('document.querySelector("#reader").hidden&&!new URL(location.href).searchParams.has("story")');}
+const results=[];
+try{
+ await c('Runtime.enable');await c('Page.enable');await c('Network.enable');await c('Network.setCacheDisabled',{cacheDisabled:true});await c('Page.bringToFront');await c('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});
+ for(const width of [1440,390]){
+   const start=network.length;await home(width);assert.equal(network.length,start,'home eagerly fetched a reader payload');
+   await choose('ja3',true);await wait('document.querySelector("#puskola-book [data-edition-disclosure]").textContent.includes("1928")');
+   assert.deepEqual(network.slice(start).map(x=>[x.id,x.canonical]),[['ja3',true]],'only the selected canonical reader may load');
+   await click('[data-reader-lang="true"]');await wait('document.documentElement.lang==="si"&&document.querySelector("#puskola-book .physical-book-host")');
+   await sleep(150);assert.equal(network.length,start+1,'language swap fetched an already loaded book again');
+   await close();await choose('ja1',false);await sleep(150);assert.equal(network.length,start+1,'summary-only story fetched full book or unrelated file');
+   await close();await choose('ja3',true);assert.equal(network.length,start+1,'reopening cached story fetched it again');
+   await close();await choose('ja28',true);await wait('document.querySelector("#puskola-book .physical-book-host[data-engine=static]")');
+   assert.deepEqual(network.slice(start).map(x=>[x.id,x.canonical]),[['ja3',true],['ja28',true]]);
+   await click('[data-reader-lang="true"]');await wait('document.documentElement.lang==="en"&&document.querySelector("#puskola-book .physical-book-host")');await sleep(150);
+   assert.equal(network.length,start+2,'JA28 language switch fetched redundant book payload');
+   results.push({width,homeRequests:0,selectedCanonicalRequests:network.slice(start),summaryRequests:0,languageReloads:0,legacyAliasByteExact:true});
+   await close();
+ }
+ // Force a single temporary transport error and prove that stale or partial
+ // content is never rendered, then exercise the user's visible retry control.
+ await home(1440);
+ const failStart=network.length;
+ let intercepted=0;
+ const onPaused=async e=>{const p=JSON.parse(e.data);if(p.method!=='Fetch.requestPaused')return;const requestId=p.params.requestId;
+   if(p.params.request.url.endsWith('/data/books/ja3.json')&&intercepted++===0){
+     await c('Fetch.fulfillRequest',{requestId,responseCode:503,responseHeaders:[{name:'Content-Type',value:'application/json'}],body:Buffer.from('{}').toString('base64')});
+   }else await c('Fetch.continueRequest',{requestId});
+ };
+ socket.addEventListener('message',onPaused);
+ await c('Fetch.enable',{patterns:[{urlPattern:'*/data/books/ja3.json',requestStage:'Request'}]});
+ await click('#cards a[href*="story=ja3#reader"],#cards a[href*="story=ja3&"]');
+ await wait('document.querySelector(".book-mount[data-book-story=ja3][data-book-load-state=error]")&&document.querySelector("[data-book-retry]")&&!document.querySelector("#puskola-book")');
+ assert.equal(intercepted,1);await c('Fetch.disable');socket.removeEventListener('message',onPaused);
+ await click('[data-book-retry]');
+ await wait('document.querySelector(".book-mount[data-book-story=ja3][data-book-load-state=ready]")&&document.querySelector("#puskola-book .physical-book-host")');
+ assert.deepEqual(network.slice(failStart).map(x=>[x.id,x.canonical]),[['ja3',true],['ja3',true]],'failed request must be retryable, never load other stories');
+ assert.deepEqual(errors,[],'uncaught browser exceptions');console.log(JSON.stringify({results,retry:{rejectedBeforeRender:true,canonicalRequests:2,verifiedAfterRetry:true},errors}));
+}finally{socket.close();}

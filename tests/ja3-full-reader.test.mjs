@@ -5,7 +5,7 @@ import {validateCorpus} from '../web/model.mjs';
 import {validateJa3Book} from '../web/ja3-reader.mjs';
 import {auditJa3Reader} from '../scripts/ja3-reader-audit.mjs';
 const read=async p=>JSON.parse(await readFile(new URL('../'+p,import.meta.url),'utf8'));
-const corpus=validateCorpus(await read('web/stories.json')),story=corpus.stories.find(s=>s.id==='ja3'),book=await read('web/books/ja3.json');
+const corpus=validateCorpus(await read('web/stories.json')),story=corpus.stories.find(s=>s.id==='ja3'),book=await read('web/data/books/ja3.json');
 test('JA3 contains all 15 English and new Sinhala draft paragraphs exactly once, Pāli separately',async()=>{
   assert.equal(validateJa3Book(book,story),book);const a=await auditJa3Reader(corpus);
   assert.equal(a.complete_english_paragraphs,15);assert.equal(a.modern_sinhala_draft_paragraphs,15);assert.equal(a.canonical_pali_lines,4);
