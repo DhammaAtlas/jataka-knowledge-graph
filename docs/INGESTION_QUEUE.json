@@ -16,6 +16,14 @@
         "si": "editorial_summary",
         "en": "editorial_summary",
         "pi": "exact_selected_stanza"
+      },
+      "reader_candidate": {
+        "status": "pending_exact_ci_and_both_hosts",
+        "english_paragraphs": 37,
+        "modern_sinhala_draft_paragraphs": 37,
+        "historical_sinhala": "link_only_needs_manual_review",
+        "historic_rows": 310,
+        "historic_certified_rows": 0
       }
     },
     {

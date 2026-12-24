@@ -7,6 +7,7 @@ import {createHash} from 'node:crypto';
 const base=process.env.JATAKA_URL??'http://127.0.0.1:4198/';
 const debug=process.env.JATAKA_CDP??'http://127.0.0.1:4199/';
 const expected={
+ ja1:'46465fd9ec68f5cc1d922d8aa6fcc0523cf31ffff90c981f7ea51e2a9f867dd2',
  ja3:'5077d629bbe76b0289174756c7b384c672701e7383f5a133424ec850654e3dd5',
  ja28:'b4194e09436b83c6aed1cd4a4bb5d20320f57bf7af865c0c1f6181ec71b08c36'
 };
@@ -59,12 +60,15 @@ try{
    assert.deepEqual(network.slice(start).map(x=>[x.id,x.canonical]),[['ja3',true]],'only the selected canonical reader may load');
    await click('[data-reader-lang="true"]');await wait('document.documentElement.lang==="si"&&document.querySelector("#puskola-book .physical-book-host")');
    await sleep(150);assert.equal(network.length,start+1,'language swap fetched an already loaded book again');
-   await close();await choose('ja1',false);await sleep(150);assert.equal(network.length,start+1,'summary-only story fetched full book or unrelated file');
+   await close();await choose('ja4',false);await sleep(150);assert.equal(network.length,start+1,'summary-only story fetched full book or unrelated file');
    await close();await choose('ja3',true);assert.equal(network.length,start+1,'reopening cached story fetched it again');
    await close();await choose('ja28',true);await wait('document.querySelector("#puskola-book .physical-book-host[data-engine=static]")');
    assert.deepEqual(network.slice(start).map(x=>[x.id,x.canonical]),[['ja3',true],['ja28',true]]);
    await click('[data-reader-lang="true"]');await wait('document.documentElement.lang==="en"&&document.querySelector("#puskola-book .physical-book-host")');await sleep(150);
    assert.equal(network.length,start+2,'JA28 language switch fetched redundant book payload');
+   await close();await choose('ja1',true);await wait('document.querySelector("#puskola-book[data-reader-edition=ja1-modern-translation]")');
+   assert.deepEqual(network.slice(start).map(x=>[x.id,x.canonical]),[['ja3',true],['ja28',true],['ja1',true]]);
+   await click('[data-reader-lang="true"]');await wait('document.documentElement.lang==="si"&&document.querySelector("#puskola-book[data-reader-edition=ja1-modern-translation]")');await sleep(150);assert.equal(network.length,start+3);
    results.push({width,homeRequests:0,selectedCanonicalRequests:network.slice(start),summaryRequests:0,languageReloads:0,legacyAliasByteExact:true});
    await close();
  }

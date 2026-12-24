@@ -3129,5 +3129,45 @@
     "reading_certification_changed": false,
     "benchmark_unit_tests_passed": 5,
     "report": "docs/OCR_PREPARATION_BENCHMARK.md"
+  },
+  "ja1_reader_candidate": {
+    "status": "candidate_until_exact_ci_and_both_hosts_verified",
+    "complete_english_paragraphs": 37,
+    "modern_sinhala_draft_paragraphs": 37,
+    "independent_final_ai_review_paragraphs": 37,
+    "historic_sinhala": {
+      "rows": 310,
+      "provisional": 89,
+      "uncertain": 210,
+      "nontext": 9,
+      "boundaries": 2,
+      "certified": 0
+    },
+    "full_book_audit": {
+      "story": "ja1",
+      "quality": "full_english_modern_sinhala_draft",
+      "complete_english_paragraphs": 37,
+      "modern_sinhala_draft_paragraphs": 37,
+      "canonical_pali_lines": 4,
+      "source_english_sha256": "f61cc9543b86e1f284618060f205c8c374941c3cd6b570e5124520f353f8b936",
+      "modern_sinhala_draft_sha256": "ac2fea1923b54abe4c3512570e705e10bd87dc96ecd71477fb66c6d9970a2c03",
+      "historic_sinhala": {
+        "rows": 310,
+        "provisional": 89,
+        "uncertain": 210,
+        "nontext": 9,
+        "boundaries": 2,
+        "certified": 0
+      },
+      "historic_sinhala_transcription_certified": false,
+      "historic_source_link_only": true,
+      "illustrations": 2,
+      "source_scope": "1895 Chalmers archive complete paragraphs 1–37; independently AI-reviewed modern Sinhala draft, not 1928 text. Historic PDF 67:6–74:13 link-only; collection prologue 67:8–68:27 not aligned to English; abbreviated citations preserved."
+    },
+    "canonical_payload_bytes": 77995,
+    "canonical_payload_sha256": "46465fd9ec68f5cc1d922d8aa6fcc0523cf31ffff90c981f7ea51e2a9f867dd2",
+    "source_report_sha256": "e67614c3af7b28ea2940241077f554b3d507add78a469d9eb49d57f59dfaee99",
+    "no_source_graph_or_artwork_change": true,
+    "verified_public_release_still_v61": true
   }
 }

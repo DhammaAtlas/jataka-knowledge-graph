@@ -27,3 +27,5 @@ The other 28 currently indexed stories remain summary-only. New editions must ha
 ## Verified release build impact
 
 The verified local build contains 83 static files / 9,169,433 bytes, compared with the v60 baseline 79 files / 9,059,789 bytes. The +109,644 bytes include 100,058 bytes solely for preserving legacy direct book URLs; tracked payloads are not duplicated. The existing `stories.json` remains byte-identical (303,607 bytes). Feature, PR, main, Pages and native browser tests passed; both public hosts were independently verified. See [run history](RUN_HISTORY.md) for the exact build, test and live receipts.
+
+**JA1 next reader candidate:** same manifest adapter, 37 complete Chalmers paragraphs and separately labelled modern Sinhala draft, optional historic boundary count and existing editorial art. A third on-demand payload has no impact on startup `stories.json`; tests retain a genuinely summary-only JA4 and check all three byte-exact aliases. See [JA1 reader evidence](JA1_READER.md). Candidate until release gates pass.

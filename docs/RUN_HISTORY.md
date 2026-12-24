@@ -368,3 +368,7 @@ Exact main `a069868eac44e4c81465696b588a79c9d070a076`, tree `13d9adb240b55a9ce82
 
 The [reproducibility report](OCR_PREPARATION_BENCHMARK.md) records 71 visually compared reference lines (4 held-out unresolved), 4,238 NFC codepoints and 660 words. Two independent 284-row variant runs agreed on every non-timing record. Raw aligned grayscale CER/WER **30.1557% / 90.1515%**; contrast 30.1085% / 90.3030%; geometry 30.0849% / 90.6061%; adaptive 32.2558% / 95.0000%, with a new high-confidence mismatch. No variant improved both metrics, so none is adopted. The distinct review-status baseline remains 2,180 / 4,140 narrative rows (52.66%), not an OCR accuracy measurement. No uncertain line or source layer is changed. Five benchmark unit tests passed; source/model/row pins are mandatory. Next: upgrade previously indexed JA1 and remaining eligible readers one at a time, preserving source rights and identity separation; 84 strict-title candidates remain staged.
 
+
+### JA1 full-reader candidate — 24 December 2026
+
+Exact source refresh: 37/37 archived English paragraphs, fingerprint f61cc9543b86e1f284618060f205c8c374941c3cd6b570e5124520f353f8b936. First independent AI review edits applied, second independently compared all 37 revised paragraphs with the 1895 source. Historical 310-row ledger and prior OCR flags remain unchanged. New modern Sinhala draft is not historical transcription certification. Existing art reused. Candidate pending full tests/CI/deployment; no new story identity or crosswalk promotion.

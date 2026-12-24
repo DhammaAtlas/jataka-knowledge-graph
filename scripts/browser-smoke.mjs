@@ -45,7 +45,7 @@ await wait("document.querySelectorAll('.card').length===1");
 await evalJS("document.querySelector('.card a').click()");
 await wait("!document.querySelector('#reader').hidden && location.search.includes('story=ja1')");
 // The new editorial-art disclosure is separate from the original three source evidence layers.
-assert.equal(await evalJS("document.querySelectorAll('#reader details:not(.artwork-notes)').length"),3);
+assert.equal(await evalJS("document.querySelectorAll('#reader .reading-lanes details:not(.artwork-notes)').length"),3);
 assert.equal(await evalJS("document.querySelectorAll('#reader details.artwork-notes[data-artwork-story=ja1]').length"),1);
 assert.equal(await evalJS("document.querySelector('#reader .artwork-notes a')?.href"),'https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja1.html');
 
@@ -57,7 +57,8 @@ for(const [actor,paragraph] of [['first-merchant',29],['second-merchant',32],['d
  assert.equal(await evalJS("document.querySelector('[data-evidence-paragraph]').dataset.evidenceParagraph"),String(paragraph));
  assert.equal(await evalJS("document.querySelector('[data-commentary-locator]').textContent"),'චාමර්ස් I සංස්කරණය · කතාව 1 · පිරික්සූ අටුවා ඡේදය '+paragraph);
 }
-assert.ok(await evalJS("document.querySelector('.summary-book')&&!document.querySelector('#puskola-book')"),'JA1 must remain summary-only');
+await wait("document.querySelector('#puskola-book[data-reader-edition=ja1-modern-translation]')");
+assert.ok(await evalJS("!document.querySelector('.summary-book')&&document.querySelector('#puskola-book [data-edition-disclosure]').textContent.includes('1928')"),'JA1 must retain a separately labelled modern reader');
 await evalJS("document.querySelector('#lang').click()");
 assert.equal(await evalJS("document.documentElement.lang"),'en');
 assert.equal(await evalJS("document.querySelector('[data-commentary-locator]').textContent"),'Chalmers I, story 1, archived commentary paragraph 31.');
@@ -590,7 +591,7 @@ assert.equal(await evalJS("document.querySelector('[data-commentary-locator]').t
 // Every cover surface uses the same verified edition identity. Queued slots
 // never receive a fabricated JA number.
 await command('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});
-await evalJS("localStorage.setItem('jc:ja1:summary-scene','-1');localStorage.setItem('jc:ja1:summary-part','0');localStorage.setItem('jc:ja28:page','-1');localStorage.setItem('jc:ja28:leaf','0')");
+await evalJS("localStorage.setItem('jc:ja1:page','-1');localStorage.setItem('jc:ja1:leaf','0');localStorage.setItem('jc:ja28:page','-1');localStorage.setItem('jc:ja28:leaf','0')");
 for(const ref of ['ja1','ja28']){
  await command('Page.navigate',{url:new URL('?story='+ref+'&lang=si',origin).href});
  await wait("document.querySelector('#reader .physical-cover [data-cover-number]')");

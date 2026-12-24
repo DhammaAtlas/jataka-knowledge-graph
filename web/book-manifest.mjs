@@ -15,7 +15,73 @@ export const bookManifest={
    sourceCaption:'Chalmers 1895',sourceLink:{si:'1895 ඉංග්‍රීසි මුල් පිටපත ↗',en:'1895 English edition ↗'},
    readerLabel:{si:'සෙරිවාණිජ සම්පූර්ණ කතාව',en:'Complete Serivāṇija narrative'},
    englishDisclosure:'Complete 1895 English edition. Sinhala is a separately labelled new translation draft; the 1928 Sinhala source remains under review.',
-   editionNote:{si:'ෆාර්තිං යනු 1895 ඉංග්‍රීසි සංස්කරණයේ ව්‍යවහාර කළ මුදල් නාමයකි; නූතන මුදල් පරිවර්තනයක් නොවේ.',en:'Farthing is the English edition’s denomination, not a conversion into modern currency.'}}}
+   editionNote:{si:'ෆාර්තිං යනු 1895 ඉංග්‍රීසි සංස්කරණයේ ව්‍යවහාර කළ මුදල් නාමයකි; නූතන මුදල් පරිවර්තනයක් නොවේ.',en:'Farthing is the English edition’s denomination, not a conversion into modern currency.'}}},
+ ja1:{
+  "path": "data/books/ja1.json",
+  "legacyPath": "books/ja1.json",
+  "bytes": 77995,
+  "sha256": "46465fd9ec68f5cc1d922d8aa6fcc0523cf31ffff90c981f7ea51e2a9f867dd2",
+  "quality": "full_english_modern_sinhala_draft",
+  "adapter": "modern-draft",
+  "layers": {
+    "english": "complete_public_domain",
+    "pali": "canonical_pinned",
+    "sinhala": "modern_draft_historic_link_only"
+  },
+  "policy": {
+    "historic": {
+      "url": "https://tipitaka.lk/library/1878",
+      "pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+      "ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+      "scope": {
+        "start": [
+          67,
+          6
+        ],
+        "end": [
+          74,
+          13
+        ],
+        "next_heading": [
+          74,
+          14
+        ]
+      },
+      "review": {
+        "rows": 310,
+        "provisional": 89,
+        "uncertain": 210,
+        "nontext": 9,
+        "boundaries": 2,
+        "certified": 0
+      },
+      "status": "link_only_ocr_needs_manual_review"
+    },
+    "englishParagraphs": 37,
+    "artwork": {
+      "archival": "illustrations/ja1/ja1-babbitt-young-1912-p050.webp",
+      "mural": "illustrations/ja1/ja1-wise-caravan-mural.webp"
+    },
+    "cover": "mural",
+    "verseParagraph": 35,
+    "teachingScene": "teaching",
+    "archivalArt": "archival",
+    "sourceCaption": "Chalmers 1895",
+    "sourceLink": {
+      "si": "1895 ඉංග්‍රීසි මුල් පිටපත ↗",
+      "en": "1895 English edition ↗"
+    },
+    "readerLabel": {
+      "si": "අපණ්ණක සම්පූර්ණ කතාව",
+      "en": "Complete Apaṇṇaka narrative"
+    },
+    "englishDisclosure": "Complete 1895 English edition. Sinhala is a separately labelled new translation draft; the 1928 Sinhala source remains under review.",
+    "editionNote": {
+      "si": "1895 සංස්කරණයේ සංක්ෂිප්ත පාඨ එලෙසම තබා ඇත. 1928 සංස්කරණයේ ජාතක පොතේ පෙරවදන මෙහි ඉංග්‍රීසි පාඨයට අයත් නොවේ. මුල් පොතට සබැඳිය පමණක් සපයා ඇත.",
+      "en": "Abbreviated citations in the 1895 edition are not reconstructed. The collection prologue in the 1928 Sinhala edition has no matching English archive paragraph; the historic source remains link-only."
+    }
+  }
+}
 };
 const SHA=/^[a-f0-9]{64}$/;
 const layersFor={ 'historic-ocr':{quality:'full_coverage_ocr_needs_review',sinhala:'historic_provisional_ocr'},
@@ -35,7 +101,8 @@ export function validateBookManifest(manifest){
      const r=p.historic.review,scope=p.historic.scope;
      if(p.historic.status!=='link_only_ocr_needs_manual_review'||!r||r.certified!==0||
         !['rows','provisional','uncertain','nontext'].every(k=>Number.isSafeInteger(r[k])&&r[k]>=0)||
-        r.rows!==r.provisional+r.uncertain+r.nontext||
+        (r.boundaries!==undefined&&(!Number.isSafeInteger(r.boundaries)||r.boundaries<0))||
+        r.rows!==r.provisional+r.uncertain+r.nontext+(r.boundaries??0)||
         !['start','end','next_heading'].every(k=>Array.isArray(scope?.[k])&&scope[k].length===2&&scope[k].every(Number.isSafeInteger))||
         !p.artwork||!Object.hasOwn(p.artwork,p.cover)||Object.values(p.artwork).some(x=>typeof x!=='string'||!new RegExp('^illustrations/'+id+'/[a-z0-9_-]+[.]webp$').test(x)))
        throw Error('Invalid modern-edition policy: '+id);

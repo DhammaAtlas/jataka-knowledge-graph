@@ -40,6 +40,7 @@ jobs:
           node scripts/reader-theme-smoke.mjs
           node scripts/open-reader-smoke.mjs
           JATAKA_FULL_READER_ID=ja3 node scripts/open-reader-smoke.mjs
+          JATAKA_FULL_READER_ID=ja1 node scripts/open-reader-smoke.mjs
           node scripts/hero-smoke.mjs
           node scripts/library-universe-smoke.mjs
           node scripts/illustration-smoke.mjs
