@@ -46,6 +46,7 @@ jobs:
           node scripts/library-universe-smoke.mjs
           node scripts/illustration-smoke.mjs
           node scripts/scholar-desk-smoke.mjs
+          node scripts/ja8-linked-browser-smoke.mjs
           # The loader probe switches EN/SI and stores reading preferences. Run last
           # so the original fresh-profile browser smoke still tests Sinhala default.
           node scripts/book-loader-browser-smoke.mjs

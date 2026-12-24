@@ -15,6 +15,13 @@ await cmd('Runtime.enable');await cmd('Page.enable');const results=[];
 const ids=['ja1','ja3','ja4','ja5','ja6','ja7','ja8','ja9','ja10','ja11','ja12','ja13','ja14','ja15','ja16','ja17','ja18','ja19','ja20','ja21','ja22','ja23','ja24','ja25','ja26','ja27','ja316','ja407','ja547'];
 const selector=(s)=>JSON.stringify(s);
 const isModern=id=>bookManifest[id]?.adapter==='modern-draft';
+const isAbridged=id=>bookManifest[id]?.policy?.entryScope==='abridged_cross_reference';
+// Assert the independently reviewed scope, not a misleading full-story badge.
+assert.equal(bookManifest.ja8.policy.entryScope,'abridged_cross_reference');
+function expectedQuality(id,lang){
+ if(isAbridged(id))return lang==='si'?'සංක්ෂිප්ත සටහන · සම්බන්ධ සම්පූර්ණ කතාව වෙනම':'Abridged entry · linked full narrative';
+ return isModern(id)?(lang==='si'?'සම්පූර්ණ කතාව · නව සිංහල පරිවර්තනය (කෙටුම්පත)':'Complete English · new Sinhala translation draft'):(lang==='si'?'සාරාංශය පමණි':'Summary only');
+}
 let navigation=0;
 async function navigateFresh(path,ready){
  const previous=await ev('performance.timeOrigin'),url=new URL(path,base);
@@ -50,7 +57,8 @@ try{
    // URLs intentionally hide/collapse the home stage.
    await ev(`(()=>{const r=document.querySelector('#rail input[type=range]');r.value=${selector(String(story.sinhalaNumber))};r.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#rail .range button').click();})()`);
    await wait(`document.querySelector('.hero-book-cover')?.dataset.featuredStory===${selector(id)}&&document.querySelector('.living-book-host')?.dataset.engine==='stpageflip'`);
-   assert.ok(await ev("document.querySelector('#reader').hidden&&document.querySelector('.hero-preview-quality').textContent.trim()==="+selector(isModern(id)?(lang==='si'?'සම්පූර්ණ කතාව · නව සිංහල පරිවර්තනය (කෙටුම්පත)':'Complete English · new Sinhala translation draft'):(lang==='si'?'සාරාංශය පමණි':'Summary only'))));
+   assert.ok(await ev("document.querySelector('#reader').hidden&&document.querySelector('.hero-preview-quality').textContent.trim()==="+selector(expectedQuality(id,lang))));
+   if(isAbridged(id))assert.ok(await ev("document.querySelector('[data-hero-full-book]').textContent.trim()==="+selector(lang==='si'?'සංක්ෂිප්ත සටහන අරින්න →':'Open abridged entry →')));
    assert.equal(await ev("document.querySelector('.living-book-host').dataset.page"),'0');
    assert.equal(await ev("document.querySelectorAll('.hero-book-cover .liyawela').length"),4);
    await ev("document.querySelector('.living-book-host').focus()");
@@ -67,6 +75,9 @@ try{
     }
     await wait("location.search.includes('story="+id+"')&&document.querySelector('[data-reader-edition="+id+"-modern-translation] .physical-book-host')?.dataset.engine==='stpageflip'");
     assert.ok(await ev("!document.querySelector('#reader .summary-book')&&document.querySelector('[data-edition-disclosure]').textContent.includes('1928')"));
+    if(isAbridged(id)){
+     assert.ok(await ev("document.querySelector('[data-edition-disclosure]').textContent.includes("+selector(lang==='si'?'සංක්ෂිප්ත':'abridged')+")&&document.querySelector('[data-linked-narrative=ja462]')?.open===false&&document.querySelectorAll('[data-linked-paragraph]').length===0"));
+    }
     const policy=bookManifest[id].policy,book=await (await fetch(new URL(bookManifest[id].path,base))).json();
     const artKey=policy.sceneArt??policy.archivalArt,scene=book.scenes.findIndex(s=>s.artwork.includes(artKey));assert.ok(scene>=0);
     await ev("(()=>{const t=document.querySelector('#puskola-book select');t.value='"+scene+"';t.dispatchEvent(new Event('change'));})()");
@@ -75,7 +86,7 @@ try{
     assert.equal(await ev("document.querySelector('#puskola-book .physical-cover img').getAttribute('src')"),'./'+entry.path);
     assert.ok(await ev("document.querySelector('[data-historic-review]')?.dataset.historicReview==='"+String(bookManifest[id].policy.historic.review.uncertain)+"'&&Array.from(document.querySelectorAll('.puskola-source-margin a')).some(a=>a.href==='https://tipitaka.lk/library/1878')"));
     await notes('#reader .artwork-notes',story,lang,entry);
-    results.push({id,width,lang,hero:true,fullModernReader:true,exactImage:true,summaryOnly:false,disclosures:true});continue;
+    results.push({id,width,lang,hero:true,fullModernReader:!isAbridged(id),completeAbridgedReader:isAbridged(id),exactImage:true,summaryOnly:false,disclosures:true});continue;
    }
    await wait("location.search.includes('story="+id+"')&&document.querySelector('#reader .summary-book .physical-book-host')?.dataset.engine==='stpageflip'");
    assert.ok(await ev("!document.querySelector('#puskola-book')"));
