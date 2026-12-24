@@ -408,6 +408,71 @@ export const bookManifest={
     },
     "entryScope": "abridged_cross_reference"
   }
+},
+ ja9:{
+  "path": "data/books/ja9.json",
+  "legacyPath": "books/ja9.json",
+  "bytes": 22460,
+  "sha256": "5072b709368a4756645741a1b796d97714b6f52ddd346044770c71b47a879f5e",
+  "quality": "full_english_modern_sinhala_draft",
+  "adapter": "modern-draft",
+  "layers": {
+    "english": "complete_public_domain",
+    "pali": "canonical_pinned",
+    "sinhala": "modern_draft_historic_link_only"
+  },
+  "policy": {
+    "historic": {
+      "url": "https://tipitaka.lk/library/1878",
+      "pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+      "ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+      "scope": {
+        "start": [
+          96,
+          28
+        ],
+        "end": [
+          98,
+          14
+        ],
+        "next_heading": [
+          98,
+          16
+        ]
+      },
+      "review": {
+        "rows": 70,
+        "provisional": 24,
+        "uncertain": 36,
+        "nontext": 8,
+        "boundaries": 2,
+        "certified": 0
+      },
+      "status": "link_only_ocr_needs_manual_review"
+    },
+    "englishParagraphs": 11,
+    "artwork": {
+      "mural": "illustrations/ja9/ja9-first-grey-hair-mural.webp"
+    },
+    "cover": "mural",
+    "verseParagraph": 9,
+    "teachingScene": "handover",
+    "sceneArt": "mural",
+    "sourceCaption": "Chalmers 1895",
+    "sourceLink": {
+      "si": "1895 ඉංග්‍රීසි මුල් පිටපත ↗",
+      "en": "1895 English edition ↗"
+    },
+    "readerLabel": {
+      "si": "මඛාදේව ජාතක සම්පූර්ණ කතාව",
+      "en": "Complete Makhādeva narrative"
+    },
+    "englishDisclosure": "Complete 1895 English edition. Sinhala is a separately labelled new translation draft; the 1928 Sinhala source remains under review.",
+    "editionNote": {
+      "si": "1895 සංස්කරණයේ අටුවා කතාව හා කැනොනික පාළි ගාථාව වෙන වෙනම දක්වා ඇත. දීර්ඝ ආයුෂ හා පෙරභව හඳුනාගැනීම් අටුවා කතාවේ විස්තර මිස තහවුරු කළ ඓතිහාසික කරුණු නොවේ. 1928 මුල් සිංහල පොතේ සබැඳිය පමණි.",
+      "en": "The 1895 commentary and traditional identifications are separate from the canonical Pāli stanza. Extraordinary lifetimes are narrative, not verified historical chronology. The historical Sinhala print remains link-only."
+    }
+  }
 }
 };
 const SHA=/^[a-f0-9]{64}$/;

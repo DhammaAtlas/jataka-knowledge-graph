@@ -22,7 +22,7 @@ test('released reader registry is lazy, canonical, exact-hash and rejects summar
  const events=[],loader=createBookLoader({base,fetcher:fixture(events)});
  assert.deepEqual(loader.stats(),{ready:0,pending:0});assert.deepEqual(events,[]);
  assert.equal(bookIndex.ja28,'data/books/ja28.json');assert.equal(bookIndex.ja3,'data/books/ja3.json');
- await assert.rejects(loader.load(story('ja9')),/no released full reader/);assert.deepEqual(events,[]);
+ await assert.rejects(loader.load(story('ja10')),/no released full reader/);assert.deepEqual(events,[]);
  const [a,b]=await Promise.all([loader.load(story('ja3')),loader.load(story('ja3'))]);
  assert.equal(a,b);assert.ok(Object.isFrozen(a.modern_sinhala.paragraphs));
  assert.equal(a.source_en.archive.paragraphs.length,15);assert.equal(a.modern_sinhala.paragraphs.length,15);
@@ -42,6 +42,7 @@ test('released reader registry is lazy, canonical, exact-hash and rejects summar
  const ja7=await loader.load(story('ja7'));assert.equal(ja7.source_en.archive.paragraphs.length,14);assert.equal(ja7.modern_sinhala.paragraphs.length,14);assert.equal(ja7.source_si.review.certified,0);assert.equal(ja7.source_si.review.uncertain,51);assert.equal(await loader.load(story('ja7')),ja7);
  assert.deepEqual(events,['/jataka/data/books/ja3.json','/jataka/data/books/ja28.json','/jataka/data/books/ja1.json','/jataka/data/books/ja4.json','/jataka/data/books/ja5.json','/jataka/data/books/ja6.json','/jataka/data/books/ja7.json']);
  const ja8=await loader.load(story('ja8'));assert.equal(ja8.quality,'complete_abridged_entry_modern_draft');assert.equal(ja8.source_en.archive.paragraphs.length,5);assert.equal(ja8.modern_sinhala.paragraphs.length,5);assert.equal(ja8.source_si.review.certified,0);assert.equal(ja8.source_si.review.uncertain,13);assert.equal(await loader.load(story('ja8')),ja8);assert.equal(events.at(-1),'/jataka/data/books/ja8.json');assert.equal(events.length,8);
+ const ja9=await loader.load(story('ja9'));assert.equal(ja9.source_en.archive.paragraphs.length,11);assert.equal(ja9.modern_sinhala.paragraphs.length,11);assert.equal(ja9.source_si.review.certified,0);assert.equal(ja9.source_si.review.uncertain,36);assert.equal(await loader.load(story('ja9')),ja9);assert.equal(events.at(-1),'/jataka/data/books/ja9.json');assert.equal(events.length,9);
 });
 test('transport or byte-hash failure is not cached; retry and wrong story receipt fail closed',async()=>{
  let n=0;
@@ -92,7 +93,7 @@ test('compatibility aliases are generated, exact bytes, and absent from tracked 
      await assert.rejects(access(new URL(entry.legacyPath,web)));
    }
    const inventory=await publishReaderAliases({web,out,corpus});
-   assert.equal(inventory.length,8);
+   assert.equal(inventory.length,9);
    for(const item of inventory){
      const canonical=await readFile(new URL(item.canonical,out)),alias=await readFile(new URL(item.alias,out));
      assert.equal(sha(alias),item.sha256);assert.deepEqual(alias,canonical);

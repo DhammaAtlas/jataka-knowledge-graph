@@ -1,0 +1,268 @@
+{
+  "schema_version": 1,
+  "id": "ja9",
+  "quality": "full_english_modern_sinhala_draft",
+  "source_en": {
+    "title": "Robert Chalmers (trans.), E.B. Cowell (ed.), The Jātaka, vol. I (Cambridge, 1895)",
+    "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja9.html",
+    "sha256": "78171885dd47ef6d605c7c9d38245b2ec07359a58147b72be42e4925b043b8f9",
+    "archive": {
+      "title": "9. Makhadeva Jātaka",
+      "pages": [
+        138,
+        139
+      ],
+      "englishPages": [
+        31,
+        32
+      ],
+      "paragraphs": [
+        "“Lo! these grey hairs.”—This story was told by the Master while at Jetavana about the Great Renunciation, which has already been related in the Nidana-Katha .",
+        "On this occasion the Brethren sat praising the Renunciation of the Lord of Wisdom. Entering the Hall of Truth and seating himself on the Buddha-seat, the Master thus addressed the Brethren—“What is your theme, Brethren, as you sit here in conclave?”",
+        "“It is naught else, sir, than the praise of your own Renunciation.” “Brethren,” rejoined the Master, “not only in these latter days has the Tathagata made a Renunciation; in bygone days too he similarly renounced the world.”",
+        "The Brethren asked the Blessed One for an explanation of this. The Blessed One made clear what had been concealed from them by re-birth.",
+        "Once on a time in Mithila in the realm of Videha there was a king named Makhadeva, who was righteous and ruled righteously. For successive periods of eighty-four thousand years he had respectively amused himself as prince, ruled as viceroy, and reigned as king. All these long years had he lived, when one day he said to his barber,—“Tell me, friend barber, when you see any grey hairs in my head.” So one day, years and years after, the barber did find among the raven locks of the king a single grey hair, and he told the king so. “Pull it out, my friend,” said the king; “and lay it in my palm.” The barber accordingly plucked the hair out with his golden tongs, and laid it in the king’s hand. The king had at that time still eighty-four thousand years more to live; but nevertheless at the sight of that one grey hair he was filled with deep emotion. He seemed to see the King of Death standing over him, or to be cooped within a blazing but of leaves. “Foolish Makhadeva!” he cried; “grey hairs have come upon you before you have been able to rid yourself of depravities.” And as he thought and thought about the appearance of his grey hair, he grew aflame within; the sweat rolled down from his body; whilst his raiment oppressed him and seemed intolerable. “This very day,” thought he, “will I renounce the world for the Brother’s life.”",
+        "To his barber he gave the grant of a village, which yielded a hundred thousand pieces of money. He sent for his eldest son and said to him, “My son, grey hairs are come upon me, and I am become old. I have had my fill of human joys, and fain would taste the joys divine; the time for my renunciation has come. Take the sovereignty upon yourself; as for me, I will take up my abode in the pleasaunce called Makhadeva’s Mango-grove, and there tread the ascetic’s path.”",
+        "As he was thus bent on leading the Brother’s life, his ministers drew near and said, “What is the reason, sire, why you adopt the Brother’s life?”",
+        "Taking the grey hair in his hand, the king repeated this stanza to his ministers—",
+        "Lo, these grey hairs that on my head appear Are Death’s own messengers that come to rob My life. ’Tis time I turned from worldly things, And in the hermit’s path sought saving peace.",
+        "And after these words, he renounced his sovereignty that self-same day and became a recluse. Dwelling in that very Mango-grove of Makhadeva, he there during eighty-four thousand years fostered the Four Perfect States within himself, and, dying with insight full and unbroken, was reborn in the Realm of Brahma. Passing thence, he became a king again in Mithila, under the name of Nimi, and after uniting his scattered family, once more became a hermit in that same Mango-grove, winning the Four Perfect States and passing thence once more to the Realm of Brahma.",
+        "After repeating his statement that he had similarly renounced the world in bygone days, the Master at the end of his lesson preached the Four Truths. Some entered the First Path, some the Second, and some the Third. Having told the two stories, the Master shewed the connexion between them and identified the Birth, by saying—“In those days Ananda was the barber, Rahula the son, and I myself King Makhadeva.”"
+      ]
+    },
+    "rights": "1895 public-domain translation; bounded historical witness, not an editorial retelling."
+  },
+  "modern_sinhala": {
+    "status": "complete_modern_translation_draft_ai_reviewed_not_certified",
+    "source_sha256": "78171885dd47ef6d605c7c9d38245b2ec07359a58147b72be42e4925b043b8f9",
+    "label": {
+      "si": "1895 ඉංග්‍රීසි සංස්කරණය ඇසුරෙන් කළ නව සිංහල පරිවර්තන කෙටුම්පතකි. මෙය 1928 සිංහල මුල් පොතේ වචනයෙන් වචනයට පිටපතක් නොවේ.",
+      "en": "New Sinhala translation draft from the 1895 English edition, not a transcription of the historical Sinhala print."
+    },
+    "paragraphs": [
+      {
+        "n": 1,
+        "source_paragraph_sha256": "bbc75a70582982ada191fd4d042867d4b5966cd8f08e95303631e8848a0a55ec",
+        "si": "“බලන්න! මේ පැසුණු කෙස්.” ජේතවනයෙහි වැඩ සිටියදී ශාස්තෘන් වහන්සේ මහා අභිනිෂ්ක්‍රමණය අරභයා මේ කතාව වදාළ සේක. එම මහා අභිනිෂ්ක්‍රමණය නිදාන කථාවේ දැනටමත් විස්තර කර ඇත."
+      },
+      {
+        "n": 2,
+        "source_paragraph_sha256": "54fbd286c7cf46002a0774174275936b101b9102255b1d770f12c86e432e2dd4",
+        "si": "මේ අවස්ථාවේදී භික්ෂූහු ප්‍රඥාවේ අධිපති වූ උන් වහන්සේගේ අභිනිෂ්ක්‍රමණය වර්ණනා කරමින් හිඳ සිටියහ. ධර්ම ශාලාවට වැඩම කොට බුද්ධාසනයෙහි වැඩ හිඳගත් ශාස්තෘන් වහන්සේ භික්ෂූන් මෙසේ ඇමතූ සේක: “මහණෙනි, මෙසේ රැස්වී හිඳ සිටින ඔබ කතා කරන්නේ කුමන කරුණක් ගැනද?”"
+      },
+      {
+        "n": 3,
+        "source_paragraph_sha256": "d8efe9f052e228191bbc30a0e948c725bd29769258e082d9f0ac9b16da90cb13",
+        "si": "“ස්වාමීනි, ඔබ වහන්සේගේම අභිනිෂ්ක්‍රමණය වර්ණනා කිරීම හැර වෙනත් කරුණක් නොවේ.” ශාස්තෘන් වහන්සේ මෙසේ වදාළ සේක: “මහණෙනි, තථාගතයන් වහන්සේ ගිහි ජීවිතය අත්හැරියේ මේ මෑත කාලයේ පමණක් නොවේ. පෙර කාලයේද උන් වහන්සේ එසේම ගිහි ජීවිතය අත්හැරිය සේක.”"
+      },
+      {
+        "n": 4,
+        "source_paragraph_sha256": "8770d4d55ba92e1bd4eb5c581b6d991ff404f8c328131e56d0f3f70c6843f993",
+        "si": "මේ කරුණ පැහැදිලි කරන ලෙස භික්ෂූහු භාග්‍යවතුන් වහන්සේගෙන් ඉල්ලා සිටියහ. නැවත උපත නිසා ඔවුන්ට සැඟවී තිබූ කරුණ භාග්‍යවතුන් වහන්සේ පැහැදිලි කළ සේක."
+      },
+      {
+        "n": 5,
+        "source_paragraph_sha256": "5ec67246a8061b486228f85105a2309f68e69a5921a1c937d66b6dfa81b3157e",
+        "si": "පෙර එක් කාලයක විදේහ රාජ්‍යයේ මිථිලා නුවර මඛාදේව නම් රජෙක් සිටියේය. ධාර්මික වූ ඔහු ධාර්මිකව රාජ්‍යය පාලනය කළේය. පිළිවෙළින් අවුරුදු අසූහතර දහස බැගින් වූ කාල පරිච්ඡේද තුනකදී ඔහු කුමරෙකු ලෙස විනෝදයෙන් කල් ගෙවීය; උපරජු ලෙස පාලනය කළේය; රජු ලෙස රාජ්‍යය කළේය. මෙතරම් දීර්ඝ අවුරුදු ගණනක් ජීවත් වූ ඔහු දිනක් තම කෙස් කපන්නාට මෙසේ කීවේය: “මිත්‍ර කෙස් කපන්න, මගේ හිසෙහි පැසුණු කෙස් කිසිවක් ඔබ දුටුවොත් මට කියන්න.” එබැවින් අවුරුදු බොහෝ ගණනකට පසු දිනක් කෙස් කපන්නා රජුගේ කපුටු පිහාටු මෙන් කළු කෙස් අතර එකම පැසුණු කෙස් ගසක් දැක ඒ බව රජුට කීවේය. “මිත්‍රය, එය උදුරා මගේ අත්ල මත තබන්න” යි රජු කීවේය. ඒ අනුව කෙස් කපන්නා තම රන් අඬුවෙන් කෙස් ගස උදුරා රජුගේ අත මත තැබීය. ඒ වන විටත් රජුට තවත් අවුරුදු අසූහතර දහසක් ජීවත් වීමට ඉතිරිව තිබිණි. එහෙත් එම එකම පැසුණු කෙස් ගස දැක ඔහු දැඩි සංවේගයකට පත් විය. මරණයේ රජු තමා ඉහළින් සිටිනු දකින්නාක් මෙන්ද, ගිනිගෙන දැවෙන කොළවලින් සෑදූ පැල්පතක් තුළ සිරවී සිටින්නාක් මෙන්ද ඔහුට හැඟිණි. [පරිවර්තක සටහන: සංරක්ෂිත ඉංග්‍රීසි පාඨයේ “but” යන්න ඇති නමුත් මෙහි අර්ථය අනුව එය “hut” (පැල්පත) යන වචනය විය හැකිය.] “මෝඩ මඛාදේවය!” යි ඔහු හඬ නැඟුවේය. “ඔබේ කෙලෙස් දුරු කිරීමට හැකි වීමට පෙර ඔබට පැසුණු කෙස් පහළ වී ඇත.” තම පැසුණු කෙස් ගස පහළ වීම ගැන නැවත නැවත සිතූ ඔහුගේ අභ්‍යන්තරය දැවී ගියේය. සිරුරෙන් දහඩිය වැගිරුණි; හැඳ සිටි වස්ත්‍ර ඔහුට බරක් වී ඉවසිය නොහැකි සේ දැනිණි. “මේ දිනයේදීම ගිහි ජීවිතය අත්හැර පැවිදි ජීවිතයට පිවිසෙන්නෙමි” යි ඔහු සිතුවේය."
+      },
+      {
+        "n": 6,
+        "source_paragraph_sha256": "b2bd7e79db97777b87ccd0749d0cede4afc68994f92ad4d35cef245d078d639e",
+        "si": "තම කෙස් කපන්නාට ඔහු මුදල් කාසි ලක්ෂයක ආදායමක් ලැබෙන ගමක් ප්‍රදානය කළේය. තම වැඩිමහල් පුත්‍රයා කැඳවා ඔහුට මෙසේ කීවේය: “මගේ පුතේ, මට පැසුණු කෙස් පහළ වී තිබේ. මම මහලු වී සිටිමි. මිනිස් සැප මම ප්‍රමාණවත් ලෙස වින්දෙමි. දැන් දෙව් සැප විඳීමට කැමැත්තෙමි. මාගේ ගිහි ජීවිතය අත්හැරීමේ කාලය පැමිණ ඇත. ඔබම රාජ්‍ය බලය භාරගන්න. මම මඛාදේවගේ අඹ උයන නම් වූ විනෝද උයනෙහි පදිංචි වී එහි තාපස මඟ අනුගමනය කරන්නෙමි.”"
+      },
+      {
+        "n": 7,
+        "source_paragraph_sha256": "3428dadb0993b8db5e000d5d5d2804f1155c34120c8448bfb4c678a58ec5c28e",
+        "si": "මෙසේ පැවිදි ජීවිතය ගත කිරීමට ඔහුගේ සිත නැඹුරු වී සිටියදී ඇමතිවරු ඔහු වෙත පැමිණ, “මහරජ, ඔබ පැවිදි ජීවිතයට පිවිසීමට හේතුව කුමක්ද?” යි ඇසූහ."
+      },
+      {
+        "n": 8,
+        "source_paragraph_sha256": "38429c55feead65933a58e108034fac087215996b5495b3ed4bfd22fd5a6ec76",
+        "si": "පැසුණු කෙස් ගස තම අතට ගත් රජු ඇමතිවරුන්ට මේ ගාථාව පැවසීය:"
+      },
+      {
+        "n": 9,
+        "source_paragraph_sha256": "cce9ba741ab85c18c1a0463c23991a511acd10b8a1645a60335b9bea350c75aa",
+        "si": "බලන්න! මගේ හිසෙහි පහළ වන මේ පැසුණු කෙස් මගේ ජීවිතය උදුරා ගැනීමට පැමිණෙන මරණයේම දූතයෝය. ලෞකික දේවලින් හැරී තාපස මඟෙහි විමුක්තිය ගෙන දෙන ශාන්තිය සෙවීමට මට කාලය පැමිණ ඇත."
+      },
+      {
+        "n": 10,
+        "source_paragraph_sha256": "450b4017c252462d7efbb923c198212a8547ad57a3950a9479f02722aaee463a",
+        "si": "මේ වචන පැවසීමෙන් පසු ඔහු එදාම රාජ්‍ය බලය අත්හැර තාපසයෙකු විය. එම මඛාදේවගේ අඹ උයනෙහිම ජීවත් වෙමින් එහිදී අවුරුදු අසූහතර දහසක් පුරා තමන් තුළ සතර පරිපූර්ණ තත්ත්වයන් වර්ධනය කළේය. පූර්ණ වූත් නොබිඳුණු වූත් අවබෝධයෙන් යුතුව මිය ගිය ඔහු බ්‍රහ්ම ලෝකයෙහි යළි උපන්නේය. එතැනින් චුත වූ ඔහු නිමි යන නමින් යළිත් මිථිලා නුවර රජෙක් විය. විසිරී ගිය තම පවුල යළි එක් කිරීමෙන් අනතුරුව එම අඹ උයනෙහිම නැවත වරක් තාපසයෙකු වී සතර පරිපූර්ණ තත්ත්වයන් ලබා නැවත වරක් බ්‍රහ්ම ලෝකයට ගියේය."
+      },
+      {
+        "n": 11,
+        "source_paragraph_sha256": "55588c1f83981867702c5ddeca3c2df9210a0763a694686ce352159e2d2b091f",
+        "si": "පෙර කාලයේද තමන් එසේම ගිහි ජීවිතය අත්හැර ඇති බව නැවත සඳහන් කළ ශාස්තෘන් වහන්සේ දේශනාව අවසානයේ සතර සත්‍යයන් දේශනා කළ සේක. සමහරු ප්‍රථම මාර්ගයට පිවිසුණහ; සමහරු දෙවන මාර්ගයටත් තවත් සමහරු තෙවන මාර්ගයටත් පිවිසුණහ. කතා දෙක වදාළ ශාස්තෘන් වහන්සේ ඒවා අතර සම්බන්ධය පෙන්වා මෙසේ ජාතක සමෝධානය කළ සේක: “එදා කෙස් කපන්නා වූයේ ආනන්දය. පුත්‍රයා වූයේ රාහුලය. මඛාදේව රජු වූයේ මමය.”"
+      }
+    ],
+    "notes": [
+      "All 11 exact Chalmers archive paragraphs; extraordinary durations and traditional identifications are commentary narrative, not historical chronology.",
+      "Paragraph 9 is the 1895 English verse rendering (modern Sinhala derived therefrom); exact canonical Pāli remains separate.",
+      "Preserve English archive typo “blazing but of leaves”; Sinhala draft marks possible hut interpretation, no silent source change.",
+      "Historical Sinhala PDF 96:28–98:14 link-only: 24 provisional,36 uncertain,8 nontext,2 boundaries,0 certified. Independent AI bilingual review of all 11; not human certification."
+    ]
+  },
+  "source_si": {
+    "title": "බුද්ධවංශ සහිත පන්සිය පණස් ජාතක පොත - 1928",
+    "url": "https://tipitaka.lk/library/1878",
+    "year": 1928,
+    "pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+    "ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+    "scope": {
+      "start": [
+        96,
+        28
+      ],
+      "end": [
+        98,
+        14
+      ],
+      "next_heading": [
+        98,
+        16
+      ]
+    },
+    "review": {
+      "rows": 70,
+      "provisional": 24,
+      "uncertain": 36,
+      "nontext": 8,
+      "boundaries": 2,
+      "certified": 0
+    },
+    "status": "link_only_ocr_needs_manual_review"
+  },
+  "verse": {
+    "text": "“Uttamaṅgaruhā mayhaṁ,\nime jātā vayoharā;\nPātubhūtā devadūtā,\npabbajjāsamayo mamā”ti.",
+    "ref": "ja9:1.1",
+    "segments": [
+      {
+        "ref": "ja9:1.1",
+        "text": "“Uttamaṅgaruhā mayhaṁ, "
+      },
+      {
+        "ref": "ja9:1.2",
+        "text": "ime jātā vayoharā; "
+      },
+      {
+        "ref": "ja9:1.3",
+        "text": "Pātubhūtā devadūtā, "
+      },
+      {
+        "ref": "ja9:1.4",
+        "text": "pabbajjāsamayo mamā”ti. "
+      }
+    ],
+    "scope": "selected_complete_stanza"
+  },
+  "scenes": [
+    {
+      "id": "occasion",
+      "title": {
+        "si": "ජේතවනාරාමයේ මහාභිනිෂ්ක්‍රමණය ගැන කතාබහ",
+        "en": "The Jetavana occasion"
+      },
+      "english_paragraphs": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "artwork": []
+    },
+    {
+      "id": "grey-hair",
+      "title": {
+        "si": "පළමු පැසුණු කෙස් ගස",
+        "en": "The first grey hair"
+      },
+      "english_paragraphs": [
+        5
+      ],
+      "artwork": [
+        "mural"
+      ]
+    },
+    {
+      "id": "handover",
+      "title": {
+        "si": "රාජ්‍යය භාරදීම හා ගාථාව",
+        "en": "Succession and the stanza"
+      },
+      "english_paragraphs": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "artwork": []
+    },
+    {
+      "id": "renunciation",
+      "title": {
+        "si": "අඹ උයනේ පැවිදි ජීවිතය",
+        "en": "Renunciation in the mango grove"
+      },
+      "english_paragraphs": [
+        10
+      ],
+      "artwork": []
+    },
+    {
+      "id": "identification",
+      "title": {
+        "si": "දේශනාවේ නිමාව හා අටුවාවේ පෙරභව හඳුනාගැනීම්",
+        "en": "Conclusion and traditional identifications"
+      },
+      "english_paragraphs": [
+        11
+      ],
+      "artwork": []
+    }
+  ],
+  "cover_image": "illustrations/ja9/ja9-first-grey-hair-mural.webp",
+  "artwork": {
+    "mural": {
+      "kind": "ai_editorial_illustration",
+      "path": "illustrations/ja9/ja9-first-grey-hair-mural.webp",
+      "asset": {
+        "sha256": "7c33c040a1c19e78d129f83e334c9aebf8fbab38881b16594db399a9bfb8d887",
+        "bytes": 124718,
+        "width": 960,
+        "height": 640
+      },
+      "alt": {
+        "si": "මඛාදේව රජු අත්ල මත තැබූ පැසුණු කෙස් ගස දෙස සිතාබලමින් සිටී. කරණවෑමියා රන් අඬුවක් අතැතිව අසල සිටී.",
+        "en": "King Makhādeva contemplates the grey hair in his open palm, with the barber holding golden tweezers nearby."
+      },
+      "label": {
+        "en": "AI illustration · not historical evidence",
+        "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+      },
+      "credit": {
+        "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+        "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+      },
+      "grounding": {
+        "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja9.html",
+        "source_sha256": "78171885dd47ef6d605c7c9d38245b2ec07359a58147b72be42e4925b043b8f9",
+        "fingerprint": "sc2016-story-content-v1",
+        "paragraphs": [
+          {
+            "ordinal": 5,
+            "sha256": "5ec67246a8061b486228f85105a2309f68e69a5921a1c937d66b6dfa81b3157e"
+          }
+        ],
+        "crosscheck": {
+          "kind": "existing_character_evidence",
+          "character_ids": [
+            "royal-barber"
+          ],
+          "paragraph": 5
+        }
+      }
+    }
+  },
+  "relations": []
+}

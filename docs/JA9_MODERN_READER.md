@@ -1,0 +1,9 @@
+# JA9 Makhādeva (මඛාදේව ජාතකය): complete source-separated reader
+**Candidate until feature, PR, main, Pages and ChatGPT Site verification pass.**
+
+- Robert Chalmers, E.B. Cowell (ed.), The Jātaka, vol. I (1895), archive English pages 31–32, Pāli marker 138–139, 11 exact bounded public-domain paragraphs; source fingerprint `78171885dd47ef6d605c7c9d38245b2ec07359a58147b72be42e4925b043b8f9`.
+- Eleven complete new Sinhala-draft paragraphs, independently AI-reviewed and amended in 5, 6 and 10; no remaining material fidelity errors found. Review and paragraph hashes are separate from the historical OCR. Not human or historical-text certification.
+- Four exact canonical Bilara Pāli stanza references ja9:1.1–1.4; five nonverse keys remain separate. Pāli Maghadeva and commentary Makhādeva retain their source spellings. Chalmers English verse paragraph 9 is not a direct rendering of the canonical Pāli attributed to this project.
+- Historical 1928 PDF 96:28–98:14, next heading 98:16; 98:15 next-title ornament excluded. 70 reviewed rows: 24 lexical-support provisional, 36 uncertain, 8 nontext, 2 boundaries and zero certified. Link-only; no historic OCR rows or facsimiles republished.
+- Existing mural remains grounded in paragraph 5, exact artwork and all existing source/graph records remain unchanged. The story is commentary narrative, not verified historical chronology. Extraordinary 84,000-year periods and final traditional identifications are preserved as narrative. The English archive spelling “blazing but of leaves” is preserved, and the modern draft flags possible hut interpretation rather than silently rewriting the witness.
+- Per-story canonical JSON, lazy loaded; byte-exact legacy alias. No new indexed story, no title-crosswalk promotions, no change to existing story payloads or source flags.

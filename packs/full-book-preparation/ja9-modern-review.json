@@ -1,0 +1,131 @@
+{
+  "status": "modern_translation_draft_ai_reviewed_not_certified",
+  "source_sha256": "78171885dd47ef6d605c7c9d38245b2ec07359a58147b72be42e4925b043b8f9",
+  "source_file_sha256": "3eb9e4d85dba450a48aedb1314e047ea6703248b1da68e538ee5db04ed229390",
+  "original_draft_file_sha256": "19ff4515a25c4453cba77bed9be6a69b1dc72ad0190606177384f20da2c836cd",
+  "draft_file_sha256": "68fed22920b0a0c668519466a0bd022c21ca8ab4afe181e33c1d8fe6d71089dd",
+  "historic_certified_rows": 0,
+  "reviewed_final_paragraphs": 11,
+  "material_fidelity_errors_found_in_final_review": 0,
+  "review_method": "Compared every English paragraph of pinned Chalmers 1895 commentary with the exact final modern Sinhala draft. Checked narration, quantities, speakers, verse distinction, conditional statements, translation ambiguity, narrative boundaries and traditional identifications. Three minor fidelity/clarity improvements at paragraphs 5, 6 and 10; no changes to English, Pali, historic Sinhala OCR or canonical graph. This is an independent AI review, not human review or historic certification.",
+  "amended_paragraphs": [
+    5,
+    6,
+    10
+  ],
+  "paragraphs": [
+    {
+      "n": 1,
+      "source_paragraph_sha256": "bbc75a70582982ada191fd4d042867d4b5966cd8f08e95303631e8848a0a55ec",
+      "modern_sinhala_sha256": "a72f62fb74a6085773af6ec2e96fc9011edbf226d7962cfd578de1e02301d16d"
+    },
+    {
+      "n": 2,
+      "source_paragraph_sha256": "54fbd286c7cf46002a0774174275936b101b9102255b1d770f12c86e432e2dd4",
+      "modern_sinhala_sha256": "542cfd7f6327a5ddfb9185204821b5d729530fd3449493ce5d4ef8b6535f92e3"
+    },
+    {
+      "n": 3,
+      "source_paragraph_sha256": "d8efe9f052e228191bbc30a0e948c725bd29769258e082d9f0ac9b16da90cb13",
+      "modern_sinhala_sha256": "dcdbea49843303de8babd15f70ff027ca53b049aab7615f52bdbba00031a722c"
+    },
+    {
+      "n": 4,
+      "source_paragraph_sha256": "8770d4d55ba92e1bd4eb5c581b6d991ff404f8c328131e56d0f3f70c6843f993",
+      "modern_sinhala_sha256": "0dc3deba8daa363c0f9957bacc8aacde71689ba5490e3ea9a65400e8681df90d"
+    },
+    {
+      "n": 5,
+      "source_paragraph_sha256": "5ec67246a8061b486228f85105a2309f68e69a5921a1c937d66b6dfa81b3157e",
+      "modern_sinhala_sha256": "35f61ffbbc3c1bb91f55ef10b3464c4a6d9be480d6ce5fdee6bdbc1bab1f4dfc"
+    },
+    {
+      "n": 6,
+      "source_paragraph_sha256": "b2bd7e79db97777b87ccd0749d0cede4afc68994f92ad4d35cef245d078d639e",
+      "modern_sinhala_sha256": "0dd24368f4f4d5e7a693127656a175a2ed5833d914de1e38992a01eae1eed204"
+    },
+    {
+      "n": 7,
+      "source_paragraph_sha256": "3428dadb0993b8db5e000d5d5d2804f1155c34120c8448bfb4c678a58ec5c28e",
+      "modern_sinhala_sha256": "fb82e81242b816e89c5f86b12e5a0017d5ac987a3fa7f63845c9481814244601"
+    },
+    {
+      "n": 8,
+      "source_paragraph_sha256": "38429c55feead65933a58e108034fac087215996b5495b3ed4bfd22fd5a6ec76",
+      "modern_sinhala_sha256": "3b02bda991ecf142cb091c9828506606a91ee6ad12433369252ebafdfa03754c"
+    },
+    {
+      "n": 9,
+      "source_paragraph_sha256": "cce9ba741ab85c18c1a0463c23991a511acd10b8a1645a60335b9bea350c75aa",
+      "modern_sinhala_sha256": "10b41f666ba67a83267e8176769016437981f89370b2b392b098b26051c77cfb"
+    },
+    {
+      "n": 10,
+      "source_paragraph_sha256": "450b4017c252462d7efbb923c198212a8547ad57a3950a9479f02722aaee463a",
+      "modern_sinhala_sha256": "503cbcb6c4a6def264b3589889174c9a78049a97e40f924a6bb1d852008cabea"
+    },
+    {
+      "n": 11,
+      "source_paragraph_sha256": "55588c1f83981867702c5ddeca3c2df9210a0763a694686ce352159e2d2b091f",
+      "modern_sinhala_sha256": "4cc8b7f41ad2deb99929955031ad2fd4c94e0acead10773a2f418908afc43b58"
+    }
+  ],
+  "paragraph_verdicts": [
+    {
+      "n": 1,
+      "verdict": "pass",
+      "note": "Jetavana setting, Great Renunciation and Nidāna cross-reference preserved."
+    },
+    {
+      "n": 2,
+      "verdict": "pass",
+      "note": "Praise, Hall of Truth, Buddha-seat and direct question retained."
+    },
+    {
+      "n": 3,
+      "verdict": "pass",
+      "note": "Both present and past renunciation, Tathāgata attribution retained."
+    },
+    {
+      "n": 4,
+      "verdict": "pass",
+      "note": "Rebirth as traditional narrative and request for explanation retained."
+    },
+    {
+      "n": 5,
+      "verdict": "pass_after_amendment",
+      "note": "All three consecutive 84,000-year periods and fourth remaining 84,000; chronological order, one grey hair, golden tongs, similes and self-address preserved. Clarified source typo note without claiming printed edition inspected."
+    },
+    {
+      "n": 6,
+      "verdict": "pass_after_amendment",
+      "note": "Village income of 100,000 coins and not a direct cash grant; eldest son, human/divine joys, abdication and mango grove retained; refined income wording."
+    },
+    {
+      "n": 7,
+      "verdict": "pass",
+      "note": "Ministers’ question retained."
+    },
+    {
+      "n": 8,
+      "verdict": "pass",
+      "note": "King holds grey hair and introduces stanza, retained."
+    },
+    {
+      "n": 9,
+      "verdict": "pass",
+      "note": "English commentary stanza faithfully distinguished from Pāli source, Death’s messengers and saving peace retained."
+    },
+    {
+      "n": 10,
+      "verdict": "pass_after_amendment",
+      "note": "Same-day renunciation, 84,000 years, four perfect states, Brahma rebirth, Nimi and family reunification retained. General insight rendered as awareness/understanding, without unsupported technical interpretation."
+    },
+    {
+      "n": 11,
+      "verdict": "pass",
+      "note": "Four Truths, first/second/third path (not fruits), traditional identities Ānanda/barber, Rāhula/son and Buddha/king retained."
+    }
+  ],
+  "source_preparation_sha256": "0cb35fb652930ade55c5cccaa921cf77b47ceeb4d2417ad9121be32fb25123f3"
+}
