@@ -11,11 +11,11 @@
   "full_book_audit": {
     "reference_story": "ja28",
     "full_verified_stories": 0,
-    "full_english_edition": 6,
-    "modern_sinhala_draft_complete": 5,
+    "full_english_edition": 7,
+    "modern_sinhala_draft_complete": 6,
     "complete_sinhala_facsimile": 1,
     "sinhala_transcription_needs_manual_review": 1,
-    "summary_only_stories": 24,
+    "summary_only_stories": 23,
     "modern_translation_reader": {
       "story": "ja3",
       "quality": "full_english_modern_sinhala_draft",
@@ -119,6 +119,27 @@
       "historic_source_link_only": true,
       "illustrations": 1,
       "source_scope": "1895 Chalmers archive complete paragraphs 1–23; independently AI-reviewed modern Sinhala draft, not 1928 text. Historic PDF 90:8–94:3 link-only; no historical OCR certification."
+    },
+    "ja7_modern_translation_reader": {
+      "story": "ja7",
+      "quality": "full_english_modern_sinhala_draft",
+      "complete_english_paragraphs": 14,
+      "modern_sinhala_draft_paragraphs": 14,
+      "canonical_pali_lines": 4,
+      "source_english_sha256": "155d3fd0ce10c7f3ee2095e0cd8b4455ae2c0c6f92ff55347bd1d2df83193b69",
+      "modern_sinhala_draft_sha256": "984358faed04a4b068bbe4c86126c33af360f8de9c82e6831a4c06017bbe652b",
+      "historic_sinhala": {
+        "rows": 74,
+        "provisional": 19,
+        "uncertain": 51,
+        "nontext": 2,
+        "boundaries": 2,
+        "certified": 0
+      },
+      "historic_sinhala_transcription_certified": false,
+      "historic_source_link_only": true,
+      "illustrations": 1,
+      "source_scope": "1895 Chalmers archive complete paragraphs 1–14; independently AI-reviewed modern Sinhala draft, not 1928 text. Historic PDF 94:5–95:40 link-only; no historical OCR certification."
     },
     "illustrated_scenes": 6,
     "unique_ai_illustrations": 4,
@@ -3438,5 +3459,50 @@
       "ja5",
       "ja28"
     ]
+  },
+  "ja7_reader_release": {
+    "verified_at": "2026-12-24T19:22:39.942Z",
+    "pr": 46,
+    "commit": "fc997915c4f887d3b20d6f5dd664c3f9ce6804f4",
+    "tree": "242759192d706d117c49adea252e840260b202e9",
+    "main_ci": 51650964091,
+    "pages_ci": 51650964076,
+    "site_source": "3839871d39fa055d9a2b2b398c0480840f626ba9",
+    "site_version": 66,
+    "site_version_id": "appgprj_6b28e49e6fec8191976c976419363f86~appgver_38e82c4ab58c8191a196c2197158fdd3",
+    "site_deployment": "appgdep_6b2d70b1d11081919943032dbeab1d86",
+    "tests_passed": 164,
+    "local_ocr_unit_tests_passed": 5,
+    "static_files": 93,
+    "static_bytes": 9726673,
+    "routes_checked": 188,
+    "pages_exact": 94,
+    "site_exact": 92,
+    "site_normalized_html": 2,
+    "site_canonical_aliases": 1,
+    "report_sha256": "50e63c33ca2ff544dad3f64e308f118de709b7531d74d30d880229dba544c14c",
+    "static_inventory_sha256": "afdbd0a09f055de8557f1da3a2bbc6f078e7defc156755f702b15d8bc84d90eb",
+    "main_native_verified": true,
+    "both_hosts_browser_verified": true,
+    "feature_ci": 51647777971,
+    "pr_ci": 51647803328,
+    "feature_job": 159645916453,
+    "pr_retry_job": 159647630646,
+    "main_job": 159656603596,
+    "pages_job": 159656603397,
+    "site_archive_sha256": "aade417c633c7545f13442ea3e7aa6cde7489648fa3a5b6a9686be4d8725f0eb",
+    "site_archive_bytes": 7653451,
+    "site_storage_sha256": "sha256:eb2882a5d09ebdda3bbc5ee04a28ee9e986eadd67c4ac29ddb46a6620a4c78ad",
+    "site_storage_bytes": 9809920,
+    "site_deployed_at": "2026-12-24T19:21:32.064318+00:00",
+    "verified_earlier_reader_payloads": [
+      "ja1",
+      "ja3",
+      "ja4",
+      "ja5",
+      "ja6",
+      "ja28"
+    ],
+    "managed_browser_acceptance": "Both public hosts: JA7 Sinhala family excerpt and no full reader, explicit opt-in exact modern draft, English mode retains opt-in and complete 1895 edition, return clears full reader, prior JA28 direct returns ready historic reader unaffected. Native CI also passed."
   }
 }
