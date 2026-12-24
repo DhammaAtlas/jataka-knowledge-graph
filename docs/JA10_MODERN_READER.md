@@ -1,6 +1,6 @@
 # JA10 Sukhavihāri · source-separated complete modern reader
 
-**Candidate until feature, PR, main, GitHub Pages and ChatGPT Site verification pass.**
+**Verified on main and both public hosts, v69.**
 
 This release prepares all 14 exact paragraphs of Robert Chalmers's 1895 public-domain English edition (archive title Sukhavihari Jātaka, English pp. 33–34, Pāli edition markers 140–142) and a separate, newly translated Sinhala draft independently AI-reviewed against all 14 paragraphs. The canonical selected Pāli stanza remains four exact lines (ja10:1.1–1.4). Chalmers's English rendering is paragraph 12, separate from the canonical stanza. No historical identity claim is made; extraordinary attainments and rebirth identifications remain traditional commentary narrative. The draft is not a human-certified translation or a transcript of the 1928 Sinhala print.
 
@@ -10,4 +10,14 @@ This release prepares all 14 exact paragraphs of Robert Chalmers's 1895 public-d
 - Independent review: paragraphs 1, 6, 8, 11 and 13 clarified group membership, spiritual (not material) endowments and the rendering of Insight. All paragraphs rechecked, no material errors found in the final draft. This is AI review, not certification.
 - Exact final review hash-bound to each source paragraph in `packs/full-book-preparation/ja10-modern-review.json`. Canonical payload `web/data/books/ja10.json` SHA-256 `3b64eb9d0107bb13bdca5897580f59df2e7607ce25ea646aa1e4f0d9e9157b1f`.
 
-The report will count nine complete English readers, eight complete modern Sinhala drafts, one separately abridged JA8 with linked JA462, twenty summary-only indexed stories, zero certified complete books; all thirty verified indexed identities illustrated.
+The verified report counts nine complete English readers, eight complete modern Sinhala drafts, one separately abridged JA8 with linked JA462, twenty summary-only indexed stories, zero certified complete books; all thirty verified indexed identities illustrated.
+
+## Verified JA10 Sukhavihāri reader — 2026-12-24T22:58:56.767629+00:00 (Site v69)
+
+[PR #49](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/49) · [Main CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51680714027) · [Pages CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51680714184) · [JA10 reader](https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja10&lang=si#reader). Code `6f0fba5b11640f41b8ca1c6a3f0b791e5a4cf373` / tree `889700de17425b881a4e882db1236ec17118bb6d`; Site source `42434744ead0f4c1340e63649afe39ff42e3cbd3`, deployment `appgdep_6b2da3354e68819181d3fac1cc352eb7`.
+
+- 14 exact Chalmers 1895 English paragraphs, 14 independently AI-reviewed new Sinhala draft paragraphs (five conservative clarifications rechecked, zero material errors found), four separate canonical Pāli verse segments. The Chalmers English rendering in paragraph 12 is distinct from the canonical stanza; attainments and rebirth and traditional identifications retained as commentary narrative.
+- Historic Sinhala PDF 98:16–100:14 link-only: 82 reviewed rows, 0 provisional,72 uncertain,8 nontext,2 boundaries,0 certified. Existing artwork paragraphs8,10,11 and original source/graph/OCR records unchanged. No new indexed title or early crosswalk promotion.
+- 179 Node checks, 5 OCR tests, 8/8 native EN/SI ×1440/390 ×day/night exact recombined text, minimum contrast13.4286 and no overflow; full hosted legacy and lazy-load gates passed. Both public hosts verified.
+- Static 101 files / 9,909,789 bytes; 204 routes: Pages 102 exact, Site 100 exact + 2 strictly recognized host HTML suffix; 1 index alias. Report `bdc0cfdfbb6a3d40d49991803ac3cdffaae7a72df940e5e6e9a20adf1b81fb24`, inventory `fcb4123176c8aeaa691a7a7437d6b6d1ddc4df78e04419a7f0ee555ab52d4273`.
+- Coverage: 30 indexed and illustrated, 9 complete English underlying narratives, 8 complete modern Sinhala drafts, 1 historic provisional full reader, 1 abridged JA8 + separate JA462, 20 summary-only, 520 queued and 84 staged unpromoted; zero certified. No prior reader bytes or source flags changed.
