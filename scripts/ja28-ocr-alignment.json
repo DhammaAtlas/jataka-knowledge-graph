@@ -1,0 +1,914 @@
+{
+  "schema_version": 1,
+  "source_book": "ja28",
+  "source_pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+  "coordinate_system": "exact webp source pixels; boxes [left,top,right,bottom) from physical text-row projection valleys",
+  "review_scope": "Visual ordinal review of all three overlaid facsimiles, independently corroborated row counts 20/42/13 and known four held-out crop anchors. No OCR-text similarity used for alignment. Old print tightly spaced; some descender/ascender boundary ink or damage may remain. Not character-level certification.",
+  "pages": {
+    "137": "exclude decorative title and space before first line; 20 sequential narrative rows",
+    "138": "exclude running header and page number; 42 sequential narrative rows",
+    "139": "exclude running header and page number; 10+3 narrative rows"
+  },
+  "rows": [
+    {
+      "page": 137,
+      "line": 20,
+      "status": "visually_compared",
+      "box": [
+        20,
+        329,
+        1450,
+        395
+      ],
+      "peak_y": 360
+    },
+    {
+      "page": 137,
+      "line": 21,
+      "status": "uncertain",
+      "box": [
+        20,
+        395,
+        1450,
+        445
+      ],
+      "peak_y": 422
+    },
+    {
+      "page": 137,
+      "line": 22,
+      "status": "visually_compared",
+      "box": [
+        20,
+        445,
+        1450,
+        487
+      ],
+      "peak_y": 465
+    },
+    {
+      "page": 137,
+      "line": 23,
+      "status": "uncertain",
+      "box": [
+        20,
+        487,
+        1450,
+        530
+      ],
+      "peak_y": 506
+    },
+    {
+      "page": 137,
+      "line": 24,
+      "status": "visually_compared",
+      "box": [
+        20,
+        530,
+        1450,
+        571
+      ],
+      "peak_y": 548
+    },
+    {
+      "page": 137,
+      "line": 25,
+      "status": "visually_compared",
+      "box": [
+        20,
+        571,
+        1450,
+        612
+      ],
+      "peak_y": 590
+    },
+    {
+      "page": 137,
+      "line": 26,
+      "status": "visually_compared",
+      "box": [
+        20,
+        612,
+        1450,
+        654
+      ],
+      "peak_y": 632
+    },
+    {
+      "page": 137,
+      "line": 27,
+      "status": "visually_compared",
+      "box": [
+        20,
+        654,
+        1450,
+        695
+      ],
+      "peak_y": 673
+    },
+    {
+      "page": 137,
+      "line": 28,
+      "status": "visually_compared",
+      "box": [
+        20,
+        695,
+        1450,
+        738
+      ],
+      "peak_y": 715
+    },
+    {
+      "page": 137,
+      "line": 29,
+      "status": "visually_compared",
+      "box": [
+        20,
+        738,
+        1450,
+        797
+      ],
+      "peak_y": 757
+    },
+    {
+      "page": 137,
+      "line": 30,
+      "status": "visually_compared",
+      "box": [
+        20,
+        797,
+        1450,
+        886
+      ],
+      "peak_y": 853
+    },
+    {
+      "page": 137,
+      "line": 31,
+      "status": "visually_compared",
+      "box": [
+        20,
+        886,
+        1450,
+        936
+      ],
+      "peak_y": 915
+    },
+    {
+      "page": 137,
+      "line": 32,
+      "status": "visually_compared",
+      "box": [
+        20,
+        936,
+        1450,
+        978
+      ],
+      "peak_y": 957
+    },
+    {
+      "page": 137,
+      "line": 33,
+      "status": "visually_compared",
+      "box": [
+        20,
+        978,
+        1450,
+        1020
+      ],
+      "peak_y": 999
+    },
+    {
+      "page": 137,
+      "line": 34,
+      "status": "visually_compared",
+      "box": [
+        20,
+        1020,
+        1450,
+        1062
+      ],
+      "peak_y": 1041
+    },
+    {
+      "page": 137,
+      "line": 35,
+      "status": "visually_compared",
+      "box": [
+        20,
+        1062,
+        1450,
+        1104
+      ],
+      "peak_y": 1083
+    },
+    {
+      "page": 137,
+      "line": 36,
+      "status": "visually_compared",
+      "box": [
+        20,
+        1104,
+        1450,
+        1146
+      ],
+      "peak_y": 1125
+    },
+    {
+      "page": 137,
+      "line": 37,
+      "status": "uncertain",
+      "box": [
+        20,
+        1146,
+        1450,
+        1188
+      ],
+      "peak_y": 1166
+    },
+    {
+      "page": 137,
+      "line": 38,
+      "status": "visually_compared",
+      "box": [
+        20,
+        1188,
+        1450,
+        1233
+      ],
+      "peak_y": 1208
+    },
+    {
+      "page": 137,
+      "line": 39,
+      "status": "visually_compared",
+      "box": [
+        20,
+        1233,
+        1450,
+        1296
+      ],
+      "peak_y": 1260
+    },
+    {
+      "page": 138,
+      "line": 0,
+      "status": "visually_compared",
+      "box": [
+        8,
+        85,
+        1440,
+        139
+      ],
+      "peak_y": 116
+    },
+    {
+      "page": 138,
+      "line": 1,
+      "status": "visually_compared",
+      "box": [
+        8,
+        139,
+        1440,
+        191
+      ],
+      "peak_y": 166
+    },
+    {
+      "page": 138,
+      "line": 2,
+      "status": "visually_compared",
+      "box": [
+        8,
+        191,
+        1440,
+        244
+      ],
+      "peak_y": 216
+    },
+    {
+      "page": 138,
+      "line": 3,
+      "status": "visually_compared",
+      "box": [
+        8,
+        244,
+        1440,
+        296
+      ],
+      "peak_y": 270
+    },
+    {
+      "page": 138,
+      "line": 4,
+      "status": "visually_compared",
+      "box": [
+        8,
+        296,
+        1440,
+        348
+      ],
+      "peak_y": 323
+    },
+    {
+      "page": 138,
+      "line": 5,
+      "status": "visually_compared",
+      "box": [
+        8,
+        348,
+        1440,
+        403
+      ],
+      "peak_y": 376
+    },
+    {
+      "page": 138,
+      "line": 6,
+      "status": "visually_compared",
+      "box": [
+        8,
+        403,
+        1440,
+        455
+      ],
+      "peak_y": 430
+    },
+    {
+      "page": 138,
+      "line": 7,
+      "status": "visually_compared",
+      "box": [
+        8,
+        455,
+        1440,
+        510
+      ],
+      "peak_y": 483
+    },
+    {
+      "page": 138,
+      "line": 8,
+      "status": "visually_compared",
+      "box": [
+        8,
+        510,
+        1440,
+        560
+      ],
+      "peak_y": 537
+    },
+    {
+      "page": 138,
+      "line": 9,
+      "status": "visually_compared",
+      "box": [
+        8,
+        560,
+        1440,
+        612
+      ],
+      "peak_y": 587
+    },
+    {
+      "page": 138,
+      "line": 10,
+      "status": "visually_compared",
+      "box": [
+        8,
+        612,
+        1440,
+        666
+      ],
+      "peak_y": 641
+    },
+    {
+      "page": 138,
+      "line": 11,
+      "status": "visually_compared",
+      "box": [
+        8,
+        666,
+        1440,
+        722
+      ],
+      "peak_y": 694
+    },
+    {
+      "page": 138,
+      "line": 12,
+      "status": "visually_compared",
+      "box": [
+        8,
+        722,
+        1440,
+        775
+      ],
+      "peak_y": 749
+    },
+    {
+      "page": 138,
+      "line": 13,
+      "status": "uncertain",
+      "box": [
+        8,
+        775,
+        1440,
+        829
+      ],
+      "peak_y": 801
+    },
+    {
+      "page": 138,
+      "line": 14,
+      "status": "visually_compared",
+      "box": [
+        8,
+        829,
+        1440,
+        881
+      ],
+      "peak_y": 852
+    },
+    {
+      "page": 138,
+      "line": 15,
+      "status": "visually_compared",
+      "box": [
+        8,
+        881,
+        1440,
+        934
+      ],
+      "peak_y": 907
+    },
+    {
+      "page": 138,
+      "line": 16,
+      "status": "visually_compared",
+      "box": [
+        8,
+        934,
+        1440,
+        987
+      ],
+      "peak_y": 961
+    },
+    {
+      "page": 138,
+      "line": 17,
+      "status": "visually_compared",
+      "box": [
+        8,
+        987,
+        1440,
+        1041
+      ],
+      "peak_y": 1013
+    },
+    {
+      "page": 138,
+      "line": 18,
+      "status": "visually_compared",
+      "box": [
+        8,
+        1041,
+        1440,
+        1093
+      ],
+      "peak_y": 1067
+    },
+    {
+      "page": 138,
+      "line": 19,
+      "status": "visually_compared",
+      "box": [
+        8,
+        1093,
+        1440,
+        1144
+      ],
+      "peak_y": 1117
+    },
+    {
+      "page": 138,
+      "line": 20,
+      "status": "visually_compared",
+      "box": [
+        8,
+        1144,
+        1440,
+        1197
+      ],
+      "peak_y": 1170
+    },
+    {
+      "page": 138,
+      "line": 21,
+      "status": "visually_compared",
+      "box": [
+        8,
+        1197,
+        1440,
+        1249
+      ],
+      "peak_y": 1224
+    },
+    {
+      "page": 138,
+      "line": 22,
+      "status": "visually_compared",
+      "box": [
+        8,
+        1249,
+        1440,
+        1302
+      ],
+      "peak_y": 1273
+    },
+    {
+      "page": 138,
+      "line": 23,
+      "status": "visually_compared",
+      "box": [
+        8,
+        1302,
+        1440,
+        1358
+      ],
+      "peak_y": 1328
+    },
+    {
+      "page": 138,
+      "line": 24,
+      "status": "visually_compared",
+      "box": [
+        8,
+        1358,
+        1440,
+        1410
+      ],
+      "peak_y": 1381
+    },
+    {
+      "page": 138,
+      "line": 25,
+      "status": "visually_compared",
+      "box": [
+        8,
+        1410,
+        1440,
+        1463
+      ],
+      "peak_y": 1434
+    },
+    {
+      "page": 138,
+      "line": 26,
+      "status": "visually_compared",
+      "box": [
+        8,
+        1463,
+        1440,
+        1517
+      ],
+      "peak_y": 1488
+    },
+    {
+      "page": 138,
+      "line": 27,
+      "status": "visually_compared",
+      "box": [
+        8,
+        1517,
+        1440,
+        1570
+      ],
+      "peak_y": 1540
+    },
+    {
+      "page": 138,
+      "line": 28,
+      "status": "visually_compared",
+      "box": [
+        8,
+        1570,
+        1440,
+        1624
+      ],
+      "peak_y": 1595
+    },
+    {
+      "page": 138,
+      "line": 29,
+      "status": "visually_compared",
+      "box": [
+        8,
+        1624,
+        1440,
+        1679
+      ],
+      "peak_y": 1649
+    },
+    {
+      "page": 138,
+      "line": 30,
+      "status": "visually_compared",
+      "box": [
+        8,
+        1679,
+        1440,
+        1732
+      ],
+      "peak_y": 1703
+    },
+    {
+      "page": 138,
+      "line": 31,
+      "status": "visually_compared",
+      "box": [
+        8,
+        1732,
+        1440,
+        1783
+      ],
+      "peak_y": 1756
+    },
+    {
+      "page": 138,
+      "line": 32,
+      "status": "visually_compared",
+      "box": [
+        8,
+        1783,
+        1440,
+        1833
+      ],
+      "peak_y": 1808
+    },
+    {
+      "page": 138,
+      "line": 33,
+      "status": "visually_compared",
+      "box": [
+        8,
+        1833,
+        1440,
+        1884
+      ],
+      "peak_y": 1855
+    },
+    {
+      "page": 138,
+      "line": 34,
+      "status": "visually_compared",
+      "box": [
+        8,
+        1884,
+        1440,
+        1932
+      ],
+      "peak_y": 1909
+    },
+    {
+      "page": 138,
+      "line": 35,
+      "status": "visually_compared",
+      "box": [
+        8,
+        1932,
+        1440,
+        1977
+      ],
+      "peak_y": 1955
+    },
+    {
+      "page": 138,
+      "line": 36,
+      "status": "visually_compared",
+      "box": [
+        8,
+        1977,
+        1440,
+        2019
+      ],
+      "peak_y": 1996
+    },
+    {
+      "page": 138,
+      "line": 37,
+      "status": "visually_compared",
+      "box": [
+        8,
+        2019,
+        1440,
+        2060
+      ],
+      "peak_y": 2039
+    },
+    {
+      "page": 138,
+      "line": 38,
+      "status": "visually_compared",
+      "box": [
+        8,
+        2060,
+        1440,
+        2102
+      ],
+      "peak_y": 2081
+    },
+    {
+      "page": 138,
+      "line": 39,
+      "status": "visually_compared",
+      "box": [
+        8,
+        2102,
+        1440,
+        2143
+      ],
+      "peak_y": 2122
+    },
+    {
+      "page": 138,
+      "line": 40,
+      "status": "visually_compared",
+      "box": [
+        8,
+        2143,
+        1440,
+        2190
+      ],
+      "peak_y": 2164
+    },
+    {
+      "page": 138,
+      "line": 41,
+      "status": "visually_compared",
+      "box": [
+        8,
+        2190,
+        1440,
+        2260
+      ],
+      "peak_y": 2218
+    },
+    {
+      "page": 139,
+      "line": 0,
+      "status": "visually_compared",
+      "box": [
+        10,
+        84,
+        1455,
+        139
+      ],
+      "peak_y": 114
+    },
+    {
+      "page": 139,
+      "line": 1,
+      "status": "visually_compared",
+      "box": [
+        10,
+        139,
+        1455,
+        193
+      ],
+      "peak_y": 168
+    },
+    {
+      "page": 139,
+      "line": 2,
+      "status": "visually_compared",
+      "box": [
+        10,
+        193,
+        1455,
+        243
+      ],
+      "peak_y": 220
+    },
+    {
+      "page": 139,
+      "line": 3,
+      "status": "visually_compared",
+      "box": [
+        10,
+        243,
+        1455,
+        296
+      ],
+      "peak_y": 272
+    },
+    {
+      "page": 139,
+      "line": 4,
+      "status": "visually_compared",
+      "box": [
+        10,
+        296,
+        1455,
+        350
+      ],
+      "peak_y": 323
+    },
+    {
+      "page": 139,
+      "line": 5,
+      "status": "visually_compared",
+      "box": [
+        10,
+        350,
+        1455,
+        401
+      ],
+      "peak_y": 376
+    },
+    {
+      "page": 139,
+      "line": 6,
+      "status": "visually_compared",
+      "box": [
+        10,
+        401,
+        1455,
+        453
+      ],
+      "peak_y": 427
+    },
+    {
+      "page": 139,
+      "line": 7,
+      "status": "visually_compared",
+      "box": [
+        10,
+        453,
+        1455,
+        507
+      ],
+      "peak_y": 480
+    },
+    {
+      "page": 139,
+      "line": 8,
+      "status": "visually_compared",
+      "box": [
+        10,
+        507,
+        1455,
+        561
+      ],
+      "peak_y": 532
+    },
+    {
+      "page": 139,
+      "line": 9,
+      "status": "visually_compared",
+      "box": [
+        10,
+        561,
+        1455,
+        624
+      ],
+      "peak_y": 589
+    },
+    {
+      "page": 139,
+      "line": 10,
+      "status": "visually_compared",
+      "box": [
+        10,
+        624,
+        1455,
+        688
+      ],
+      "peak_y": 662
+    },
+    {
+      "page": 139,
+      "line": 11,
+      "status": "visually_compared",
+      "box": [
+        10,
+        688,
+        1455,
+        747
+      ],
+      "peak_y": 716
+    },
+    {
+      "page": 139,
+      "line": 12,
+      "status": "visually_compared",
+      "box": [
+        10,
+        747,
+        1455,
+        815
+      ],
+      "peak_y": 772
+    }
+  ]
+}
