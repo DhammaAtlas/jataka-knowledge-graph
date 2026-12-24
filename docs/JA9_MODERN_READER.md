@@ -1,5 +1,5 @@
 # JA9 Makhādeva (මඛාදේව ජාතකය): complete source-separated reader
-**Candidate until feature, PR, main, Pages and ChatGPT Site verification pass.**
+**Verified on main and both public hosts, v68.**
 
 - Robert Chalmers, E.B. Cowell (ed.), The Jātaka, vol. I (1895), archive English pages 31–32, Pāli marker 138–139, 11 exact bounded public-domain paragraphs; source fingerprint `78171885dd47ef6d605c7c9d38245b2ec07359a58147b72be42e4925b043b8f9`.
 - Eleven complete new Sinhala-draft paragraphs, independently AI-reviewed and amended in 5, 6 and 10; no remaining material fidelity errors found. Review and paragraph hashes are separate from the historical OCR. Not human or historical-text certification.
@@ -7,3 +7,13 @@
 - Historical 1928 PDF 96:28–98:14, next heading 98:16; 98:15 next-title ornament excluded. 70 reviewed rows: 24 lexical-support provisional, 36 uncertain, 8 nontext, 2 boundaries and zero certified. Link-only; no historic OCR rows or facsimiles republished.
 - Existing mural remains grounded in paragraph 5, exact artwork and all existing source/graph records remain unchanged. The story is commentary narrative, not verified historical chronology. Extraordinary 84,000-year periods and final traditional identifications are preserved as narrative. The English archive spelling “blazing but of leaves” is preserved, and the modern draft flags possible hut interpretation rather than silently rewriting the witness.
 - Per-story canonical JSON, lazy loaded; byte-exact legacy alias. No new indexed story, no title-crosswalk promotions, no change to existing story payloads or source flags.
+
+## Verified JA9 Makhādeva reader — 2026-12-24T21:58:49.892035+00:00 (Site v68)
+
+[PR #48](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/48) · [Main CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51672511921) · [Pages CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51672512012) · [JA9 reader](https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja9&lang=si#reader). Code `3bd42f62d0fe2ad5c94405405ff7264fcb7d408a` / tree `6d0cfa22e5de366f95dbd96a03da032f7ed28fb0`; Site source `20b83c5822462d79bc31afef6a998446531aad40`, deployment `appgdep_6b2d953819bc81918d4e5ec2973f0cac`.
+
+- 11 exact Chalmers 1895 English paragraphs, 11 independently AI-reviewed new Sinhala draft paragraphs (three minor amendments rechecked, zero material errors found), four separate canonical Pāli verse segments. The Chalmers English rendering in paragraph 9 is distinct from the canonical stanza; extraordinary lifetimes and traditional identifications retained as commentary narrative.
+- Historic Sinhala PDF 96:28–98:14 link-only: 70 reviewed rows, 24 provisional,36 uncertain,8 nontext,2 boundaries,0 certified. Existing artwork paragraph5 and original source/graph/OCR records unchanged. No new indexed title or early crosswalk promotion.
+- 177 Node checks, 5 OCR tests, 8/8 native EN/SI ×1440/390 ×day/night exact recombined text, minimum contrast13.4286 and no overflow; full hosted legacy and lazy-load gates passed. Both public hosts verified.
+- Static 99 files / 9,854,134 bytes; 200 routes: Pages 100 exact, Site 98 exact + 2 strictly recognized host HTML suffix; 1 index alias. Report `a0d16f38016ffca1502fe277cc235efe0b8612336dd0d5b6173dde15e55d01a3`, inventory `1ece2c746049d9a7f00da2f54eebe743663cc6760f1438e25d2b0eb2d0bdebb1`.
+- Coverage: 30 indexed and illustrated, 8 complete English underlying narratives, 7 complete modern Sinhala drafts, 1 historic provisional full reader, 1 abridged JA8 + separate JA462, 21 summary-only, 520 queued and 84 staged unpromoted; zero certified. No prior reader bytes or source flags changed.

@@ -4,7 +4,7 @@ A Sinhala-first explorer for discovering Jātaka stories, exploring story charac
 
 [Live ChatGPT Site](https://jataka-cosmos.laceypigeon64.chatgpt.site/) · [GitHub Pages](https://dhammaatlas.github.io/jataka-knowledge-graph/) · [AI review log](docs/UI_UX_REVIEW_LOG.md) · [Full UI/UX review pack](docs/FULL_UI_UX_REVIEW_PACK.md) · [Staged roadmap](docs/ROADMAP.md) · [Data coverage dashboard](docs/DATA_COVERAGE.md) · [Per-story loader architecture](docs/BOOK_LOADER.md) · [OCR benchmark](docs/OCR_PREPARATION_BENCHMARK.md)
 
-## Current verified public coverage (24 December 2026) (Site v67)
+## Current verified public coverage (24 December 2026) (Site v68)
 
 | Metric | Coverage |
 |---|---:|
@@ -15,11 +15,11 @@ A Sinhala-first explorer for discovering Jātaka stories, exploring story charac
 | Story-scoped commentary appearances / paragraph pinned | 142 / 138 |
 | Fully verified complete books | 0 |
 | Source-complete provisional historical Sinhala reader | 1 (JA28) |
-| Complete English edition / new complete Sinhala translation draft | 7 / 6 (JA1 + JA3 + JA4 + JA5 + JA6 + JA7 modern drafts) |
+| Complete English edition / new complete Sinhala translation draft | 8 / 7 (JA1 + JA3 + JA4 + JA5 + JA6 + JA7 + JA9 modern drafts) |
 | Abridged entry with separate linked narrative / modern Sinhala draft | 1 (JA8 with JA462 linked separately) |
-| Summary-only readers | 22 |
+| Summary-only readers | 21 |
 
-**Reader release scope:** [JA8 and linked JA462](docs/JA8_LINKED_READER.md) live v67: five exact English and modern Sinhala draft paragraphs for the complete abridged entry, plus a distinct 23-paragraph 1901 source, separately loaded. Not a new indexed story or a reconstruction; no source or OCR flags changed.
+**Reader release scope:** [JA9 Makhādeva](docs/JA9_MODERN_READER.md) live v68: complete 11-paragraph source-separated English and modern Sinhala draft, four canonical Pāli lines; original Sinhala remains link-only with 36 uncertain and zero certified. JA8/JA462 remain distinct.
 
 The [data coverage log](docs/DATA_COVERAGE.md) contains all 30 per-story rows, source scope and progress. Catalogue titles are not verified narratives.
 
@@ -252,6 +252,16 @@ See [JA1 full reader](docs/JA1_READER.md): 37 exact public-domain English paragr
 - Static 97 files / 9,805,694 bytes; 196 routes: Pages 98 exact, Site 96 exact + 2 strictly recognized host HTML suffix; 1 index alias. Report `d68b46b3d21cab49be72684f26cf96373af814c45037028f54b58b35f584d052`, inventory `c5ee18d5f3ca4c0ffab91ef3a2792e101e1ac319a806af3de5f6cdc17c039dd4`.
 - Coverage: 30 indexed/illustrated, 7 complete underlying English readers, 6 complete modern Sinhala drafts, 1 historic provisional reader, **1 complete abridged entry and modern draft + 1 separately sourced linked narrative**, 22 summary-only, 520 queued, 84 staged unpromoted, zero certified. JA462 is not a 31st indexed story. No changes to old reader payloads, artwork, source graph or OCR flags.
 
-### JA9 source-separated reader candidate
+### JA9 verified source-separated reader
 
-The [JA9 source audit](docs/JA9_MODERN_READER.md) records 11 exact Chalmers paragraphs and independently reviewed modern Sinhala drafts, four canonical Pāli segments, unchanged original illustration and 70 historical review rows (36 uncertain, zero certified). Candidate until both public hosts and all release gates pass.
+The [JA9 source audit](docs/JA9_MODERN_READER.md) records 11 exact Chalmers paragraphs and independently reviewed modern Sinhala drafts, four canonical Pāli segments, unchanged original illustration and 70 historical review rows (36 uncertain, zero certified). Both public hosts and all release gates verified.
+
+## Verified JA9 Makhādeva reader — 2026-12-24T21:58:49.892035+00:00 (Site v68)
+
+[PR #48](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/48) · [Main CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51672511921) · [Pages CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51672512012) · [JA9 reader](https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja9&lang=si#reader). Code `3bd42f62d0fe2ad5c94405405ff7264fcb7d408a` / tree `6d0cfa22e5de366f95dbd96a03da032f7ed28fb0`; Site source `20b83c5822462d79bc31afef6a998446531aad40`, deployment `appgdep_6b2d953819bc81918d4e5ec2973f0cac`.
+
+- 11 exact Chalmers 1895 English paragraphs, 11 independently AI-reviewed new Sinhala draft paragraphs (three minor amendments rechecked, zero material errors found), four separate canonical Pāli verse segments. The Chalmers English rendering in paragraph 9 is distinct from the canonical stanza; extraordinary lifetimes and traditional identifications retained as commentary narrative.
+- Historic Sinhala PDF 96:28–98:14 link-only: 70 reviewed rows, 24 provisional,36 uncertain,8 nontext,2 boundaries,0 certified. Existing artwork paragraph5 and original source/graph/OCR records unchanged. No new indexed title or early crosswalk promotion.
+- 177 Node checks, 5 OCR tests, 8/8 native EN/SI ×1440/390 ×day/night exact recombined text, minimum contrast13.4286 and no overflow; full hosted legacy and lazy-load gates passed. Both public hosts verified.
+- Static 99 files / 9,854,134 bytes; 200 routes: Pages 100 exact, Site 98 exact + 2 strictly recognized host HTML suffix; 1 index alias. Report `a0d16f38016ffca1502fe277cc235efe0b8612336dd0d5b6173dde15e55d01a3`, inventory `1ece2c746049d9a7f00da2f54eebe743663cc6760f1438e25d2b0eb2d0bdebb1`.
+- Coverage: 30 indexed and illustrated, 8 complete English underlying narratives, 7 complete modern Sinhala drafts, 1 historic provisional full reader, 1 abridged JA8 + separate JA462, 21 summary-only, 520 queued and 84 staged unpromoted; zero certified. No prior reader bytes or source flags changed.

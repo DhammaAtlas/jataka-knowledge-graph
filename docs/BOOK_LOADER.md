@@ -1,6 +1,6 @@
 # Per-story full-reader release contract
 
-**Verified live implementation, Site v67 (24 December 2026).** A full reader is an independently released source edition; a modern summary, canonical verse, source catalogue entry, illustration or source-review ledger alone does not qualify. Existing corpus, artwork, source receipts, and provisional OCR flags are unchanged.
+**Verified live implementation, Site v68 (24 December 2026).** A full reader is an independently released source edition; a modern summary, canonical verse, source catalogue entry, illustration or source-review ledger alone does not qualify. Existing corpus, artwork, source receipts, and provisional OCR flags are unchanged.
 
 | Story | English | Pāli | Sinhala |
 |---|---|---|---|
@@ -12,8 +12,9 @@
 | JA6 | Complete 1895 public-domain edition; 23 exact paragraphs | Exact canonical stanza | Separately labelled modern draft; historic link-only (158 rows, 136 uncertain, 0 certified) |
 | JA7 | Complete 1895 public-domain edition; 14 exact paragraphs | Exact canonical stanza | Separately labelled modern draft; historic link-only (74 rows, 51 uncertain, 0 certified); family excerpt default, explicit opt-in |
 | JA8 | Complete abridged 1895 entry; 5 paragraphs; separate explicitly opened 1901 JA462 appendix with 23 paragraphs | Selected exact JA8 canonical stanza | Separate modern draft; historic source link-only, 27 rows, 13 uncertain, 0 certified |
+| JA9 | Complete 1895 English edition, 11 exact paragraphs | Selected exact canonical stanza | New independently reviewed modern draft; historical link-only (70 rows, 36 uncertain, 0 certified) |
 
-The other 22 currently indexed stories remain summary-only. New editions must have verified independent source/rights evidence before registration; no inherited approval or synthetic text can promote a story.
+The other 21 currently indexed stories remain summary-only. New editions must have verified independent source/rights evidence before registration; no inherited approval or synthetic text can promote a story.
 
 ## Architecture
 
@@ -91,3 +92,13 @@ The verified local build contains 83 static files / 9,169,433 bytes, compared wi
 - Hosted illustration smoke initially rejected JA8's accurate abridged label because the generic test expected a complete underlying story. Corrected exact EN/SI scope/CTA assertions, verified separate closed JA462 disclosure and added the existing 8-case linked-reader smoke to CI. All 116 original artwork cases retained; no source, reader bytes or verification gate changed. Initial publisher-witness transport failure separately documented; no relaxation of SHA checks.
 - Static 97 files / 9,805,694 bytes; 196 routes: Pages 98 exact, Site 96 exact + 2 strictly recognized host HTML suffix; 1 index alias. Report `d68b46b3d21cab49be72684f26cf96373af814c45037028f54b58b35f584d052`, inventory `c5ee18d5f3ca4c0ffab91ef3a2792e101e1ac319a806af3de5f6cdc17c039dd4`.
 - Coverage: 30 indexed/illustrated, 7 complete underlying English readers, 6 complete modern Sinhala drafts, 1 historic provisional reader, **1 complete abridged entry and modern draft + 1 separately sourced linked narrative**, 22 summary-only, 520 queued, 84 staged unpromoted, zero certified. JA462 is not a 31st indexed story. No changes to old reader payloads, artwork, source graph or OCR flags.
+
+## Verified JA9 Makhādeva reader — 2026-12-24T21:58:49.892035+00:00 (Site v68)
+
+[PR #48](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/48) · [Main CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51672511921) · [Pages CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51672512012) · [JA9 reader](https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja9&lang=si#reader). Code `3bd42f62d0fe2ad5c94405405ff7264fcb7d408a` / tree `6d0cfa22e5de366f95dbd96a03da032f7ed28fb0`; Site source `20b83c5822462d79bc31afef6a998446531aad40`, deployment `appgdep_6b2d953819bc81918d4e5ec2973f0cac`.
+
+- 11 exact Chalmers 1895 English paragraphs, 11 independently AI-reviewed new Sinhala draft paragraphs (three minor amendments rechecked, zero material errors found), four separate canonical Pāli verse segments. The Chalmers English rendering in paragraph 9 is distinct from the canonical stanza; extraordinary lifetimes and traditional identifications retained as commentary narrative.
+- Historic Sinhala PDF 96:28–98:14 link-only: 70 reviewed rows, 24 provisional,36 uncertain,8 nontext,2 boundaries,0 certified. Existing artwork paragraph5 and original source/graph/OCR records unchanged. No new indexed title or early crosswalk promotion.
+- 177 Node checks, 5 OCR tests, 8/8 native EN/SI ×1440/390 ×day/night exact recombined text, minimum contrast13.4286 and no overflow; full hosted legacy and lazy-load gates passed. Both public hosts verified.
+- Static 99 files / 9,854,134 bytes; 200 routes: Pages 100 exact, Site 98 exact + 2 strictly recognized host HTML suffix; 1 index alias. Report `a0d16f38016ffca1502fe277cc235efe0b8612336dd0d5b6173dde15e55d01a3`, inventory `1ece2c746049d9a7f00da2f54eebe743663cc6760f1438e25d2b0eb2d0bdebb1`.
+- Coverage: 30 indexed and illustrated, 8 complete English underlying narratives, 7 complete modern Sinhala drafts, 1 historic provisional full reader, 1 abridged JA8 + separate JA462, 21 summary-only, 520 queued and 84 staged unpromoted; zero certified. No prior reader bytes or source flags changed.
