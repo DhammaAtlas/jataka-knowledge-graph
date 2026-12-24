@@ -1,6 +1,7 @@
 // Native Chromium CDP: exact art content is inspected after real StPageFlip
 // turns in the living preview and summary-only reader, at both breakpoints.
 import assert from 'node:assert/strict';
+import {bookManifest} from '../web/book-manifest.mjs';
 const base=process.env.JATAKA_URL??'http://127.0.0.1:4198/';
 const debug=process.env.JATAKA_CDP??'http://127.0.0.1:4199/';
 const [registry,stories,catalogue]=await Promise.all(['illustration-index.json','stories.json','catalogue.json'].map(async path=>(await fetch(new URL(path,base))).json()));
@@ -13,6 +14,7 @@ const errors=[];ws.addEventListener('message',e=>{const m=JSON.parse(e.data);if(
 await cmd('Runtime.enable');await cmd('Page.enable');const results=[];
 const ids=['ja1','ja3','ja4','ja5','ja6','ja7','ja8','ja9','ja10','ja11','ja12','ja13','ja14','ja15','ja16','ja17','ja18','ja19','ja20','ja21','ja22','ja23','ja24','ja25','ja26','ja27','ja316','ja407','ja547'];
 const selector=(s)=>JSON.stringify(s);
+const isModern=id=>bookManifest[id]?.adapter==='modern-draft';
 let navigation=0;
 async function navigateFresh(path,ready){
  const previous=await ev('performance.timeOrigin'),url=new URL(path,base);
@@ -48,7 +50,7 @@ try{
    // URLs intentionally hide/collapse the home stage.
    await ev(`(()=>{const r=document.querySelector('#rail input[type=range]');r.value=${selector(String(story.sinhalaNumber))};r.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('#rail .range button').click();})()`);
    await wait(`document.querySelector('.hero-book-cover')?.dataset.featuredStory===${selector(id)}&&document.querySelector('.living-book-host')?.dataset.engine==='stpageflip'`);
-   assert.ok(await ev("document.querySelector('#reader').hidden&&document.querySelector('.hero-preview-quality').textContent.trim()==="+selector(['ja1','ja3'].includes(id)?(lang==='si'?'සම්පූර්ණ කතාව · නව සිංහල පරිවර්තනය (කෙටුම්පත)':'Complete English · new Sinhala translation draft'):(lang==='si'?'සාරාංශය පමණි':'Summary only'))));
+   assert.ok(await ev("document.querySelector('#reader').hidden&&document.querySelector('.hero-preview-quality').textContent.trim()==="+selector(isModern(id)?(lang==='si'?'සම්පූර්ණ කතාව · නව සිංහල පරිවර්තනය (කෙටුම්පත)':'Complete English · new Sinhala translation draft'):(lang==='si'?'සාරාංශය පමණි':'Summary only'))));
    assert.equal(await ev("document.querySelector('.living-book-host').dataset.page"),'0');
    assert.equal(await ev("document.querySelectorAll('.hero-book-cover .liyawela').length"),4);
    await ev("document.querySelector('.living-book-host').focus()");
@@ -57,14 +59,16 @@ try{
    assert.ok(await ev("document.querySelector('#reader').hidden&&!location.search.includes('story=')"));
    await notes('#featured .artwork-notes',story,lang,entry);
    await ev("document.querySelector('[data-hero-full-book]').click()");
-   if(['ja1','ja3'].includes(id)){
+   if(isModern(id)){
     await wait("location.search.includes('story="+id+"')&&document.querySelector('[data-reader-edition="+id+"-modern-translation] .physical-book-host')?.dataset.engine==='stpageflip'");
     assert.ok(await ev("!document.querySelector('#reader .summary-book')&&document.querySelector('[data-edition-disclosure]').textContent.includes('1928')"));
-    await ev("(()=>{const t=document.querySelector('#puskola-book select');t.value='"+(id==='ja1'?'4':'3')+"';t.dispatchEvent(new Event('change'));})()");
-    await wait("document.querySelector('#puskola-book').dataset.scene==='"+(id==='ja1'?'wise':'honesty')+"'");
-    await inspect('#reader #puskola-book .physical-book-host',story,lang,record.entries.archival,{coverImages:1});
+    const policy=bookManifest[id].policy,book=await (await fetch(new URL(bookManifest[id].path,base))).json();
+    const artKey=policy.sceneArt??policy.archivalArt,scene=book.scenes.findIndex(s=>s.artwork.includes(artKey));assert.ok(scene>=0);
+    await ev("(()=>{const t=document.querySelector('#puskola-book select');t.value='"+scene+"';t.dispatchEvent(new Event('change'));})()");
+    await wait("document.querySelector('#puskola-book').dataset.scene==="+selector(book.scenes[scene].id));
+    await inspect('#reader #puskola-book .physical-book-host',story,lang,record.entries[artKey],{coverImages:1});
     assert.equal(await ev("document.querySelector('#puskola-book .physical-cover img').getAttribute('src')"),'./'+entry.path);
-    assert.ok(await ev("document.querySelector('[data-historic-review]')?.dataset.historicReview==='"+(id==='ja1'?'210':'70')+"'&&Array.from(document.querySelectorAll('.puskola-source-margin a')).some(a=>a.href==='https://tipitaka.lk/library/1878')"));
+    assert.ok(await ev("document.querySelector('[data-historic-review]')?.dataset.historicReview==='"+String(bookManifest[id].policy.historic.review.uncertain)+"'&&Array.from(document.querySelectorAll('.puskola-source-margin a')).some(a=>a.href==='https://tipitaka.lk/library/1878')"));
     await notes('#reader .artwork-notes',story,lang,entry);
     results.push({id,width,lang,hero:true,fullModernReader:true,exactImage:true,summaryOnly:false,disclosures:true});continue;
    }

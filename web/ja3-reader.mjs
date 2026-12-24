@@ -53,7 +53,8 @@ export function renderModernBook(book,story,{lang,get,set,onScene},entry=bookEnt
  const chapters=book.scenes.map(s=>{
    const blocks=s.english_paragraphs.map(n=>({text:texts[n-1],label:n===policy.verseParagraph?t('නව සිංහල අර්ථය · ගාථාව','Chalmers English verse'):s.title[lang],kind:'puskola-paragraph',lang}));
    if(s.id===policy.teachingScene)blocks.push({text:book.verse.text,label:t('කැනොනික පාලි ගාථාව · '+book.verse.ref,'Canonical Pāli verse · '+book.verse.ref),kind:'puskola-verse',lang:'pi-Latn'});
-   const art=s.artwork.includes(policy.archivalArt)?book.artwork[policy.archivalArt]:null;
+   const preferred=policy.sceneArt??policy.archivalArt;
+   const art=s.artwork.includes(preferred)?book.artwork[preferred]:null;
    return {title:s.title[lang],blocks,...(art?{image:'./'+art.path,imageAlt:art.alt[lang],imageCaption:art.label[lang],imageKind:art.kind,imageStory:book.id,imageWidth:art.asset.width,imageHeight:art.asset.height}:{})};
  });
  const margin=e('div',null,{class:'puskola-source-margin'}),sourcePanel=e('details',null,{class:'puskola-source-panel'});

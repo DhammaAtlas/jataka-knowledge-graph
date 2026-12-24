@@ -81,6 +81,71 @@ export const bookManifest={
       "en": "Abbreviated citations in the 1895 edition are not reconstructed. The collection prologue in the 1928 Sinhala edition has no matching English archive paragraph; the historic source remains link-only."
     }
   }
+},
+ ja4:{
+  "path": "data/books/ja4.json",
+  "legacyPath": "books/ja4.json",
+  "bytes": 87167,
+  "sha256": "a6ce57a65c32fceca6bf528b0d37011d98fdbbde61b260ec7500094a36dd256d",
+  "quality": "full_english_modern_sinhala_draft",
+  "adapter": "modern-draft",
+  "layers": {
+    "english": "complete_public_domain",
+    "pali": "canonical_pinned",
+    "sinhala": "modern_draft_historic_link_only"
+  },
+  "policy": {
+    "historic": {
+      "url": "https://tipitaka.lk/library/1878",
+      "pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+      "ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+      "scope": {
+        "start": [
+          79,
+          32
+        ],
+        "end": [
+          87,
+          10
+        ],
+        "next_heading": [
+          87,
+          12
+        ]
+      },
+      "review": {
+        "rows": 314,
+        "provisional": 93,
+        "uncertain": 209,
+        "nontext": 10,
+        "boundaries": 2,
+        "certified": 0
+      },
+      "status": "link_only_ocr_needs_manual_review"
+    },
+    "englishParagraphs": 47,
+    "artwork": {
+      "mural": "illustrations/ja4/ja4-flower-gatherers-mural.webp"
+    },
+    "cover": "mural",
+    "verseParagraph": 46,
+    "teachingScene": "teaching",
+    "sceneArt": "mural",
+    "sourceCaption": "Chalmers 1895",
+    "sourceLink": {
+      "si": "1895 ඉංග්‍රීසි මුල් පිටපත ↗",
+      "en": "1895 English edition ↗"
+    },
+    "readerLabel": {
+      "si": "චුල්ලසෙට්ඨි සම්පූර්ණ කතාව",
+      "en": "Complete Cūḷaseṭṭhi narrative"
+    },
+    "englishDisclosure": "Complete 1895 English edition. Sinhala is a separately labelled new translation draft; the 1928 Sinhala source remains under review.",
+    "editionNote": {
+      "si": "1895 සංස්කරණයේ ෆාර්තිං සහ පැන්ස යන මුදල් නාම එලෙසම දක්වා ඇත; නූතන මුදල් පරිවර්තනයක් නොවේ. 1928 මුල් සිංහල පොතේ සබැඳිය පමණක් දක්වා ඇත.",
+      "en": "Farthing and pence are denominations in the 1895 edition, not modern currency conversions. The historical Sinhala print remains link-only."
+    }
+  }
 }
 };
 const SHA=/^[a-f0-9]{64}$/;
