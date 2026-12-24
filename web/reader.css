@@ -252,3 +252,11 @@ main>#reader:not([hidden]){background:var(--reader-surface);color:var(--reader-i
 #reader .family-book-gate h3{margin:0;font-size:1rem}
 #reader .family-book-gate p{flex:1 1 20rem;margin:0;line-height:1.55;min-width:0}
 #reader .family-book-gate button{margin:0;white-space:normal;max-width:100%;min-height:44px;padding:.4rem .75rem;background:var(--reader-button);color:var(--reader-ink);border:1px solid var(--reader-border);border-radius:.3rem}
+/* A separately sourced linked narrative, not pages of the selected story. */
+#reader .linked-narrative{box-sizing:border-box;max-width:70ch;margin:1rem auto 1.5rem;padding:clamp(.85rem,2vw,1.3rem);border:1px solid var(--reader-border);background:var(--reader-surface);color:var(--reader-ink);border-radius:.5rem;overflow-wrap:anywhere;line-height:1.75;font-size:var(--reading,1rem)}
+#reader .linked-narrative summary{font-weight:700;cursor:pointer;color:var(--reader-ink);padding:.25rem 0}
+#reader .linked-narrative p{margin:.75rem 0}
+#reader .linked-narrative small{color:var(--reader-ink)}
+#reader .linked-narrative button{background:var(--reader-surface);color:var(--reader-ink);border:1px solid var(--reader-border);border-radius:.25rem;padding:.55rem .8rem;max-width:100%;white-space:normal}
+#reader .linked-narrative a{color:var(--reader-ink);text-decoration:underline;text-underline-offset:.2em}
+#reader .linked-narrative [data-linked-paragraph]{padding-block:.6rem;border-top:1px solid var(--reader-border)}

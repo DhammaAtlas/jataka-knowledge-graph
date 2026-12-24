@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "id": "ja8",
+  "status": "source_prepared_not_reader_ready",
+  "source_en": {
+    "title": "Robert Chalmers (trans.), E.B. Cowell (ed.), The Jātaka, vol. I (Cambridge, 1895)",
+    "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja8.html",
+    "sha256": "bbe6a9cedd188f0d5dd5a3201c2eb5cbb27051d63a56d78a489be64b1cea72dd",
+    "archive": {
+      "title": "8. Gamani Jātaka",
+      "pages": [
+        137
+      ],
+      "englishPages": [
+        30
+      ],
+      "paragraphs": [
+        "“Their heart’s desire.”—This story was told by the Master while at Jetavana about a Brother who gave up persevering. In this Jataka both the Introductory Story and the Story of the Past will be given in the Eleventh Book in connexion with the Samvara-jataka; the incidents are the same both for that Jataka and for this, but the stanzas are different.",
+        "Abiding stedfast in the counsels of the Bodhisatta, Prince Gamani, finding himself—though the youngest of a hundred brothers—surrounded by those hundred brothers as a retinue and seated beneath the white canopy of kingship, contemplated his glory and thought—“All this glory I owe to my teacher.” And, in his joy, he burst into this heartfelt utterance—",
+        "Their heart’s desire they reap, who hurry not; Know, Gamani, ripe excellence is thine.",
+        "Seven or eight days after he had become king, all his brothers departed to their own homes. King Gamani, after ruling his kingdom in righteousness, passed away to fare according to his deserts. The Bodhisatta also passed away to fare according to his deserts.",
+        "His lesson ended, the Master preached the Truths, at the close whereof the faint-hearted Brother won Arahatship. Having told the two stories, the Master shewed the connexion linking them both together and identified the Birth."
+      ]
+    },
+    "rights": "1895 public-domain translation; complete abridged entry, cross-references JA462; not the full underlying retelling."
+  },
+  "source_pali": {
+    "url": "https://suttacentral.net/ja8/pli/ms",
+    "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja8_root-pli-ms.json",
+    "sha256": "4331a88b6c22bbc78cc4335de26a9c9f89ed79fe790d9451767e9a8306fd25fd",
+    "license": "CC0-1.0",
+    "verse_segments": [
+      {
+        "ref": "ja8:1.1",
+        "text": "“Api ataramānānaṁ, "
+      },
+      {
+        "ref": "ja8:1.2",
+        "text": "phalāsāva samijjhati; "
+      },
+      {
+        "ref": "ja8:1.3",
+        "text": "Vipakkabrahmacariyosmi, "
+      },
+      {
+        "ref": "ja8:1.4",
+        "text": "evaṁ jānāhi gāmaṇī”ti. "
+      }
+    ],
+    "nonverse_segments": [
+      {
+        "ref": "ja8:0.1",
+        "text": "Jātaka "
+      },
+      {
+        "ref": "ja8:0.2",
+        "text": "Ekakanipāta "
+      },
+      {
+        "ref": "ja8:0.3",
+        "text": "Apaṇṇakavagga "
+      },
+      {
+        "ref": "ja8:0.4",
+        "text": "8. Gāmaṇijātaka "
+      },
+      {
+        "ref": "ja8:2.1",
+        "text": "Gāmaṇijātakaṁ aṭṭhamaṁ. "
+      }
+    ]
+  },
+  "source_si": {
+    "title": "බුද්ධවංශ සහිත පන්සිය පණස් ජාතක පොත - 1928",
+    "url": "https://tipitaka.lk/library/1878",
+    "year": 1928,
+    "pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+    "ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+    "ocr_header_bytes": 4180,
+    "pdf_pages": 914,
+    "rights": "Underlying anonymous premodern Sinhala narrative in the 1928 printing; no modern publisher annotations or USJ text copied.",
+    "scope": {
+      "start": {
+        "page": 96,
+        "line": 0
+      },
+      "end": {
+        "page": 96,
+        "line": 26
+      },
+      "next_heading": {
+        "page": 96,
+        "line": 28
+      }
+    },
+    "review": {
+      "rows": 27,
+      "provisional": 11,
+      "uncertain": 13,
+      "nontext": 1,
+      "boundaries": 2,
+      "certified": 0
+    },
+    "source_ocr_rows_sha256": "bbc24d16e9e30a066d69fb2c1dd0de8a426aa9bfc6fe03dfe4071a177365ffab",
+    "row_hashes_sha256": "5f2ecdddd48f1262a615ba142afff76bdfddd415e3843bb0297bfdcaa1b7535d",
+    "visual_boundary_review": {
+      "status": "boundaries_and_rows_triaged_not_proofread",
+      "dpi": 280,
+      "pages": [
+        96,
+        96
+      ],
+      "note": "Existing row ledger pins the opening, closing and next-heading boundary; zero certified rows. Historical source remains link-only."
+    },
+    "scope_note": "No historic OCR text or images republished. Existing 280 DPI row-review ledger is unchanged.",
+    "status": "link_only_ocr_needs_manual_review"
+  },
+  "quality": {
+    "historic_sinhala_verified": false,
+    "english_complete": true,
+    "canonical_stanza_verified": true
+  }
+}

@@ -7,6 +7,7 @@ import {createHash} from 'node:crypto';
 const base=process.env.JATAKA_URL??'http://127.0.0.1:4198/';
 const debug=process.env.JATAKA_CDP??'http://127.0.0.1:4199/';
 const expected={
+ ja8:"07a6cbd35505055e89be469977b5d120937d246c4c873dbac9fbe09decf80d71",
  ja7:"7efd01aa75e128e2181b4a06f65e4838af6a877c22cb48fa08ffb2bc09f08662",
  ja6:"44b329df7f9024ca1ef49db9c02c0b4f47d9cea0cca606be180141349cba8001",
  ja5:"a9c1f214516566309d188851f4d2eff09ff9f911c762883bb8786e30b69b443a",
@@ -20,13 +21,17 @@ for(const [id,sha] of Object.entries(expected)){
  const [canonical,legacy]=await Promise.all(['data/books/','books/'].map(async path=>{const r=await fetch(new URL(path+id+'.json',base));assert.ok(r.ok,'missing reader route '+path+id);return Buffer.from(await r.arrayBuffer())}));
  assert.equal(hash(canonical),sha,'canonical pinned payload changed');assert.equal(hash(legacy),sha,'legacy alias must be byte identical');assert.deepEqual(canonical,legacy);
 }
+const appendixBytes=Buffer.from(await(await fetch(new URL('data/cross-references/ja462.json',base))).arrayBuffer());
+assert.equal(hash(appendixBytes),'0802e58adccdae51ed90fddf04e96c51bb53817ba17e5749b386595cc8e5592b');
+const appendixData=JSON.parse(appendixBytes);assert.equal(appendixData.source_id,'ja462');assert.equal(appendixData.linked_from,'ja8');assert.equal(appendixData.paragraphs.length,23);
 const tabs=await(await fetch(new URL('json',debug))).json(),tab=tabs.find(t=>t.type==='page');assert.ok(tab);
 const socket=new WebSocket(tab.webSocketDebuggerUrl);await new Promise(r=>socket.addEventListener('open',r,{once:true}));
-let seq=0;const pending=new Map(),network=[],errors=[];
+let seq=0;const pending=new Map(),network=[],appendixNetwork=[],errors=[];
 socket.addEventListener('message',e=>{const p=JSON.parse(e.data);if(p.id){const req=pending.get(p.id);pending.delete(p.id);if(req)p.error?req.reject(Error(p.error.message)):req.resolve(p.result);}else if(p.method==='Network.requestWillBeSent'){
  const path=new URL(p.params.request.url).pathname;
  const m=/\/(data\/)?books\/(ja[0-9]+)\.json$/.exec(path);
  if(m)network.push({path,id:m[2],canonical:Boolean(m[1]),requestId:p.params.requestId});
+ if(path.endsWith('/data/cross-references/ja462.json'))appendixNetwork.push(path);
 }else if(p.method==='Runtime.exceptionThrown')errors.push(p.params.exceptionDetails.exception?.description??p.params.exceptionDetails.text);
 });
 const c=(method,params={})=>new Promise((resolve,reject)=>{const id=++seq;pending.set(id,{resolve,reject});socket.send(JSON.stringify({id,method,params}));});
@@ -59,12 +64,12 @@ const results=[];
 try{
  await c('Runtime.enable');await c('Page.enable');await c('Network.enable');await c('Network.setCacheDisabled',{cacheDisabled:true});await c('Page.bringToFront');await c('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});
  for(const width of [1440,390]){
-   const start=network.length;await home(width);assert.equal(network.length,start,'home eagerly fetched a reader payload');
+   const start=network.length,appendixStart=appendixNetwork.length;await home(width);assert.equal(network.length,start,'home eagerly fetched a reader payload');assert.equal(appendixNetwork.length,appendixStart,'home eagerly fetched linked narrative');
    await choose('ja3',true);await wait('document.querySelector("#puskola-book [data-edition-disclosure]").textContent.includes("1928")');
    assert.deepEqual(network.slice(start).map(x=>[x.id,x.canonical]),[['ja3',true]],'only the selected canonical reader may load');
    await click('[data-reader-lang="true"]');await wait('document.documentElement.lang==="si"&&document.querySelector("#puskola-book .physical-book-host")');
    await sleep(150);assert.equal(network.length,start+1,'language swap fetched an already loaded book again');
-   await close();await choose('ja8',false);await sleep(150);assert.equal(network.length,start+1,'summary-only story fetched full book or unrelated file');
+   await close();await choose('ja9',false);await sleep(150);assert.equal(network.length,start+1,'summary-only story fetched full book or unrelated file');
    await close();await choose('ja3',true);assert.equal(network.length,start+1,'reopening cached story fetched it again');
    await close();await choose('ja28',true);await wait('document.querySelector("#puskola-book .physical-book-host[data-engine=static]")');
    assert.deepEqual(network.slice(start).map(x=>[x.id,x.canonical]),[['ja3',true],['ja28',true]]);
@@ -94,10 +99,27 @@ try{
    await click('[data-full-book-opt-in]');await wait("document.querySelector('[data-family-book-gate=excerpt]')&&document.querySelector('#family-story-text').dataset.reading==='excerpt'&&document.querySelector('#reader .summary-book')&&!document.querySelector('#puskola-book')");
    assert.equal(network.length,start+7);
    await close();await choose('ja7',false);await wait("document.querySelector('[data-family-book-gate=excerpt]')&&!document.querySelector('#puskola-book')");assert.equal(network.length,start+7);
+   await close();await choose('ja8',true);await wait("document.querySelector('[data-reader-edition=ja8-modern-translation]')&&document.querySelector('[data-linked-narrative=ja462]')");
+   assert.deepEqual(network.slice(start+7).map(x=>[x.id,x.canonical]),[['ja8',true]]);
+   assert.equal(appendixNetwork.length,appendixStart);assert.ok(await ev("!document.querySelector('[data-linked-narrative=ja462]').open"));
+   await click('[data-linked-narrative=ja462] summary');await sleep(100);assert.equal(appendixNetwork.length,appendixStart);
+   await click('[data-linked-narrative-open]');await wait("document.querySelector('[data-linked-narrative-state=ready]')&&document.querySelectorAll('[data-linked-paragraph]').length===23");
+   assert.equal(appendixNetwork.length,appendixStart+1);
+   const checkLinked=async()=>{
+     const a=await ev(`(()=>{const q=document.querySelector('[data-linked-narrative=ja462]'),p=[...q.querySelectorAll('[data-linked-paragraph]')],s=getComputedStyle(q),rgb=x=>(x.match(/[0-9.]+/g)||[]).slice(0,3).map(Number),lum=a=>a.map(v=>v/255).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4).reduce((l,v,i)=>l+v*[.2126,.7152,.0722][i],0),ratio=(a,b)=>(Math.max(lum(a),lum(b))+.05)/(Math.min(lum(a),lum(b))+.05);return {lang:document.documentElement.lang,rows:p.map(x=>x.textContent),ordinals:p.map(x=>Number(x.dataset.linkedParagraph)),source:q.querySelector('a')?.href,readerOverflow:document.documentElement.scrollWidth>innerWidth+1,overflow:q.scrollWidth>q.clientWidth+1,contrast:ratio(rgb(s.color),rgb(s.backgroundColor))}})()`);
+     assert.deepEqual(a.ordinals,Array.from({length:23},(_,i)=>i+1));assert.deepEqual(a.rows,appendixData.paragraphs.map(p=>p[a.lang]));assert.equal(a.source,appendixData.source.url);assert.equal(a.readerOverflow,false);assert.equal(a.overflow,false);assert.ok(a.contrast>=4.5,'Linked source needs AA contrast');return a.contrast;
+   };
+   const linkedContrast=[await checkLinked()];await click('[data-reader-theme=true]');await sleep(100);linkedContrast.push(await checkLinked());
+   await click('[data-reader-lang=true]');await wait("document.querySelector('[data-linked-narrative=ja462]').open&&document.querySelectorAll('[data-linked-paragraph]').length===23");
+   assert.equal(appendixNetwork.length,appendixStart+1);assert.equal(network.length,start+8);
+   assert.ok(await ev("document.querySelector('[data-linked-paragraph]').lang===document.documentElement.lang"));
+   linkedContrast.push(await checkLinked());await click('[data-reader-theme=true]');await sleep(100);linkedContrast.push(await checkLinked());
+   await close();await choose('ja8',true);await wait("document.querySelector('[data-linked-narrative=ja462]')&&!document.querySelector('[data-linked-narrative=ja462]').open");
+   assert.equal(network.length,start+8);assert.equal(appendixNetwork.length,appendixStart+1);
    const beforeDirect=network.length,directTime=await ev('performance.timeOrigin');await c('Page.navigate',{url:new URL('?story=ja7&lang=en&full=1&desk=scholar#reader',base).href});
    await wait(`performance.timeOrigin!==${directTime}&&new URL(location.href).searchParams.get('full')==='1'&&document.querySelector('[data-family-book-gate=excerpt]')&&document.querySelector('#reader .summary-book')&&!document.querySelector('#puskola-book')`);
    await sleep(150);assert.equal(network.length,beforeDirect,'query flags must not bypass consent');
-   results.push({width,homeRequests:0,selectedCanonicalRequests:network.slice(start),summaryRequests:0,languageReloads:0,legacyAliasByteExact:true,familyDefaultNoPayload:true,explicitOptInOnly:true,returnAndReopenSafe:true,directLinkSafe:true});
+   results.push({width,homeRequests:0,selectedCanonicalRequests:network.slice(start),summaryRequests:0,languageReloads:0,legacyAliasByteExact:true,familyDefaultNoPayload:true,explicitOptInOnly:true,returnAndReopenSafe:true,directLinkSafe:true,linkedAppendixExplicitOnly:true,linkedAppendixRequests:appendixNetwork.slice(appendixStart),linkedExactText:true,linkedMinimumContrast:Math.min(...linkedContrast)});
    await close();
  }
  // Force a single temporary transport error and prove that stale or partial

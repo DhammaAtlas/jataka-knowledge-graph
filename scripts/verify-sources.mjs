@@ -1,4 +1,5 @@
 import {auditReferenceBook} from './puskola-audit.mjs';
+import {verifyJa462FreshSource} from './ja462-linked-audit.mjs';
 import {validateThreads} from '../web/samsara-thread.mjs';
 import {sha256,commentaryContent,archivedCommentaryContent,archivedJa14Content,catalogueContent,attest,verifyCanonicalStanza,fixtureName,verifyAppearanceEvidence,verifyEditionAlignment,extractEnglishPdfStanza,verifyEnglishPublisherIdentity} from './source-content.mjs';
 import {verifyEpubPin,checkedEpubMember,extractEnglishEpubStanza} from './english-epub.mjs';
@@ -169,6 +170,8 @@ const output=await mapBounded(corpus.stories,6,async story=>{
 });
 const sum=k=>output.reduce((a,b)=>a+b[k],0);
 const report={schema_version:1,audit:'passed',verified_stories:output.length,exact_pali_segments:sum('pali_segments'),source_receipts:sum('source_receipts'),commentary_appearances:sum('commentary_appearances'),paragraph_pinned_appearances:sum('paragraph_pinned_appearances'),cross_story_historical_identifications:0,reviewed_edition_alignments:output.filter(r=>r.edition_alignment?.status==='checked').length,scope:'Exact pinned Pāli stanzas, bounded English commentary edition fingerprints, and exact Sinhala catalogue records. Paragraph pins identify the evidence for specific commentary appearances; legacy story-level locators are counted separately. Neither editorial summaries nor appearances are historical identifications.',stories:output};
+// JA462 is a linked external witness, not a new indexed story or a JA8 verse source.
+await verifyJa462FreshSource(snapshotsDir?{load:()=>readFile(snapshotsDir+'/sc2016-ja462.html'),attempts:1}:undefined);
 report.full_book_audit=await auditReferenceBook(corpus,awaitBookAudit);
 await writeFile(new URL('../graph/verification_report.json',import.meta.url),JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify(report,null,2));

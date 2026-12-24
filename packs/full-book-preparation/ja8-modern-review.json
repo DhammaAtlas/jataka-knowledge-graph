@@ -1,0 +1,37 @@
+{
+  "status": "modern_translation_draft_ai_reviewed_not_certified",
+  "source_sha256": "bbe6a9cedd188f0d5dd5a3201c2eb5cbb27051d63a56d78a489be64b1cea72dd",
+  "source_preparation_sha256": "10c38e830f7b029dfbbc911d68584b46bb47efd24226f067411cd92906d89bc2",
+  "draft_file_sha256": "919e89508802372a76e547f2978c654e8ece322d522f008779dd3884250062cd",
+  "historic_certified_rows": 0,
+  "reviewed_final_paragraphs": 5,
+  "material_fidelity_errors_found_in_final_review": 0,
+  "review_method": "Independent complete bilingual AI review of the exact five-paragraph abridged JA8 Chalmers 1895 entry, preserving the explicit cross-reference to the Eleventh Book Samvara-jataka for the introductory and past story, the different stanza, one hundred brothers, white kingship canopy, teacher attribution, seven or eight days, both deaths according to deeds and the monk’s Arahatship. Checked exact ordinal and source hashes. No missing full narrative or character identification invented; no historical Sinhala or doctrinal certification.",
+  "paragraphs": [
+    {
+      "n": 1,
+      "source_paragraph_sha256": "45a0f1d654cb6863874f3020405fa93763896f594d3adf370f052fd6190e3b47",
+      "modern_sinhala_sha256": "6d3f59e8082a5ae40b5236e7face5dac324b56ffff478c2749fab2336cb00d66"
+    },
+    {
+      "n": 2,
+      "source_paragraph_sha256": "7e5c96a9fc1181e123d442dc35255cc0c6cab52e882646c89653e94433a7c582",
+      "modern_sinhala_sha256": "fba5bff7dc6aae5e591216f52d3885e3994d235ee5b0775222a3daf4e9645939"
+    },
+    {
+      "n": 3,
+      "source_paragraph_sha256": "e061d4afef22e9255c6251e5b8c6e936274dab71fec3c12ef94f74921711cb7f",
+      "modern_sinhala_sha256": "3956ed47db58b9ef93c8e70afb099847d71326c8786a2232f29a8244beaa25bf"
+    },
+    {
+      "n": 4,
+      "source_paragraph_sha256": "b934a818d953d9dcbc5ef51ec0a31f49863b6113de462c2f332dacba8e29026b",
+      "modern_sinhala_sha256": "131bb28ec84ae8e1257505910dfc60a5a792f3188cfc74e315ade5e4532a3b91"
+    },
+    {
+      "n": 5,
+      "source_paragraph_sha256": "15e4aa5681d78c1b053fc5205a8e15d9f18baf4da2918735836a84c1a5bdcd00",
+      "modern_sinhala_sha256": "9df2ab7b41b925981e18a90978046c0ffa79e96b7827a3bd3aed078889c3bd96"
+    }
+  ]
+}

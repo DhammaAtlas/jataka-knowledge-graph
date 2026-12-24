@@ -9,6 +9,7 @@ export function validateModernBook(book,story,entry){
  const policy=entry?.policy,en=story?.sources?.find(r=>r.kind==='commentary'),archive=book?.source_en?.archive;
  const expected=seq(policy?.englishParagraphs??0);
  if(!policy||entry.adapter!=='modern-draft'||!en||book?.id!==story.id||book.schema_version!==1||book.quality!==entry.quality||
+   (policy.entryScope!==undefined&&book.entry_scope!==policy.entryScope)|| (policy.entryScope===undefined&&book.entry_scope!==undefined)||
    book.source_en.sha256!==en.sha256||book.source_en.url!==en.url||archive?.title!==en.archive_title||
    !/public.domain/i.test(book.source_en.rights??'')||
    !same(archive.pages,en.archive_pali_markers)||!same(archive.englishPages,en.archive_english_markers)||
@@ -48,7 +49,7 @@ export function renderModernBook(book,story,{lang,get,set,onScene},entry=bookEnt
  let night=get(nightKey,'day')==='night',active=Number(get(key,'-1')),bookView;root.dataset.paper=night?'night':'day';
  const mast=e('div',null,{class:'puskola-mast'}),nav=e('div',null,{class:'puskola-controls'}),footer=e('div',null,{class:'puskola-footer'}),toc=e('select',null,{'aria-label':t('පටුන','Contents')}),find=e('input',null,{type:'search',placeholder:t('මේ පොත තුළ සොයන්න','Search within this book'),'aria-label':t('මේ පොත තුළ සොයන්න','Search within this book')}),results=e('div',null,{class:'puskola-results','aria-live':'polite'});
  const coverNote=t(book.modern_sinhala.label.si,policy.englishDisclosure??book.modern_sinhala.label.en);
- mast.append(e('h3',t('පුස්කොළ පොත · සම්පූර්ණ කතාව','Puskola Potha · Complete narrative')),e('p',story.title[lang],{class:'puskola-title'}),e('p',coverNote,{class:'puskola-status',role:'note','data-edition-disclosure':''}));
+ mast.append(e('h3',policy.entryScope==='abridged_cross_reference'?t('පුස්කොළ පොත · සංක්ෂිප්ත සටහන','Puskola Potha · Complete abridged entry'):t('පුස්කොළ පොත · සම්පූර්ණ කතාව','Puskola Potha · Complete narrative')),e('p',story.title[lang],{class:'puskola-title'}),e('p',coverNote,{class:'puskola-status',role:'note','data-edition-disclosure':''}));
  book.scenes.forEach((s,i)=>toc.append(e('option',(i+1)+' · '+s.title[lang],{value:String(i)})));
  const chapters=book.scenes.map(s=>{
    const blocks=s.english_paragraphs.map(n=>({text:texts[n-1],label:n===policy.verseParagraph?t('නව සිංහල අර්ථය · ගාථාව','Chalmers English verse'):s.title[lang],kind:'puskola-paragraph',lang}));

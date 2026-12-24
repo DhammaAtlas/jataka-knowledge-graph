@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "id": "ja8",
+  "quality": "complete_abridged_entry_modern_draft",
+  "entry_scope": "abridged_cross_reference",
+  "source_en": {
+    "title": "Robert Chalmers (trans.), E.B. Cowell (ed.), The Jātaka, vol. I (Cambridge, 1895)",
+    "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja8.html",
+    "sha256": "bbe6a9cedd188f0d5dd5a3201c2eb5cbb27051d63a56d78a489be64b1cea72dd",
+    "archive": {
+      "title": "8. Gamani Jātaka",
+      "pages": [
+        137
+      ],
+      "englishPages": [
+        30
+      ],
+      "paragraphs": [
+        "“Their heart’s desire.”—This story was told by the Master while at Jetavana about a Brother who gave up persevering. In this Jataka both the Introductory Story and the Story of the Past will be given in the Eleventh Book in connexion with the Samvara-jataka; the incidents are the same both for that Jataka and for this, but the stanzas are different.",
+        "Abiding stedfast in the counsels of the Bodhisatta, Prince Gamani, finding himself—though the youngest of a hundred brothers—surrounded by those hundred brothers as a retinue and seated beneath the white canopy of kingship, contemplated his glory and thought—“All this glory I owe to my teacher.” And, in his joy, he burst into this heartfelt utterance—",
+        "Their heart’s desire they reap, who hurry not; Know, Gamani, ripe excellence is thine.",
+        "Seven or eight days after he had become king, all his brothers departed to their own homes. King Gamani, after ruling his kingdom in righteousness, passed away to fare according to his deserts. The Bodhisatta also passed away to fare according to his deserts.",
+        "His lesson ended, the Master preached the Truths, at the close whereof the faint-hearted Brother won Arahatship. Having told the two stories, the Master shewed the connexion linking them both together and identified the Birth."
+      ]
+    },
+    "rights": "1895 public-domain translation; complete abridged entry, cross-references JA462; not the full underlying retelling."
+  },
+  "modern_sinhala": {
+    "status": "complete_modern_translation_draft_ai_reviewed_not_certified",
+    "source_sha256": "bbe6a9cedd188f0d5dd5a3201c2eb5cbb27051d63a56d78a489be64b1cea72dd",
+    "label": {
+      "si": "1895 ඉංග්‍රීසි සංක්ෂිප්ත සටහනේ සියලු ඡේද පහේ නව සිංහල පරිවර්තන කෙටුම්පතකි. මෙය සම්පූර්ණ විස්තරය හෝ 1928 සිංහල මුල් පොතේ වචනයෙන් වචනයට පිටපතක් නොවේ.",
+      "en": "New Sinhala draft of all five paragraphs in the 1895 abridged entry, not a transcription of the historical Sinhala print or a full underlying narrative."
+    },
+    "paragraphs": [
+      {
+        "n": 1,
+        "si": "“ඔවුන්ගේ සිත්හි පැතුම.” ජේතවනයෙහි වැඩ සිටියදී ශාස්තෘන් වහන්සේ නොපසුබට උත්සාහය අත්හැර දැමූ භික්ෂුවක පිළිබඳ මේ කතාව වදාළ සේක. මේ ජාතකයේ වර්තමාන නිදාන කතාව හා අතීත කතාව යන දෙකම එකොළොස්වැනි පොතෙහි සංවර ජාතකය සම්බන්ධයෙන් දක්වනු ලැබේ. එම ජාතකයේත් මේ ජාතකයේත් සිදුවීම් එක සමාන වුවද ගාථා වෙනස්ය.",
+        "source_paragraph_sha256": "45a0f1d654cb6863874f3020405fa93763896f594d3adf370f052fd6190e3b47"
+      },
+      {
+        "n": 2,
+        "si": "බෝධිසත්ත්වයන්ගේ අවවාදයන්හි ස්ථිරව පිහිටා සිටි ගාමණී කුමරු, සොහොයුරන් සියදෙනෙකු අතරින් බාලයා වුවද, එම සොහොයුරන් සියදෙනාම පිරිවර කොටගෙන රාජ්‍යත්වයේ සුදු ඡත්‍රය යට හිඳ සිටින බව දැක තම ශ්‍රී සම්පත්තිය ගැන මෙනෙහි කළේය. “මේ සියලු ශ්‍රී සම්පත් මට ලැබුණේ මාගේ ගුරුවරයා නිසාය” යි ඔහු සිතුවේය. ප්‍රීතියෙන් ඔහුගේ සිතෙහි උපන් මේ උදානය පැවසුවේය:",
+        "source_paragraph_sha256": "7e5c96a9fc1181e123d442dc35255cc0c6cab52e882646c89653e94433a7c582"
+      },
+      {
+        "n": 3,
+        "si": "ඉක්මන් නොවන්නෝ තම සිතේ පැතුම ඉටු කරගනිති. ගාමණීය, මුහුකුරා ගිය විශිෂ්ටත්වය ඔබට හිමි බව දැනගන්න.",
+        "source_paragraph_sha256": "e061d4afef22e9255c6251e5b8c6e936274dab71fec3c12ef94f74921711cb7f"
+      },
+      {
+        "n": 4,
+        "si": "ඔහු රජු වූ පසු දින හතක් හෝ අටක් ගත වූ විට ඔහුගේ සියලු සොහොයුරෝ තම තමන්ගේ නිවෙස්වලට පිටත්ව ගියහ. ගාමණී රජු තම රාජ්‍යය ධාර්මිකව පාලනය කිරීමෙන් පසු මිය ගොස් තමන් කළ ක්‍රියාවලට අනුරූප වූ ගතියකට පැමිණියේය. බෝධිසත්ත්වයෝද මිය ගොස් තමන් කළ ක්‍රියාවලට අනුරූප වූ ගතියකට පැමිණියහ.",
+        "source_paragraph_sha256": "b934a818d953d9dcbc5ef51ec0a31f49863b6113de462c2f332dacba8e29026b"
+      },
+      {
+        "n": 5,
+        "si": "දේශනාව අවසන් කළ ශාස්තෘන් වහන්සේ සත්‍යයන් දේශනා කළ සේක. එම දේශනාව අවසානයේ අධෛර්යයට පත් වූ භික්ෂුව අරහත් බවට පත් විය. කතා දෙක වදාළ ශාස්තෘන් වහන්සේ ඒ දෙක අතර සම්බන්ධය පෙන්වා ජාතක සමෝධානය කළ සේක.",
+        "source_paragraph_sha256": "15e4aa5681d78c1b053fc5205a8e15d9f18baf4da2918735836a84c1a5bdcd00"
+      }
+    ],
+    "notes": [
+      "The Chalmers entry is complete as printed, but explicitly refers the introductory and past story to JA462 Samvara in Book 11, same incidents but distinct stanzas.",
+      "JA462 is a separate linked source, not a reconstruction of missing JA8 wording.",
+      "Paragraph 3 is Chalmers’s JA8 verse rendering; exact JA8 canonical Pāli remains separate.",
+      "Historical Sinhala PDF 96:0–96:26 remains link-only; 27 reviewed rows, 13 uncertain, zero certified. Independent AI review is not human certification."
+    ]
+  },
+  "source_si": {
+    "title": "බුද්ධවංශ සහිත පන්සිය පණස් ජාතක පොත - 1928",
+    "url": "https://tipitaka.lk/library/1878",
+    "year": 1928,
+    "pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+    "ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+    "scope": {
+      "start": [
+        96,
+        0
+      ],
+      "end": [
+        96,
+        26
+      ],
+      "next_heading": [
+        96,
+        28
+      ]
+    },
+    "review": {
+      "rows": 27,
+      "provisional": 11,
+      "uncertain": 13,
+      "nontext": 1,
+      "boundaries": 2,
+      "certified": 0
+    },
+    "status": "link_only_ocr_needs_manual_review"
+  },
+  "verse": {
+    "text": "“Api ataramānānaṁ,\nphalāsāva samijjhati;\nVipakkabrahmacariyosmi,\nevaṁ jānāhi gāmaṇī”ti.",
+    "ref": "ja8:1.1",
+    "segments": [
+      {
+        "ref": "ja8:1.1",
+        "text": "“Api ataramānānaṁ, "
+      },
+      {
+        "ref": "ja8:1.2",
+        "text": "phalāsāva samijjhati; "
+      },
+      {
+        "ref": "ja8:1.3",
+        "text": "Vipakkabrahmacariyosmi, "
+      },
+      {
+        "ref": "ja8:1.4",
+        "text": "evaṁ jānāhi gāmaṇī”ti. "
+      }
+    ],
+    "scope": "selected_complete_stanza"
+  },
+  "scenes": [
+    {
+      "id": "reference",
+      "title": {
+        "si": "සම්බන්ධ අටුවා කතාවට යොමුව",
+        "en": "Reference to the linked story"
+      },
+      "english_paragraphs": [
+        1
+      ],
+      "artwork": []
+    },
+    {
+      "id": "gratitude",
+      "title": {
+        "si": "ගාමණී කුමරුගේ කෘතඥතාව හා ගාථාව",
+        "en": "Gamani’s gratitude and verse"
+      },
+      "english_paragraphs": [
+        2,
+        3
+      ],
+      "artwork": [
+        "mural"
+      ]
+    },
+    {
+      "id": "conclusion",
+      "title": {
+        "si": "කෙටි සටහනේ නිමාව",
+        "en": "Conclusion of the abridged entry"
+      },
+      "english_paragraphs": [
+        4,
+        5
+      ],
+      "artwork": []
+    }
+  ],
+  "cover_image": "illustrations/ja8/ja8-grateful-king-mural.webp",
+  "artwork": {
+    "mural": {
+      "kind": "ai_editorial_illustration",
+      "path": "illustrations/ja8/ja8-grateful-king-mural.webp",
+      "asset": {
+        "sha256": "bbc8a112ffc4cff52b6972c8449ff965442353881be06dfad93d512da5955dd6",
+        "bytes": 166804,
+        "width": 960,
+        "height": 640
+      },
+      "alt": {
+        "si": "සුදු සේසතක් යට සිංහාසනයේ හිඳින ගාමණී රජු තම ගුරුවරයාගේ උපකාරය කෘතඥව සිහි කරයි. සහෝදරයෝ ඔහු වටා සිටිති.",
+        "en": "King Gāmani seated beneath the white royal canopy, gratefully remembering his teacher, with brothers around him."
+      },
+      "label": {
+        "en": "AI illustration · not historical evidence",
+        "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+      },
+      "credit": {
+        "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+        "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+      },
+      "grounding": {
+        "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja8.html",
+        "source_sha256": "bbe6a9cedd188f0d5dd5a3201c2eb5cbb27051d63a56d78a489be64b1cea72dd",
+        "fingerprint": "sc2016-story-content-v1",
+        "paragraphs": [
+          {
+            "ordinal": 2,
+            "sha256": "7e5c96a9fc1181e123d442dc35255cc0c6cab52e882646c89653e94433a7c582"
+          }
+        ],
+        "crosscheck": {
+          "kind": "existing_character_evidence",
+          "character_ids": [
+            "prince-gamani",
+            "bodhisatta-teacher"
+          ],
+          "paragraph": 2
+        }
+      }
+    }
+  },
+  "relations": []
+}

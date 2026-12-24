@@ -342,6 +342,72 @@ export const bookManifest={
       "en": "The 1895 commentary and traditional identifications are presented as narrative, not historical fact or contemporary advice. The historical Sinhala print remains link-only."
     }
   }
+},
+ ja8:{
+  "path": "data/books/ja8.json",
+  "legacyPath": "books/ja8.json",
+  "bytes": 11631,
+  "sha256": "07a6cbd35505055e89be469977b5d120937d246c4c873dbac9fbe09decf80d71",
+  "quality": "complete_abridged_entry_modern_draft",
+  "adapter": "modern-draft",
+  "layers": {
+    "english": "complete_abridged_public_domain",
+    "pali": "canonical_pinned",
+    "sinhala": "modern_draft_historic_link_only"
+  },
+  "policy": {
+    "historic": {
+      "url": "https://tipitaka.lk/library/1878",
+      "pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+      "ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+      "scope": {
+        "start": [
+          96,
+          0
+        ],
+        "end": [
+          96,
+          26
+        ],
+        "next_heading": [
+          96,
+          28
+        ]
+      },
+      "review": {
+        "rows": 27,
+        "provisional": 11,
+        "uncertain": 13,
+        "nontext": 1,
+        "boundaries": 2,
+        "certified": 0
+      },
+      "status": "link_only_ocr_needs_manual_review"
+    },
+    "englishParagraphs": 5,
+    "artwork": {
+      "mural": "illustrations/ja8/ja8-grateful-king-mural.webp"
+    },
+    "cover": "mural",
+    "verseParagraph": 3,
+    "teachingScene": "gratitude",
+    "sceneArt": "mural",
+    "sourceCaption": "Chalmers 1895",
+    "sourceLink": {
+      "si": "1895 ඉංග්‍රීසි මුල් පිටපත ↗",
+      "en": "1895 English edition ↗"
+    },
+    "readerLabel": {
+      "si": "ගාමණී ජාතකයේ 1895 සංක්ෂිප්ත සටහන",
+      "en": "Gamani Jātaka — complete abridged entry"
+    },
+    "englishDisclosure": "All five paragraphs of the 1895 abridged English entry. For the full linked narrative read the separate JA462 source. The stanzas differ; the 1928 Sinhala remains under review.",
+    "editionNote": {
+      "si": "මෙම සංක්ෂිප්ත සටහනේ සඳහන් සමවර ජාතකය වෙනම මූලාශ්‍රයකි. සිදුවීම් සමාන බව 1895 සංස්කරණය කියන නමුත් ගාථා වෙනස්ය. JA462 පාඨය ගාමණී ජාතකයේ පාඨය ලෙස නොදක්වයි.",
+      "en": "The abridged entry explicitly refers to the distinct Samvara Jātaka (JA462): same incidents, different stanzas. The linked source is never merged into JA8."
+    },
+    "entryScope": "abridged_cross_reference"
+  }
 }
 };
 const SHA=/^[a-f0-9]{64}$/;
@@ -350,10 +416,12 @@ const layersFor={ 'historic-ocr':{quality:'full_coverage_ocr_needs_review',sinha
 export function validateBookManifest(manifest){
  if(!manifest||typeof manifest!=='object'||Array.isArray(manifest))throw Error('Invalid full-reader registry');
  for(const [id,entry] of Object.entries(manifest)){
+   const abridged=entry?.policy?.entryScope==='abridged_cross_reference';
+   if(entry?.policy?.entryScope!==undefined&&!abridged)throw Error('Unknown source edition scope: '+id);
    const expected=Object.hasOwn(layersFor,entry?.adapter)?layersFor[entry.adapter]:null;
    if(!/^ja[1-9]\d*$/.test(id)||!expected||entry.path!=='data/books/'+id+'.json'||entry.legacyPath!=='books/'+id+'.json'||
       !SHA.test(entry.sha256??'')||!Number.isSafeInteger(entry.bytes)||entry.bytes<1||entry.bytes>5*1024*1024||
-      entry.quality!==expected.quality||entry.layers?.english!=='complete_public_domain'||entry.layers?.pali!=='canonical_pinned'||
+      entry.quality!==(abridged?'complete_abridged_entry_modern_draft':expected.quality)||entry.layers?.english!==(abridged?'complete_abridged_public_domain':'complete_public_domain')|| (abridged&&(id!=='ja8'||entry.adapter!=='modern-draft'))||entry.layers?.pali!=='canonical_pinned'||
       entry.layers?.sinhala!==expected.sinhala||!Number.isSafeInteger(entry.policy?.englishParagraphs)||entry.policy.englishParagraphs<1||
       !entry.policy.historic||!SHA.test(entry.policy.historic.pdf_sha256??'')||!SHA.test(entry.policy.historic.ocr_sha256??''))
       throw Error('Invalid full-reader registry entry: '+id);

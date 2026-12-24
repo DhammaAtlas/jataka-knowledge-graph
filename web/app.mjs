@@ -7,6 +7,7 @@ import {catalogueSlots,adjacentBooks,searchCatalogueSlots,coverIdentity} from '.
 import {bookIndex,renderBook} from './puskola-book.mjs';
 import {bookEntry} from './book-manifest.mjs';
 import {createBookLoader} from './book-loader.mjs';
+import {renderLinkedNarrative,createLinkedNarrativeLoader} from './linked-narrative.mjs';
 import {bindVerification,filterLibrary,constellation} from './museum-model.mjs';
 import {orbitStep,projectAtlas,themesInOtherStories,commentaryLocator,characterSourceLinks} from './atlas-perspective.mjs';
 import {findStories,hasFamilyReader,readLocator,shapeGraph,validateCorpus} from './model.mjs';
@@ -37,6 +38,7 @@ if(!Number.isFinite(font)||font<.9||font>1.6)font=1.05;
 let corpus, report, verified, selected=null, character=null, theme='', fullReading=null,fullBookReading=null,illustrationIndex=null;
 let threads=[],threadId='',threadIndex=0,threadPlayback=null;
 const books=createBookLoader();
+const linkedNarrative=createLinkedNarrativeLoader();let linkedOpen=false;
 const familyWords={
  si:{note:'කියවීමට පෙර',partial:'පවුලේ අය සමඟ කියවීමට කෙටි කොටස',help:'මෙය කතාවේ කොටසක් පමණි. සම්පූර්ණ සාරාංශය නොවේ.',show:'සම්පූර්ණ සාරාංශය පෙන්වන්න',hide:'කෙටි කොටසට ආපසු යන්න',full:'සම්පූර්ණ සංස්කාරක සාරාංශය'},
  en:{note:'Before reading',partial:'Short excerpt for families',help:'This is only part of the story, not the complete summary.',show:'Show the full summary',hide:'Return to the short excerpt',full:'Full editorial summary'},
@@ -80,7 +82,7 @@ function decorate(){
  $('#mode').setAttribute('aria-label',t(dark?'light':'dark'));
 }
 function applyUrl(){
- fullReading=null;fullBookReading=null;
+ fullReading=null;fullBookReading=null;linkedOpen=false;
  const url=new URL(location.href);viewMode=readView();
  if(readLocator(url.searchParams.get('story'),corpus.stories)){
   selected=url.searchParams.get('story');character=null;
@@ -88,7 +90,7 @@ function applyUrl(){
  if(viewMode==='universe'&&!threadId&&threads.length){threadId=threads[0].id;threadIndex=0;sky.stories=true;}
 }
 function select(id,focus=true){
- fullReading=null;fullBookReading=null;
+ fullReading=null;fullBookReading=null;linkedOpen=false;
  if(readLocator(id,corpus.stories)===null)return;
  selected=id;character=null;viewMode='book';
  const url=new URL(location.href);url.searchParams.set('story',id);url.searchParams.delete('view');for(const key of ['desk','deskScene','deskPage','proof'])url.searchParams.delete(key);url.hash='reader';history.pushState({},'',url);
@@ -197,7 +199,7 @@ function focusReader(){
  requestAnimationFrame(()=>{if(!panel.hidden&&viewMode==='book')panel.scrollIntoView({block:'start',behavior:'instant'});});
 }
 function closeReader(){
- selected=null;character=null;fullReading=null;fullBookReading=null;viewMode='book';
+ selected=null;character=null;fullReading=null;fullBookReading=null;linkedOpen=false;viewMode='book';
  const url=new URL(location.href);url.searchParams.delete('story');url.searchParams.delete('view');for(const key of ['desk','deskScene','deskPage','proof'])url.searchParams.delete(key);url.hash='library';history.pushState({},'',url);draw();
  $('#library').scrollIntoView({block:'start',behavior:'instant'});$('#query').focus({preventScroll:true});
 }
@@ -281,6 +283,7 @@ function reader(){
   const counter=E('span',null,{'aria-live':'polite'}),prevPage=click(si?'← පෙර පිටුව':'← Previous page',()=>pages.turn(-1)),nextPage=click(si?'ඊළඟ පිටුව →':'Next page →',()=>pages.turn(1)),controls=E('div',null,{class:'puskola-footer'});
   controls.append(prevPage,counter,nextPage);summary.append(caption,pages.host,controls);const note=artworkNotes(story);if(note)summary.append(note);summary.dispose=pages.dispose;summary.relayout=pages.relayout;panel.insertBefore(summary,lanes);requestAnimationFrame(pages.mount);
  }
+ if(story.id==='ja8'){const appendix=renderLinkedNarrative({document,lang,loader:linkedNarrative,opened:linkedOpen,onOpenChange:open=>{if(selected==='ja8')linkedOpen=open;}});panel.insertBefore(appendix,lanes);}
 }
 function atlas(){
  const choice=readLocator(selected,corpus.stories)??corpus.stories[0],m=shapeGraph(choice),list=$('#graph-list');
@@ -426,7 +429,7 @@ function feature(){
  for(const k of ['verifiedVerse','verifiedComment','crosswalk'])badges.append(E('span',t(k),{class:'stamp'}));
  const preview=s(featured.familyExcerpt??featured.summaries).split(/(?<=\.)\s+/u).slice(0,2).join(' ');
  const identity=coverIdentity(featured,lang),isFull=featured.id in bookIndex;
- const caption=linkFor(featured,isFull?(si?'පූර්ණ පොත අරින්න →':'Open full book →'):(si?'කතා සාරාංශය අරින්න →':'Open story summary →'));caption.className='primary';caption.dataset.heroFullBook='true';
+ const caption=linkFor(featured,bookEntry(featured.id)?.policy?.entryScope==='abridged_cross_reference'?(si?'සංක්ෂිප්ත සටහන අරින්න →':'Open abridged entry →'):isFull?(si?'පූර්ණ පොත අරින්න →':'Open full book →'):(si?'කතා සාරාංශය අරින්න →':'Open story summary →'));caption.className='primary';caption.dataset.heroFullBook='true';
  const stage=E('div',null,{class:'living-book-shell'});
  // Select only exact same-story, source-linked editorial artwork inside the
  // open living book. Uncovered stories retain the honest decorative plate.
@@ -682,4 +685,4 @@ try{
  $('#status').textContent=t('error');$('#status').setAttribute('role','alert');console.error(error.message);
 }
 
-function readerQuality(id,language,context='list'){const si=language==='si';if(bookEntry(id)?.adapter==='modern-draft')return si?'සම්පූර්ණ කතාව · නව සිංහල පරිවර්තනය (කෙටුම්පත)':'Complete English · new Sinhala translation draft';if(!(id in bookIndex))return si?'සාරාංශය පමණි':'Summary only';if(context==='shelf')return si?'මුල් පාඨය · පිරික්සමින්':'Full text · review pending';return si?(context==='hero'?'සම්පූර්ණ පාඨය · පිටපත් පිරික්සමින්':'සම්පූර්ණ පාඨය · පිරික්සමින්'):'Full text · transcription review';}
+function readerQuality(id,language,context='list'){const si=language==='si';if(bookEntry(id)?.policy?.entryScope==='abridged_cross_reference')return si?'සංක්ෂිප්ත සටහන · සම්බන්ධ සම්පූර්ණ කතාව වෙනම':'Abridged entry · linked full narrative';if(bookEntry(id)?.adapter==='modern-draft')return si?'සම්පූර්ණ කතාව · නව සිංහල පරිවර්තනය (කෙටුම්පත)':'Complete English · new Sinhala translation draft';if(!(id in bookIndex))return si?'සාරාංශය පමණි':'Summary only';if(context==='shelf')return si?'මුල් පාඨය · පිරික්සමින්':'Full text · review pending';return si?(context==='hero'?'සම්පූර්ණ පාඨය · පිටපත් පිරික්සමින්':'සම්පූර්ණ පාඨය · පිරික්සමින්'):'Full text · transcription review';}
