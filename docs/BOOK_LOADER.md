@@ -1,15 +1,15 @@
 # Per-story full-reader release contract
 
-**Verified live implementation, Site v62 (24 December 2026).** A full reader is an independently released source edition; a modern summary, canonical verse, source catalogue entry, illustration or source-review ledger alone does not qualify. Existing corpus, artwork, source receipts, and provisional OCR flags are unchanged.
+**Verified live implementation, Site v63 (24 December 2026).** A full reader is an independently released source edition; a modern summary, canonical verse, source catalogue entry, illustration or source-review ledger alone does not qualify. Existing corpus, artwork, source receipts, and provisional OCR flags are unchanged.
 
 | Story | English | Pāli | Sinhala |
 |---|---|---|---|
 | JA28 | Complete 1895 public-domain edition; 8 exact paragraphs | Exact canonical stanza | Historic OCR reading; 75 visually compared source rows; four unresolved readings (137:21, 137:23, 137:37, 138:13) |
 | JA3 | Complete 1895 public-domain edition; 15 exact paragraphs | Exact canonical stanza | Separately labelled modern draft; historical source remains link-only (97 reviewed rows, 70 uncertain, 0 certified) |
-
 | JA1 | Complete 1895 public-domain edition; 37 exact paragraphs | Exact canonical stanza | Separately labelled modern draft; historic link-only (310 rows, 210 uncertain, 0 certified) |
+| JA4 | Complete 1895 public-domain edition; 47 exact paragraphs | Exact canonical stanza | Separately labelled modern draft; historic link-only (314 rows, 209 uncertain, 0 certified) |
 
-The other 27 currently indexed stories remain summary-only. New editions must have verified independent source/rights evidence before registration; no inherited approval or synthetic text can promote a story.
+The other 26 currently indexed stories remain summary-only. New editions must have verified independent source/rights evidence before registration; no inherited approval or synthetic text can promote a story.
 
 ## Architecture
 
@@ -30,7 +30,7 @@ The other 27 currently indexed stories remain summary-only. New editions must ha
 
 The verified local build contains 83 static files / 9,169,433 bytes, compared with the v60 baseline 79 files / 9,059,789 bytes. The +109,644 bytes include 100,058 bytes solely for preserving legacy direct book URLs; tracked payloads are not duplicated. The existing `stories.json` remains byte-identical (303,607 bytes). Feature, PR, main, Pages and native browser tests passed; both public hosts were independently verified. See [run history](RUN_HISTORY.md) for the exact build, test and live receipts.
 
-**JA1 reader release:** same manifest adapter, 37 complete Chalmers paragraphs and separately labelled modern Sinhala draft, optional historic boundary count and existing editorial art. A third on-demand payload has no impact on startup `stories.json`; tests retain a genuinely summary-only JA4 and check all three byte-exact aliases. See [JA1 reader evidence](JA1_READER.md). Verified on both public hosts.
+**JA1 reader release:** same manifest adapter, 37 complete Chalmers paragraphs and separately labelled modern Sinhala draft, optional historic boundary count and existing editorial art. A third on-demand payload has no impact on startup `stories.json`; the v62 tests used then-summary-only JA4 and checked three byte-exact aliases; v63 tests use JA5 and check all four aliases. See [JA1 reader evidence](JA1_READER.md). Verified on both public hosts.
 
 ## Verified JA1 complete-reader release — 2026-12-24T14:25:45.679118+00:00 (Site v62)
 
@@ -40,3 +40,12 @@ The verified local build contains 83 static files / 9,169,433 bytes, compared wi
 - Local 155/155 Node checks (fresh JA12 witness) and 5/5 OCR benchmark tests; exact source verification and build; final feature and PR plus main/native and Pages checks green. Actual native 8/8 JA1 reader cases, exact SI/EN text on 1440/390 day/night, no overflow, min contrast 13.429, no JS errors. Lazy loader cold0/summary0/language0, selected JA1/JA3/JA28 one request each, retry 2, identical canonical aliases. Existing full reader art-source note retained.
 - Static 85 files / 9,329,436 bytes, 172 public route responses accounted (Pages 86 exact; Site 84 exact, 2 recognized host HTML suffix; 1 index alias). Both actual public JA1 language modes verified. Startup stories.json and JA3/JA28 bytes unchanged. Report `e67614c3af7b28ea2940241077f554b3d507add78a469d9eb49d57f59dfaee99`; inventory `2469c68d3471503130467d1ac63b3a31b4bec8c75adc100370adbb8fba04ad7c`.
 - Coverage: 30 indexed / 550, 520 awaiting crosswalk/ingestion, 30/30 illustrated; 3 complete English readers, 2 modern Sinhala drafts, 1 source-complete provisional historic Sinhala reader, 27 summary-only readers, zero fully certified. 84 staged title-match candidates unpromoted. Next existing summary-only story eligible by source review, not bulk candidate promotion.
+
+## Verified JA4 complete-reader release — 2026-12-24T15:58:54.408379+00:00 (Site v63)
+
+[PR #43](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/43) · [Main CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51617951148) · [Pages CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51617951098) · [Sinhala reading](https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja4&lang=si#reader) · [Pages](https://dhammaatlas.github.io/jataka-knowledge-graph/?story=ja4&lang=si#reader). Code `d36ea344122aff7e15aa04b9c4fe77b0da97fb69` / tree `79a50e30445246afb1af4189c5c84d479bf66903`. Site source `ba08cb5f922f457772d71aebac93e7202511b9b7`; deployment `appgdep_6b2d409a607c81918337e6d042be644e`.
+
+- All 47 exact 1895 public-domain English paragraphs, 47 independently AI-reviewed modern Sinhala draft paragraphs, 4 selected exact canonical Pāli lines. Historic source link-only: 314 reviewed rows, 93 provisional, 209 uncertain, 10 non-text, 2 boundaries, zero certified. Existing artwork, story identities, graph edges and historic OCR flags unchanged.
+- 157 local Node checks (fresh JA12 witness), 5 OCR tests, exact source, build, feature, PR, main/native and Pages success. Native 8/8 JA4 EN/SI reader cases (1440/390, day/night), exact text, no overflow, min contrast 13.429; lazy loader cold/summary/language zero unwanted payloads, one per JA1/JA3/JA4/JA28, exact aliases and retry proof.
+- Static 87 files / 9,507,122 bytes; 176 public route responses accounted (Pages 88 exact; Site 86 exact, 2 strict recognized host HTML suffix; 1 index alias). Actual public JA4 Sinhala/English and prior reader checks verified. Startup stories.json, JA1/3/28 and artwork remain byte-identical. Report `0d078a5f8bf01aced22df57927ca8fa947f7e01bef7c7ab220398eaf018ae4ef`; inventory `81f064350d72c2ec4e97fd0b32620b7e61e0efba22448aaebb0f4665664638b2`.
+- Coverage: 30 indexed / 550, 520 awaiting crosswalk/ingestion; 30/30 illustrated; 4 complete English readers, 3 modern Sinhala drafts, 1 source-complete provisional historic reader, 26 summary-only, zero fully certified. 84 title-match candidates staged only.

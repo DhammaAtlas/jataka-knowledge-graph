@@ -1,6 +1,6 @@
-# JA4 — Cūḷaseṭṭhi complete-reader candidate
+# JA4 — Cūḷaseṭṭhi complete-reader release
 
-**Candidate, not a verified live release yet.** Keep the source review, existing character receipts, existing illustration, and OCR flags independent from the modern translation.
+**Verified on main and both live hosts (Site v63).** Keep the source review, existing character receipts, existing illustration, and OCR flags independent from the modern translation.
 
 - Chalmers, 1895 (vol. I, English 15–20; archive Pāli markers 114–123): all 47 archived paragraphs, fingerprint `211bfc08559e8ee3f9fa0e6f010ae58d09ad14a4ca2d9a3433a3be4aeb48c110`. [Complete English witness](https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja4.html).
 - All 47 modern Sinhala draft paragraphs have exact English paragraph hashes and an independent AI fidelity review after amendments. This is neither historical Sinhala transcription nor specialist certification. Final dataset and review are separate from the 1928 witness. The Pāli verse remains the exact four-line [canonical stanza](https://suttacentral.net/ja4/pli/ms).
@@ -8,4 +8,13 @@
 - Existing mural depicts the flower gatherer episode in paragraph 41; artwork is clearly labelled AI editorial illustration, not historical evidence. No graph edge, source receipt or story identity is changed. The traditional commentary describes past lives; it is not independent historical proof.
 - One canonical lazy payload, `web/data/books/ja4.json`, 87,167 bytes, SHA-256 `a6ce57a65c32fceca6bf528b0d37011d98fdbbde61b260ec7500094a36dd256d`; the legacy static alias is byte-identical. Current `stories.json` remains unchanged. New reader policy reuses the shared adapter, including source receipt and artwork disclosure; future modern readers are picked up by the native CI loop automatically.
 
-Release only after main/PR/source/native checks and both exact public deployment verifications. The current live release remains v62 (three complete English readers, two modern Sinhala drafts, 27 summary-only). [Run history](RUN_HISTORY.md) records the actual release logs.
+Main/PR/source/native checks and both exact public deployment verifications passed. Current live v63 has four complete English readers, three modern Sinhala drafts and 26 summary-only. [Run history](RUN_HISTORY.md) records the actual release logs.
+
+## Verified JA4 complete-reader release — 2026-12-24T15:58:54.408379+00:00 (Site v63)
+
+[PR #43](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/43) · [Main CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51617951148) · [Pages CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51617951098) · [Sinhala reading](https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja4&lang=si#reader) · [Pages](https://dhammaatlas.github.io/jataka-knowledge-graph/?story=ja4&lang=si#reader). Code `d36ea344122aff7e15aa04b9c4fe77b0da97fb69` / tree `79a50e30445246afb1af4189c5c84d479bf66903`. Site source `ba08cb5f922f457772d71aebac93e7202511b9b7`; deployment `appgdep_6b2d409a607c81918337e6d042be644e`.
+
+- All 47 exact 1895 public-domain English paragraphs, 47 independently AI-reviewed modern Sinhala draft paragraphs, 4 selected exact canonical Pāli lines. Historic source link-only: 314 reviewed rows, 93 provisional, 209 uncertain, 10 non-text, 2 boundaries, zero certified. Existing artwork, story identities, graph edges and historic OCR flags unchanged.
+- 157 local Node checks (fresh JA12 witness), 5 OCR tests, exact source, build, feature, PR, main/native and Pages success. Native 8/8 JA4 EN/SI reader cases (1440/390, day/night), exact text, no overflow, min contrast 13.429; lazy loader cold/summary/language zero unwanted payloads, one per JA1/JA3/JA4/JA28, exact aliases and retry proof.
+- Static 87 files / 9,507,122 bytes; 176 public route responses accounted (Pages 88 exact; Site 86 exact, 2 strict recognized host HTML suffix; 1 index alias). Actual public JA4 Sinhala/English and prior reader checks verified. Startup stories.json, JA1/3/28 and artwork remain byte-identical. Report `0d078a5f8bf01aced22df57927ca8fa947f7e01bef7c7ab220398eaf018ae4ef`; inventory `81f064350d72c2ec4e97fd0b32620b7e61e0efba22448aaebb0f4665664638b2`.
+- Coverage: 30 indexed / 550, 520 awaiting crosswalk/ingestion; 30/30 illustrated; 4 complete English readers, 3 modern Sinhala drafts, 1 source-complete provisional historic reader, 26 summary-only, zero fully certified. 84 title-match candidates staged only.
