@@ -1,6 +1,6 @@
 # Jātaka Cosmos — data coverage and ongoing release log
 
-**Verified baseline: 24 December 2026, Site v64.** This is the public Jātaka Cosmos project, not Tipiṭaka Cosmos. These counts come from the actual generated [verification report](../graph/verification_report.json), [catalogue](../packs/catalogue/catalogue.json), [quality metrics](QUALITY_METRICS.json) and [source register](SOURCE_REGISTER.md). A count of source records is not a count of fully verified books.
+**Verified baseline: 24 December 2026, Site v65.** This is the public Jātaka Cosmos project, not Tipiṭaka Cosmos. These counts come from the actual generated [verification report](../graph/verification_report.json), [catalogue](../packs/catalogue/catalogue.json), [quality metrics](QUALITY_METRICS.json) and [source register](SOURCE_REGISTER.md). A count of source records is not a count of fully verified books.
 
 ## Corpus dashboard
 
@@ -20,10 +20,10 @@
 | Explicitly reviewed edition alignment | 1 |
 | Fully verified complete books | 0 |
 | Source-complete provisional full reader | 1 (JA28; four unresolved Sinhala readings) |
-| Complete English narrative readers | 5 (JA28 + JA3 + JA1 + JA4 + JA5, verified on both hosts) |
-| Complete new Sinhala translation draft, not historic transcription | 4 (JA1 + JA3 + JA4 + JA5) |
-| Indexed summary-only stories awaiting full reader upgrade | 25 (verified public release) |
-| Indexed stories with independent editorial art (Site v64) | 30/30 (0 gaps among indexed stories) |
+| Complete English narrative readers | 6 (JA28 + JA3 + JA1 + JA4 + JA5 + JA6, verified on both hosts) |
+| Complete new Sinhala translation draft, not historic transcription | 5 (JA1 + JA3 + JA4 + JA5 + JA6) |
+| Indexed summary-only stories awaiting full reader upgrade | 24 (verified public release) |
+| Indexed stories with independent editorial art (Site v65) | 30/30 (0 gaps among indexed stories) |
 | Original JA28 Sinhala lines visually compared | 75/75 |
 | Released source preparation awaiting proofreading | JA1 + JA3: 407 Sinhala OCR rows, 52 English paragraphs, 8 canonical Pāli lines |
 | Released source-audit batch coverage (not reader-ready) | JA4 + JA5 + JA6: 588 further Sinhala OCR rows, 87 English paragraphs, 12 canonical Pāli lines, 15 nonverse keys |
@@ -259,3 +259,12 @@ The [reproducibility report](OCR_PREPARATION_BENCHMARK.md) records 71 visually c
 - 159 local Node checks (fresh JA12 witness), 5 OCR tests, exact source, build, feature, PR, main/native and Pages success. Native 8/8 JA5 EN/SI reader cases (1440/390, day/night), exact text, no overflow, min contrast 13.429; lazy loader cold/summary/language zero unwanted payloads, one per JA1/JA3/JA4/JA5/JA28, exact aliases and retry proof.
 - Static 89 files / 9,577,435 bytes; 180 public route responses accounted (Pages 90 exact; Site 88 exact, 2 strict recognized host HTML suffix; 1 index alias). Actual public JA5 Sinhala/English and prior reader checks verified. Startup stories.json, JA1/3/4/28 and artwork remain byte-identical. Report `8715e7eecf66a41f9685187031d19c4eccb768630336f1750ab335c176b4bbe6`; inventory `b7a7fd8ca874b3a4da1f195d8b17d4edb3485ae29587aa1a6406d4109138634c`.
 - Coverage: 30 indexed / 550, 520 awaiting crosswalk/ingestion; 30/30 illustrated; 5 complete English readers, 4 modern Sinhala drafts, 1 source-complete provisional historic reader, 25 summary-only, zero fully certified. 84 title-match candidates staged only.
+
+## Verified JA6 complete-reader release — 2026-12-24T18:25:03.524322+00:00 (Site v65)
+
+[PR #45](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/45) · [Main CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51641961199) · [Pages CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51641961185) · [Sinhala reading](https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja6&lang=si#reader) · [Pages](https://dhammaatlas.github.io/jataka-knowledge-graph/?story=ja6&lang=si#reader). Code `ba02d2f41561271814ec4e3dc61b52f40122d9ed` / tree `3663d124cbdce5baa5c248caf968ed9930c7e1dc`. Site source `3a9a8f84c50369216252fdf18158cb9e5b32d1b8`; deployment `appgdep_6b2d632817108191a884e8615ec1224f`.
+
+- All 23 exact 1895 public-domain English paragraphs, 23 independently AI-reviewed modern Sinhala draft paragraphs, 4 selected exact canonical Pāli lines. Historic source link-only: 158 reviewed rows, 18 provisional, 136 uncertain, 2 non-text, 2 boundaries, zero certified. Existing artwork, story identities, graph edges and historic OCR flags unchanged.
+- 161 local Node checks (fresh JA12 witness), 5 OCR tests, exact source, build, feature, PR, main/native and Pages success. Native 8/8 JA6 EN/SI reader cases (1440/390, day/night), exact text, no overflow, min contrast 13.429; lazy loader cold/summary/language zero unwanted payloads, one per JA1/JA3/JA4/JA5/JA6/JA28, exact aliases and retry proof.
+- Static 91 files / 9,672,975 bytes; 184 public route responses accounted (Pages 92 exact; Site 90 exact, 2 strict recognized host HTML suffix; 1 index alias). Actual public JA6 Sinhala/English and prior reader checks verified. Startup stories.json, JA1/3/4/5/28 and artwork remain byte-identical. Report `d181ecf595c84d0e7cb2390a5c524ae928573067ec1e08185aaaa3a2daf2acc8`; inventory `9d5a37597dadee51b5d10c55ceb7054caac4859110e7ee7b4b1b91eb927bd6a9`.
+- Coverage: 30 indexed / 550, 520 awaiting crosswalk/ingestion; 30/30 illustrated; 6 complete English readers, 5 modern Sinhala drafts, 1 source-complete provisional historic reader, 24 summary-only, zero fully certified. 84 title-match candidates staged only.
