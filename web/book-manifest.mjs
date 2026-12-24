@@ -276,6 +276,72 @@ export const bookManifest={
       "en": "The 1895 commentary and traditional identifications are presented as narrative, not historical fact or contemporary advice. The historical Sinhala print remains link-only."
     }
   }
+},
+ ja7:{
+  "path": "data/books/ja7.json",
+  "legacyPath": "books/ja7.json",
+  "bytes": 24134,
+  "sha256": "7efd01aa75e128e2181b4a06f65e4838af6a877c22cb48fa08ffb2bc09f08662",
+  "quality": "full_english_modern_sinhala_draft",
+  "adapter": "modern-draft",
+  "layers": {
+    "english": "complete_public_domain",
+    "pali": "canonical_pinned",
+    "sinhala": "modern_draft_historic_link_only"
+  },
+  "policy": {
+    "familyOptIn": true,
+    "historic": {
+      "url": "https://tipitaka.lk/library/1878",
+      "pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+      "ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+      "scope": {
+        "start": [
+          94,
+          5
+        ],
+        "end": [
+          95,
+          40
+        ],
+        "next_heading": [
+          96,
+          0
+        ]
+      },
+      "review": {
+        "rows": 74,
+        "provisional": 19,
+        "uncertain": 51,
+        "nontext": 2,
+        "boundaries": 2,
+        "certified": 0
+      },
+      "status": "link_only_ocr_needs_manual_review"
+    },
+    "englishParagraphs": 14,
+    "artwork": {
+      "mural": "illustrations/ja7/ja7-king-cares-for-child-mural.webp"
+    },
+    "cover": "mural",
+    "verseParagraph": 12,
+    "teachingScene": "appeal",
+    "sceneArt": "mural",
+    "sourceCaption": "Chalmers 1895",
+    "sourceLink": {
+      "si": "1895 ඉංග්‍රීසි මුල් පිටපත ↗",
+      "en": "1895 English edition ↗"
+    },
+    "readerLabel": {
+      "si": "කට්ඨහාරී ජාතක සම්පූර්ණ කතාව",
+      "en": "Complete Wood Gatherer narrative"
+    },
+    "englishDisclosure": "Complete 1895 English edition. Sinhala is a separately labelled new translation draft; the 1928 Sinhala source remains under review.",
+    "editionNote": {
+      "si": "1895 සංස්කරණයේ අටුවා කතාව වෙනම දක්වා ඇත. චරිතවල අදහස් ඓතිහාසික සාක්ෂි හෝ නූතන උපදෙස් ලෙස නොගත යුතුය. 1928 මුල් සිංහල පොතේ සබැඳිය පමණක් දක්වා ඇත.",
+      "en": "The 1895 commentary and traditional identifications are presented as narrative, not historical fact or contemporary advice. The historical Sinhala print remains link-only."
+    }
+  }
 }
 };
 const SHA=/^[a-f0-9]{64}$/;

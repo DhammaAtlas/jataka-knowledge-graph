@@ -34,7 +34,7 @@ const initial=new URL(location.href).searchParams.get('lang');
 let lang=initial==='si'||initial==='en'?initial:(safeGet('language')==='en'?'en':'si');
 let dark=safeGet('color','dark')==='dark', font=Number(safeGet('font','1.05'));
 if(!Number.isFinite(font)||font<.9||font>1.6)font=1.05;
-let corpus, report, verified, selected=null, character=null, theme='', fullReading=null,illustrationIndex=null;
+let corpus, report, verified, selected=null, character=null, theme='', fullReading=null,fullBookReading=null,illustrationIndex=null;
 let threads=[],threadId='',threadIndex=0,threadPlayback=null;
 const books=createBookLoader();
 const familyWords={
@@ -80,7 +80,7 @@ function decorate(){
  $('#mode').setAttribute('aria-label',t(dark?'light':'dark'));
 }
 function applyUrl(){
- fullReading=null;
+ fullReading=null;fullBookReading=null;
  const url=new URL(location.href);viewMode=readView();
  if(readLocator(url.searchParams.get('story'),corpus.stories)){
   selected=url.searchParams.get('story');character=null;
@@ -88,7 +88,7 @@ function applyUrl(){
  if(viewMode==='universe'&&!threadId&&threads.length){threadId=threads[0].id;threadIndex=0;sky.stories=true;}
 }
 function select(id,focus=true){
- fullReading=null;
+ fullReading=null;fullBookReading=null;
  if(readLocator(id,corpus.stories)===null)return;
  selected=id;character=null;viewMode='book';
  const url=new URL(location.href);url.searchParams.set('story',id);url.searchParams.delete('view');for(const key of ['desk','deskScene','deskPage','proof'])url.searchParams.delete(key);url.hash='reader';history.pushState({},'',url);
@@ -197,10 +197,15 @@ function focusReader(){
  requestAnimationFrame(()=>{if(!panel.hidden&&viewMode==='book')panel.scrollIntoView({block:'start',behavior:'instant'});});
 }
 function closeReader(){
- selected=null;character=null;fullReading=null;viewMode='book';
+ selected=null;character=null;fullReading=null;fullBookReading=null;viewMode='book';
  const url=new URL(location.href);url.searchParams.delete('story');url.searchParams.delete('view');for(const key of ['desk','deskScene','deskPage','proof'])url.searchParams.delete(key);url.hash='library';history.pushState({},'',url);draw();
  $('#library').scrollIntoView({block:'start',behavior:'instant'});$('#query').focus({preventScroll:true});
 }
+// A registered full narrative may contain material outside the family excerpt.
+// Consent is in-memory, per selected story, never URL/localStorage or cache based.
+const requiresFullConsent=story=>bookEntry(story.id)?.policy?.familyOptIn===true;
+const canOpenFullBook=story=>Boolean(bookIndex[story.id]&&(!requiresFullConsent(story)||(hasFamilyReader(story)&&fullBookReading===story.id)));
+const visibleBook=story=>canOpenFullBook(story)?books.get(story.id):null;
 function reader(){
  const panel=$('#reader'),story=readLocator(selected,corpus.stories);
  panel.querySelector('.puskola-book,.summary-book')?.dispose?.();panel.hidden=!story;if(!story){panel.replaceChildren();return;}
@@ -248,7 +253,19 @@ function reader(){
  const next=neighbors.next?linkFor(neighbors.next,si?'මීළඟ ජාතකය →':'Next book →'):click(si?'මීළඟ ජාතකය →':'Next book →',()=>{}, {disabled:''});
  prev.dataset.readerPrev='true';next.dataset.readerNext='true';bookNav.append(back,prev,next,click(si?'English':'සිංහල',()=>$('#lang').click(),{'data-reader-lang':'true'}),controls,click(si?'දිවා / රාත්‍රී':'Day / night',()=>$('#mode').click(),{'data-reader-theme':'true'}));
  panel.replaceChildren(bookNav,heading,lanes,adj);
- if(bookIndex[story.id]){
+ if(requiresFullConsent(story)&&hasFamilyReader(story)){
+  const opened=canOpenFullBook(story),gate=E('section',null,{class:'family-reader family-book-gate','data-family-book-gate':opened?'open':'excerpt'});
+  const note=E('p',s(story.contentNote),{id:'family-book-content-note',class:'quiet'});
+  const toggleFull=click(opened?(si?'පවුලේ කෙටි කොටසට ආපසු යන්න':'Return to family excerpt'):(si?'සම්පූර්ණ අටුවා කතාව කියවන්න':'Read the complete commentary'),()=>{
+   fullBookReading=opened?null:story.id;
+   if(opened)fullReading=null;
+   reader();atlas();focusReader();
+   panel.querySelector('[data-full-book-opt-in]')?.focus({preventScroll:true});
+  },{'data-full-book-opt-in':'true','aria-describedby':note.id,'aria-expanded':String(opened)});
+  gate.append(E('h3',si?'කියවීමට පෙර':'Before reading'),note,toggleFull);
+  panel.insertBefore(gate,lanes);
+ }
+ if(canOpenFullBook(story)){
   const mount=E('div',null,{class:'book-mount','data-book-story':story.id,'data-book-load-state':'pending'});panel.insertBefore(mount,lanes);
   // Retain the independently pinned cover-art provenance for full modern readers,
   // even before their paragraph payload arrives or a scene is selected.
@@ -280,7 +297,7 @@ function atlas(){
   const graph=N('svg',{viewBox:'0 0 600 370',role:'group','aria-label':t('graphTitle'),'data-atlas-view':perspective?'perspective':'flat','data-angle':String(turn)});
   if(perspective)graph.append(N('ellipse',{cx:m.origin.x,cy:m.origin.y,rx:167,ry:95,class:'atlas-orbit-ring'}));
   for(const p of display.characters){const edge=N('line',{x1:m.origin.x,y1:m.origin.y,x2:p.x,y2:p.y,class:'graph-line'+(p.id===character?' focused':'')});edge.append(N('title',{},t('appearance')));graph.append(edge);}
-  const book=books.get(choice.id);
+  const book=visibleBook(choice);
   if(book){
    const defs=N('defs'),marker=N('marker',{id:'narrative-arrow',viewBox:'0 0 10 10',refX:9,refY:5,markerWidth:6,markerHeight:6,orient:'auto-start-reverse'});
    marker.append(N('path',{d:'M 0 0 L 10 5 L 0 10 Z',fill:'#c79a51'}));defs.append(marker);graph.append(defs);
@@ -311,7 +328,7 @@ function atlas(){
   for(const b of list.querySelectorAll('[data-character]'))b.setAttribute('aria-pressed',String(b.dataset.character===id));
   description.replaceChildren(E('p',t('appearance'),{class:'eyebrow'}),E('strong',s(c.name)),E('p',s(c.role),{class:'quiet'}),E('p',commentaryLocator(c,lang),{class:'quiet','data-commentary-locator':c.locator}));
   if(c.evidence)description.append(E('p',t('pinnedParagraph')+': '+c.evidence.paragraph,{class:'quiet','data-evidence-paragraph':c.evidence.paragraph}));
-  const book=books.get(choice.id);
+  const book=visibleBook(choice);
   if(book){const links=E('section',null,{class:'narrative-links'});links.append(E('h4',lang==='si'?'අටුවාවේ දිශාත්මක සබැඳි':'Directed commentary links'));
    for(const r of book.relations.filter(r=>r.source===id||r.target===id)){
     const name=key=>s(choice.characters.find(c=>c.id===key).name);

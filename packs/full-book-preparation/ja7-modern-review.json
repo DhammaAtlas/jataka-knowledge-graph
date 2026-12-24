@@ -1,0 +1,82 @@
+{
+  "status": "modern_translation_draft_ai_reviewed_not_certified",
+  "source_sha256": "155d3fd0ce10c7f3ee2095e0cd8b4455ae2c0c6f92ff55347bd1d2df83193b69",
+  "source_preparation_sha256": "1c872de0269e79ea60932ae15745187c0ea1018980e10d7ec3dda133e2cc4e7f",
+  "draft_file_sha256": "eedcc7a24af804742c12852d587b4800d087108df3b357041bb6bd36954de98e",
+  "historic_certified_rows": 0,
+  "reviewed_final_paragraphs": 14,
+  "material_fidelity_errors_found_in_final_review": 0,
+  "review_method": "Independent complete paragraph-by-paragraph bilingual AI fidelity review of exact final modern Sinhala against pinned Chalmers 1895 English witness. Verified exact source order and paragraph hashes; traditional frame and scriptural cross-reference, slavery and status, 500 monks, lineage, signet conditions, paternity denial, child-endangering truth-test narrative, 1000 hands, succession and final identifications. No historical Sinhala certification, factual confirmation of miracle, or endorsement of narrated conduct.",
+  "paragraphs": [
+    {
+      "n": 1,
+      "source_paragraph_sha256": "8e96c2da18778f7e6be966b69b3b3d6a04c42fa0cbb6cd56aeacd58792c3dc5d",
+      "modern_sinhala_sha256": "5dd648a166d2d492a84c514cabf91a1b479166c97800ba4027ff99fc656ab8b7"
+    },
+    {
+      "n": 2,
+      "source_paragraph_sha256": "e219d38ff98512995370e882afa0c6cdb3d84d6778261e6ac057290ce633e917",
+      "modern_sinhala_sha256": "139fe44065f88caa89485f18b6f3841e0ae423788ea31a365b6cbc174bbc5074"
+    },
+    {
+      "n": 3,
+      "source_paragraph_sha256": "897a77cf6f9300bbb7a6e8f8a9d9cc8a10cd6075ae4e169a03615909e3f76551",
+      "modern_sinhala_sha256": "d946f84d655ee60fe284d98da937b80dfc6c05ce24e557c157a55a446c71a9fa"
+    },
+    {
+      "n": 4,
+      "source_paragraph_sha256": "d6193fa8d693e803a5105b0b48d41a29c536a1accc987dda9f1799cf91135689",
+      "modern_sinhala_sha256": "22f162e8affe4033b7a1f575068d59c9cd23e8fb82a47ea8ae74e001885d94a1"
+    },
+    {
+      "n": 5,
+      "source_paragraph_sha256": "78e1c978531b7610930a845b3d23f5911e9cb409132f4d5961d3330e19e0aaa1",
+      "modern_sinhala_sha256": "d8096709720ca9eb5d83c386d1a3c0206cfd977328f7152bd8a6ebf62b26e46c"
+    },
+    {
+      "n": 6,
+      "source_paragraph_sha256": "9c3b43f4b1bc7fb059f72c14447234f9f882cbe9fb0dab0a109fc388e2cd090b",
+      "modern_sinhala_sha256": "b4f28e9a261c7c49301f698c7471dfce0ede219a7d92561f7929a1f8aadf77e2"
+    },
+    {
+      "n": 7,
+      "source_paragraph_sha256": "098cb5854855f617bd0096eec1e7ee284a92f20514835c89c57bae49d739ce24",
+      "modern_sinhala_sha256": "c260a9c39a3da2486cd55bddb1c0d1f2c1b6909d67e05a2cee5c0349fc53d9af"
+    },
+    {
+      "n": 8,
+      "source_paragraph_sha256": "05e0fb466064c0c1a64b287e3f2c3c2682a19cb9c4e25948b6d477dde3843ce2",
+      "modern_sinhala_sha256": "ed237ab28662e2bcea58b04a4df58d614b8b827d7e40eb7190f5f6fb6fdb1911"
+    },
+    {
+      "n": 9,
+      "source_paragraph_sha256": "280044442b159dd71cbc1f6e1f53e20f4360ddb40720eea5161f44c02aef281a",
+      "modern_sinhala_sha256": "f19d424c6f032c8cfc0ae634701cbb5fc8a76f881c536b8252c223406b918928"
+    },
+    {
+      "n": 10,
+      "source_paragraph_sha256": "eb706fdb755fbe8db29e20ae6b4026436de57a4886fd2a876302b9c8bad4ff5c",
+      "modern_sinhala_sha256": "6a2647190d326d2f7c7d8d2535f4cbee5110e418c5a193ac47fb06131bb2f124"
+    },
+    {
+      "n": 11,
+      "source_paragraph_sha256": "4a28e07ed590ffef2e8d1af862b40df76e6e0dba6e6695bd813a3a7777f6f92b",
+      "modern_sinhala_sha256": "07b6cc2329afc61d918c3ace8da7c57af68536e1d70213453de4c39d64f2f132"
+    },
+    {
+      "n": 12,
+      "source_paragraph_sha256": "9e2806b9f1ff03e9247b24967a0f9aa7ee6008b1cf10fd681adee59067d8f55b",
+      "modern_sinhala_sha256": "7e467f1cd349c4dc453bd8e90031f679438e856294ae8a83e3e29c836316a469"
+    },
+    {
+      "n": 13,
+      "source_paragraph_sha256": "b5decf9a4b49625923ef8da4201e1d07cc8fbca9f0df4167b53300a46f62d9ca",
+      "modern_sinhala_sha256": "16cac9f544f6be5f5980dd3f9fadd468aad8c79ec61ba7a98df9234c2f02a651"
+    },
+    {
+      "n": 14,
+      "source_paragraph_sha256": "02f0b8ea23e1b6329b97d222a442fa542e4523c5e13fc0720cc0bdf576f6223e",
+      "modern_sinhala_sha256": "aed6a4138ff31256aa7a25d4a71217e05ad24eae57b59bf987d96409cf83ea86"
+    }
+  ]
+}

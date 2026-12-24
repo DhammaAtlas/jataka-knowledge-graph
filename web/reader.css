@@ -247,3 +247,8 @@ main>#reader:not([hidden]){background:var(--reader-surface);color:var(--reader-i
 
 .hero .living-book-host .physical-mobile-illustration[data-artwork-kind]{height:124px}
 .hero .living-book-host .physical-mobile-illustration[data-artwork-kind] figcaption{font-size:.69rem;line-height:1.35;flex:none}
+
+#reader .family-book-gate{max-width:64rem;margin:.55rem auto .85rem;padding:.75rem 1rem;display:flex;flex-wrap:wrap;align-items:center;gap:.35rem .85rem}
+#reader .family-book-gate h3{margin:0;font-size:1rem}
+#reader .family-book-gate p{flex:1 1 20rem;margin:0;line-height:1.55;min-width:0}
+#reader .family-book-gate button{margin:0;white-space:normal;max-width:100%;min-height:44px;padding:.4rem .75rem;background:var(--reader-button);color:var(--reader-ink);border:1px solid var(--reader-border);border-radius:.3rem}

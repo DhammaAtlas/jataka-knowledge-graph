@@ -83,6 +83,8 @@ for(const width of [1440,390])for(const lang of ['si','en'])for(const mode of ['
 }
 await navigateFresh('?story=ja7&lang=si&desk=scholar&cosmos=2d#reader',"document.querySelector('#reader .summary-book')");
 assert.ok(await ev("!document.querySelector('[data-scholar-launch]')&&!document.querySelector('[data-scholar-desk]')"));
+assert.ok(await ev("document.querySelector('[data-family-book-gate=excerpt]')&&!document.querySelector('#puskola-book')"));
+await ev("document.querySelector('[data-full-book-opt-in]').click()");await wait("document.querySelector('#puskola-book[data-reader-edition=ja7-modern-translation]')");assert.ok(await ev("!document.querySelector('[data-scholar-launch]')&&!document.querySelector('[data-scholar-desk]')"));
 await navigateFresh('?story=ja1&lang=si&desk=scholar&cosmos=2d#reader',"document.querySelector('#puskola-book[data-reader-edition=ja1-modern-translation]')");
 assert.ok(await ev("!document.querySelector('[data-scholar-launch]')&&!document.querySelector('[data-scholar-desk]')"));
 await navigateFresh('?story=ja4&lang=si&desk=scholar&cosmos=2d#reader',"document.querySelector('#puskola-book[data-reader-edition=ja4-modern-translation]')");

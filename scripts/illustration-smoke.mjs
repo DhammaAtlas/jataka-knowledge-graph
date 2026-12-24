@@ -60,6 +60,11 @@ try{
    await notes('#featured .artwork-notes',story,lang,entry);
    await ev("document.querySelector('[data-hero-full-book]').click()");
    if(isModern(id)){
+    if(bookManifest[id].policy.familyOptIn===true){
+     await wait("document.querySelector('[data-family-book-gate=excerpt]')&&document.querySelector('#reader .summary-book')");
+     assert.ok(await ev("!document.querySelector('#puskola-book')"));
+     await ev("document.querySelector('[data-full-book-opt-in]').click()");
+    }
     await wait("location.search.includes('story="+id+"')&&document.querySelector('[data-reader-edition="+id+"-modern-translation] .physical-book-host')?.dataset.engine==='stpageflip'");
     assert.ok(await ev("!document.querySelector('#reader .summary-book')&&document.querySelector('[data-edition-disclosure]').textContent.includes('1928')"));
     const policy=bookManifest[id].policy,book=await (await fetch(new URL(bookManifest[id].path,base))).json();

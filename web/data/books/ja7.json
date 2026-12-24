@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "id": "ja7",
+  "quality": "full_english_modern_sinhala_draft",
+  "source_en": {
+    "title": "Robert Chalmers (trans.), E.B. Cowell (ed.), The Jātaka, vol. I (Cambridge, 1895)",
+    "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja7.html",
+    "sha256": "155d3fd0ce10c7f3ee2095e0cd8b4455ae2c0c6f92ff55347bd1d2df83193b69",
+    "archive": {
+      "title": "7. Katthahari Jātaka",
+      "pages": [
+        134,
+        135,
+        136
+      ],
+      "englishPages": [
+        28,
+        29
+      ],
+      "paragraphs": [
+        "“Your son am I.”—This story was told by the Master while at Jetavana about the story of Vasabha-Khattiya, which will be found in the Twelfth Book in the Bhaddasala-jataka . Tradition tells us that she was the daughter of Mahanama Sakka by a slave-girl named Nagamunda, and that she afterwards became the consort of the king of Kosala. She conceived a son by the king; but the king, coming to know of her servile origin, degraded her from her rank, and also degraded her son Vidudabha. Mother and son never came outside the palace.",
+        "Hearing of this, the Master at early dawn came to the palace attended by five hundred Brethren , and, sitting down on the seat prepared for him, said, “Sire, where is Vasabha-Khattiya?”",
+        "Then the king told him what had happened.",
+        "Sire, whose daughter is Vasabha-Khattiya?” “Mahanama’s daughter, sir.” “When she came away, to whom did she come as wife?” “To me, sir.” “Sire, she is a king’s daughter; to a king she is wed; and to a king she bore her son. Wherefore is that son not in authority over the realm which owns his father’s sway? In bygone days, a monarch who had a son by a casual faggot-gatherer gave that son his sovereignty.”",
+        "The king asked the Blessed One to explain this. The Blessed One made clear what had been concealed from him by re-birth.",
+        "Once on a time in Benares Brahmadatta the king, having gone in great state to his pleasaunce, was roaming about looking for fruits and flowers when he came on a woman who was merrily singing away as she picked up sticks in the grove. Falling in love at first sight, the king became intimate with her, and the Bodhisatta was conceived then and there. Feeling as heavy within as though weighed down with the bolt of Indra, the woman knew that she would become a mother, and told the king so. He gave her the signet-ring from his finger and dismissed her with these-words—“If it be a girl, spend this ring on her nurture; but if it be a boy, bring ring and child to me.”",
+        "When the woman’s time was come, she bore the Bodhisatta. And when he could run about and was playing in the playground, a cry would arise, “No-father has hit me!” Hearing this, the Bodhisatta ran away to his mother and asked who his father was.",
+        "“You are the son of the King of Benares, my boy.” “What proof of this is there, mother?” “My son, the king on leaving me gave me this signet-ring and said, ‘If it be a girl, spend this ring on her nurture; but if it be a boy, bring ring and child to me.’” “Why then don’t you take me to my father, mother?”",
+        "Seeing that the boy’s mind was made up, she took him to the gate of the palace, and bade their coming be announced to the king. Being summoned in, she entered and bowing before his majesty said, “This is your son, sire.”",
+        "The king knew well enough that this was the truth, but shame before all his court made him reply, “He is no son of mine.” “But here is your signet-ring, sire; you will recognise that.” “Nor is this my signet-ring.” Then said the woman, “Sire, I have now no witness to prove my words, except to appeal to truth. Wherefore, if you be the father of my child, I pray that he may stay in mid-air; but if not, may he fall to earth and be killed.” So saying, she seized the Bodhisatta by the foot and threw him up into the air.",
+        "Seated cross-legged in mid-air, the Bodhisatta in sweet tones repeated this stanza to his father, declaring the truth—",
+        "Your son am I, great monarch; rear me, Sire! The king rears others, but much more his child.",
+        "Hearing the Bodhisatta thus teach the truth to him from mid-air, the king stretched out his hands and cried, “Come to me, my boy! None, none but me shall rear and nurture you!” A thousand hands were stretched out to receive the Bodhisatta; but it was into the arms of the king and of no other that he descended, seating himself in the king’s lap. The king made him viceroy, and made his mother queen-consort. At the death of the king his father, he came to the throne by the title of King Katthavahana—the faggot-bearer—, and after ruling his realm righteously, passed away to fare according to his deserts.",
+        "His lesson to the king of Kosala ended, and his two stories told, the Master made the connexion linking them both together, and identified the Birth by saying—“Mahamaya was the mother of those days, King Suddhodana was the father, and I myself King Katthavahana.”"
+      ]
+    },
+    "rights": "1895 public-domain translation; bounded historical witness, not an editorial retelling."
+  },
+  "modern_sinhala": {
+    "status": "complete_modern_translation_draft_ai_reviewed_not_certified",
+    "source_sha256": "155d3fd0ce10c7f3ee2095e0cd8b4455ae2c0c6f92ff55347bd1d2df83193b69",
+    "label": {
+      "si": "1895 ඉංග්‍රීසි සංස්කරණය ඇසුරෙන් කළ නව සිංහල පරිවර්තන කෙටුම්පතකි. මෙය 1928 සිංහල මුල් පොතේ වචනයෙන් වචනයට පිටපතක් නොවේ.",
+      "en": "New Sinhala translation draft from the 1895 English edition, not a transcription of the historical Sinhala print."
+    },
+    "paragraphs": [
+      {
+        "n": 1,
+        "si": "“මම ඔබගේ පුත්‍රයා වෙමි.” ජේතවනයෙහි වැඩ සිටියදී ශාස්තෘන් වහන්සේ වාසභඛත්තියාගේ කතාව අරභයා මේ කතාව වදාළ සේක. එම කතාව දොළොස්වැනි පොතෙහි භද්දසාල ජාතකයේ දක්නට ලැබේ. සම්ප්‍රදායේ කියැවෙන පරිදි ඇය මහානාම ශාක්‍යයාට නාගමුණ්ඩා නම් දාසියකගෙන් උපන් දියණිය වූ අතර පසුව කොසොල් රජුගේ බිසව බවට පත් වූවාය. රජු නිසා ඇයට පුතෙකු පිළිසිඳ ගත්තේය. එහෙත් ඇගේ දාස පරම්පරාව ගැන දැනගත් රජු ඇය තම තනතුරෙන් පහත හෙළූ අතර ඇගේ පුත් විඩූඩභ ද තම තනතුරෙන් පහත හෙළුවේය. මව හා පුතා මාලිගාවෙන් පිටතට කිසි දිනෙක නොපැමිණියහ.",
+        "source_paragraph_sha256": "8e96c2da18778f7e6be966b69b3b3d6a04c42fa0cbb6cd56aeacd58792c3dc5d"
+      },
+      {
+        "n": 2,
+        "si": "මේ කරුණ ඇසූ ශාස්තෘන් වහන්සේ අලුයම භික්ෂූන් පන්සියදෙනෙකු පිරිවරා මාලිගාවට වැඩම කළ සේක. උන් වහන්සේ සඳහා සූදානම් කර තිබූ අසුනෙහි වැඩ හිඳ, “මහරජ, වාසභඛත්තියා කොහේද?” යි විමසූ සේක.",
+        "source_paragraph_sha256": "e219d38ff98512995370e882afa0c6cdb3d84d6778261e6ac057290ce633e917"
+      },
+      {
+        "n": 3,
+        "si": "එවිට රජු සිදු වූ දෙය උන් වහන්සේට කීවේය.",
+        "source_paragraph_sha256": "897a77cf6f9300bbb7a6e8f8a9d9cc8a10cd6075ae4e169a03615909e3f76551"
+      },
+      {
+        "n": 4,
+        "si": "“මහරජ, වාසභඛත්තියා කාගේ දියණියද?” “ස්වාමීනි, මහානාමගේ දියණියයි.” “ඇය එතැනින් පැමිණියේ කාගේ බිරිඳ ලෙසද?” “ස්වාමීනි, මගේ බිරිඳ ලෙසයි.” “මහරජ, ඇය රජෙකුගේ දියණියකි. ඇය රජෙකු සමඟ විවාහ වී සිටින්නීය. ඇය තම පුත්‍රයා බිහි කළේද රජෙකුටය. එසේ නම් තම පියාගේ ආධිපත්‍යය යටතේ පවත්නා රාජ්‍යය කෙරෙහි ඒ පුත්‍රයාට බලයක් නැත්තේ මන්ද? පෙර කාලයේ අහම්බෙන් හමු වූ දර එකතු කරන්නියකගෙන් පුතෙකු ලැබූ රජෙක් එම පුත්‍රයාට තම රාජ්‍ය බලය දුන්නේය.”",
+        "source_paragraph_sha256": "d6193fa8d693e803a5105b0b48d41a29c536a1accc987dda9f1799cf91135689"
+      },
+      {
+        "n": 5,
+        "si": "ඒ කරුණ පැහැදිලි කරන ලෙස රජු භාග්‍යවතුන් වහන්සේගෙන් ඉල්ලා සිටියේය. නැවත උපත නිසා ඔහුට සැඟවී තිබූ කරුණ භාග්‍යවතුන් වහන්සේ පැහැදිලි කළ සේක.",
+        "source_paragraph_sha256": "78e1c978531b7610930a845b3d23f5911e9cb409132f4d5961d3330e19e0aaa1"
+      },
+      {
+        "n": 6,
+        "si": "පෙර එක් කාලයක බරණැස් නුවර බ්‍රහ්මදත්ත රජු මහත් රාජකීය විලාසයෙන් තම විනෝද උයනට ගියේය. පලතුරු හා මල් සොයමින් එහි සැරිසරන ඔහුට උයනෙහි දර කෝටු එකතු කරමින් සතුටින් ගී ගයන කාන්තාවක් හමු විය. දුටු සැණින් ඇය කෙරෙහි ආලය ඇති කරගත් රජු ඇය සමඟ සමීප සම්බන්ධයක් ඇති කරගත්තේය. බෝධිසත්ත්වයෝ එම ස්ථානයේදීම ඒ මොහොතේම පිළිසිඳ ගත්හ. ඉන්ද්‍රයාගේ වජ්‍රායුධයේ බරින් යටපත් වූවාක් මෙන් ඇතුළතින් බරක් දැනුණු කාන්තාව, තමන් මවක වීමට යන බව දැනගෙන ඒ බව රජුට කීවාය. රජු තම ඇඟිල්ලේ තිබූ මුද්‍රා මුදුව ඇයට දී, “දියණියක් උපන්නොත් ඇය පෝෂණය කිරීමට මේ මුදුව වැය කරන්න. පුතෙක් උපන්නොත් මුදුවත් දරුවාත් මා වෙත ගෙන එන්න” යි කියමින් ඇය පිටත් කර හැරියේය.",
+        "source_paragraph_sha256": "9c3b43f4b1bc7fb059f72c14447234f9f882cbe9fb0dab0a109fc388e2cd090b"
+      },
+      {
+        "n": 7,
+        "si": "කාන්තාවට නියමිත කාලය පැමිණි විට ඇය බෝධිසත්ත්වයන් බිහි කළාය. ඔහුට දුව පැන යා හැකි වයස ලැබී ක්‍රීඩා භූමියේ සෙල්ලම් කරමින් සිටියදී, “පියෙකු නැත්තා මට ගැහුවා!” යි හඬක් නැඟෙන්නට විය. එය ඇසූ බෝධිසත්ත්වයෝ තම මව වෙත දිව ගොස් තම පියා කවුදැයි ඇසූහ.",
+        "source_paragraph_sha256": "098cb5854855f617bd0096eec1e7ee284a92f20514835c89c57bae49d739ce24"
+      },
+      {
+        "n": 8,
+        "si": "“මගේ පුතේ, ඔබ බරණැස් රජුගේ පුත්‍රයාය.” “අම්මේ, ඒ ගැන තිබෙන සාක්ෂිය කුමක්ද?” “මගේ පුතේ, රජු මා හැර යන විට මේ මුද්‍රා මුදුව මට දී මෙසේ කීවා: ‘දියණියක් උපන්නොත් ඇය පෝෂණය කිරීමට මේ මුදුව වැය කරන්න. පුතෙක් උපන්නොත් මුදුවත් දරුවාත් මා වෙත ගෙන එන්න.’” “එහෙම නම් අම්මේ, ඇයි ඔබ මා මගේ පියා වෙත ගෙන යන්නේ නැත්තේ?”",
+        "source_paragraph_sha256": "05e0fb466064c0c1a64b287e3f2c3c2682a19cb9c4e25948b6d477dde3843ce2"
+      },
+      {
+        "n": 9,
+        "si": "දරුවා තම අදහසෙහි ස්ථිරව සිටින බව දුටු ඇය ඔහු මාලිගාවේ දොරටුව වෙත කැඳවාගෙන ගොස් තමන් පැමිණ ඇති බව රජුට දැනුම් දීමට සැලැස්වූවාය. ඇතුළට කැඳවූ විට ඇය ඇතුළු වී රජුට වැඳ, “මහරජ, මේ ඔබගේ පුත්‍රයාය” යි කීවාය.",
+        "source_paragraph_sha256": "280044442b159dd71cbc1f6e1f53e20f4360ddb40720eea5161f44c02aef281a"
+      },
+      {
+        "n": 10,
+        "si": "එය සැබෑවක් බව රජු හොඳින් දැන සිටියද, තම මුළු රාජ සභාව ඉදිරියේ ඇති වූ ලජ්ජාව නිසා “ඔහු මගේ පුතෙක් නොවේ” යි පිළිතුරු දුන්නේය. “එහෙත් මහරජ, මෙන්න ඔබගේ මුද්‍රා මුදුව. ඔබ එය හඳුනනු ඇත.” “මෙයද මගේ මුද්‍රා මුදුව නොවේ.” එවිට කාන්තාව මෙසේ කීවාය: “මහරජ, දැන් මගේ වචන සනාථ කිරීමට සත්‍යය ඉදිරියේ අයැදීම හැර වෙනත් සාක්ෂිකරුවෙක් මට නැත. එබැවින් ඔබ මගේ දරුවාගේ පියා නම් ඔහු අහස මැද රැඳී සිටීවායි අයදිමි. එසේ නොවේ නම් ඔහු පොළොවට වැටී මරණයට පත් වේවා.” මෙසේ කියමින් ඇය බෝධිසත්ත්වයන් පාදයෙන් අල්ලා අහසට විසි කළාය.",
+        "source_paragraph_sha256": "eb706fdb755fbe8db29e20ae6b4026436de57a4886fd2a876302b9c8bad4ff5c"
+      },
+      {
+        "n": 11,
+        "si": "අහස මැද පළඟක් බැඳ හිඳගත් බෝධිසත්ත්වයෝ සත්‍යය ප්‍රකාශ කරමින් මිහිරි ස්වරයෙන් තම පියාට මේ ගාථාව වදාළහ:",
+        "source_paragraph_sha256": "4a28e07ed590ffef2e8d1af862b40df76e6e0dba6e6695bd813a3a7777f6f92b"
+      },
+      {
+        "n": 12,
+        "si": "මහරජ, මම ඔබගේ පුත්‍රයා වෙමි. මහරජ, මා ඇති දැඩි කරන්න! රජු අන් අයද ඇති දැඩි කරයි. එසේ නම් තම දරුවා ගැන ඊටත් වඩා එසේ කළ යුතු නොවේද?",
+        "source_paragraph_sha256": "9e2806b9f1ff03e9247b24967a0f9aa7ee6008b1cf10fd681adee59067d8f55b"
+      },
+      {
+        "n": 13,
+        "si": "බෝධිසත්ත්වයන් අහස මැද සිට තමන්ට මෙසේ සත්‍යය පෙන්වා දෙනු ඇසූ රජු දෑත් දිගු කර, “මගේ පුතේ, මා වෙත එන්න! ඔබ ඇති දැඩි කර පෝෂණය කරන්නේ මා හැර වෙන කිසිවෙක් නොවේ!” යි හඬ නැඟුවේය. බෝධිසත්ත්වයන් පිළිගැනීමට අත් දහසක් දිගු වුවද උන් වහන්සේ පහළට වැඩියේ රජුගේම දෑතට මිස වෙන කිසිවෙකුගේ දෑතට නොවේ. රජුගේ උකුලෙහි උන් වහන්සේ හිඳගත්හ. රජු උන් වහන්සේ උපරජු ලෙස පත් කළ අතර උන් වහන්සේගේ මව තම රජ බිසව බවට පත් කළේය. පියා වූ රජු මිය ගිය පසු දර ගෙනයන්නා යන අරුත ඇති කට්ඨවාහන රජු යන නමින් උන් වහන්සේ සිංහාසනයට පත් වූහ. තම රාජ්‍යය ධාර්මිකව පාලනය කළ උන් වහන්සේ මිය ගොස් තමන් කළ ක්‍රියාවලට අනුරූප වූ ගතියකට පැමිණියහ.",
+        "source_paragraph_sha256": "b5decf9a4b49625923ef8da4201e1d07cc8fbca9f0df4167b53300a46f62d9ca"
+      },
+      {
+        "n": 14,
+        "si": "කොසොල් රජුට කළ දේශනාව නිම කර කතා දෙකම වදාළ ශාස්තෘන් වහන්සේ ඒ දෙක අතර සම්බන්ධය දක්වා මෙසේ ජාතක සමෝධානය කළ සේක: “එදා මව වූයේ මහාමායාවය. පියා වූයේ සුද්ධෝදන රජුය. කට්ඨවාහන රජු වූයේ මමය.”",
+        "source_paragraph_sha256": "02f0b8ea23e1b6329b97d222a442fa542e4523c5e13fc0720cc0bdf576f6223e"
+      }
+    ],
+    "notes": [
+      "All 14 Chalmers archive paragraphs are present; the modern Sinhala draft translates this exact edition, including its editorial parentheses, the commentary occasion and traditional identifications.",
+      "Paragraph 12 is the 1895 English edition verse rendering; exact canonical Pāli remains separate.",
+      "Historical Sinhala PDF 94:5–95:40 remains link-only: 19 provisional, 51 uncertain, 2 nontext, 2 boundaries and zero certified rows.",
+      "Independent AI paragraph review of all 14 passages; draft, not human-certified translation or historic text."
+    ]
+  },
+  "source_si": {
+    "title": "බුද්ධවංශ සහිත පන්සිය පණස් ජාතක පොත - 1928",
+    "url": "https://tipitaka.lk/library/1878",
+    "year": 1928,
+    "pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+    "ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+    "scope": {
+      "start": [
+        94,
+        5
+      ],
+      "end": [
+        95,
+        40
+      ],
+      "next_heading": [
+        96,
+        0
+      ]
+    },
+    "review": {
+      "rows": 74,
+      "provisional": 19,
+      "uncertain": 51,
+      "nontext": 2,
+      "boundaries": 2,
+      "certified": 0
+    },
+    "status": "link_only_ocr_needs_manual_review"
+  },
+  "verse": {
+    "text": "“Putto tyāhaṁ mahārāja,\ntvaṁ maṁ posa janādhipa;\nAññepi devo poseti,\nkiñca devo sakaṁ pajan”ti.",
+    "ref": "ja7:1.1",
+    "segments": [
+      {
+        "ref": "ja7:1.1",
+        "text": "“Putto tyāhaṁ mahārāja, "
+      },
+      {
+        "ref": "ja7:1.2",
+        "text": "tvaṁ maṁ posa janādhipa; "
+      },
+      {
+        "ref": "ja7:1.3",
+        "text": "Aññepi devo poseti, "
+      },
+      {
+        "ref": "ja7:1.4",
+        "text": "kiñca devo sakaṁ pajan”ti. "
+      }
+    ],
+    "scope": "selected_complete_stanza"
+  },
+  "scenes": [
+    {
+      "id": "occasion",
+      "title": {
+        "si": "කොසොල් රජුගේ ප්‍රශ්නය",
+        "en": "The king of Kosala’s question"
+      },
+      "english_paragraphs": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "artwork": []
+    },
+    {
+      "id": "woods",
+      "title": {
+        "si": "දර එකතු කරන කාන්තාව හා දරුවා",
+        "en": "The wood gatherer and her child"
+      },
+      "english_paragraphs": [
+        6,
+        7,
+        8
+      ],
+      "artwork": []
+    },
+    {
+      "id": "appeal",
+      "title": {
+        "si": "රාජසභාවේ ඉල්ලීම හා ගාථාව",
+        "en": "The request for care and the verse"
+      },
+      "english_paragraphs": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "artwork": [
+        "mural"
+      ]
+    }
+  ],
+  "cover_image": "illustrations/ja7/ja7-king-cares-for-child-mural.webp",
+  "artwork": {
+    "mural": {
+      "kind": "ai_editorial_illustration",
+      "path": "illustrations/ja7/ja7-king-cares-for-child-mural.webp",
+      "asset": {
+        "sha256": "4ce95f5963027ac89df2e5dbe8d139804c7a30ef08ce1b3305e3b3dcbbfc2cde",
+        "bytes": 158966,
+        "width": 960,
+        "height": 640
+      },
+      "alt": {
+        "si": "රජු තම කුඩා පුතා උකුල මත රඳවාගෙන ආදරයෙන් බලා සිටී. දර එකතු කළ මව අසල සන්සුන්ව සිටී.",
+        "en": "The king holds his young son safely on his lap. The wood-gathering mother stands calmly nearby."
+      },
+      "label": {
+        "en": "AI illustration · not historical evidence",
+        "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+      },
+      "credit": {
+        "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+        "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+      },
+      "grounding": {
+        "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja7.html",
+        "source_sha256": "155d3fd0ce10c7f3ee2095e0cd8b4455ae2c0c6f92ff55347bd1d2df83193b69",
+        "fingerprint": "sc2016-story-content-v1",
+        "paragraphs": [
+          {
+            "ordinal": 9,
+            "sha256": "280044442b159dd71cbc1f6e1f53e20f4360ddb40720eea5161f44c02aef281a"
+          },
+          {
+            "ordinal": 13,
+            "sha256": "b5decf9a4b49625923ef8da4201e1d07cc8fbca9f0df4167b53300a46f62d9ca"
+          }
+        ],
+        "crosscheck": {
+          "kind": "existing_character_evidence",
+          "anchors": [
+            {
+              "paragraph": 9,
+              "character_ids": [
+                "wood-gatherer"
+              ]
+            },
+            {
+              "paragraph": 13,
+              "character_ids": [
+                "king-of-benares"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "relations": []
+}

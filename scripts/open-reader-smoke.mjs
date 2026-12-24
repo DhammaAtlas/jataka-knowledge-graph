@@ -8,6 +8,7 @@ const debug=process.env.JATAKA_CDP??'http://127.0.0.1:4199/';
 const id=process.env.JATAKA_FULL_READER_ID??'ja28';assert.ok(Object.hasOwn(bookManifest,id));
 const modern=id!=='ja28';const book=await(await fetch(new URL('books/'+id+'.json',base))).json();
 const policy=bookManifest[id].policy;
+const stories=await(await fetch(new URL('stories.json',base))).json();const family=policy?.familyOptIn===true;if(family)assert.ok(stories.stories.find(s=>s.id===id)?.familyExcerpt);
 const artScene=modern?book.scenes.findIndex(s=>s.artwork.includes(policy.sceneArt??policy.archivalArt)):book.scenes.findIndex(s=>s.id==='care');
 assert.ok(artScene>=0);
 const tab=(await(await fetch(new URL('json',debug))).json()).find(t=>t.type==='page');
@@ -23,6 +24,11 @@ try{
     await cmd('Emulation.setDeviceMetricsOverride',{width,height:844,deviceScaleFactor:1,mobile:width===390});
     await cmd('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'no-preference'}]});
     await cmd('Page.navigate',{url:new URL('?story='+id+'&lang='+lang+'#reader',base).href});
+    if(family){
+      await wait("document.querySelector('[data-family-book-gate=excerpt]')&&document.querySelector('#reader .summary-book')");
+      assert.ok(await ev("!document.querySelector('#puskola-book')&&document.querySelector('#family-content-note')"));
+      await ev("document.querySelector('[data-full-book-opt-in]').click()");
+    }
     await wait("document.querySelector('#puskola-book .physical-book-host[data-engine=stpageflip]')&&document.fonts.status==='loaded'");
     await ev("(()=>{const t=document.querySelector('#puskola-book select');t.value="+JSON.stringify(String(artScene))+";t.dispatchEvent(new Event('change'));})()");
     await wait("document.querySelector('#puskola-book').dataset.scene==="+JSON.stringify(book.scenes[artScene].id));
@@ -35,7 +41,7 @@ try{
        const blocks=Object.create(null),rgb=s=>s.match(/[0-9.]+/g).map(Number).slice(0,3),lum=a=>a.map(v=>v/255).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4).reduce((l,v,i)=>l+v*[.2126,.7152,.0722][i],0),contrast=(a,b)=>(Math.max(lum(a),lum(b))+.05)/(Math.min(lum(a),lum(b))+.05);
        for(const p of pages){const key=p.dataset.sceneIndex+':'+p.dataset.block;blocks[key]=(blocks[key]??'')+p.querySelector('.physical-content').textContent;}
        const overflows=pages.filter(p=>{const display=p.style.display;p.style.display='block';const bad=p.scrollHeight>p.clientHeight+2||p.clientHeight===0;p.style.display=display;return bad;}).map(p=>[p.dataset.sceneIndex,p.dataset.part]);
-       const controls=[...root.querySelectorAll('.reader-navigation button,.reader-navigation a,.puskola-footer button')].filter(x=>!x.disabled);
+       const controls=[...root.querySelectorAll('.reader-navigation button,.reader-navigation a,.puskola-footer button,.family-book-gate button')].filter(x=>!x.disabled);
        const ratios=controls.map(x=>{const s=getComputedStyle(x);return contrast(rgb(s.backgroundColor),rgb(s.color));});
        const images=pages.map(p=>!!p.querySelector('.physical-mobile-illustration'));
        const desktopPairs=[...h.querySelectorAll('.physical-text')].every(p=>{const a=p.previousElementSibling;return a?.classList.contains('physical-art')&&a.dataset.sceneIndex===p.dataset.sceneIndex&&a.dataset.part===p.dataset.part;});

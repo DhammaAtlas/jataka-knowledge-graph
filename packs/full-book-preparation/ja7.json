@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "id": "ja7",
+  "status": "source_prepared_not_reader_ready",
+  "source_en": {
+    "title": "Robert Chalmers (trans.), E.B. Cowell (ed.), The Jātaka, vol. I (Cambridge, 1895)",
+    "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja7.html",
+    "sha256": "155d3fd0ce10c7f3ee2095e0cd8b4455ae2c0c6f92ff55347bd1d2df83193b69",
+    "archive": {
+      "title": "7. Katthahari Jātaka",
+      "pages": [
+        134,
+        135,
+        136
+      ],
+      "englishPages": [
+        28,
+        29
+      ],
+      "paragraphs": [
+        "“Your son am I.”—This story was told by the Master while at Jetavana about the story of Vasabha-Khattiya, which will be found in the Twelfth Book in the Bhaddasala-jataka . Tradition tells us that she was the daughter of Mahanama Sakka by a slave-girl named Nagamunda, and that she afterwards became the consort of the king of Kosala. She conceived a son by the king; but the king, coming to know of her servile origin, degraded her from her rank, and also degraded her son Vidudabha. Mother and son never came outside the palace.",
+        "Hearing of this, the Master at early dawn came to the palace attended by five hundred Brethren , and, sitting down on the seat prepared for him, said, “Sire, where is Vasabha-Khattiya?”",
+        "Then the king told him what had happened.",
+        "Sire, whose daughter is Vasabha-Khattiya?” “Mahanama’s daughter, sir.” “When she came away, to whom did she come as wife?” “To me, sir.” “Sire, she is a king’s daughter; to a king she is wed; and to a king she bore her son. Wherefore is that son not in authority over the realm which owns his father’s sway? In bygone days, a monarch who had a son by a casual faggot-gatherer gave that son his sovereignty.”",
+        "The king asked the Blessed One to explain this. The Blessed One made clear what had been concealed from him by re-birth.",
+        "Once on a time in Benares Brahmadatta the king, having gone in great state to his pleasaunce, was roaming about looking for fruits and flowers when he came on a woman who was merrily singing away as she picked up sticks in the grove. Falling in love at first sight, the king became intimate with her, and the Bodhisatta was conceived then and there. Feeling as heavy within as though weighed down with the bolt of Indra, the woman knew that she would become a mother, and told the king so. He gave her the signet-ring from his finger and dismissed her with these-words—“If it be a girl, spend this ring on her nurture; but if it be a boy, bring ring and child to me.”",
+        "When the woman’s time was come, she bore the Bodhisatta. And when he could run about and was playing in the playground, a cry would arise, “No-father has hit me!” Hearing this, the Bodhisatta ran away to his mother and asked who his father was.",
+        "“You are the son of the King of Benares, my boy.” “What proof of this is there, mother?” “My son, the king on leaving me gave me this signet-ring and said, ‘If it be a girl, spend this ring on her nurture; but if it be a boy, bring ring and child to me.’” “Why then don’t you take me to my father, mother?”",
+        "Seeing that the boy’s mind was made up, she took him to the gate of the palace, and bade their coming be announced to the king. Being summoned in, she entered and bowing before his majesty said, “This is your son, sire.”",
+        "The king knew well enough that this was the truth, but shame before all his court made him reply, “He is no son of mine.” “But here is your signet-ring, sire; you will recognise that.” “Nor is this my signet-ring.” Then said the woman, “Sire, I have now no witness to prove my words, except to appeal to truth. Wherefore, if you be the father of my child, I pray that he may stay in mid-air; but if not, may he fall to earth and be killed.” So saying, she seized the Bodhisatta by the foot and threw him up into the air.",
+        "Seated cross-legged in mid-air, the Bodhisatta in sweet tones repeated this stanza to his father, declaring the truth—",
+        "Your son am I, great monarch; rear me, Sire! The king rears others, but much more his child.",
+        "Hearing the Bodhisatta thus teach the truth to him from mid-air, the king stretched out his hands and cried, “Come to me, my boy! None, none but me shall rear and nurture you!” A thousand hands were stretched out to receive the Bodhisatta; but it was into the arms of the king and of no other that he descended, seating himself in the king’s lap. The king made him viceroy, and made his mother queen-consort. At the death of the king his father, he came to the throne by the title of King Katthavahana—the faggot-bearer—, and after ruling his realm righteously, passed away to fare according to his deserts.",
+        "His lesson to the king of Kosala ended, and his two stories told, the Master made the connexion linking them both together, and identified the Birth by saying—“Mahamaya was the mother of those days, King Suddhodana was the father, and I myself King Katthavahana.”"
+      ]
+    },
+    "rights": "1895 public-domain translation; bounded historical witness, not an editorial retelling."
+  },
+  "source_pali": {
+    "url": "https://suttacentral.net/ja7/pli/ms",
+    "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja7_root-pli-ms.json",
+    "sha256": "f71de069af2ea6c552e16972da528a501b9564badfa0bb7161a033ab0424bca3",
+    "license": "CC0-1.0",
+    "verse_segments": [
+      {
+        "ref": "ja7:1.1",
+        "text": "“Putto tyāhaṁ mahārāja, "
+      },
+      {
+        "ref": "ja7:1.2",
+        "text": "tvaṁ maṁ posa janādhipa; "
+      },
+      {
+        "ref": "ja7:1.3",
+        "text": "Aññepi devo poseti, "
+      },
+      {
+        "ref": "ja7:1.4",
+        "text": "kiñca devo sakaṁ pajan”ti. "
+      }
+    ],
+    "nonverse_segments": [
+      {
+        "ref": "ja7:0.1",
+        "text": "Jātaka "
+      },
+      {
+        "ref": "ja7:0.2",
+        "text": "Ekakanipāta "
+      },
+      {
+        "ref": "ja7:0.3",
+        "text": "Apaṇṇakavagga "
+      },
+      {
+        "ref": "ja7:0.4",
+        "text": "7. Kaṭṭhahārijātaka "
+      },
+      {
+        "ref": "ja7:2.1",
+        "text": "Kaṭṭhahārijātakaṁ sattamaṁ. "
+      }
+    ]
+  },
+  "source_si": {
+    "title": "බුද්ධවංශ සහිත පන්සිය පණස් ජාතක පොත - 1928",
+    "url": "https://tipitaka.lk/library/1878",
+    "year": 1928,
+    "pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+    "ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+    "ocr_header_bytes": 4180,
+    "pdf_pages": 914,
+    "rights": "Underlying anonymous premodern Sinhala narrative in the 1928 printing; no modern publisher annotations or USJ text copied.",
+    "scope": {
+      "start": {
+        "page": 94,
+        "line": 5
+      },
+      "end": {
+        "page": 95,
+        "line": 40
+      },
+      "next_heading": {
+        "page": 96,
+        "line": 0
+      }
+    },
+    "review": {
+      "rows": 74,
+      "provisional": 19,
+      "uncertain": 51,
+      "nontext": 2,
+      "boundaries": 2,
+      "certified": 0
+    },
+    "source_ocr_rows_sha256": "7eee223ea17048a6d86b7f61fe169eccb6425164ebb3c206ec30dbe904f8e068",
+    "row_hashes_sha256": "96d495781427e9128ef2e7e386418d6163ba58c9f1517f3c24007639c6d36dd1",
+    "visual_boundary_review": {
+      "status": "boundaries_and_rows_triaged_not_proofread",
+      "dpi": 280,
+      "pages": [
+        94,
+        95
+      ],
+      "note": "Existing row ledger pins the opening, closing and next-heading boundary; zero certified rows. Historical source remains link-only."
+    },
+    "scope_note": "No historic OCR text or images republished. Existing 280 DPI row-review ledger is unchanged.",
+    "status": "link_only_ocr_needs_manual_review"
+  },
+  "quality": {
+    "historic_sinhala_verified": false,
+    "english_complete": true,
+    "canonical_stanza_verified": true
+  }
+}
