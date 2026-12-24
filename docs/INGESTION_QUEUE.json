@@ -302,15 +302,35 @@
       "paragraph_pinned_appearances": 3,
       "review_note": "Literal USJ 008 and native MS Ja 8 independently checked; the five-paragraph Chalmers entry points to Ja 462 but gives a different stanza.",
       "quality_flags": [
-        "summary_only",
-        "missing_translation",
-        "missing_illustrations",
+        "historic_sinhala_transcription_needs_review",
+        "modern_sinhala_abridged_translation_draft_needs_specialist_review",
+        "separate_linked_narrative_draft_needs_specialist_review",
         "missing_graph_edges"
       ],
       "text_status": {
-        "si": "editorial_summary",
-        "en": "editorial_summary",
-        "pi": "exact_selected_stanza"
+        "si": "complete_abridged_modern_translation_draft_not_historical",
+        "en": "complete_abridged_1895_entry",
+        "pi": "exact_selected_stanza",
+        "historical_si": "link_only_needs_manual_review",
+        "linked_source": "ja462_separate_1901_complete_english_and_modern_draft"
+      },
+      "reader_status": "complete_abridged_entry_with_separate_linked_narrative",
+      "historical_sinhala_review": {
+        "rows": 27,
+        "provisional": 11,
+        "uncertain": 13,
+        "nontext": 1,
+        "boundaries": 2,
+        "certified": 0
+      },
+      "reader_release": {
+        "status": "verified_main_and_both_hosts",
+        "pr": 47,
+        "commit": "5b5c855413876422ad9dda332ecf3497efae4172",
+        "site_version": 67,
+        "verified_at": "2026-12-24T20:49:35.057318+00:00",
+        "linked_external_source": "ja462",
+        "linked_source_not_indexed": true
       }
     },
     {

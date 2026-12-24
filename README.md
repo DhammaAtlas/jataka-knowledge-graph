@@ -4,7 +4,7 @@ A Sinhala-first explorer for discovering Jātaka stories, exploring story charac
 
 [Live ChatGPT Site](https://jataka-cosmos.laceypigeon64.chatgpt.site/) · [GitHub Pages](https://dhammaatlas.github.io/jataka-knowledge-graph/) · [AI review log](docs/UI_UX_REVIEW_LOG.md) · [Full UI/UX review pack](docs/FULL_UI_UX_REVIEW_PACK.md) · [Staged roadmap](docs/ROADMAP.md) · [Data coverage dashboard](docs/DATA_COVERAGE.md) · [Per-story loader architecture](docs/BOOK_LOADER.md) · [OCR benchmark](docs/OCR_PREPARATION_BENCHMARK.md)
 
-## Current verified public coverage (24 December 2026) (Site v66)
+## Current verified public coverage (24 December 2026) (Site v67)
 
 | Metric | Coverage |
 |---|---:|
@@ -16,9 +16,10 @@ A Sinhala-first explorer for discovering Jātaka stories, exploring story charac
 | Fully verified complete books | 0 |
 | Source-complete provisional historical Sinhala reader | 1 (JA28) |
 | Complete English edition / new complete Sinhala translation draft | 7 / 6 (JA1 + JA3 + JA4 + JA5 + JA6 + JA7 modern drafts) |
-| Summary-only readers | 23 |
+| Abridged entry with separate linked narrative / modern Sinhala draft | 1 (JA8 with JA462 linked separately) |
+| Summary-only readers | 22 |
 
-**Reader release scope:** [JA7 reader](docs/JA7_READER.md) verified live v66: 14 exact English paragraphs and 14 separately labelled modern Sinhala draft paragraphs. Family excerpt first; complete commentary requires deliberate opt-in. Historic Sinhala remains link-only, 74 reviewed rows, 51 uncertain, zero certified. Prior JA1/JA3/JA4/JA5/JA6/JA28 unchanged.
+**Reader release scope:** [JA8 and linked JA462](docs/JA8_LINKED_READER.md) live v67: five exact English and modern Sinhala draft paragraphs for the complete abridged entry, plus a distinct 23-paragraph 1901 source, separately loaded. Not a new indexed story or a reconstruction; no source or OCR flags changed.
 
 The [data coverage log](docs/DATA_COVERAGE.md) contains all 30 per-story rows, source scope and progress. Catalogue titles are not verified narratives.
 
@@ -236,6 +237,17 @@ See [JA1 full reader](docs/JA1_READER.md): 37 exact public-domain English paragr
 - Static 93 files / 9,726,673 bytes; 188 public route responses accounted (Pages 94 exact; Site 92 exact, 2 strict recognized host HTML suffix; 1 index alias). Actual public JA7 Sinhala/English and prior reader checks verified. Startup stories.json, JA1/3/4/5/6/28 and artwork remain byte-identical. Report `50e63c33ca2ff544dad3f64e308f118de709b7531d74d30d880229dba544c14c`; inventory `afdbd0a09f055de8557f1da3a2bbc6f078e7defc156755f702b15d8bc84d90eb`.
 - Coverage: 30 indexed / 550, 520 awaiting crosswalk/ingestion; 30/30 illustrated; 7 complete English readers, 6 modern Sinhala drafts, 1 source-complete provisional historic reader, 23 summary-only, zero fully certified. 84 title-match candidates staged only.
 
-### JA8 abridged entry + linked narrative candidate
+### JA8 verified abridged entry + linked narrative
 
-[JA8 source scope and separate JA462 reader](docs/JA8_LINKED_READER.md). Complete five-paragraph 1895 abridged entry, separately linked full 1901 source; no reconstructed text, no transferred stanza or identity, no new indexed story. Publication pending all acceptance gates.
+[JA8 source scope and separate JA462 reader](docs/JA8_LINKED_READER.md). Complete five-paragraph 1895 abridged entry, separately linked full 1901 source; no reconstructed text, no transferred stanza or identity, no new indexed story. Both live hosts and all release gates verified.
+
+## Verified JA8 abridged reader and separate JA462 linked source — 2026-12-24T20:49:35.057318+00:00 (Site v67)
+
+[PR #47](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/47) · [Main CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51661232312) · [Pages CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51661232343) · [JA8 reader](https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja8&lang=si#reader). Code `5b5c855413876422ad9dda332ecf3497efae4172` / tree `bd397bb8febe8e065f726517b5ea18f415ebab05`. Site source `c6432e186c4b26eceea3d8af2366a3bf0242e9d6`; deployment `appgdep_6b2d84ea919c8191bb1302e9a240f951`.
+
+- Five exact Chalmers 1895 abridged-entry English paragraphs and independently AI-reviewed five modern Sinhala draft paragraphs; selected four exact JA8 canonical Pāli lines. Historic 27 reviewed rows, 11 provisional, 13 uncertain, one nontext, two boundaries, zero certified, link-only.
+- Separately pinned W. H. D. Rouse 1901 Vol IV JA462 source: 23 exact English and 23 independent modern Sinhala draft paragraphs; 23 exact hash bindings, no material errors in independent review; no human certification. JA8 explicitly cross-references the same incidents, different stanzas. The two stories, text, edition and graph identities are never merged. Explicit lazy disclosure; before open zero appendix fetches, one after open, language/theme continuity, source link and retry.
+- 175 local Node checks, 5 OCR tests, 8/8 primary native EN/SI × 1440/390 × day/night, 8/8 linked appendix with every paragraph exact, AA contrast and zero overflow. Exact source, feature, PR, main native and Pages passed.
+- Hosted illustration smoke initially rejected JA8's accurate abridged label because the generic test expected a complete underlying story. Corrected exact EN/SI scope/CTA assertions, verified separate closed JA462 disclosure and added the existing 8-case linked-reader smoke to CI. All 116 original artwork cases retained; no source, reader bytes or verification gate changed. Initial publisher-witness transport failure separately documented; no relaxation of SHA checks.
+- Static 97 files / 9,805,694 bytes; 196 routes: Pages 98 exact, Site 96 exact + 2 strictly recognized host HTML suffix; 1 index alias. Report `d68b46b3d21cab49be72684f26cf96373af814c45037028f54b58b35f584d052`, inventory `c5ee18d5f3ca4c0ffab91ef3a2792e101e1ac319a806af3de5f6cdc17c039dd4`.
+- Coverage: 30 indexed/illustrated, 7 complete underlying English readers, 6 complete modern Sinhala drafts, 1 historic provisional reader, **1 complete abridged entry and modern draft + 1 separately sourced linked narrative**, 22 summary-only, 520 queued, 84 staged unpromoted, zero certified. JA462 is not a 31st indexed story. No changes to old reader payloads, artwork, source graph or OCR flags.
