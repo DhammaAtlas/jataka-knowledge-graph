@@ -473,6 +473,71 @@ export const bookManifest={
       "en": "The 1895 commentary and traditional identifications are separate from the canonical Pāli stanza. Extraordinary lifetimes are narrative, not verified historical chronology. The historical Sinhala print remains link-only."
     }
   }
+},
+ ja10:{
+  "path": "data/books/ja10.json",
+  "legacyPath": "books/ja10.json",
+  "bytes": 26033,
+  "sha256": "3b64eb9d0107bb13bdca5897580f59df2e7607ce25ea646aa1e4f0d9e9157b1f",
+  "quality": "full_english_modern_sinhala_draft",
+  "adapter": "modern-draft",
+  "layers": {
+    "english": "complete_public_domain",
+    "pali": "canonical_pinned",
+    "sinhala": "modern_draft_historic_link_only"
+  },
+  "policy": {
+    "historic": {
+      "url": "https://tipitaka.lk/library/1878",
+      "pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+      "ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+      "scope": {
+        "start": [
+          98,
+          16
+        ],
+        "end": [
+          100,
+          14
+        ],
+        "next_heading": [
+          100,
+          15
+        ]
+      },
+      "review": {
+        "rows": 82,
+        "provisional": 0,
+        "uncertain": 72,
+        "nontext": 8,
+        "boundaries": 2,
+        "certified": 0
+      },
+      "status": "link_only_ocr_needs_manual_review"
+    },
+    "englishParagraphs": 14,
+    "artwork": {
+      "mural": "illustrations/ja10/ja10-ascetic-peace-mural.webp"
+    },
+    "cover": "mural",
+    "verseParagraph": 12,
+    "teachingScene": "teaching",
+    "sceneArt": "mural",
+    "sourceCaption": "Chalmers 1895",
+    "sourceLink": {
+      "si": "1895 ඉංග්‍රීසි මුල් පිටපත ↗",
+      "en": "1895 English edition ↗"
+    },
+    "readerLabel": {
+      "si": "සුඛවිහාරී ජාතක සම්පූර්ණ කතාව",
+      "en": "Complete Sukhavihāri narrative"
+    },
+    "englishDisclosure": "Complete 1895 English edition. Sinhala is a separately labelled new translation draft; the 1928 Sinhala source remains under review.",
+    "editionNote": {
+      "si": "1895 සංස්කරණයේ අටුවා කතාව හා කැනොනික පාලි ගාථාව වෙන වෙනම දක්වා ඇත. ධ්‍යාන සමාපත්ති හා පෙරභව හඳුනාගැනීම් අටුවා කතාවේ විස්තර මිස තහවුරු කළ ඓතිහාසික කරුණු නොවේ. 1928 මුල් සිංහල පොතේ සබැඳිය පමණි.",
+      "en": "The 1895 commentary and traditional identifications are separate from the canonical Pāli stanza. Attainments and rebirth are narrative, not verified historical events. The historical Sinhala print remains link-only."
+    }
+  }
 }
 };
 const SHA=/^[a-f0-9]{64}$/;

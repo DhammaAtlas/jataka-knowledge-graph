@@ -454,3 +454,7 @@ Source-bound 14-paragraph English edition and independently reviewed modern Sinh
 - 177 Node checks, 5 OCR tests, 8/8 native EN/SI ×1440/390 ×day/night exact recombined text, minimum contrast13.4286 and no overflow; full hosted legacy and lazy-load gates passed. Both public hosts verified.
 - Static 99 files / 9,854,134 bytes; 200 routes: Pages 100 exact, Site 98 exact + 2 strictly recognized host HTML suffix; 1 index alias. Report `a0d16f38016ffca1502fe277cc235efe0b8612336dd0d5b6173dde15e55d01a3`, inventory `1ece2c746049d9a7f00da2f54eebe743663cc6760f1438e25d2b0eb2d0bdebb1`.
 - Coverage: 30 indexed and illustrated, 8 complete English underlying narratives, 7 complete modern Sinhala drafts, 1 historic provisional full reader, 1 abridged JA8 + separate JA462, 21 summary-only, 520 queued and 84 staged unpromoted; zero certified. No prior reader bytes or source flags changed.
+
+## JA10 Sukhavihāri candidate
+
+Prepared complete 14-paragraph public-domain English edition, a separately labelled new Sinhala draft independently reviewed across every paragraph, exact canonical stanza, and existing source-grounded mural, keeping 72 uncertain historic narrative rows and all original receipt/ledger/artwork hashes unchanged. Pending exact CI and public deployment checks.

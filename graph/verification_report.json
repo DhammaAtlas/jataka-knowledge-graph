@@ -261,11 +261,11 @@
   "full_book_audit": {
     "reference_story": "ja28",
     "full_verified_stories": 0,
-    "full_english_edition": 8,
-    "modern_sinhala_draft_complete": 7,
+    "full_english_edition": 9,
+    "modern_sinhala_draft_complete": 8,
     "complete_sinhala_facsimile": 1,
     "sinhala_transcription_needs_manual_review": 1,
-    "summary_only_stories": 21,
+    "summary_only_stories": 20,
     "complete_abridged_entries": 1,
     "modern_sinhala_abridged_drafts": 1,
     "linked_external_narratives": 1,
@@ -447,6 +447,27 @@
       "historic_source_link_only": true,
       "illustrations": 1,
       "source_scope": "1895 Chalmers archive complete paragraphs 1–11; independently AI-reviewed modern Sinhala draft, not 1928 text. Historic PDF 96:28–98:14 link-only; no historical OCR certification."
+    },
+    "ja10_modern_translation_reader": {
+      "story": "ja10",
+      "quality": "full_english_modern_sinhala_draft",
+      "complete_english_paragraphs": 14,
+      "modern_sinhala_draft_paragraphs": 14,
+      "canonical_pali_lines": 4,
+      "source_english_sha256": "8b474877b1c87029448fdc4c6b769552a862e763b7b2d3b920dcabe93723e678",
+      "modern_sinhala_draft_sha256": "3df283d81b2d2a6e42e7869560962eb1ab13dd8671598162cae39fc7688ccb6f",
+      "historic_sinhala": {
+        "rows": 82,
+        "provisional": 0,
+        "uncertain": 72,
+        "nontext": 8,
+        "boundaries": 2,
+        "certified": 0
+      },
+      "historic_sinhala_transcription_certified": false,
+      "historic_source_link_only": true,
+      "illustrations": 1,
+      "source_scope": "1895 Chalmers archive complete paragraphs 1–14; independently AI-reviewed modern Sinhala draft, not 1928 text. Historic PDF 98:16–100:14 link-only; all 72 narrative rows remain uncertain; no historical OCR certification."
     },
     "illustrated_scenes": 6,
     "unique_ai_illustrations": 4,

@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "id": "ja10",
+  "quality": "full_english_modern_sinhala_draft",
+  "source_en": {
+    "title": "Robert Chalmers (trans.), E.B. Cowell (ed.), The Jātaka, vol. I (Cambridge, 1895)",
+    "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja10.html",
+    "sha256": "8b474877b1c87029448fdc4c6b769552a862e763b7b2d3b920dcabe93723e678",
+    "archive": {
+      "title": "10. Sukhavihari Jātaka",
+      "pages": [
+        140,
+        141,
+        142
+      ],
+      "englishPages": [
+        33,
+        34
+      ],
+      "paragraphs": [
+        "“The man who guards not.”—This story was told by the Master while in the Anupiya Mango-grove near the town of Anupiya, about the Elder Bhaddiya (the Happy), who joined the Brotherhood in the company of the six young nobles with whom was Upali . Of these the Elders Bhaddiya, Kimbila, Bhagu, and Upali attained to Arahatship; the Elder Ananda entered the First Path; the Elder Anuruddha gained all-seeing vision; and Devadatta obtained the power of ecstatic self-abstraction. The story of the six young nobles, up to the events at Anupiya, will be related in the Khandahala-jataka .",
+        "The venerable Bhaddiya, who used in the days of his royalty to guard himself as though he were appointed his own tutelary deity, bethought him of the state of fear in which he then lived when he was being guarded by numerous guards and when he used to toss about even on his royal couch in his private apartments high up in the palace; and with this he compared the absence of fear in which, now that he was an Arahat, he roamed hither and thither in forests and desert places. And at the thought he burst into this heartfelt utterance—“Oh, happiness! Oh, happiness!”",
+        "This the Brethren reported to the Blessed One, saying, “The venerable Bhaddiya is declaring the bliss he has won.”",
+        "“Brethren,” said the Blessed One, “this is not the first time that Bhaddiya’s life has been happy; his life was no less happy in bygone days.”",
+        "The Brethren asked the Blessed One to explain this. The Blessed One made clear what had been concealed from them by re-birth.",
+        "Once on a time when Brahmadatta was reigning in Benares, the Bodhisatta was born a wealthy northern brahmin. Realising the evil of lusts and the blessings that flow from renouncing the world, he abjured lusts, and retiring to the Himalayas there became a hermit and won the eight Endowments. His following waxed great, amounting to five hundred ascetics. Once when the rains set in, he quitted the Himalayas and travelling along on an alms-pilgrimage with his attendant ascetics through village and town came at last to Benares, where he took up his abode in the royal pleasaunce as the pensioner of the king’s bounty. After dwelling here for the four rainy months, he came to the king to take his leave. But the king said to him, “You are old, reverend sir. Wherefore should you go back to the Himalayas? Send your pupils back thither and stop here yourself.”",
+        "The Bodhisatta entrusted his five hundred ascetics to the care of his oldest disciple, saying, “Go you with these to the Himalayas; I will stop on here.”",
+        "Now that oldest disciple had once been a king, but had given up a mighty kingdom to become a Brother; by the due performance of the rites appertaining to concentrated thought he had mastered the eight Endowments. As he dwelt with the ascetics in the Himalayas, one day a longing came upon him to see the master, and he said to his fellows, “Live on contentedly here; I will come back as soon as I have paid my respects to the master.” So away he went to the master, paid his respects to him, and greeted him lovingly. Then he lay down by the side of his master on a mat which he spread there.",
+        "At this point appeared the king, who had come to the pleasaunce to see the ascetic; and with a salutation he took his seat on one side. But though he was aware of the king’s presence, that oldest disciple forbore to rise, but still lay there, crying with passionate earnestness, “Oh, happiness! Oh, happiness!”",
+        "Displeased that the ascetic, though he had seen him, had not risen, the king said to the Bodhisatta, “Reverend sir, this ascetic must have had his fill to eat, seeing that he continues to lie there so happily, exclaiming with such earnestness.”",
+        "“Sire,” said the Bodhisatta, “of old this ascetic was a king as you are. He is thinking how in the old days when he was a layman and lived in regal pomp with many a man-at-arms to guard him, he never knew such happiness as now is his. It is the happiness of the Brother’s life, and the happiness that Insight brings, which move him to this heartfelt utterance.” And the Bodhisatta further repeated this stanza to teach the king the Truth—",
+        "The man who guards not, nor is guarded, sire, Lives happy, freed from slavery to lusts.",
+        "Appeased by the lesson thus taught him, the king made his salutation and returned to his palace. The disciple also took his leave of his master and returned to the Himalayas. But the Bodhisatta continued to dwell on there, and, dying with Insight full and unbroken, was re-born in the Realm of Brahma.",
+        "His lesson ended, and the two stories told, the Master shewed the connexion linking them both together, and identified the Birth by saying,—“The Elder Bhaddiya was the disciple of those days, and I myself the master of the company of ascetics.”"
+      ]
+    },
+    "rights": "1895 public-domain translation; bounded historical witness, not an editorial retelling."
+  },
+  "modern_sinhala": {
+    "status": "complete_modern_translation_draft_ai_reviewed_not_certified",
+    "source_sha256": "8b474877b1c87029448fdc4c6b769552a862e763b7b2d3b920dcabe93723e678",
+    "label": {
+      "si": "1895 ඉංග්‍රීසි සංස්කරණය ඇසුරෙන් කළ නව සිංහල පරිවර්තන කෙටුම්පතකි. මෙය 1928 සිංහල මුල් පොතේ වචනයෙන් වචනයට පිටපතක් නොවේ.",
+      "en": "New Sinhala translation draft from the 1895 English edition, not a transcription of the historical Sinhala print."
+    },
+    "paragraphs": [
+      {
+        "n": 1,
+        "source_paragraph_sha256": "7df5d3396bcd28a2d0ff9de0e9c530a172ef5c5e9c5baaf1bf0d23553709b894",
+        "si": "“රැකවල් නොකරන මිනිසා.” අනූපිය නුවර අසල අනූපිය අඹ උයනෙහි වැඩ සිටියදී ශාස්තෘන් වහන්සේ භද්දිය (සැපවත්) තෙරුන් වහන්සේ අරභයා මේ කතාව වදාළ සේක. උපාලි ද සමඟ සිටි තරුණ වංශවතුන් සයදෙනාගේ පිරිසෙහි උන් වහන්සේ භික්ෂු සංඝයට ඇතුළත් වූහ. ඔවුන් අතරින් භද්දිය, කිම්බිල, භගු හා උපාලි තෙරවරු අරහත් බවට පැමිණියහ. ආනන්ද තෙරුන් ප්‍රථම මාර්ගයට පිවිසුණු අතර අනුරුද්ධ තෙරුන් සියල්ල දක්නා දෘෂ්ටිය ලැබූහ. දේවදත්ත ධ්‍යානමය සමාධියට පත්වීමේ බලය ලබා ගත්තේය. තරුණ වංශවතුන් සයදෙනාගේ කතාව අනූපියෙහි සිදුවීම් දක්වා ඛණ්ඩහාල ජාතකයෙහි විස්තර කරනු ලැබේ."
+      },
+      {
+        "n": 2,
+        "source_paragraph_sha256": "d0076f4587f0e70d06c98fa5ad5b0578c000c9741d75e3fd9e01c860391641c7",
+        "si": "තමන්ගේ රාජකීය කාලයේදී තමාගේම ආරක්ෂක දෙවියා ලෙස පත් කරනු ලැබූවෙකු මෙන් තමන්ව ආරක්ෂා කරගැනීමට පුරුදුව සිටි භද්දිය තෙරුන් වහන්සේ, බොහෝ මුරකරුවන්ගේ රැකවල් ලැබෙමින් තිබියදීත් තමා එදා ජීවත් වූ බියජනක තත්ත්වය සිහි කළහ. මාලිගාවේ ඉහළ මහලෙහි තම පෞද්ගලික කාමර තුළ රාජකීය සයනයේ පවා එහා මෙහා පෙරළෙමින් සිටි ආකාරයද උන් වහන්සේ සිහි කළහ. දැන් අරහත් වී සිටින තමන් වනාන්තරවල හා පාළු ප්‍රදේශවල තැනින් තැන සැරිසරන විට ඇති බිය රහිත බව එම පැරණි තත්ත්වය සමඟ සැසඳූහ. එම සිතුවිල්ලෙන් උන් වහන්සේගේ හදවතින් උපන් මේ උදානය නික්මිණි: “අහෝ සැපය! අහෝ සැපය!”"
+      },
+      {
+        "n": 3,
+        "source_paragraph_sha256": "77f7441ca0f1870c81a5f3adf5e0c93fa3dbf1d996916aa0abad13a1df798c53",
+        "si": "භික්ෂූහු මේ ගැන භාග්‍යවතුන් වහන්සේට දන්වමින්, “ස්වාමීනි, ගෞරවනීය භද්දිය තෙරුන් වහන්සේ තමන් ලබාගත් සැපය ප්‍රකාශ කරමින් සිටිති” යි කීහ."
+      },
+      {
+        "n": 4,
+        "source_paragraph_sha256": "7b98a5385b2f7f2c70567cba78f4c5e55a60a64dd003cd43adbab7d94482345d",
+        "si": "“මහණෙනි,” යි භාග්‍යවතුන් වහන්සේ වදාළ සේක, “භද්දියගේ ජීවිතය සැපවත් වූයේ මේ පළමුවැනි වතාවට නොවේ. පෙර කාලයේද ඔහුගේ ජීවිතය මීට අඩුවක් නැතිව සැපවත් විය.”"
+      },
+      {
+        "n": 5,
+        "source_paragraph_sha256": "e59655cb5fa0c1f0f7e6022acc8c7775c4fa0c6e5b922b7a0f89957dc30be0ed",
+        "si": "මේ කරුණ පැහැදිලි කරන ලෙස භික්ෂූහු භාග්‍යවතුන් වහන්සේගෙන් ඉල්ලා සිටියහ. නැවත උපත නිසා ඔවුන්ට සැඟවී තිබූ කරුණ භාග්‍යවතුන් වහන්සේ පැහැදිලි කළ සේක."
+      },
+      {
+        "n": 6,
+        "source_paragraph_sha256": "be3a400eee832f7e6cce74504e380a717a9da67af1b951fc8f9036ff0faaba16",
+        "si": "පෙර එක් කාලයක බ්‍රහ්මදත්ත රජු බරණැස් නුවර රාජ්‍යය කරන විට බෝධිසත්ත්වයෝ උතුරු දේශයේ ධනවත් බ්‍රාහ්මණයෙකු ලෙස උපන්හ. කාමයන්හි ආදීනවයත් ගිහි ජීවිතය අත්හැරීමෙන් ලැබෙන යහපතත් අවබෝධ කරගත් උන් වහන්සේ කාමයන් අත්හැර හිමාලයට ගොස් එහි තාපසයෙකු වී අට වැදෑරුම් ආධ්‍යාත්මික සම්පත් ලබාගත්හ. උන් වහන්සේගේ අනුගාමික පිරිස මහත් වී තාපසයන් පන්සියදෙනෙකු දක්වා වැඩි විය. එක් අවස්ථාවක වැසි කාලය ඇරඹුණු විට උන් වහන්සේ හිමාලයෙන් පිටත්ව තම පිරිවර තාපසයන් සමඟ ගම් නියම්ගම් හා නගර හරහා පිණ්ඩපාත චාරිකාවේ යෙදෙමින් අවසානයේ බරණැස් නුවරට පැමිණියහ. එහි රජුගේ අනුග්‍රහයෙන් යැපෙමින් රාජකීය විනෝද උයනෙහි වාසය කළහ. වැසි සහිත මාස හතර එහි වාසය කිරීමෙන් පසු සමුගෙන යාමට රජු වෙත පැමිණියහ. එහෙත් රජු උන් වහන්සේට, “ස්වාමීනි, ඔබ වහන්සේ මහලුය. නැවත හිමාලයට යන්නේ කුමකටද? ඔබගේ ශිෂ්‍යයන් එහි යවා ඔබ වහන්සේ මෙහිම නැවතී සිටින්න” යි කීවේය."
+      },
+      {
+        "n": 7,
+        "source_paragraph_sha256": "a6e17e6264ff8331668216b82e727db28b4d97179f9d3cd9b1ff56900bd432e5",
+        "si": "බෝධිසත්ත්වයෝ තම තාපසයන් පන්සියදෙනා වැඩිමහල් ශිෂ්‍යයාගේ රැකවරණයට භාර දෙමින්, “මොවුන් සමඟ ඔබ හිමාලයට යන්න. මම මෙහිම නැවතී සිටින්නෙමි” යි කීහ."
+      },
+      {
+        "n": 8,
+        "source_paragraph_sha256": "2f805cf60d42b6347e7a886d5e6b0c813fa3bc5028e24e6aade4404aa55f0b79",
+        "si": "මේ වැඩිමහල් ශිෂ්‍යයා පෙර රජෙකු වී සිටි නමුත් මහත් රාජ්‍යයක් අත්හැර පැවිදි ජීවිතයට පිවිස තිබිණි. සිත එකඟ කිරීම සම්බන්ධ පිළිවෙත් නිසි ලෙස ඉටු කිරීමෙන් ඔහු අට වැදෑරුම් ආධ්‍යාත්මික සම්පත් ප්‍රගුණ කර තිබිණි. තාපසයන් සමඟ හිමාලයේ වාසය කරමින් සිටියදී දිනක් තම ගුරුවරයා දැකීමට ඔහුට දැඩි ආශාවක් ඇති විය. එවිට ඔහු තම සහෝදර තාපසයන්ට මෙසේ කීවේය: “සතුටින් මෙහිම ජීවත් වන්න. ගුරුතුමාට ගෞරව දක්වා අවසන් වූ සැණින් මම ආපසු එන්නෙමි.” මෙසේ ගුරුතුමා වෙත ගිය ඔහු උන් වහන්සේට වැඳ ගෞරව කොට ආදරයෙන් ආචාර කළේය. ඉන්පසු තම ගුරුතුමාගේ පසෙක ඔහුම පැදුරක් අතුරා එහි වැතිර සිටියේය."
+      },
+      {
+        "n": 9,
+        "source_paragraph_sha256": "b359c03ceaa400027d4a77a4da9d8944394c051275dad4cef5e98557b41d5454",
+        "si": "මේ අවස්ථාවේදී තාපසයා දැකීමට විනෝද උයනට පැමිණි රජු එහි පෙනී සිටියේය. වැඳ නමස්කාර කොට ඔහු එක් පසෙක හිඳගත්තේය. එහෙත් රජු පැමිණ සිටින බව දැන සිටියද වැඩිමහල් ශිෂ්‍යයා නැඟී නොසිටියේය; එහිම වැතිර සිටිමින් දැඩි හැඟීමකින්, “අහෝ සැපය! අහෝ සැපය!” යි හඬ නැඟුවේය."
+      },
+      {
+        "n": 10,
+        "source_paragraph_sha256": "280b187d392d4041d63141025527f07fa7f2945c73031ae856c9c3c482f5073c",
+        "si": "තාපසයා තමන් දැක තිබියදීත් නැඟී නොසිටීම ගැන අසතුටට පත් රජු බෝධිසත්ත්වයන්ට මෙසේ කීවේය: “ස්වාමීනි, මේ තාපසයා ඇති තරම් කා ඇති බව පෙනේ. එසේ සතුටින් වැතිර සිටිමින් මෙතරම් දැඩි හැඟීමකින් හඬ නඟන්නේ ඒ නිසා විය යුතුය.”"
+      },
+      {
+        "n": 11,
+        "source_paragraph_sha256": "8760ad8ae98e79c4fbd44e1ad4a5906e853fa235cecb0dbdbb1875707c87ca47",
+        "si": "“මහරජ,” යි බෝධිසත්ත්වයෝ කීහ, “පෙර කාලයේ මේ තාපසයා ඔබ මෙන්ම රජෙකු විය. එදා ගිහියෙකු වී සිටියදී බොහෝ සන්නද්ධ මිනිසුන්ගේ ආරක්ෂාව ලබමින් මහත් රාජකීය ශ්‍රී සම්පත්තියෙන් ජීවත් වුවද, දැන් ඔහුට ඇති සැපය වැනි සැපයක් කිසිදා අත් නොවිඳි ආකාරය ඔහු සිහි කරයි. පැවිදි ජීවිතයේ සැපයත් අවබෝධයෙන් ලැබෙන සැපයත් ඔහුගේ සිතින් මේ උදානය නික්මවීමට හේතු වේ.” රජුට ධර්මය ඉගැන්වීම සඳහා බෝධිසත්ත්වයෝ තවදුරටත් මේ ගාථාව පැවසූහ:"
+      },
+      {
+        "n": 12,
+        "source_paragraph_sha256": "525f41b7a2b872fd1b8991541d4012b9fda12a8747ace3315c28e6d3f49fd6d5",
+        "si": "මහරජ, රැකවල් නොකරන, රැකවල් නොලබන මිනිසා කාමයන්ට දාස වීමෙන් මිදී සැපසේ ජීවත් වේ."
+      },
+      {
+        "n": 13,
+        "source_paragraph_sha256": "da79d6624fa5102b96c8944340cf13520d1a75f9e53a3f465c97c5319cbde113",
+        "si": "මෙසේ තමාට ඉගැන්වූ කරුණෙන් සන්සිඳුණු රජු වැඳ නමස්කාර කර මාලිගාවට ආපසු ගියේය. ශිෂ්‍යයාද තම ගුරුතුමාගෙන් සමුගෙන හිමාලයට ආපසු ගියේය. එහෙත් බෝධිසත්ත්වයෝ එහිම දිගටම වාසය කොට පූර්ණ වූත් නොබිඳුණු වූත් අවබෝධයෙන් යුතුව මිය ගොස් බ්‍රහ්ම ලෝකයෙහි යළි උපන්හ."
+      },
+      {
+        "n": 14,
+        "source_paragraph_sha256": "1f15a9f2772c6acd45b4a2f0ac3d6cbfd723e221518f83c26d42ca8fb92e2bad",
+        "si": "දේශනාව නිම කර කතා දෙකම වදාළ ශාස්තෘන් වහන්සේ ඒවා අතර සම්බන්ධය පෙන්වා මෙසේ ජාතක සමෝධානය කළ සේක: “එදා ශිෂ්‍යයා වූයේ භද්දිය තෙරුන් වහන්සේය. තාපස පිරිසේ ගුරුවරයා වූයේ මමය.”"
+      }
+    ],
+    "notes": [
+      "All fourteen exact Chalmers 1895 paragraphs; attainments, rebirth and identifications are attributed traditional commentary, not history.",
+      "Paragraph 12 is Chalmers’s English rendering, not the separately displayed exact canonical Pāli stanza.",
+      "The historic 1928 print is link-only. Its 72 narrative rows and all 14 proposed OCR changes remain unresolved; no reconstruction across the abrupt printed transition.",
+      "Independent AI bilingual review of all fourteen final paragraphs; not specialist or historic transcription certification."
+    ]
+  },
+  "source_si": {
+    "title": "බුද්ධවංශ සහිත පන්සිය පණස් ජාතක පොත - 1928",
+    "url": "https://tipitaka.lk/library/1878",
+    "year": 1928,
+    "pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+    "ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+    "scope": {
+      "start": [
+        98,
+        16
+      ],
+      "end": [
+        100,
+        14
+      ],
+      "next_heading": [
+        100,
+        15
+      ]
+    },
+    "review": {
+      "rows": 82,
+      "provisional": 0,
+      "uncertain": 72,
+      "nontext": 8,
+      "boundaries": 2,
+      "certified": 0
+    },
+    "status": "link_only_ocr_needs_manual_review"
+  },
+  "verse": {
+    "text": "“Yañca aññe na rakkhanti,\nyo ca aññe na rakkhati;\nSa ve rāja sukhaṁ seti,\nkāmesu anapekkhavā”ti.",
+    "ref": "ja10:1.1",
+    "segments": [
+      {
+        "ref": "ja10:1.1",
+        "text": "“Yañca aññe na rakkhanti, "
+      },
+      {
+        "ref": "ja10:1.2",
+        "text": "yo ca aññe na rakkhati; "
+      },
+      {
+        "ref": "ja10:1.3",
+        "text": "Sa ve rāja sukhaṁ seti, "
+      },
+      {
+        "ref": "ja10:1.4",
+        "text": "kāmesu anapekkhavā”ti. "
+      }
+    ],
+    "scope": "selected_complete_stanza"
+  },
+  "scenes": [
+    {
+      "id": "occasion",
+      "title": {
+        "si": "භද්දිය තෙරුන්ගේ සැනසීම",
+        "en": "Bhaddiya’s happiness"
+      },
+      "english_paragraphs": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "artwork": []
+    },
+    {
+      "id": "hermit",
+      "title": {
+        "si": "තාපස ගුරුවරයා හා ශිෂ්‍යයන්",
+        "en": "The hermit and his disciples"
+      },
+      "english_paragraphs": [
+        6,
+        7
+      ],
+      "artwork": []
+    },
+    {
+      "id": "peace",
+      "title": {
+        "si": "රජකම අත්හළ ශිෂ්‍යයාගේ සැනසීම",
+        "en": "Happiness of the former king"
+      },
+      "english_paragraphs": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "artwork": [
+        "mural"
+      ]
+    },
+    {
+      "id": "teaching",
+      "title": {
+        "si": "රජුට දුන් ගාථාව",
+        "en": "The stanza taught to the king"
+      },
+      "english_paragraphs": [
+        12
+      ],
+      "artwork": []
+    },
+    {
+      "id": "conclusion",
+      "title": {
+        "si": "නිමාව හා අටුවාවේ පෙරභව හඳුනාගැනීම්",
+        "en": "Conclusion and traditional identifications"
+      },
+      "english_paragraphs": [
+        13,
+        14
+      ],
+      "artwork": []
+    }
+  ],
+  "cover_image": "illustrations/ja10/ja10-ascetic-peace-mural.webp",
+  "artwork": {
+    "mural": {
+      "kind": "ai_editorial_illustration",
+      "path": "illustrations/ja10/ja10-ascetic-peace-mural.webp",
+      "asset": {
+        "sha256": "546acd729fbdea11f644a183e3451c119d05a80911cdf9fc6fa0f90b67125a42",
+        "bytes": 144370,
+        "width": 960,
+        "height": 640
+      },
+      "alt": {
+        "si": "වනයේ පැදුරක සැහැල්ලුවෙන් වැතිර සිටින තාපස ශිෂ්‍යයා අසල හිඳගත් ගුරුවරයා රජුට යමක් පහදයි.",
+        "en": "An ascetic reclines comfortably on a woven mat in a grove as his seated teacher explains his happiness to a visiting king."
+      },
+      "label": {
+        "en": "AI illustration · not historical evidence",
+        "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+      },
+      "credit": {
+        "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+        "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+      },
+      "grounding": {
+        "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja10.html",
+        "source_sha256": "8b474877b1c87029448fdc4c6b769552a862e763b7b2d3b920dcabe93723e678",
+        "fingerprint": "sc2016-story-content-v1",
+        "paragraphs": [
+          {
+            "ordinal": 8,
+            "sha256": "2f805cf60d42b6347e7a886d5e6b0c813fa3bc5028e24e6aade4404aa55f0b79"
+          },
+          {
+            "ordinal": 10,
+            "sha256": "280b187d392d4041d63141025527f07fa7f2945c73031ae856c9c3c482f5073c"
+          },
+          {
+            "ordinal": 11,
+            "sha256": "8760ad8ae98e79c4fbd44e1ad4a5906e853fa235cecb0dbdbb1875707c87ca47"
+          }
+        ],
+        "crosscheck": {
+          "kind": "existing_character_evidence",
+          "anchors": [
+            {
+              "paragraph": 8,
+              "character_ids": [
+                "former-king-disciple"
+              ]
+            },
+            {
+              "paragraph": 10,
+              "character_ids": [
+                "visiting-king"
+              ]
+            },
+            {
+              "paragraph": 11,
+              "character_ids": [
+                "ascetic-teacher"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "relations": []
+}
