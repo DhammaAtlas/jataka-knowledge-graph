@@ -52,7 +52,10 @@ export async function auditIllustrations(corpus,index,{read=readFile}={}){
   for(const entry of Object.values(record.entries)){
    for(const p of entry.grounding.paragraphs){
     if(!pinnedOnly)assert.equal(sha256(archive.paragraphs[p.ordinal-1]),p.sha256,'narrative scene locator differs');
-    else{
+    // Preserve the actor-evidence gate when a summary-only story later gains
+    // a full source pack. Only the three earlier source-pack art policies were
+    // released without character crosschecks; all later art keeps both gates.
+    if(pinnedOnly||entry.grounding.crosscheck||!['ja1','ja3','ja28'].includes(storyId)){
      const cc=entry.grounding.crosscheck;
      // Single-ordinal legacy receipts and explicit per-paragraph anchors share the same fail-closed gate.
      const anchors=cc?.anchors??(cc?[{paragraph:cc.paragraph,character_ids:cc.character_ids}]:[]);

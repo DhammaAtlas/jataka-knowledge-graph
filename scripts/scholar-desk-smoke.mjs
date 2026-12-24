@@ -81,11 +81,13 @@ for(const width of [1440,390])for(const lang of ['si','en'])for(const mode of ['
  const result={width,lang,mode,lines:4,sourceCrops:4,minContrast:Math.min(...contrast.map(r=>r.ratio)),draftOnly:true,overflow:false};
  results.push(result);console.log('Scholar case passed: '+JSON.stringify(result));
 }
-await navigateFresh('?story=ja5&lang=si&desk=scholar&cosmos=2d#reader',"document.querySelector('#reader .summary-book')");
+await navigateFresh('?story=ja6&lang=si&desk=scholar&cosmos=2d#reader',"document.querySelector('#reader .summary-book')");
 assert.ok(await ev("!document.querySelector('[data-scholar-launch]')&&!document.querySelector('[data-scholar-desk]')"));
 await navigateFresh('?story=ja1&lang=si&desk=scholar&cosmos=2d#reader',"document.querySelector('#puskola-book[data-reader-edition=ja1-modern-translation]')");
 assert.ok(await ev("!document.querySelector('[data-scholar-launch]')&&!document.querySelector('[data-scholar-desk]')"));
 await navigateFresh('?story=ja4&lang=si&desk=scholar&cosmos=2d#reader',"document.querySelector('#puskola-book[data-reader-edition=ja4-modern-translation]')");
+assert.ok(await ev("!document.querySelector('[data-scholar-launch]')&&!document.querySelector('[data-scholar-desk]')"));
+await navigateFresh('?story=ja5&lang=si&desk=scholar&cosmos=2d#reader',"document.querySelector('#puskola-book[data-reader-edition=ja5-modern-translation]')");
 assert.ok(await ev("!document.querySelector('[data-scholar-launch]')&&!document.querySelector('[data-scholar-desk]')"));
 assert.deepEqual(errors,[]);
 console.log('Scholar desk verification: '+JSON.stringify(results));socket.close();

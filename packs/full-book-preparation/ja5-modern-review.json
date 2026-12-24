@@ -1,0 +1,97 @@
+{
+  "status": "modern_translation_draft_ai_reviewed_not_certified",
+  "source_sha256": "03468a1f783fb98fe1995d3a70991a2595bc4dcd8a5b5865845df4c5175b53c4",
+  "source_preparation_sha256": "b69f53e881d1fe5d66ddb335f6b0ac2e0c680c6ee770a4040d56f663919de16b",
+  "draft_file_sha256": "6aef0bc9150e1acff327d5561fb18bbeadae0a02f281dfb132e712cafa9c6cf5",
+  "historic_certified_rows": 0,
+  "reviewed_final_paragraphs": 17,
+  "material_fidelity_errors_found_in_final_review": 0,
+  "review_method": "Independent complete paragraph-by-paragraph bilingual AI fidelity review of exact final modern Sinhala text against pinned Chalmers 1895 English witness; no historical Sinhala certification or doctrinal/geographic verification. Checked unchanged source order and exact source paragraph hashes; numerical, speaker, narrative and editorial scope, historical measures preserved without conversion.",
+  "paragraphs": [
+    {
+      "n": 1,
+      "source_paragraph_sha256": "96c04a44fc48838a63411fc8bf987e3dc1a819854cb98e9355ebe0c1c83ed142",
+      "modern_sinhala_sha256": "0658f5005141b2ae273a058ab37fb8d01c75e81aca292f43afe1593e4aa92e45"
+    },
+    {
+      "n": 2,
+      "source_paragraph_sha256": "85f8bea8b98ed8c22f5bead3f645489e7e26c8d564d42aaef2216ef0da204dc7",
+      "modern_sinhala_sha256": "3c22b73cbc2b7c07dfc84e93903a4c8db4d5b317d95e4f201cd42442f6ee150c"
+    },
+    {
+      "n": 3,
+      "source_paragraph_sha256": "c441c8a5a5d8e4b62e1519622d9b43ff62aadac1e12088d6412b033b4245a192",
+      "modern_sinhala_sha256": "fe4693cb9084baa58bbf1885042cc093c93a3fceafc5fdba2186d68f3fd2301d"
+    },
+    {
+      "n": 4,
+      "source_paragraph_sha256": "4725e2ca4bf1ef97a93ab0583a7da0d2dfa76e3d543061994074436a04a5a6e0",
+      "modern_sinhala_sha256": "2194a8747e324275d66e723cffdce2595a1c50008f7d4a2045e6fda20e022342"
+    },
+    {
+      "n": 5,
+      "source_paragraph_sha256": "728654dc2b1a8219b830a3bb5f7b19488fec1a2fc3a3ee553edff05a41539bce",
+      "modern_sinhala_sha256": "40f4a88a7209941936a3c3c1076c0e4bd49e2eafc71039f0ed81076e844ef4cc"
+    },
+    {
+      "n": 6,
+      "source_paragraph_sha256": "61d6064e9f4ea8d61a917d6b5a38d239f22457d7850e221229790c7c460e4bb4",
+      "modern_sinhala_sha256": "e4f84f356dfbcc9c9522843969a6675ecb536b381e82d63be8863f7857cb9cd1"
+    },
+    {
+      "n": 7,
+      "source_paragraph_sha256": "c5f665fb81adf1ab14a81857188206574205ff87859343b05f580f207ab181dc",
+      "modern_sinhala_sha256": "4d31836efb109891cdbd9577f324c598aa189eb9afb0a0b2e8cc537c7a144799"
+    },
+    {
+      "n": 8,
+      "source_paragraph_sha256": "f66fafea58d7e93923ae5649dd6dff6c13d91f2aa7779ac6352c23351e8df7f8",
+      "modern_sinhala_sha256": "2305956a8ceb164bf739b0a84925bfcfb15436912252840fd145ff50d2b149ba"
+    },
+    {
+      "n": 9,
+      "source_paragraph_sha256": "7f8c48bdffe8a7404ac4aa463b1fa2d813fffd35266c095cfe277a34414b27f3",
+      "modern_sinhala_sha256": "ac36eccac1314792e3e7f90547f975432beee5ec50626e088c26f58ff66b1131"
+    },
+    {
+      "n": 10,
+      "source_paragraph_sha256": "9cfbcaca3ed112ef69687f397ddd8d79333002c7efaa40e8bb30609d508533b7",
+      "modern_sinhala_sha256": "d986143c410c67d05ce4e9bea0ca17c49df08f0efd8ea003f3307075706d37c3"
+    },
+    {
+      "n": 11,
+      "source_paragraph_sha256": "9b6b461014cdbbea54d4516712349ceac1f4a3dea38ada90a128587a0da2af38",
+      "modern_sinhala_sha256": "27ea714ffa09d31d325c8a4b6344781b245aafd01d7f5063906b8ddfa9d6e5c9"
+    },
+    {
+      "n": 12,
+      "source_paragraph_sha256": "9272cc5a1853a7f50e408b98f603201a5adacbfcf70d88d3c367d868bc4487f9",
+      "modern_sinhala_sha256": "306b4ffa90f3179a9593abcccacd6f978f434f5b421a57e6f0eafb34bf9967f4"
+    },
+    {
+      "n": 13,
+      "source_paragraph_sha256": "d84c92242e0a65b3e6c0fb2e383e0366527c535a01725ee760a92d2db8ed53c9",
+      "modern_sinhala_sha256": "81d7da0d0bd8df1555746a1b449e7bcf877af9ac84abfb26bf5f573bb61112fa"
+    },
+    {
+      "n": 14,
+      "source_paragraph_sha256": "af5735b7dbcdd21357f549953f026130f3cb03f9bd4e26e7178d5c7ee443be66",
+      "modern_sinhala_sha256": "ceadf55a69c5ebba46e16f253c7d2f434a2303fcea3b77410cd10c249dba83af"
+    },
+    {
+      "n": 15,
+      "source_paragraph_sha256": "4334ce0bc97a412ca8c24258b302a79998f3e7154ce4b72e2beb12c8b8564e8c",
+      "modern_sinhala_sha256": "472a0be5fac483094a1691f785a5d6e6d8b8e8e8cf5a97a56529a515c4b56b2d"
+    },
+    {
+      "n": 16,
+      "source_paragraph_sha256": "54cd8496f9e91cc463c67f5be8aaee3568ff6dc8106e60f9e94bab0034813eb7",
+      "modern_sinhala_sha256": "74d6ee22fa3691687d931ec9f337e85759054c32dc9cf0201c12d7bfeed24052"
+    },
+    {
+      "n": 17,
+      "source_paragraph_sha256": "5898507d838a48d63767c4c420ec224bd5d71f81fd5c1447888ecea55636d9fb",
+      "modern_sinhala_sha256": "93a3d9d1a72ba14dbd78da7a40c893ecae2e59bf1a82d07ab69745eb1b293c88"
+    }
+  ]
+}

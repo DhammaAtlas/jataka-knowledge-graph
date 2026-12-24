@@ -146,6 +146,71 @@ export const bookManifest={
       "en": "Farthing and pence are denominations in the 1895 edition, not modern currency conversions. The historical Sinhala print remains link-only."
     }
   }
+},
+ ja5:{
+  "path": "data/books/ja5.json",
+  "legacyPath": "books/ja5.json",
+  "bytes": 33478,
+  "sha256": "a9c1f214516566309d188851f4d2eff09ff9f911c762883bb8786e30b69b443a",
+  "quality": "full_english_modern_sinhala_draft",
+  "adapter": "modern-draft",
+  "layers": {
+    "english": "complete_public_domain",
+    "pali": "canonical_pinned",
+    "sinhala": "modern_draft_historic_link_only"
+  },
+  "policy": {
+    "historic": {
+      "url": "https://tipitaka.lk/library/1878",
+      "pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+      "ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+      "scope": {
+        "start": [
+          87,
+          12
+        ],
+        "end": [
+          90,
+          6
+        ],
+        "next_heading": [
+          90,
+          8
+        ]
+      },
+      "review": {
+        "rows": 116,
+        "provisional": 25,
+        "uncertain": 86,
+        "nontext": 3,
+        "boundaries": 2,
+        "certified": 0
+      },
+      "status": "link_only_ocr_needs_manual_review"
+    },
+    "englishParagraphs": 17,
+    "artwork": {
+      "mural": "illustrations/ja5/ja5-rice-valuation-mural.webp"
+    },
+    "cover": "mural",
+    "verseParagraph": 15,
+    "teachingScene": "teaching",
+    "sceneArt": "mural",
+    "sourceCaption": "Chalmers 1895",
+    "sourceLink": {
+      "si": "1895 ඉංග්‍රීසි මුල් පිටපත ↗",
+      "en": "1895 English edition ↗"
+    },
+    "readerLabel": {
+      "si": "තණ්ඩුලනාළි සම්පූර්ණ කතාව",
+      "en": "Complete Taṇḍulanāḷi narrative"
+    },
+    "englishDisclosure": "Complete 1895 English edition. Sinhala is a separately labelled new translation draft; the 1928 Sinhala source remains under review.",
+    "editionNote": {
+      "si": "1895 සංස්කරණයේ සහල් මිනුම හා දුර මිනුම් එලෙසම දක්වා ඇත. නූතන මුදල් හෝ භූගෝලීය මිනුමක් ලෙස නොගත යුතුය. 1928 මුල් සිංහල පොතේ සබැඳිය පමණක් දක්වා ඇත.",
+      "en": "Rice and distance measures follow the 1895 edition; no modern conversion or geographic identification is asserted. The historical Sinhala print remains link-only."
+    }
+  }
 }
 };
 const SHA=/^[a-f0-9]{64}$/;
