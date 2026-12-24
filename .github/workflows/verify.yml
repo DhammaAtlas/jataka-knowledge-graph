@@ -36,7 +36,6 @@ jobs:
           browser_pid=$!
           trap 'kill "$web_pid" "$browser_pid" 2>/dev/null || true' EXIT
           curl -fsS --retry 12 --retry-connrefused --retry-delay 1 --max-time 5 http://127.0.0.1:4199/json >/dev/null
-          node scripts/book-loader-browser-smoke.mjs
           node scripts/browser-smoke.mjs
           node scripts/reader-theme-smoke.mjs
           node scripts/open-reader-smoke.mjs
@@ -45,3 +44,6 @@ jobs:
           node scripts/library-universe-smoke.mjs
           node scripts/illustration-smoke.mjs
           node scripts/scholar-desk-smoke.mjs
+          # The loader probe switches EN/SI and stores reading preferences. Run last
+          # so the original fresh-profile browser smoke still tests Sinhala default.
+          node scripts/book-loader-browser-smoke.mjs
