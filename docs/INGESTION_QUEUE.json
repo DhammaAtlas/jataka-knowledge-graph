@@ -7,23 +7,31 @@
       "sinhala_catalog_no": 1,
       "status": "verified_pilot",
       "quality_flags": [
-        "summary_only",
-        "missing_translation",
-        "missing_illustrations",
+        "historical_sinhala_transcription_needs_review",
+        "modern_sinhala_translation_draft_needs_specialist_review",
         "missing_graph_edges"
       ],
       "text_status": {
-        "si": "editorial_summary",
-        "en": "editorial_summary",
-        "pi": "exact_selected_stanza"
+        "si": "complete_modern_translation_draft_not_historical",
+        "en": "complete_1895_edition",
+        "pi": "exact_selected_stanza",
+        "historical_si": "link_only_needs_manual_review"
       },
-      "reader_candidate": {
-        "status": "pending_exact_ci_and_both_hosts",
-        "english_paragraphs": 37,
-        "modern_sinhala_draft_paragraphs": 37,
-        "historical_sinhala": "link_only_needs_manual_review",
-        "historic_rows": 310,
-        "historic_certified_rows": 0
+      "reader_status": "complete_english_modern_sinhala_draft",
+      "historical_sinhala_review": {
+        "rows": 310,
+        "provisional": 89,
+        "uncertain": 210,
+        "nontext": 9,
+        "boundaries": 2,
+        "certified": 0
+      },
+      "reader_release": {
+        "status": "verified_main_and_both_hosts",
+        "pr": 42,
+        "commit": "2da30fdfa7dc93f6702213c3a841b970a5d52eae",
+        "site_version": 62,
+        "verified_at": "2026-12-24T14:25:45.679118+00:00"
       }
     },
     {

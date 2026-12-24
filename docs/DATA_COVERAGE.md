@@ -1,6 +1,6 @@
 # Jātaka Cosmos — data coverage and ongoing release log
 
-**Verified baseline: 24 December 2026, Site v61.** This is the public Jātaka Cosmos project, not Tipiṭaka Cosmos. These counts come from the actual generated [verification report](../graph/verification_report.json), [catalogue](../packs/catalogue/catalogue.json), [quality metrics](QUALITY_METRICS.json) and [source register](SOURCE_REGISTER.md). A count of source records is not a count of fully verified books.
+**Verified baseline: 24 December 2026, Site v62.** This is the public Jātaka Cosmos project, not Tipiṭaka Cosmos. These counts come from the actual generated [verification report](../graph/verification_report.json), [catalogue](../packs/catalogue/catalogue.json), [quality metrics](QUALITY_METRICS.json) and [source register](SOURCE_REGISTER.md). A count of source records is not a count of fully verified books.
 
 ## Corpus dashboard
 
@@ -20,9 +20,9 @@
 | Explicitly reviewed edition alignment | 1 |
 | Fully verified complete books | 0 |
 | Source-complete provisional full reader | 1 (JA28; four unresolved Sinhala readings) |
-| Complete English narrative readers | 2 (JA28 + JA3, verified on both hosts) |
-| Complete new Sinhala translation draft, not historic transcription | 1 (JA3) |
-| Indexed summary-only stories awaiting full reader upgrade | 28 (verified public release) |
+| Complete English narrative readers | 3 (JA28 + JA3 + JA1, verified on both hosts) |
+| Complete new Sinhala translation draft, not historic transcription | 2 (JA1 + JA3) |
+| Indexed summary-only stories awaiting full reader upgrade | 27 (verified public release) |
 | Indexed stories with independent editorial art (Site v61) | 30/30 (0 gaps among indexed stories) |
 | Original JA28 Sinhala lines visually compared | 75/75 |
 | Released source preparation awaiting proofreading | JA1 + JA3: 407 Sinhala OCR rows, 52 English paragraphs, 8 canonical Pāli lines |
@@ -85,8 +85,8 @@ All 550 catalogue rows are discoverable, but only 30 can open a source-linked st
 - Source evidence, commentary identifications, editorial summaries, illustrations and theme links are separate. No claims of actual historic identities or historical evidence from AI art.
 - UI: [UI/UX review log](UI_UX_REVIEW_LOG.md), [heritage reader](HERITAGE_READER.md), [architecture](ARCHITECTURE.md), [ontology](ONTOLOGY.md).
 - Live UI release: [PR #2](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/2), [main CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51144733760), [Pages CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51144733796). 75 automated tests and real native browser checks; both live sites verified.
-- [JA1 source audit](JA1_SOURCE_REVIEW.md): 8 pages inspected at 280 DPI, including the initial 18 selected checks and all 7 low-confidence rows; subsequent [complete row ledger](../packs/source-reviews/ja1-row-ledger.json) covers 310/310 rows (89 provisional, 210 uncertain, 9 nontext, 2 edition boundaries, zero certified). Exact preparation byte-for-byte replayed. Final specialist character-level adjudication remains outstanding; JA1 remains summary-only. Three existing commentary actor roles now have exact paragraph pins (released and verified on both live sites).
-- [JA3 visual source audit](JA3_VISUAL_AUDIT.md): exact 1928 PDF/OCR preparation independently reproduced byte-for-byte; 15 English paragraphs, four canonical verse lines and five nonverse keys independently reverified. All 97 prepared rows inspected at 280 DPI, but 70 high-confidence OCR rows are uncertain and 25 visually supported rows still require specialist confirmation. Two nontext rows remain preserved. JA3 remains summary-only.
+- [JA1 source audit](JA1_SOURCE_REVIEW.md): 8 pages inspected at 280 DPI, including the initial 18 selected checks and all 7 low-confidence rows; subsequent [complete row ledger](../packs/source-reviews/ja1-row-ledger.json) covers 310/310 rows (89 provisional, 210 uncertain, 9 nontext, 2 edition boundaries, zero certified). Exact preparation byte-for-byte replayed. Final specialist character-level adjudication remains outstanding; JA1 historical transcription remains unverified; the separate modern draft and English reader are now released. Three existing commentary actor roles now have exact paragraph pins (released and verified on both live sites).
+- [JA3 visual source audit](JA3_VISUAL_AUDIT.md): exact 1928 PDF/OCR preparation independently reproduced byte-for-byte; 15 English paragraphs, four canonical verse lines and five nonverse keys independently reverified. All 97 prepared rows inspected at 280 DPI, but 70 high-confidence OCR rows are uncertain and 25 visually supported rows still require specialist confirmation. Two nontext rows remain preserved. JA3 historical transcription remains unverified; the separate modern draft and English reader are released.
 - Remaining source work: finish the existing 29 source-text upgrades before adding new stories. Preserve source rights, exact passages, edition boundaries and any uncertainty; do not invent missing material.
 
 ## How to update this log
@@ -231,4 +231,13 @@ Exact main `a069868eac44e4c81465696b588a79c9d070a076`, tree `13d9adb240b55a9ce82
 The [reproducibility report](OCR_PREPARATION_BENCHMARK.md) records 71 visually compared reference lines (4 held-out unresolved), 4,238 NFC codepoints and 660 words. Two independent 284-row variant runs agreed on every non-timing record. Raw aligned grayscale CER/WER **30.1557% / 90.1515%**; contrast 30.1085% / 90.3030%; geometry 30.0849% / 90.6061%; adaptive 32.2558% / 95.0000%, with a new high-confidence mismatch. No variant improved both metrics, so none is adopted. The distinct review-status baseline remains 2,180 / 4,140 narrative rows (52.66%), not an OCR accuracy measurement. No uncertain line or source layer is changed. Five benchmark unit tests passed; source/model/row pins are mandatory. Next: upgrade previously indexed JA1 and remaining eligible readers one at a time, preserving source rights and identity separation; 84 strict-title candidates remain staged.
 
 
-**Pending JA1 reader upgrade:** [JA1 full reader candidate](JA1_READER.md), complete English and separate modern Sinhala draft. No source flags have been cleared, and existing historic source remains link-only. This release candidate does not change the currently verified public coverage until both hosts pass.
+**Verified JA1 reader upgrade:** [JA1 full reader candidate](JA1_READER.md), complete English and separate modern Sinhala draft. No source flags have been cleared, and existing historic source remains link-only. Both public hosts verified; see the coverage table above.
+
+## Verified JA1 complete-reader release — 2026-12-24T14:25:45.679118+00:00 (Site v62)
+
+[PR #42](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/42) · [Main CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51602788234) · [Pages CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51602788308) · [Sinhala reading](https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja1&lang=si#reader) · [Pages](https://dhammaatlas.github.io/jataka-knowledge-graph/?story=ja1&lang=si#reader). Code `2da30fdfa7dc93f6702213c3a841b970a5d52eae` / tree `96a183b61a929aac56238fe846df41221b854523`. Site source `29165c1cf424c8d7b6bc7bd0e1a2c67e38d723e7`; deployment `appgdep_6b2d2ad9a9a48191aeb50782487fe4a1`.
+
+- Two independent AI editorial reviews: 37 complete 1895 public-domain archive paragraphs, 37 modern Sinhala draft paragraphs, all exact source fingerprints; 4 selected canonical Pāli lines. Historic source link-only, 310 reviewed rows, 89 provisional, 210 uncertain, 9 nontext, 2 boundaries, zero certified. No prologue invention, no altered OCR flags; existing art and graph receipts unchanged.
+- Local 155/155 Node checks (fresh JA12 witness) and 5/5 OCR benchmark tests; exact source verification and build; final feature and PR plus main/native and Pages checks green. Actual native 8/8 JA1 reader cases, exact SI/EN text on 1440/390 day/night, no overflow, min contrast 13.429, no JS errors. Lazy loader cold0/summary0/language0, selected JA1/JA3/JA28 one request each, retry 2, identical canonical aliases. Existing full reader art-source note retained.
+- Static 85 files / 9,329,436 bytes, 172 public route responses accounted (Pages 86 exact; Site 84 exact, 2 recognized host HTML suffix; 1 index alias). Both actual public JA1 language modes verified. Startup stories.json and JA3/JA28 bytes unchanged. Report `e67614c3af7b28ea2940241077f554b3d507add78a469d9eb49d57f59dfaee99`; inventory `2469c68d3471503130467d1ac63b3a31b4bec8c75adc100370adbb8fba04ad7c`.
+- Coverage: 30 indexed / 550, 520 awaiting crosswalk/ingestion, 30/30 illustrated; 3 complete English readers, 2 modern Sinhala drafts, 1 source-complete provisional historic Sinhala reader, 27 summary-only readers, zero fully certified. 84 staged title-match candidates unpromoted. Next existing summary-only story eligible by source review, not bulk candidate promotion.

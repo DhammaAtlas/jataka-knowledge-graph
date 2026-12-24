@@ -15,10 +15,10 @@ A Sinhala-first explorer for discovering Jātaka stories, exploring story charac
 | Story-scoped commentary appearances / paragraph pinned | 142 / 138 |
 | Fully verified complete books | 0 |
 | Source-complete provisional historical Sinhala reader | 1 (JA28) |
-| Complete English edition / new complete Sinhala translation draft | 2 / 1 (JA3) |
-| Summary-only readers | 28 |
+| Complete English edition / new complete Sinhala translation draft | 3 / 2 (JA1 + JA3 modern drafts) |
+| Summary-only readers | 27 |
 
-**Reader release scope:** JA3 adds the entire 1895 English edition (15 paragraphs) and a new, separately labelled Sinhala translation draft (15 paragraphs), not the 1928 Sinhala text. All 70 unresolved historic OCR rows remain flagged; the old source is link-only. JA28’s original source/facsimile and four unresolved readings are unchanged. Both full readers are verified live through the reusable per-story loader (Site v61; see release record below).
+**Reader release scope:** [JA1 reader](docs/JA1_READER.md) released at Site v62: 37 exact 1895 English paragraphs and 37 separately labelled independently AI-reviewed modern Sinhala draft paragraphs. The 1928 source (310 ledger rows; 89 provisional, 210 uncertain, 9 nontext, 2 boundaries, zero certified) remains link-only. JA3 and JA28 remain intact.
 
 The [data coverage log](docs/DATA_COVERAGE.md) contains all 30 per-story rows, source scope and progress. Catalogue titles are not verified narratives.
 
@@ -171,6 +171,15 @@ Exact main `a069868eac44e4c81465696b588a79c9d070a076`, tree `13d9adb240b55a9ce82
 The [reproducibility report](docs/OCR_PREPARATION_BENCHMARK.md) records 71 visually compared reference lines (4 held-out unresolved), 4,238 NFC codepoints and 660 words. Two independent 284-row variant runs agreed on every non-timing record. Raw aligned grayscale CER/WER **30.1557% / 90.1515%**; contrast 30.1085% / 90.3030%; geometry 30.0849% / 90.6061%; adaptive 32.2558% / 95.0000%, with a new high-confidence mismatch. No variant improved both metrics, so none is adopted. The distinct review-status baseline remains 2,180 / 4,140 narrative rows (52.66%), not an OCR accuracy measurement. No uncertain line or source layer is changed. Five benchmark unit tests passed; source/model/row pins are mandatory. Next: upgrade previously indexed JA1 and remaining eligible readers one at a time, preserving source rights and identity separation; 84 strict-title candidates remain staged.
 
 
-### Apaṇṇaka Jātaka full-reader candidate (JA1)
+### Apaṇṇaka Jātaka full-reader release (JA1)
 
-See [JA1 full reader](docs/JA1_READER.md): 37 exact public-domain English paragraphs, 37 separate AI-reviewed modern Sinhala draft paragraphs and the original independent Pāli stanza. Existing editorial art is reused. Historical 1928 OCR remains link-only and uncertified (89 provisional, 210 uncertain, 9 nontext, 2 boundaries). Candidate until source, native, CI and both live hosts pass; no claim of publication in advance.
+See [JA1 full reader](docs/JA1_READER.md): 37 exact public-domain English paragraphs, 37 separate AI-reviewed modern Sinhala draft paragraphs and the original independent Pāli stanza. Existing editorial art is reused. Historical 1928 OCR remains link-only and uncertified (89 provisional, 210 uncertain, 9 nontext, 2 boundaries). Source, native, CI and both live hosts verified.
+
+## Verified JA1 complete-reader release — 2026-12-24T14:25:45.679118+00:00 (Site v62)
+
+[PR #42](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/42) · [Main CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51602788234) · [Pages CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51602788308) · [Sinhala reading](https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja1&lang=si#reader) · [Pages](https://dhammaatlas.github.io/jataka-knowledge-graph/?story=ja1&lang=si#reader). Code `2da30fdfa7dc93f6702213c3a841b970a5d52eae` / tree `96a183b61a929aac56238fe846df41221b854523`. Site source `29165c1cf424c8d7b6bc7bd0e1a2c67e38d723e7`; deployment `appgdep_6b2d2ad9a9a48191aeb50782487fe4a1`.
+
+- Two independent AI editorial reviews: 37 complete 1895 public-domain archive paragraphs, 37 modern Sinhala draft paragraphs, all exact source fingerprints; 4 selected canonical Pāli lines. Historic source link-only, 310 reviewed rows, 89 provisional, 210 uncertain, 9 nontext, 2 boundaries, zero certified. No prologue invention, no altered OCR flags; existing art and graph receipts unchanged.
+- Local 155/155 Node checks (fresh JA12 witness) and 5/5 OCR benchmark tests; exact source verification and build; final feature and PR plus main/native and Pages checks green. Actual native 8/8 JA1 reader cases, exact SI/EN text on 1440/390 day/night, no overflow, min contrast 13.429, no JS errors. Lazy loader cold0/summary0/language0, selected JA1/JA3/JA28 one request each, retry 2, identical canonical aliases. Existing full reader art-source note retained.
+- Static 85 files / 9,329,436 bytes, 172 public route responses accounted (Pages 86 exact; Site 84 exact, 2 recognized host HTML suffix; 1 index alias). Both actual public JA1 language modes verified. Startup stories.json and JA3/JA28 bytes unchanged. Report `e67614c3af7b28ea2940241077f554b3d507add78a469d9eb49d57f59dfaee99`; inventory `2469c68d3471503130467d1ac63b3a31b4bec8c75adc100370adbb8fba04ad7c`.
+- Coverage: 30 indexed / 550, 520 awaiting crosswalk/ingestion, 30/30 illustrated; 3 complete English readers, 2 modern Sinhala drafts, 1 source-complete provisional historic Sinhala reader, 27 summary-only readers, zero fully certified. 84 staged title-match candidates unpromoted. Next existing summary-only story eligible by source review, not bulk candidate promotion.
