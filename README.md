@@ -4,7 +4,7 @@ A Sinhala-first explorer for discovering Jātaka stories, exploring story charac
 
 [Live ChatGPT Site](https://jataka-cosmos.laceypigeon64.chatgpt.site/) · [GitHub Pages](https://dhammaatlas.github.io/jataka-knowledge-graph/) · [AI review log](docs/UI_UX_REVIEW_LOG.md) · [Full UI/UX review pack](docs/FULL_UI_UX_REVIEW_PACK.md) · [Staged roadmap](docs/ROADMAP.md) · [Data coverage dashboard](docs/DATA_COVERAGE.md) · [Per-story loader architecture](docs/BOOK_LOADER.md) · [OCR benchmark](docs/OCR_PREPARATION_BENCHMARK.md)
 
-## Current verified public coverage (24 December 2026) (Site v63)
+## Current verified public coverage (24 December 2026) (Site v64)
 
 | Metric | Coverage |
 |---|---:|
@@ -15,10 +15,10 @@ A Sinhala-first explorer for discovering Jātaka stories, exploring story charac
 | Story-scoped commentary appearances / paragraph pinned | 142 / 138 |
 | Fully verified complete books | 0 |
 | Source-complete provisional historical Sinhala reader | 1 (JA28) |
-| Complete English edition / new complete Sinhala translation draft | 4 / 3 (JA1 + JA3 + JA4 modern drafts) |
-| Summary-only readers | 26 |
+| Complete English edition / new complete Sinhala translation draft | 5 / 4 (JA1 + JA3 + JA4 + JA5 modern drafts) |
+| Summary-only readers | 25 |
 
-**Reader release scope:** [JA4 reader](docs/JA4_READER.md) verified live v63: 47 exact English paragraphs and 47 separately labelled modern Sinhala draft paragraphs. Historic Sinhala remains link-only, 314 reviewed rows, 209 uncertain, zero certified. Prior JA1/JA3/JA28 unchanged.
+**Reader release scope:** [JA5 reader](docs/JA5_READER.md) verified live v64: 17 exact English paragraphs and 17 separately labelled modern Sinhala draft paragraphs. Historic Sinhala remains link-only, 116 reviewed rows, 86 uncertain, zero certified. Prior JA1/JA3/JA4/JA28 unchanged.
 
 The [data coverage log](docs/DATA_COVERAGE.md) contains all 30 per-story rows, source scope and progress. Catalogue titles are not verified narratives.
 
@@ -43,7 +43,7 @@ See [Architecture](docs/ARCHITECTURE.md) and [Ontology](docs/ONTOLOGY.md). This 
 Pinned source verification: `node scripts/verify-sources.mjs` (network and Poppler `pdftotext` needed; `JATAKA_SOURCE_FIXTURES` can point to an authorized local snapshot). See [Source register](docs/SOURCE_REGISTER.md) and [verification report](graph/verification_report.json). For GitHub Pages, select GitHub Actions as the publishing source; the Pages workflow builds and tests before uploading the artifact. Report a live link only after checking the actual deployment.
 
 ### Puskola Potha reference reader
-[JA28 source-complete pilot](https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja28&lang=si) offers six illustrated reading scenes, the entire eight-paragraph public-domain Chalmers translation, exact six-line Pāli stanza, a complete 1928 Sinhala-print facsimile, and a **provisional** Unicode Sinhala transcription. This is not yet a fully proofread Sinhala edition; the reader shows this status explicitly. The existing JA1, JA3 and JA4 readers use separately labelled modern translation drafts; the other stories remain labelled summary-only. See [gold-standard quality gate](docs/PUSKOLA_GOLD_STANDARD.md) and full_book_audit in the verification report.
+[JA28 source-complete pilot](https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja28&lang=si) offers six illustrated reading scenes, the entire eight-paragraph public-domain Chalmers translation, exact six-line Pāli stanza, a complete 1928 Sinhala-print facsimile, and a **provisional** Unicode Sinhala transcription. This is not yet a fully proofread Sinhala edition; the reader shows this status explicitly. The existing JA1, JA3, JA4 and JA5 readers use separately labelled modern translation drafts; the other stories remain labelled summary-only. See [gold-standard quality gate](docs/PUSKOLA_GOLD_STANDARD.md) and full_book_audit in the verification report.
 
 Update: every one of the 75 Sinhala source lines has been compared against the pinned scan at 280 DPI. Four uncertain readings remain explicitly flagged; the high-resolution facsimiles and line-by-line review are accessible in the receipt panel. The reader has complete coverage but is not a fully verified transcription. Stage 1 now provides bilingual Verify 1 Line controls on the four flagged rows with pinned original page, editable proposed Sinhala reading and a prefilled public GitHub Issue draft. It never submits or applies a correction, and does not modify sources or uncertainty; human and CI review are required. Both public sites verified; all four rows remain unresolved.
 
@@ -197,6 +197,15 @@ See [JA1 full reader](docs/JA1_READER.md): 37 exact public-domain English paragr
 - Static 87 files / 9,507,122 bytes; 176 public route responses accounted (Pages 88 exact; Site 86 exact, 2 strict recognized host HTML suffix; 1 index alias). Actual public JA4 Sinhala/English and prior reader checks verified. Startup stories.json, JA1/3/28 and artwork remain byte-identical. Report `0d078a5f8bf01aced22df57927ca8fa947f7e01bef7c7ab220398eaf018ae4ef`; inventory `81f064350d72c2ec4e97fd0b32620b7e61e0efba22448aaebb0f4665664638b2`.
 - Coverage: 30 indexed / 550, 520 awaiting crosswalk/ingestion; 30/30 illustrated; 4 complete English readers, 3 modern Sinhala drafts, 1 source-complete provisional historic reader, 26 summary-only, zero fully certified. 84 title-match candidates staged only.
 
-### JA5 next reader candidate
+### JA5 verified full reader
 
-[JA5 reader evidence](docs/JA5_READER.md): 17 archived English paragraphs, separately labelled modern Sinhala draft, existing illustration, and the exact selected canonical stanza. Historical Sinhala remains link-only (116 rows, 86 uncertain, zero certified). Release only after exact native checks and both public hosts pass; prior published readers remain unchanged.
+[JA5 reader evidence](docs/JA5_READER.md): 17 archived English paragraphs, separately labelled modern Sinhala draft, existing illustration, and the exact selected canonical stanza. Historical Sinhala remains link-only (116 rows, 86 uncertain, zero certified). Exact native checks and both public hosts passed; prior published readers remain unchanged.
+
+## Verified JA5 complete-reader release — 2026-12-24T17:19:38.120862+00:00 (Site v64)
+
+[PR #44](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/44) · [Main CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51628917497) · [Pages CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51628917502) · [Sinhala reading](https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja5&lang=si#reader) · [Pages](https://dhammaatlas.github.io/jataka-knowledge-graph/?story=ja5&lang=si#reader). Code `7ac92299d1a3ce6c192efc3de8195061bd19f4e0` / tree `d141243ef07cd4d4d9d66916da059e3034c295d4`. Site source `01f084a1b0cfe66e28df9e4f78b7fb7cdda4cea8`; deployment `appgdep_6b2d534e141c8191a6558687be7f4094`.
+
+- All 17 exact 1895 public-domain English paragraphs, 17 independently AI-reviewed modern Sinhala draft paragraphs, 4 selected exact canonical Pāli lines. Historic source link-only: 116 reviewed rows, 25 provisional, 86 uncertain, 3 non-text, 2 boundaries, zero certified. Existing artwork, story identities, graph edges and historic OCR flags unchanged.
+- 159 local Node checks (fresh JA12 witness), 5 OCR tests, exact source, build, feature, PR, main/native and Pages success. Native 8/8 JA5 EN/SI reader cases (1440/390, day/night), exact text, no overflow, min contrast 13.429; lazy loader cold/summary/language zero unwanted payloads, one per JA1/JA3/JA4/JA5/JA28, exact aliases and retry proof.
+- Static 89 files / 9,577,435 bytes; 180 public route responses accounted (Pages 90 exact; Site 88 exact, 2 strict recognized host HTML suffix; 1 index alias). Actual public JA5 Sinhala/English and prior reader checks verified. Startup stories.json, JA1/3/4/28 and artwork remain byte-identical. Report `8715e7eecf66a41f9685187031d19c4eccb768630336f1750ab335c176b4bbe6`; inventory `b7a7fd8ca874b3a4da1f195d8b17d4edb3485ae29587aa1a6406d4109138634c`.
+- Coverage: 30 indexed / 550, 520 awaiting crosswalk/ingestion; 30/30 illustrated; 5 complete English readers, 4 modern Sinhala drafts, 1 source-complete provisional historic reader, 25 summary-only, zero fully certified. 84 title-match candidates staged only.

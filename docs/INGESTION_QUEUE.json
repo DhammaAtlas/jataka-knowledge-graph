@@ -190,15 +190,31 @@
       "paragraph_pinned_appearances": 4,
       "review_note": "MS Ja 5 independently crosswalked to USJ Sinhala 005. Canonical valuation stanza distinguished from Chalmers prose, including the bribery and traditional identifications.",
       "quality_flags": [
-        "summary_only",
-        "missing_translation",
-        "missing_illustrations",
+        "historical_sinhala_transcription_needs_review",
+        "modern_sinhala_translation_draft_needs_specialist_review",
         "missing_graph_edges"
       ],
       "text_status": {
-        "si": "editorial_summary",
-        "en": "editorial_summary",
-        "pi": "exact_selected_stanza"
+        "si": "complete_modern_translation_draft_not_historical",
+        "en": "complete_1895_edition",
+        "pi": "exact_selected_stanza",
+        "historical_si": "link_only_needs_manual_review"
+      },
+      "reader_status": "complete_english_modern_sinhala_draft",
+      "historical_sinhala_review": {
+        "rows": 116,
+        "provisional": 25,
+        "uncertain": 86,
+        "nontext": 3,
+        "boundaries": 2,
+        "certified": 0
+      },
+      "reader_release": {
+        "status": "verified_main_and_both_hosts",
+        "pr": 44,
+        "commit": "7ac92299d1a3ce6c192efc3de8195061bd19f4e0",
+        "site_version": 64,
+        "verified_at": "2026-12-24T17:19:38.120862+00:00"
       }
     },
     {
