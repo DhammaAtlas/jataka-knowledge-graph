@@ -24,6 +24,15 @@
           3131,
           3132
         ]
+      },
+      "publisherEpub": {
+        "url": "https://ancient-buddhist-texts.net/English-Texts/Jataka/The-Jataka.epub",
+        "sha256": "68eec7a6050bcdd6233dbe2012712298a9816e57a3e5c091c847ec31665bd0f6",
+        "bytes": 3357116,
+        "member": "Ops/121.html",
+        "memberSha256": "7cc6c284d2c78c89db02604042331b8f870c428be7970437376eef0abb3d92ff",
+        "memberBytes": 143492,
+        "title": "Ja 547 Vessantarajātaka The Birth Story about (the Great King) Vessantara (Mahānipāta)"
       }
     }
   ]

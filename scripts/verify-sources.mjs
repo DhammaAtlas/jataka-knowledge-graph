@@ -1,6 +1,7 @@
 import {auditReferenceBook} from './puskola-audit.mjs';
 import {validateThreads} from '../web/samsara-thread.mjs';
 import {sha256,commentaryContent,archivedCommentaryContent,archivedJa14Content,catalogueContent,attest,verifyCanonicalStanza,fixtureName,verifyAppearanceEvidence,verifyEditionAlignment,extractEnglishPdfStanza,verifyEnglishPublisherIdentity} from './source-content.mjs';
+import {verifyEpubPin,checkedEpubMember,extractEnglishEpubStanza} from './english-epub.mjs';
 import {retrieveChecked,mapBounded} from './source-retrieval.mjs';
 import {readFile,writeFile,mkdtemp,rm} from 'node:fs/promises';
 import {execFile} from 'node:child_process';
@@ -21,6 +22,7 @@ if(alignmentRegistry.schema_version!==1||!Array.isArray(alignmentRegistry.alignm
    a.publisherPdf?.url!=='https://ancient-buddhist-texts.net/English-Texts/Jataka/The-Jataka.pdf'||
    !/^[a-f0-9]{64}$/.test(a.publisherPdf?.sha256)||a.publisherPdf?.firstPage!==3179||a.publisherPdf?.lastPage!==3180||
    a.publisherPdf?.printedPages?.join(',')!=='3131,3132'))throw Error('Invalid edition alignment register');
+for(const a of alignmentRegistry.alignments)verifyEpubPin(a.publisherEpub);
 const alignments=new Map(alignmentRegistry.alignments.map(a=>[a.story,a]));
 const options=snapshotsDir?{attempts:1}:undefined;
 async function loadEnglishAlignment(alignment,attempt){
@@ -56,6 +58,12 @@ async function loadEnglishPdf(alignment){
    {encoding:'utf8',timeout:10000,maxBuffer:256*1024});
   return stdout;
  } finally { await rm(dir,{recursive:true,force:true}); }
+}
+async function loadEnglishEpub(alignment){
+ const pin=alignment.publisherEpub;verifyEpubPin(pin);
+ const res=await fetch(pin.url,{signal:AbortSignal.timeout(40000),redirect:'error',headers:{Accept:'application/epub+zip'}});
+ if(!res.ok)throw Error('English publisher EPUB HTTP '+res.status);
+ return checkedEpubMember(await boundedBody(res,pin.bytes,'English publisher EPUB'),pin);
 }
 const load=async (story,receipt)=>{
  const snapshot=fixtureName(story.id,receipt);
@@ -144,7 +152,12 @@ const output=await mapBounded(corpus.stories,6,async story=>{
        return verifyEditionAlignment(story,result,pages,alignment,
         (text,section,number)=>extractEnglishPdfStanza(text,alignment.publisherPdf,section,number));
       }catch(pdfError){
-       throw new AggregateError([htmlError,pdfError],'Neither exact English edition witness passed');
+       try{
+        const epub=await loadEnglishEpub(alignment);
+        return verifyEditionAlignment(story,result,epub,alignment,extractEnglishEpubStanza);
+       }catch(epubError){
+        throw new AggregateError([htmlError,pdfError,epubError],'No exact English edition witness passed');
+       }
       }
      }
     },result=>result,options);
