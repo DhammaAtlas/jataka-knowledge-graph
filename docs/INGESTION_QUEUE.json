@@ -40,6 +40,13 @@
         "uncertain": 70,
         "nontext": 2,
         "certified": 0
+      },
+      "reader_release": {
+        "status": "verified_main_and_both_hosts",
+        "pr": 38,
+        "commit": "f40336fbff6981d4d1c1f3c75013c74572e05448",
+        "site_version": 60,
+        "verified_at": "2026-12-24T11:23:27Z"
       }
     },
     {
