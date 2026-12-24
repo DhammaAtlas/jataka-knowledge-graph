@@ -506,10 +506,32 @@ assert.equal(await evalJS("document.querySelector('#puskola-book').dataset.scene
 // Restore animated page engine and verify a genuine corner drag (no programmatic flip).
 await command('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'no-preference'}]});
 await evalJS("localStorage.setItem('jc:ja28:page','-1');localStorage.setItem('jc:ja28:leaf','0')");
-await command('Page.navigate',{url:new URL('?story=ja28&lang=en#reader',origin).href});
-await wait("document.querySelector('#reader .physical-book-host[data-engine=stpageflip]')?.dataset.page==='0'");
+const oldCoverTime=await evalJS('performance.timeOrigin');
+// A hash-only navigation would keep the old document alive; force a fresh URL.
+await command('Page.navigate',{url:new URL('?story=ja28&lang=en&_dragProof=1#reader',origin).href});
+await wait("performance.timeOrigin!=="+oldCoverTime+"&&document.readyState==='complete'&&document.fonts.status==='loaded'&&location.hash==='#reader'&&document.querySelector('#reader .physical-book-host[data-engine=stpageflip]')?.dataset.page==='0'");
 await evalJS("document.querySelector('#reader .physical-book-host').scrollIntoView({block:'center',behavior:'instant'})");
-const corner=await evalJS("(()=>{const r=document.querySelector('#reader .physical-cover').getBoundingClientRect();return {x:r.right-6,y:r.bottom-6,width:r.width};})()");
+// The native corner gesture must begin on the current, visible cover, not a
+// stale document or the intermediate geometry during the resize/font rebuild.
+// This only synchronises the mouse target; the real drag and page-turn gate
+// below are unchanged and no programmatic turn or fallback is permitted.
+await evalJS("window.__ja28StableCorner=null");
+await wait(`(()=>{
+ const host=document.querySelector('#reader .physical-book-host[data-engine=stpageflip]'),
+ cover=host?.querySelector('.physical-cover[data-scene-index="-1"]'),stage=host?.querySelector('.physical-book-stage');
+ if(!host||host.dataset.page!=='0'||!cover||!stage||document.fonts.status!=='loaded')return false;
+ const r=cover.getBoundingClientRect(),x=r.right-6,y=r.bottom-6;
+ const hit=document.elementFromPoint(x,y);
+ if(r.width<100||r.height<100||x<0||y<0||x>=innerWidth||y>=innerHeight||!hit||!stage.contains(hit)){
+   window.__ja28StableCorner=null;return false;
+ }
+ const rect=[r.left,r.top,r.right,r.bottom],prev=window.__ja28StableCorner;
+ const stable=!!prev&&prev.rect.every((v,i)=>Math.abs(v-rect[i])<0.5);
+ window.__ja28StableCorner={rect,x,y,width:r.width,count:stable?prev.count+1:1};
+ return window.__ja28StableCorner.count>=3;
+})()`);
+const corner=await evalJS('window.__ja28StableCorner');
+console.log('Physical JA28 drag: fresh visible stable cover target',JSON.stringify(corner));
 await command('Input.dispatchMouseEvent',{type:'mouseMoved',x:corner.x,y:corner.y});
 await command('Input.dispatchMouseEvent',{type:'mousePressed',x:corner.x,y:corner.y,button:'left',buttons:1,clickCount:1});
 for(let i=1;i<=8;i++){await command('Input.dispatchMouseEvent',{type:'mouseMoved',x:corner.x-corner.width*1.15*i/8,y:corner.y-20*i/8,buttons:1,button:'left'});await new Promise(r=>setTimeout(r,30));}
