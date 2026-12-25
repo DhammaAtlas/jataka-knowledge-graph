@@ -348,3 +348,6 @@ Eight complete 1895 English commentary paragraphs, eight AI-reviewed modern Sinh
 - 190 Node checks, 5 OCR tests, 8/8 native EN/SI ×1440/390 ×day/night family gate and reader state, minimum contrast >= 4.5 and no overflow; full hosted legacy and lazy-load gates passed. Both public hosts verified.
 - Static 111 files / 10,265,497 bytes; 224 routes: Pages 112 exact, Site 110 exact + 2 strictly recognized host HTML suffix; 1 index alias. Report `0a810f9bb2dd011dd35121dee920136b75fa62399fbfc682a89b1e285e55defc`, inventory `22fe1e5ecfd93a51910189f853bd466381eb85ed6ff91c3e9cfe60728a8c1273`.
 - Coverage: 30 indexed and illustrated, 14 complete English underlying narratives, 13 complete modern Sinhala drafts, 1 historic provisional full reader, 1 abridged JA8 + separate JA462, 15 summary-only, 520 queued and 84 staged unpromoted; zero certified. No prior reader bytes or source flags changed.
+
+### JA16 · Tipallatthamiga reader candidate
+Sixteen exact 1895 English commentary paragraphs and sixteen independently AI-reviewed modern Sinhala draft paragraphs, four separately pinned canonical Pāli lines. Historic 1928 Sinhala source remains link-only (47 provisional lexical-support, 70 uncertain narrative rows, zero certified). Existing source-grounded artwork and family opt-in preserved. [Source and scope](docs/JA16_MODERN_READER.md).

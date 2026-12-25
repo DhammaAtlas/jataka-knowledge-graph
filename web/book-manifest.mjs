@@ -867,6 +867,72 @@ export const bookManifest={
       "en": "The complete commentary includes a young deer trapped and killed. Paragraph 6 preserves Chalmers’ English rendering of the verse, including his interpretation of seven tricks. Canonical Pāli is separate; the 1928 Sinhala print is link-only."
     }
   }
+},
+ ja16:{
+  "path": "data/books/ja16.json",
+  "legacyPath": "books/ja16.json",
+  "bytes": 37357,
+  "sha256": "5ba46ed82142ebbf96e4bd296f061eae63b91aa56a76b57ec42e352c30df0fba",
+  "quality": "full_english_modern_sinhala_draft",
+  "adapter": "modern-draft",
+  "layers": {
+    "english": "complete_public_domain",
+    "pali": "canonical_pinned",
+    "sinhala": "modern_draft_historic_link_only"
+  },
+  "policy": {
+    "historic": {
+      "url": "https://tipitaka.lk/library/1878",
+      "pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+      "ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+      "scope": {
+        "start": [
+          115,
+          0
+        ],
+        "end": [
+          117,
+          41
+        ],
+        "next_heading": [
+          118,
+          0
+        ]
+      },
+      "review": {
+        "rows": 120,
+        "provisional": 47,
+        "uncertain": 70,
+        "nontext": 1,
+        "boundaries": 2,
+        "certified": 0
+      },
+      "status": "link_only_ocr_needs_manual_review"
+    },
+    "englishParagraphs": 16,
+    "artwork": {
+      "mural": "illustrations/ja16/ja16-return-to-mother-mural.webp"
+    },
+    "cover": "mural",
+    "familyOptIn": true,
+    "verseParagraph": 13,
+    "teachingScene": "lesson",
+    "sceneArt": "mural",
+    "sourceCaption": "Chalmers 1895",
+    "sourceLink": {
+      "si": "1895 ඉංග්‍රීසි මුල් පිටපත ↗",
+      "en": "1895 English edition ↗"
+    },
+    "readerLabel": {
+      "si": "තිපල්ලත්ථ මිග ජාතක සම්පූර්ණ කතාව",
+      "en": "Complete Tipallatthamiga narrative"
+    },
+    "englishDisclosure": "Complete 1895 English edition. Sinhala is a separately labelled new translation draft; the 1928 Sinhala source remains under review.",
+    "editionNote": {
+      "si": "සම්පූර්ණ අටුවා කතාවෙහි මුව පැටවෙකු උගුලකට හසු වුවත් ජීවිතය බේරා ගනියි. 13 ඡේදය චාමර්ස්ගේ ඉංග්‍රීසි ගාථා අර්ථයයි; උපාය හය පිළිබඳ වචන එම සංස්කරණයට අනුවම තබා ඇත. කැනොනික පාලි පාඨය වෙනමයි. 1928 මුල් සිංහල පොතට සබැඳිය පමණි.",
+      "en": "The complete commentary includes trapping and hunting, but the young deer survives. Paragraph 13 preserves Chalmers’ English rendering of the verse, including his interpretation of six tricks. Canonical Pāli is separate; the 1928 Sinhala print is link-only."
+    }
+  }
 }
 };
 const SHA=/^[a-f0-9]{64}$/;

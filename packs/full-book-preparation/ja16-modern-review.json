@@ -1,0 +1,90 @@
+{
+  "status": "modern_translation_draft_ai_reviewed_not_certified",
+  "source_sha256": "0e194269525117bf79cce4b0e82d373e28c0436ec70ab2a1d9fb783448e8eabd",
+  "historic_certified_rows": 0,
+  "reviewed_final_paragraphs": 16,
+  "material_fidelity_errors_found_in_final_review": 0,
+  "source_preparation_sha256": "8dd2fefd3e7ed7f13a5b77ee1eff7d538a9c2b8e2a66996bd34fc4365f9ccde5",
+  "paragraphs": [
+    {
+      "n": 1,
+      "source_paragraph_sha256": "64597046db1c97a985f3127a6b830c81c39bd46e5df00ce250522558f809709e",
+      "modern_sinhala_sha256": "3700264fb9bb4e87b73cb23cc6a2653851a2e945afad89baeb6d815690e6e2df"
+    },
+    {
+      "n": 2,
+      "source_paragraph_sha256": "4ca1f434b3a0ad4caff1e19a0accc8025a7840353cf002bb60977558a409ba2c",
+      "modern_sinhala_sha256": "bb3f1987d3fcfe590a9482a04a58a206bbbbfddcd6c348f5282d28cef98dc37b"
+    },
+    {
+      "n": 3,
+      "source_paragraph_sha256": "e47adf602416e157bbb6206ef174920798f544f1b8a11c53e86049cbdeb1adeb",
+      "modern_sinhala_sha256": "db06aa14e4b67f7b2cf25503f77171a00eb4c6821a05e7ef308f9354756d9e64"
+    },
+    {
+      "n": 4,
+      "source_paragraph_sha256": "8738880b03141fd68d012fa3533dc8b84ecb213c8e76a4467e185163d01182c3",
+      "modern_sinhala_sha256": "78743d5732428d89a06df5009f737490320ac2d2095612f57a543d6363172c1a"
+    },
+    {
+      "n": 5,
+      "source_paragraph_sha256": "7de619831e1c8abc64f154963a8e0d5b4c142a807e843e2bae5cadf6ed5ee755",
+      "modern_sinhala_sha256": "26e351144c96e3535331c796f4d4a15babf7b0fce7359a24824b371986909c93"
+    },
+    {
+      "n": 6,
+      "source_paragraph_sha256": "0aed37ad6e67e70f161efc7e237ea669a929bd0ec0bf872732dd863096e2a2d8",
+      "modern_sinhala_sha256": "ea4f14ec5f6e59524bdd3acc10ba7abe78905e2bb04cae3cf04c5f8a5cff4422"
+    },
+    {
+      "n": 7,
+      "source_paragraph_sha256": "acdb1db27a23c3adadd0a9e7c5b683959af7eccba836c6316df118fa514b61da",
+      "modern_sinhala_sha256": "dec99aa486f7ca55f138715bb6da16ae1b9fb89ede97ac6687ab12d52b715552"
+    },
+    {
+      "n": 8,
+      "source_paragraph_sha256": "e167e5f1e4319f5fb5cfa20fd9ca7976f512599cc752b94d93d39d75f1bfa4a4",
+      "modern_sinhala_sha256": "2d73c23138fbf3d9977e42e568cab3e96e6d06b7ba00ed7883a7f32dcc7d1e7b"
+    },
+    {
+      "n": 9,
+      "source_paragraph_sha256": "7a8414954624a8ed12f946bb8107a35fe64b76b3803866ad20f5686d149256af",
+      "modern_sinhala_sha256": "135e2852bece3bba98dd38b72cb8213a8f5e599d6ecd94e1fc0937f6b1e1741b"
+    },
+    {
+      "n": 10,
+      "source_paragraph_sha256": "ee0fde6401b78e90dd37a6f917dfc9285dfb8beae68a8e011a4c0fdadfb6645a",
+      "modern_sinhala_sha256": "c323204571f78232a161dfe78f1569feb2efa4a75b1bf8b9d219f2d057341872"
+    },
+    {
+      "n": 11,
+      "source_paragraph_sha256": "98e764af3532ff2736c98d5911f59720067a1dc811a8276831acb36946ef7592",
+      "modern_sinhala_sha256": "fe9750eafae2a19b8b98d4782c8f348733fc760c99d40c3c8402ded1cb7a6525"
+    },
+    {
+      "n": 12,
+      "source_paragraph_sha256": "2ed82a42efa203af1117ca9f9cab61caa99302961699bd3d3d5214b198ea3d73",
+      "modern_sinhala_sha256": "60956f2936b9bc6a3ef1375841e8654c5cb0ff8f259f2370e6057b8e45eab58b"
+    },
+    {
+      "n": 13,
+      "source_paragraph_sha256": "7585c86e3b2381ba399505c336b858f81c99cfe2ace4ac5dc9c1dc4bb0918b47",
+      "modern_sinhala_sha256": "e53797c1c8037940a3acef69d99aab4565730c910c5625730a103962ceaa987c"
+    },
+    {
+      "n": 14,
+      "source_paragraph_sha256": "9ff951f0aabcd2262974fe0762edcdc8d54d77dba1f55ad8c7e14a7c327ae406",
+      "modern_sinhala_sha256": "a4033f07062dc5501c701b751dfb9cc98f1ceaa939c073a405e61595b9471381"
+    },
+    {
+      "n": 15,
+      "source_paragraph_sha256": "262b44ff51c434f0efe4b97c378a1728b99a5ad88a32947bdf3a5c71d6284dbd",
+      "modern_sinhala_sha256": "814c3944baf772583928701c65b330d78ef2e921ea9fd195c2cbaffd5904d3fc"
+    },
+    {
+      "n": 16,
+      "source_paragraph_sha256": "456786b46cbc57d985c5d68843fee033d58c0ed52bcefae913e986a50ac4b11f",
+      "modern_sinhala_sha256": "b16526bdbc148bcfed2f60c34292a671eebe7c9aeeddee156256b928c35989ca"
+    }
+  ]
+}

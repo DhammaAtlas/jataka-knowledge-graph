@@ -1,0 +1,5 @@
+# JA16 · Tipallatthamiga (Sinhala catalogue 020)
+
+Candidate: complete 1895 Chalmers English commentary and separately labelled modern Sinhala translation draft. Sixteen source paragraphs exactly match the pinned archive; the four canonical Pāli lines remain a distinct layer. Paragraph 13 preserves Chalmers' English verse interpretation of six tricks rather than silently harmonizing with Pāli. The archive's wording and typographical anomalies are preserved in English. Final traditional character identifications are commentary, not historical assertions. The existing AI editorial mural represents only the safe return described in paragraph 15, with existing character evidence pinned to paragraphs 11 and 15. Family mode retains the warning and short excerpt before explicit opt-in.
+
+Historic Sinhala PDF 1928, pages 115:0–117:41, next heading 118:0: 47 provisional lexical support, 70 uncertain narrative rows, one non-narrative ornament, two boundaries. All 117 narrative rows await specialist review; no proposals accepted and zero certified. Link-only; the modern draft is not the historical text.
