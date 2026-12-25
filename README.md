@@ -4,7 +4,7 @@ A Sinhala-first explorer for discovering Jātaka stories, exploring story charac
 
 [Live ChatGPT Site](https://jataka-cosmos.laceypigeon64.chatgpt.site/) · [GitHub Pages](https://dhammaatlas.github.io/jataka-knowledge-graph/) · [AI review log](docs/UI_UX_REVIEW_LOG.md) · [Full UI/UX review pack](docs/FULL_UI_UX_REVIEW_PACK.md) · [Staged roadmap](docs/ROADMAP.md) · [Data coverage dashboard](docs/DATA_COVERAGE.md) · [Per-story loader architecture](docs/BOOK_LOADER.md) · [OCR benchmark](docs/OCR_PREPARATION_BENCHMARK.md)
 
-## Current verified public coverage (25 December 2026) (Site v72)
+## Current verified public coverage (25 December 2026) (Site v73)
 
 | Metric | Coverage |
 |---|---:|
@@ -15,11 +15,11 @@ A Sinhala-first explorer for discovering Jātaka stories, exploring story charac
 | Story-scoped commentary appearances / paragraph pinned | 142 / 138 |
 | Fully verified complete books | 0 |
 | Source-complete provisional historical Sinhala reader | 1 (JA28) |
-| Complete English edition / new complete Sinhala translation draft | 12 / 11 (JA1 + JA3 + JA4 + JA5 + JA6 + JA7 + JA9 + JA10 + JA11 + JA12 + JA13 modern drafts) |
+| Complete English edition / new complete Sinhala translation draft | 13 / 12 (JA1 + JA3 + JA4 + JA5 + JA6 + JA7 + JA9 + JA10 + JA11 + JA12 + JA13 + JA14 modern drafts) |
 | Abridged entry with separate linked narrative / modern Sinhala draft | 1 (JA8 with JA462 linked separately) |
-| Summary-only readers | 17 |
+| Summary-only readers | 16 |
 
-**Reader release scope:** [JA13 Kaṇḍina](docs/JA13_MODERN_READER.md) live v72: 11 exact English paragraphs and 11 modern Sinhala draft paragraphs, six separate Pāli lines, family-first explicit opt-in; historical 51 provisional, 10 uncertain and zero certified. JA8/JA462 remain distinct.
+**Reader release scope:** [JA14 Vātamiga](docs/JA14_MODERN_READER.md) live v73: 16 exact English paragraphs and 16 modern Sinhala draft paragraphs, four separate Pāli lines, family-first explicit opt-in; historical 66 provisional, 29 uncertain and zero certified. JA8/JA462 remain distinct.
 
 The [data coverage log](docs/DATA_COVERAGE.md) contains all 30 per-story rows, source scope and progress. Catalogue titles are not verified narratives.
 
@@ -322,6 +322,16 @@ The [JA9 source audit](docs/JA9_MODERN_READER.md) records 11 exact Chalmers para
 - Static 107 files / 10,162,168 bytes; 216 routes: Pages 108 exact, Site 106 exact + 2 strictly recognized host HTML suffix; 1 index alias. Report `f9cf38004f2b1bd23ea39473a189f0a945219437760fc8ee9c813033abdaf944`, inventory `cb9b30941a2ee2d0b1a0f560b64951ef600da38713d85b181cad9d9587f8b095`.
 - Coverage: 30 indexed and illustrated, 12 complete English underlying narratives, 11 complete modern Sinhala drafts, 1 historic provisional full reader, 1 abridged JA8 + separate JA462, 17 summary-only, 520 queued and 84 staged unpromoted; zero certified. No prior reader bytes or source flags changed.
 
-### JA14 source-separated complete reader candidate
+### JA14 verified source-separated complete reader
 
-16 public-domain Chalmers 1895 English paragraphs and 16 independently AI-reviewed new Sinhala draft paragraphs, four separate canonical Pāli lines. The historic 1928 text is link-only (66 provisional, 29 uncertain narrative lines, zero certified). The existing family content warning and explicit opt-in remain. [Source review](docs/JA14_MODERN_READER.md). This candidate is not counted as live until the full release gate passes.
+16 public-domain Chalmers 1895 English paragraphs and 16 independently AI-reviewed new Sinhala draft paragraphs, four separate canonical Pāli lines. The historic 1928 text is link-only (66 provisional, 29 uncertain narrative lines, zero certified). The existing family content warning and explicit opt-in remain. [Source review](docs/JA14_MODERN_READER.md). Verified on main and both public hosts.
+
+## Verified JA14 Vātamiga reader — 2026-12-25T04:18:36.245948+00:00 (Site v73)
+
+[PR #53](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/53) · [Main CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51720297195) · [Pages CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51720297209) · [JA14 reader](https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja14&lang=si#reader). Code `8f522905fb1745a76d29c8adcc4ab41d14a6045e` / tree `e8a3a808628ae1e7cdc3102ce21ea0efdb3682ed`; Site source `dc9787ed2c6942195acc1a51013bd87bab7f1ff8`, deployment `appgdep_6b2dee554df481918d22f9084f50e1ac`.
+
+- 16 exact Chalmers 1895 English paragraphs, 16 independently AI-reviewed new Sinhala draft paragraphs (six minor improvements in five paragraphs, zero material errors found in final review), four separate canonical Pāli lines. Paragraph 14 English rendering and canonical Pāli remain distinct; archive “hound by the bonds” and “At borne” preserved, contextual Sinhala reading separately disclosed. Family excerpt and explicit opt-in.
+- Historic Sinhala PDF 111:25–113:40 link-only: 100 reviewed rows, 66 provisional,29 uncertain,3 nontext,2 boundaries,0 certified; all 95 narrative rows pending and 7 proposals unaccepted. Existing mural paragraphs13 and15 and original source/graph/OCR records unchanged. No new indexed title or early crosswalk promotion.
+- 188 Node checks, 5 OCR tests, 8/8 native EN/SI ×1440/390 ×day/night exact recombined text, minimum contrast >= 4.5 and no overflow; full hosted legacy and lazy-load gates passed. Both public hosts verified.
+- Static 109 files / 10,231,252 bytes; 220 routes: Pages 110 exact, Site 108 exact + 2 strictly recognized host HTML suffix; 1 index alias. Report `aecc339987d9c8aff9079a3e82ffe6b5a934ef827c805e5275b67b3633cfc9bb`, inventory `c65661ef9459ca362431125de9cea30816fbe14901a2940088b90eb005e6f58c`.
+- Coverage: 30 indexed and illustrated, 13 complete English underlying narratives, 12 complete modern Sinhala drafts, 1 historic provisional full reader, 1 abridged JA8 + separate JA462, 16 summary-only, 520 queued and 84 staged unpromoted; zero certified. No prior reader bytes or source flags changed.
