@@ -735,6 +735,72 @@ export const bookManifest={
       "en": "The archival commentary includes animal killing and historical disparagement of women. These are preserved as source-attributed statements, not endorsed. Paragraphs 2 and 10 are edition notes. The English rendering and canonical Pāli are separate; the 1928 Sinhala print is link-only."
     }
   }
+},
+ ja14:{
+  "path": "data/books/ja14.json",
+  "legacyPath": "books/ja14.json",
+  "bytes": 32172,
+  "sha256": "44aa38bc5259fb305c34ef53668078e476a33c0170b008b4c8737f075af8cf5d",
+  "quality": "full_english_modern_sinhala_draft",
+  "adapter": "modern-draft",
+  "layers": {
+    "english": "complete_public_domain",
+    "pali": "canonical_pinned",
+    "sinhala": "modern_draft_historic_link_only"
+  },
+  "policy": {
+    "historic": {
+      "url": "https://tipitaka.lk/library/1878",
+      "pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+      "ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+      "scope": {
+        "start": [
+          111,
+          25
+        ],
+        "end": [
+          113,
+          40
+        ],
+        "next_heading": [
+          114,
+          0
+        ]
+      },
+      "review": {
+        "rows": 100,
+        "provisional": 66,
+        "uncertain": 29,
+        "nontext": 3,
+        "boundaries": 2,
+        "certified": 0
+      },
+      "status": "link_only_ocr_needs_manual_review"
+    },
+    "englishParagraphs": 16,
+    "artwork": {
+      "mural": "illustrations/ja14/ja14-deer-return-mural.webp"
+    },
+    "cover": "mural",
+    "familyOptIn": true,
+    "verseParagraph": 14,
+    "teachingScene": "release",
+    "sceneArt": "mural",
+    "sourceCaption": "Chalmers 1895",
+    "sourceLink": {
+      "si": "1895 ඉංග්‍රීසි මුල් පිටපත ↗",
+      "en": "1895 English edition ↗"
+    },
+    "readerLabel": {
+      "si": "වාතමිග ජාතක සම්පූර්ණ කතාව",
+      "en": "Complete Vātamiga narrative"
+    },
+    "englishDisclosure": "Complete 1895 English edition. Sinhala is a separately labelled new translation draft; the 1928 Sinhala source remains under review.",
+    "editionNote": {
+      "si": "1895 අටුවා කතාවෙහි දින හතක් ආහාර නොගැනීම, පුද්ගලයකුට බලපෑම් කිරීම සහ සතකු සිර කිරීම කතා සිදුවීම් ලෙස දක්වා ඇත; ඒවා අනුගමනය කිරීමට උපදෙස් නොවේ. 9 ඡේදයේ “hound by the bonds” යන්න එලෙසම රැක ඇත; සිංහල කෙටුම්පත සන්දර්භය අනුව බැඳී සිටීමේ අර්ථය දක්වයි. 14 ඡේදය ඉංග්‍රීසි ගාථා අර්ථයයි. එහි “At borne” යන මුද්‍රිත පාඨය එලෙසම තබා ඇති අතර සිංහල කෙටුම්පතෙහි නිවස යන සන්දර්භීය අර්ථය භාවිත කර ඇත. කැනොනික පාලි පාඨය වෙනමයි. 1928 මුල් සිංහල පොතට සබැඳිය පමණි.",
+      "en": "The archive includes refusal of food for seven days, coercion and animal trapping; these source-attributed events are not advice. Paragraph 14 is the English rendering. The archive’s “hound by the bonds” (paragraph 9, contextual bound) and “At borne” (paragraph 14) are preserved exactly; the new Sinhala draft uses the contextual residence/home sense. Canonical Pāli is separate; the 1928 Sinhala print is link-only."
+    }
+  }
 }
 };
 const SHA=/^[a-f0-9]{64}$/;

@@ -261,11 +261,11 @@
   "full_book_audit": {
     "reference_story": "ja28",
     "full_verified_stories": 0,
-    "full_english_edition": 12,
-    "modern_sinhala_draft_complete": 11,
+    "full_english_edition": 13,
+    "modern_sinhala_draft_complete": 12,
     "complete_sinhala_facsimile": 1,
     "sinhala_transcription_needs_manual_review": 1,
-    "summary_only_stories": 17,
+    "summary_only_stories": 16,
     "complete_abridged_entries": 1,
     "modern_sinhala_abridged_drafts": 1,
     "linked_external_narratives": 1,
@@ -531,6 +531,27 @@
       "historic_source_link_only": true,
       "illustrations": 1,
       "source_scope": "1895 Chalmers archive complete paragraphs 1–11; independently AI-reviewed modern Sinhala draft, not 1928 text. Historic PDF 110:2–111:22 link-only; 51 provisional lexical-support and 10 uncertain narrative rows, all 61 require review; no historical OCR certification."
+    },
+    "ja14_modern_translation_reader": {
+      "story": "ja14",
+      "quality": "full_english_modern_sinhala_draft",
+      "complete_english_paragraphs": 16,
+      "modern_sinhala_draft_paragraphs": 16,
+      "canonical_pali_lines": 4,
+      "source_english_sha256": "b6c71d0bd12c8a3e6635a0577ce532b3ee97e5c4d4039156530bdc41f36b8535",
+      "modern_sinhala_draft_sha256": "90e06c11777d057197f6b758c1a58f61c959ff478319bc7a774f54a409b47c11",
+      "historic_sinhala": {
+        "rows": 100,
+        "provisional": 66,
+        "uncertain": 29,
+        "nontext": 3,
+        "boundaries": 2,
+        "certified": 0
+      },
+      "historic_sinhala_transcription_certified": false,
+      "historic_source_link_only": true,
+      "illustrations": 1,
+      "source_scope": "1895 Chalmers archive complete paragraphs 1–16; independently AI-reviewed modern Sinhala draft, not 1928 text. Historic PDF 111:25–113:40 link-only; 66 provisional lexical-support and 29 uncertain narrative rows, all 95 require review; no historical OCR certification."
     },
     "illustrated_scenes": 6,
     "unique_ai_illustrations": 4,

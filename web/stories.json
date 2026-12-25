@@ -2082,7 +2082,18 @@
           "locator": "Chalmers I, story 14, pp. 44–46; archived English waypoints 45–46 and Pāli waypoints 157–159.",
           "license": "1895 English translation: public domain. Archived witness linked, not reproduced.",
           "sha256": "b6c71d0bd12c8a3e6635a0577ce532b3ee97e5c4d4039156530bdc41f36b8535",
-          "fingerprint": "sc2016-ja14-content-v1"
+          "fingerprint": "sc2016-ja14-content-v1",
+          "archive_title": "14. Vatamiga Jātaka",
+          "archive_pali_markers": [
+            157,
+            158,
+            159
+          ],
+          "archive_english_markers": [
+            45,
+            46
+          ],
+          "archive_paragraph_count": 16
         },
         {
           "kind": "sinhala_catalog",

@@ -321,3 +321,7 @@ The [JA9 source audit](docs/JA9_MODERN_READER.md) records 11 exact Chalmers para
 - 185 Node checks, 5 OCR tests, 8/8 native EN/SI ×1440/390 ×day/night exact recombined text, minimum contrast13.4286 and no overflow; full hosted legacy and lazy-load gates passed. Both public hosts verified.
 - Static 107 files / 10,162,168 bytes; 216 routes: Pages 108 exact, Site 106 exact + 2 strictly recognized host HTML suffix; 1 index alias. Report `f9cf38004f2b1bd23ea39473a189f0a945219437760fc8ee9c813033abdaf944`, inventory `cb9b30941a2ee2d0b1a0f560b64951ef600da38713d85b181cad9d9587f8b095`.
 - Coverage: 30 indexed and illustrated, 12 complete English underlying narratives, 11 complete modern Sinhala drafts, 1 historic provisional full reader, 1 abridged JA8 + separate JA462, 17 summary-only, 520 queued and 84 staged unpromoted; zero certified. No prior reader bytes or source flags changed.
+
+### JA14 source-separated complete reader candidate
+
+16 public-domain Chalmers 1895 English paragraphs and 16 independently AI-reviewed new Sinhala draft paragraphs, four separate canonical Pāli lines. The historic 1928 text is link-only (66 provisional, 29 uncertain narrative lines, zero certified). The existing family content warning and explicit opt-in remain. [Source review](docs/JA14_MODERN_READER.md). This candidate is not counted as live until the full release gate passes.
