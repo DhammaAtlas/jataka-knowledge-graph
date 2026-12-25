@@ -480,3 +480,7 @@ Prepared complete 14-paragraph public-domain English edition, a separately label
 - 181 Node checks, 5 OCR tests, 8/8 native EN/SI ×1440/390 ×day/night exact recombined text, minimum contrast13.4286 and no overflow; full hosted legacy and lazy-load gates passed. Both public hosts verified.
 - Static 103 files / 9,967,974 bytes; 208 routes: Pages 104 exact, Site 102 exact + 2 strictly recognized host HTML suffix; 1 index alias. Report `cebba01ab64b5a2af26641e87e6696794e9e1bc8435429bea3c3527e84b76c5b`, inventory `fbb482edc16dc8c18f6a9680bfb566377792d9b925005d1b6350b5fb6bc3b760`.
 - Coverage: 30 indexed and illustrated, 10 complete English underlying narratives, 9 complete modern Sinhala drafts, 1 historic provisional full reader, 1 abridged JA8 + separate JA462, 19 summary-only, 520 queued and 84 staged unpromoted; zero certified. No prior reader bytes or source flags changed.
+
+## 25 December 2026 — JA12 reader candidate, pending release
+
+Source-bound 34 exact Chalmers paragraphs and four canonical Pāli lines; seven contiguous scenes, existing mural pinned only to paragraph 23. New modern Sinhala draft is separately reviewed, not historic transcription. Existing historical ledger 296 rows/214 provisional/72 uncertain/8 nontext/2 boundaries/0 certified, all 286 narrative rows pending, 29 unaccepted proposals. Family-only safe excerpt default and explicit full reader opt-in. No new stories, artwork, crosswalk or source receipt changes. Pending full tests and both-host acceptance.

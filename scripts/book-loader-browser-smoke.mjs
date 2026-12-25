@@ -10,6 +10,7 @@ const expected={
  ja9:"5072b709368a4756645741a1b796d97714b6f52ddd346044770c71b47a879f5e",
  ja10:"3b64eb9d0107bb13bdca5897580f59df2e7607ce25ea646aa1e4f0d9e9157b1f",
  ja11:"1470fa605fc300aa7fe8a89ebbe93d0d97282a1194f3a4e1815fa9bd875ebbe5",
+ ja12:"90ecdc8ed9b0bf87f136f3b89866084c25a235e83ba4b8bd2c652198287c94fb",
  ja8:"07a6cbd35505055e89be469977b5d120937d246c4c873dbac9fbe09decf80d71",
  ja7:"7efd01aa75e128e2181b4a06f65e4838af6a877c22cb48fa08ffb2bc09f08662",
  ja6:"44b329df7f9024ca1ef49db9c02c0b4f47d9cea0cca606be180141349cba8001",
@@ -72,7 +73,7 @@ try{
    assert.deepEqual(network.slice(start).map(x=>[x.id,x.canonical]),[['ja3',true]],'only the selected canonical reader may load');
    await click('[data-reader-lang="true"]');await wait('document.documentElement.lang==="si"&&document.querySelector("#puskola-book .physical-book-host")');
    await sleep(150);assert.equal(network.length,start+1,'language swap fetched an already loaded book again');
-   await close();await choose('ja12',false);await sleep(150);assert.equal(network.length,start+1,'summary-only story fetched full book or unrelated file');
+   await close();await choose('ja13',false);await sleep(150);assert.equal(network.length,start+1,'summary-only story fetched full book or unrelated file');
    await close();await choose('ja3',true);assert.equal(network.length,start+1,'reopening cached story fetched it again');
    await close();await choose('ja28',true);await wait('document.querySelector("#puskola-book .physical-book-host[data-engine=static]")');
    assert.deepEqual(network.slice(start).map(x=>[x.id,x.canonical]),[['ja3',true],['ja28',true]]);
@@ -128,9 +129,16 @@ try{
    await close();await choose('ja11',true);await wait("document.querySelector('[data-reader-edition=ja11-modern-translation]')&&!document.querySelector('[data-linked-narrative=ja462]')");assert.deepEqual(network.slice(start+10).map(x=>[x.id,x.canonical]),[['ja11',true]]);
    await click('[data-reader-lang=true]');await wait("document.querySelector('[data-reader-edition=ja11-modern-translation]')");assert.equal(network.length,start+11);
    await close();await choose('ja11',true);assert.equal(network.length,start+11);
-   const beforeDirect=network.length,directTime=await ev('performance.timeOrigin');await c('Page.navigate',{url:new URL('?story=ja7&lang=en&full=1&desk=scholar#reader',base).href});
+   await close();await choose('ja12',false);await wait("document.querySelector('[data-family-book-gate=excerpt]')&&!document.querySelector('#puskola-book')");assert.equal(network.length,start+11);
+   await click('[data-full-book-opt-in]');await wait("document.querySelector('[data-family-book-gate=open]')&&document.querySelector('[data-reader-edition=ja12-modern-translation]')");assert.deepEqual(network.slice(start+11).map(x=>[x.id,x.canonical]),[['ja12',true]]);
+   await click('[data-reader-lang=true]');await wait("document.querySelector('[data-reader-edition=ja12-modern-translation]')");assert.equal(network.length,start+12);
+   await close();await choose('ja12',false);await wait("document.querySelector('[data-family-book-gate=excerpt]')&&!document.querySelector('#puskola-book')");assert.equal(network.length,start+12);
+
+   for(const gatedId of ['ja7','ja12']){
+   const beforeDirect=network.length,directTime=await ev('performance.timeOrigin');await c('Page.navigate',{url:new URL('?story='+gatedId+'&lang=en&full=1&desk=scholar#reader',base).href});
    await wait(`performance.timeOrigin!==${directTime}&&new URL(location.href).searchParams.get('full')==='1'&&document.querySelector('[data-family-book-gate=excerpt]')&&document.querySelector('#reader .summary-book')&&!document.querySelector('#puskola-book')`);
    await sleep(150);assert.equal(network.length,beforeDirect,'query flags must not bypass consent');
+   }
    results.push({width,homeRequests:0,selectedCanonicalRequests:network.slice(start),summaryRequests:0,languageReloads:0,legacyAliasByteExact:true,familyDefaultNoPayload:true,explicitOptInOnly:true,returnAndReopenSafe:true,directLinkSafe:true,linkedAppendixExplicitOnly:true,linkedAppendixRequests:appendixNetwork.slice(appendixStart),linkedExactText:true,linkedMinimumContrast:Math.min(...linkedContrast)});
    await close();
  }

@@ -19,8 +19,13 @@ test('JA12 anchors exactly the four existing roles, without changing actor ident
  ]);
  for(const c of story.characters){assert.equal(c.source,'commentary');assert.equal(c.locator,'Chalmers I, story 12, archived commentary paragraph '+c.evidence.paragraph+'.');}
  const original=structuredClone(story);
+ assert.ok(story.familyExcerpt.si&&story.contentNote.si&&story.familyExcerpt.en&&story.contentNote.en);
+ assert.match(story.contentNote.en,/pregnancy.*examination.*death.*hunting/);
+ assert.doesNotMatch(story.familyExcerpt.en,/kill|hunt|death|pregnan/i);
+ // Remove only the two newly approved editorial safety fields; the inherited source fingerprint stays exact.
+ delete original.familyExcerpt;delete original.contentNote;
  original.characters=original.characters.map(({locator,evidence,...unchanged})=>unchanged);
- assert.equal(attest(original),'dc5f72957fe29b95a36c3294f8cb8e617a8c166eece575d281f858e2e9528d58','Only new actor locators and receipts are in this release');
+ assert.equal(attest(original),'dc5f72957fe29b95a36c3294f8cb8e617a8c166eece575d281f858e2e9528d58','All original story content, including actor identity and source, is unchanged apart from the two scoped editorial safety fields and prior exact actor receipts');
 });
 
 test('JA12 exact publisher snapshot proves actor receipts and rejects moved ordinal or altered hash', {skip:!process.env.JA12_COMMENTARY_SNAPSHOT},async()=>{
