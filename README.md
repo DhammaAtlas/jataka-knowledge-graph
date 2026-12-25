@@ -335,3 +335,6 @@ The [JA9 source audit](docs/JA9_MODERN_READER.md) records 11 exact Chalmers para
 - 188 Node checks, 5 OCR tests, 8/8 native EN/SI ×1440/390 ×day/night exact recombined text, minimum contrast >= 4.5 and no overflow; full hosted legacy and lazy-load gates passed. Both public hosts verified.
 - Static 109 files / 10,231,252 bytes; 220 routes: Pages 110 exact, Site 108 exact + 2 strictly recognized host HTML suffix; 1 index alias. Report `aecc339987d9c8aff9079a3e82ffe6b5a934ef827c805e5275b67b3633cfc9bb`, inventory `c65661ef9459ca362431125de9cea30816fbe14901a2940088b90eb005e6f58c`.
 - Coverage: 30 indexed and illustrated, 13 complete English underlying narratives, 12 complete modern Sinhala drafts, 1 historic provisional full reader, 1 abridged JA8 + separate JA462, 16 summary-only, 520 queued and 84 staged unpromoted; zero certified. No prior reader bytes or source flags changed.
+
+### JA15 · Kharādiya reader candidate
+Eight complete 1895 English commentary paragraphs, eight AI-reviewed modern Sinhala draft paragraphs, four separately pinned canonical Pāli lines. The historic 1928 Sinhala source remains link-only (13 provisional, 19 uncertain narrative rows, zero certified). Existing illustration and family opt-in preserved. [Source and scope](docs/JA15_MODERN_READER.md).

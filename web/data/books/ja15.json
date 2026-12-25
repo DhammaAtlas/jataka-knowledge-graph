@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "id": "ja15",
+  "quality": "full_english_modern_sinhala_draft",
+  "source_en": {
+    "title": "Robert Chalmers (trans.), E.B. Cowell (ed.), The Jātaka, vol. I (Cambridge, 1895)",
+    "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja15.html",
+    "sha256": "1157f4127a6a5e7a88bf030c79a22b888128cead06ad37f35ef69ff2ec743880",
+    "archive": {
+      "title": "15. Kharadiya Jātaka",
+      "pages": [
+        160
+      ],
+      "englishPages": [
+        47
+      ],
+      "paragraphs": [
+        "“For when a deer.”—This story was told by the Master while at Jetavana about an unruly Brother. Tradition says that this Brother was unruly and would not heed admonition. Accordingly, the Master asked him, saying, “Is it true, as they say, that you are unruly and will not heed admonition?”",
+        "“It is true, Blessed One,” was the reply.",
+        "“So too in bygone days,” said the Master, “you were unruly and would not heed the admonition of the wise and good,—with the result that you were caught in a gin and met your death.” And so saying, he told this story of the past.",
+        "Once on a time when Brahmadatta was in Benares the Bodhisatta was born a deer and dwelt in the forest at the head of a herd of deer. His sister brought her son to him, saying, “Brother, this is your nephew; teach him deer’s ruses.” And thus she placed her son under the Bodhisatta’s care. Said the latter to his nephew, “Come at such and such a time and I will give you a lesson.” But the nephew made no appearance at the time appointed. And, as on that day, so on seven days did he skip his lesson and fail to learn the ruses of deer; and at last, as he was roaming about, he was caught in a gin. His mother came and said to the Bodhisatta, “Brother, was not your nephew taught deer’s ruses?”",
+        "“Take no thought for the unteachable rascal,” said the Bodhisatta; “your son failed to learn the ruses of deer.” And so saying, having lost all desire to advise the scapegrace even in his deadly peril, he repeated this stanza:",
+        "For when a deer has twice four hoofs to run And branching antlers armed with countless tines, And when by seven tricks he’s saved himself, I teach him then, Kharadiya, no more.",
+        "But the hunter killed the self-willed deer that was caught in the snare, and departed with its flesh.",
+        "When the Master had ended this lesson in support of what he had said as to the unruliness of the Brother in bygone days as well as in the present, he shewed the connexion, and identified the Birth, by saying “In those days this unruly Brother was the nephew-deer, Uppala-vanna was the sister, and I myself the deer who gave the admonition.”"
+      ]
+    },
+    "rights": "1895 public-domain translation; exact bounded archive witness, not an editorial retelling."
+  },
+  "modern_sinhala": {
+    "status": "complete_modern_translation_draft_ai_reviewed_not_certified",
+    "source_sha256": "1157f4127a6a5e7a88bf030c79a22b888128cead06ad37f35ef69ff2ec743880",
+    "label": {
+      "si": "1895 ඉංග්‍රීසි සංස්කරණය ඇසුරෙන් කළ නව සිංහල පරිවර්තන කෙටුම්පතකි. මෙය 1928 සිංහල මුල් පොතේ වචනයෙන් වචනයට පිටපතක් නොවේ.",
+      "en": "New Sinhala translation draft from the 1895 English edition, not a transcription of the historical Sinhala print."
+    },
+    "paragraphs": [
+      {
+        "n": 1,
+        "source_paragraph_sha256": "af437ba27126f7d1780d8aeb31b0441b9adee4b69a6cc77ed1fdd7c568958e7b",
+        "si": "“මුවෙකුට යම් කලෙක” යනුවෙන් ඇරඹෙන මේ කතාව ශාස්තෘන් වහන්සේ දෙව්රම් වෙහෙරෙහි වැඩසිටි සමයෙහි අකීකරු භික්ෂුවක අරභයා වදාළ සේක. සම්ප්‍රදායට අනුව මේ භික්ෂුව අකීකරු වූ අතර අවවාදයට සවන් නොදුන්නේය. එබැවින් ශාස්තෘන් වහන්සේ ඔහුගෙන් “ඔවුන් කියන පරිදි නුඹ අකීකරු බවත් අවවාදයට සවන් නොදෙන බවත් සැබෑ ද?” යි ඇසූ සේක."
+      },
+      {
+        "n": 2,
+        "source_paragraph_sha256": "85e2321a3bb9bad3c411a48e1bf38a30e743c42d9081f5ac4912fef42b9717a1",
+        "si": "“භාග්‍යවතුන් වහන්ස, එය සැබෑ ය” යි ඔහු පිළිතුරු දුන්නේය."
+      },
+      {
+        "n": 3,
+        "source_paragraph_sha256": "df860e5b06c2ea1309286eb1e24b8ec677d108582eed423a46e322dbcdcea4d2",
+        "si": "“පෙර කාලයේ ද නුඹ මෙසේ අකීකරු වී නුවණැති යහපත් අයගේ අවවාදයට සවන් නොදුන්නෙහි ය. එහි ප්‍රතිඵලයක් ලෙස නුඹ උගුලකට හසු වී මරණයට පත් විය” යි ශාස්තෘන් වහන්සේ වදාළ සේක. එසේ වදාරා උන්වහන්සේ අතීත කතාව ගෙනහැර දැක්වූ සේක."
+      },
+      {
+        "n": 4,
+        "source_paragraph_sha256": "2238e35469ba5f6f513ea467d1d16e50acc0d8c4038995cde4a5f76d0d75cafa",
+        "si": "පෙර කල බරණැස් නුවර බ්‍රහ්මදත්ත රජු රජකම් කළ සමයෙහි බෝසතාණෝ මුවෙකු වී උපත ලැබ වනයෙහි මුව රංචුවක නායකයා ලෙස වාසය කළහ. ඔහුගේ සොහොයුරිය තම පුතු ඔහු වෙත ගෙනැවිත් “සොහොයුරාණෙනි, මේ ඔබේ බෑනා ය. මුවන් අනතුරෙන් බේරීමට භාවිත කරන උපාය ඔහුට උගන්වන්න” යි කීවාය. මෙසේ ඇය තම පුතු බෝසතුන්ගේ රැකවරණයට භාර දුන්නාය. බෝසතාණෝ බෑනාට “අසවල් වේලාවට පැමිණෙන්න; මම ඔබට පාඩමක් කියා දෙන්නෙමි” යි කීහ. නමුත් නියම කළ වේලාවට බෑනා පැමිණියේ නැත. එදින මෙන් දින හතක් පුරා ඔහු පාඩම මඟ හැර මුවන්ගේ ආරක්ෂක උපාය ඉගෙන නොගත්තේය. අවසානයේ එහා මෙහා සැරිසරමින් සිටියදී ඔහු උගුලකට හසු විය. ඔහුගේ මව බෝසතුන් වෙත පැමිණ “සොහොයුරාණෙනි, ඔබේ බෑනාට මුවන්ගේ ආරක්ෂක උපාය උගන්වා නැද්ද?” යි ඇසුවාය."
+      },
+      {
+        "n": 5,
+        "source_paragraph_sha256": "0de1a9c550fa8d8ba9a49de81f4b40b3e920b4815f91a4775654d0971fdfc073",
+        "si": "“ඉගැන්විය නොහැකි ඒ දඩබ්බරයා ගැන නොසිතන්න” යි බෝසතාණෝ කීහ. “ඔබේ පුතා මුවන්ගේ ආරක්ෂක උපාය ඉගෙන ගත්තේ නැත.” එසේ කියා, මාරාන්තික අනතුරකට මුහුණ පා සිටි ඒ දඩබ්බරයාට තවදුරටත් අවවාද කිරීමට තිබූ සියලු කැමැත්ත අත්හැර, ඔහු මේ ගාථාව පැවසීය."
+      },
+      {
+        "n": 6,
+        "source_paragraph_sha256": "0b7b22d83506e1f9f1285b608fabd9b77254d158c6516e2e0ce17ea38b4d61c8",
+        "si": "දුව යාමට දෙවරක් හතර බැගින් කුර ඇති මුවෙක්,\nඅසංඛ්‍ය අතු තුඩු සහිත විහිදී ගිය අං දරයි;\nඋපාය හතකින් තමන් බේරාගත් කල,\nඛරාදියෙනි, මම ඔහුට තවදුරටත් උගන්වන්නේ නැත."
+      },
+      {
+        "n": 7,
+        "source_paragraph_sha256": "2016c21ded9b46e08c892164b0614fb3094b5ad9894f6deda8f999054e7cf311",
+        "si": "එහෙත් උගුලට හසු වූ ඒ හිතුවක්කාර මුවා දඩයක්කාරයා විසින් මරා දමන ලද අතර ඔහු උගේ මස් රැගෙන පිටත්ව ගියේය."
+      },
+      {
+        "n": 8,
+        "source_paragraph_sha256": "a225f93fb57073f3e1c8812bf22853331e99741e0d580112fc87eb505f2e4e60",
+        "si": "වර්තමානයේ මෙන්ම අතීතයේ ද ඒ භික්ෂුවගේ අකීකරුකම පිළිබඳව තමන් වදාළ කරුණ තහවුරු කරමින් ශාස්තෘන් වහන්සේ මේ පාඩම නිම කළ සේක. අනතුරුව සම්බන්ධය පෙන්වා ජාතකයේ චරිත හඳුන්වා දෙමින් “එකල ඒ අකීකරු භික්ෂුව මුව බෑනා විය; උප්පලවණ්ණා සොහොයුරිය වූවාය; අවවාද දුන් මුවා මම ම වූයෙමි” යි වදාළ සේක."
+      }
+    ],
+    "notes": [
+      "All eight exact Chalmers 1895 paragraphs. Paragraph 6 is Chalmers’ English verse rendering, including seven tricks, not a correction of canonical Pāli. Traditional identifications in paragraph 8 are commentary assertions, not historic facts.",
+      "The story includes the death of a young deer in a trap; family reading defaults to the existing excerpt with explicit opt-in.",
+      "Historical 1928 printing link-only: 32 narrative rows pending (13 provisional lexical support, 19 uncertain); zero certified.",
+      "Independently AI-reviewed modern Sinhala draft, not a specialist-reviewed historical transcription."
+    ]
+  },
+  "source_si": {
+    "title": "බුද්ධවංශ සහිත පන්සිය පණස් ජාතක පොත - 1928",
+    "url": "https://tipitaka.lk/library/1878",
+    "year": 1928,
+    "pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+    "ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+    "scope": {
+      "start": [
+        114,
+        0
+      ],
+      "end": [
+        114,
+        34
+      ],
+      "next_heading": [
+        115,
+        0
+      ]
+    },
+    "review": {
+      "rows": 35,
+      "provisional": 13,
+      "uncertain": 19,
+      "nontext": 1,
+      "boundaries": 2,
+      "certified": 0
+    },
+    "status": "link_only_ocr_needs_manual_review"
+  },
+  "verse": {
+    "text": "“Aṭṭhakkhuraṁ kharādiye,\nmigaṁ vaṅkātivaṅkinaṁ;\nSattahi kālātikkantaṁ,\nna naṁ ovaditussahe”ti.",
+    "ref": "ja15:1.1",
+    "segments": [
+      {
+        "ref": "ja15:1.1",
+        "text": "“Aṭṭhakkhuraṁ kharādiye, "
+      },
+      {
+        "ref": "ja15:1.2",
+        "text": "migaṁ vaṅkātivaṅkinaṁ; "
+      },
+      {
+        "ref": "ja15:1.3",
+        "text": "Sattahi kālātikkantaṁ, "
+      },
+      {
+        "ref": "ja15:1.4",
+        "text": "na naṁ ovaditussahe”ti. "
+      }
+    ],
+    "scope": "selected_complete_stanza"
+  },
+  "scenes": [
+    {
+      "id": "occasion",
+      "title": {
+        "en": "A monk refuses advice",
+        "si": "අවවාද නොපිළිගත් භික්ෂුව"
+      },
+      "english_paragraphs": [
+        1,
+        2,
+        3
+      ],
+      "artwork": []
+    },
+    {
+      "id": "lessons",
+      "title": {
+        "en": "The mother’s request and missed lessons",
+        "si": "මවගේ ඉල්ලීම හා මඟ හැරුණු පාඩම්"
+      },
+      "english_paragraphs": [
+        4
+      ],
+      "artwork": [
+        "mural"
+      ]
+    },
+    {
+      "id": "teaching",
+      "title": {
+        "en": "The teacher’s words",
+        "si": "ගුරු මුවාගේ වදන්"
+      },
+      "english_paragraphs": [
+        5,
+        6
+      ],
+      "artwork": []
+    },
+    {
+      "id": "outcome",
+      "title": {
+        "en": "The outcome and traditional identification",
+        "si": "ප්‍රතිඵලය හා අටුවා චරිත හඳුන්වාදීම"
+      },
+      "english_paragraphs": [
+        7,
+        8
+      ],
+      "artwork": []
+    }
+  ],
+  "cover_image": "illustrations/ja15/ja15-mother-asks-teacher-mural.webp",
+  "artwork": {
+    "mural": {
+      "kind": "ai_editorial_illustration",
+      "path": "illustrations/ja15/ja15-mother-asks-teacher-mural.webp",
+      "asset": {
+        "sha256": "11eda11cf1a15251b3839f2a5b69694f939eec2c91afdf6c68c018daf02ba093",
+        "bytes": 162080,
+        "width": 960,
+        "height": 640
+      },
+      "alt": {
+        "si": "වනයේ සිටින මුව මව හා ඇගේ පැටවා ගුරු මුවා දෙස බලා සිටිති.",
+        "en": "In the forest, a mother deer and her fawn face the teacher stag."
+      },
+      "label": {
+        "en": "AI illustration · not historical evidence",
+        "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+      },
+      "credit": {
+        "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+        "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+      },
+      "grounding": {
+        "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja15.html",
+        "source_sha256": "1157f4127a6a5e7a88bf030c79a22b888128cead06ad37f35ef69ff2ec743880",
+        "fingerprint": "sc2016-story-content-v1",
+        "paragraphs": [
+          {
+            "ordinal": 4,
+            "sha256": "2238e35469ba5f6f513ea467d1d16e50acc0d8c4038995cde4a5f76d0d75cafa"
+          }
+        ],
+        "crosscheck": {
+          "kind": "existing_character_evidence",
+          "anchors": [
+            {
+              "paragraph": 4,
+              "character_ids": [
+                "mother-deer-ja15",
+                "teacher-deer-ja15",
+                "young-deer-ja15"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "relations": []
+}

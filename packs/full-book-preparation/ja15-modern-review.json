@@ -1,0 +1,50 @@
+{
+  "status": "modern_translation_draft_ai_reviewed_not_certified",
+  "source_sha256": "1157f4127a6a5e7a88bf030c79a22b888128cead06ad37f35ef69ff2ec743880",
+  "historic_certified_rows": 0,
+  "reviewed_final_paragraphs": 8,
+  "material_fidelity_errors_found_in_final_review": 0,
+  "source_preparation_sha256": "11247cb49b267a6ef2ebcc8bb9d853dcc4460b00f953011657b755e2b96b449e",
+  "paragraphs": [
+    {
+      "n": 1,
+      "source_paragraph_sha256": "af437ba27126f7d1780d8aeb31b0441b9adee4b69a6cc77ed1fdd7c568958e7b",
+      "modern_sinhala_sha256": "d74d0dac084c0a0ff1163a1b47d1d92332ba48c318b1473d114584e595d52442"
+    },
+    {
+      "n": 2,
+      "source_paragraph_sha256": "85e2321a3bb9bad3c411a48e1bf38a30e743c42d9081f5ac4912fef42b9717a1",
+      "modern_sinhala_sha256": "4672e49476caeb74acb0f7edcb775e5689207669678c258fee83edd3f14a6192"
+    },
+    {
+      "n": 3,
+      "source_paragraph_sha256": "df860e5b06c2ea1309286eb1e24b8ec677d108582eed423a46e322dbcdcea4d2",
+      "modern_sinhala_sha256": "1c0f6ea0d2b706ddb40fc5a310510c5fe3a223d5e6c1b039763cccb1d4f6aabb"
+    },
+    {
+      "n": 4,
+      "source_paragraph_sha256": "2238e35469ba5f6f513ea467d1d16e50acc0d8c4038995cde4a5f76d0d75cafa",
+      "modern_sinhala_sha256": "a43587f9462ebfe1cd50d5bf844eb39ab545825abbcd07e6848a2c88530475ce"
+    },
+    {
+      "n": 5,
+      "source_paragraph_sha256": "0de1a9c550fa8d8ba9a49de81f4b40b3e920b4815f91a4775654d0971fdfc073",
+      "modern_sinhala_sha256": "de3053a690e90ce8ab77c3b2c337bc2e06809a262cb591ad78730a75b061bfab"
+    },
+    {
+      "n": 6,
+      "source_paragraph_sha256": "0b7b22d83506e1f9f1285b608fabd9b77254d158c6516e2e0ce17ea38b4d61c8",
+      "modern_sinhala_sha256": "2d0a89d2033db5d3120c59de17566324273b5ebc1a193bfcf763e7490e9c2683"
+    },
+    {
+      "n": 7,
+      "source_paragraph_sha256": "2016c21ded9b46e08c892164b0614fb3094b5ad9894f6deda8f999054e7cf311",
+      "modern_sinhala_sha256": "2efd27c3c66621b1de98a91a0a80a2b1c0f10933b89a4029c27674812b73a0a1"
+    },
+    {
+      "n": 8,
+      "source_paragraph_sha256": "a225f93fb57073f3e1c8812bf22853331e99741e0d580112fc87eb505f2e4e60",
+      "modern_sinhala_sha256": "df490b0b2f78750f5739252a7d01cf03af188d80eccc9d3baaefa82c03e22e37"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "id": "ja15",
+  "status": "source_prepared_modern_draft_only",
+  "source_en": {
+    "title": "Robert Chalmers (trans.), E.B. Cowell (ed.), The Jātaka, vol. I (Cambridge, 1895)",
+    "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja15.html",
+    "sha256": "1157f4127a6a5e7a88bf030c79a22b888128cead06ad37f35ef69ff2ec743880",
+    "archive": {
+      "title": "15. Kharadiya Jātaka",
+      "pages": [
+        160
+      ],
+      "englishPages": [
+        47
+      ],
+      "paragraphs": [
+        "“For when a deer.”—This story was told by the Master while at Jetavana about an unruly Brother. Tradition says that this Brother was unruly and would not heed admonition. Accordingly, the Master asked him, saying, “Is it true, as they say, that you are unruly and will not heed admonition?”",
+        "“It is true, Blessed One,” was the reply.",
+        "“So too in bygone days,” said the Master, “you were unruly and would not heed the admonition of the wise and good,—with the result that you were caught in a gin and met your death.” And so saying, he told this story of the past.",
+        "Once on a time when Brahmadatta was in Benares the Bodhisatta was born a deer and dwelt in the forest at the head of a herd of deer. His sister brought her son to him, saying, “Brother, this is your nephew; teach him deer’s ruses.” And thus she placed her son under the Bodhisatta’s care. Said the latter to his nephew, “Come at such and such a time and I will give you a lesson.” But the nephew made no appearance at the time appointed. And, as on that day, so on seven days did he skip his lesson and fail to learn the ruses of deer; and at last, as he was roaming about, he was caught in a gin. His mother came and said to the Bodhisatta, “Brother, was not your nephew taught deer’s ruses?”",
+        "“Take no thought for the unteachable rascal,” said the Bodhisatta; “your son failed to learn the ruses of deer.” And so saying, having lost all desire to advise the scapegrace even in his deadly peril, he repeated this stanza:",
+        "For when a deer has twice four hoofs to run And branching antlers armed with countless tines, And when by seven tricks he’s saved himself, I teach him then, Kharadiya, no more.",
+        "But the hunter killed the self-willed deer that was caught in the snare, and departed with its flesh.",
+        "When the Master had ended this lesson in support of what he had said as to the unruliness of the Brother in bygone days as well as in the present, he shewed the connexion, and identified the Birth, by saying “In those days this unruly Brother was the nephew-deer, Uppala-vanna was the sister, and I myself the deer who gave the admonition.”"
+      ]
+    },
+    "rights": "1895 public-domain translation; exact bounded archive witness, not an editorial retelling."
+  },
+  "source_pali": {
+    "url": "https://suttacentral.net/ja15/pli/ms",
+    "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja15_root-pli-ms.json",
+    "sha256": "6961537a3b1f39791f4b452ea2f7efa018e6b385e5f4107dd7b05504cf493538",
+    "license": "CC0-1.0",
+    "verse_segments": [
+      {
+        "ref": "ja15:1.1",
+        "text": "“Aṭṭhakkhuraṁ kharādiye, "
+      },
+      {
+        "ref": "ja15:1.2",
+        "text": "migaṁ vaṅkātivaṅkinaṁ; "
+      },
+      {
+        "ref": "ja15:1.3",
+        "text": "Sattahi kālātikkantaṁ, "
+      },
+      {
+        "ref": "ja15:1.4",
+        "text": "na naṁ ovaditussahe”ti. "
+      }
+    ],
+    "nonverse_segments": [
+      {
+        "ref": "ja15:0.1",
+        "text": "Jātaka "
+      },
+      {
+        "ref": "ja15:0.2",
+        "text": "Ekakanipāta "
+      },
+      {
+        "ref": "ja15:0.3",
+        "text": "Sīlavagga "
+      },
+      {
+        "ref": "ja15:0.4",
+        "text": "5. Kharādiyajātaka "
+      },
+      {
+        "ref": "ja15:2.1",
+        "text": "Kharādiyajātakaṁ pañcamaṁ. "
+      }
+    ]
+  },
+  "source_si": {
+    "title": "බුද්ධවංශ සහිත පන්සිය පණස් ජාතක පොත - 1928",
+    "url": "https://tipitaka.lk/library/1878",
+    "year": 1928,
+    "pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+    "ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+    "ocr_header_bytes": 4180,
+    "pdf_pages": 914,
+    "rights": "Underlying anonymous premodern Sinhala narrative in the 1928 printing; no modern publisher annotations or USJ text copied.",
+    "scope": {
+      "start": {
+        "page": 114,
+        "line": 0
+      },
+      "end": {
+        "page": 114,
+        "line": 34
+      },
+      "next_heading": {
+        "page": 115,
+        "line": 0
+      }
+    },
+    "review": {
+      "rows": 35,
+      "provisional": 13,
+      "uncertain": 19,
+      "nontext": 1,
+      "boundaries": 2,
+      "certified": 0
+    },
+    "source_ocr_rows_sha256": "a6d97a58e2a55b76b526fcffe81337dc85a707e75ac84a0dc572dfb40d5c1643",
+    "row_hashes_sha256": "c38e3efdc0a247c4e577c5cc4f8d2e85514d840b4ca041ed80015e6d9e7d33c2",
+    "visual_boundary_review": {
+      "status": "boundaries_and_rows_triaged_not_proofread",
+      "dpi": 280,
+      "pages": [
+        114,
+        115
+      ],
+      "note": "13 provisional lexical-support, 19 uncertain narrative, 1 ornament, 2 boundaries, no correction proposals, all 32 narrative rows pending; zero certified."
+    },
+    "scope_note": "Existing 280 DPI source review ledger unchanged; link-only historical source, no raw OCR, corrections or facsimile redistributed. Provisional lexical support is not verified historical transcription.",
+    "status": "link_only_ocr_needs_manual_review"
+  },
+  "quality": {
+    "historic_sinhala_verified": false,
+    "english_complete": true,
+    "canonical_stanza_verified": true
+  }
+}

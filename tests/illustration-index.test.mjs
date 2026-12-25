@@ -20,7 +20,7 @@ test('strict story ownership, localized alt, and explicit archival credit; no co
  }
  for(const story of corpus.stories.filter(s=>!['ja1','ja3','ja4','ja5','ja6','ja7','ja8','ja9','ja10','ja11','ja12','ja13','ja14','ja15','ja16','ja17','ja18','ja19','ja20','ja21','ja22','ja23','ja24','ja25','ja26','ja27','ja28','ja316','ja407','ja547'].includes(s.id)))assert.equal(resolveIllustration(index,story.id,'si'),null);
  assert.equal(resolveIllustration(index,'ja1','en',{variant:'missing'}),null);assert.equal(resolveIllustration(index,'ja1','en',{scene:'care'}),null);assert.equal(resolveIllustration(index,'ja28','en',{scene:'teaching'}).path,'./illustrations/ja28/frame.webp');
- assert.equal(Object.keys(bookIndex).join(','),'ja28,ja3,ja1,ja4,ja5,ja6,ja7,ja8,ja9,ja10,ja11,ja12,ja13,ja14');assert.equal(report.full_book_audit.full_verified_stories,0);assert.equal(report.full_book_audit.summary_only_stories,corpus.stories.length-14);assert.deepEqual(corpus,original);
+ assert.equal(Object.keys(bookIndex).join(','),'ja28,ja3,ja1,ja4,ja5,ja6,ja7,ja8,ja9,ja10,ja11,ja12,ja13,ja14,ja15');assert.equal(report.full_book_audit.full_verified_stories,0);assert.equal(report.full_book_audit.summary_only_stories,corpus.stories.length-15);assert.deepEqual(corpus,original);
 });
 test('cross-story art, identical hashes, missing localization, and false source IDs fail closed',()=>{
  for(const mutate of [
