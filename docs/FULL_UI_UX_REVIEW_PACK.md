@@ -1,11 +1,12 @@
 # Jātaka Cosmos: complete design, architecture & release review pack
 
-**Snapshot: 24 December 2026, Site v70 verified release.** For external AI/UX review. Review current live versions independently; candidate work is not production until all exact CI and live checks pass.
+**Snapshot: 24 December 2026, Site v71 verified release.** For external AI/UX review. Review current live versions independently; candidate work is not production until all exact CI and live checks pass.
 
 ## Quick status
 - Official repository: https://github.com/DhammaAtlas/jataka-knowledge-graph
 - Production: https://jataka-cosmos.laceypigeon64.chatgpt.site/ and https://dhammaatlas.github.io/jataka-knowledge-graph/
-- **Latest verified release (24 December 2026):** [JA11 PR #50](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/50), Site v70, 208 routes. 30 indexed/illustrated, 10 full English, 9 complete modern drafts, 1 abridged reader+linked source, 19 summaries. [Coverage](DATA_COVERAGE.md).
+- **Latest verified release (25 December 2026):** [JA12 PR #51](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/51), Site v71, 212 routes. 30 indexed/illustrated, 11 full English, 10 complete modern drafts, 1 abridged reader+linked source, 18 summaries. [Coverage](DATA_COVERAGE.md).
+- **Previous verified reader release (24 December 2026):** [JA11 PR #50](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/50), Site v70, 208 routes. 30 indexed/illustrated, 10 full English, 9 complete modern drafts, 1 abridged reader+linked source, 19 summaries. [Coverage](DATA_COVERAGE.md).
 - **Previous verified reader release (24 December 2026):** [JA10 PR #49](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/49), Site v69, 204 routes. 30 indexed/illustrated, 9 full English, 8 complete modern drafts, 1 abridged reader+linked source, 20 summaries. [Coverage](DATA_COVERAGE.md).
 - **Previous verified reader release (24 December 2026):** [JA9 PR #48](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/48), Site v68, 200 routes. 30 indexed/illustrated, 8 full English, 7 complete modern drafts, 1 abridged reader+linked source, 21 summaries. [Coverage](DATA_COVERAGE.md).
 - **Previous verified reader release (24 December 2026):** [JA8 PR #47](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/47), Site v67, 196 routes. Complete abridged entry and separate linked JA462; 30 indexed/illustrated, 7 full English, 6 complete modern drafts, 1 abridged reader+linked source, 22 summaries. [Coverage](DATA_COVERAGE.md).
@@ -34,7 +35,7 @@ An interactive, Sinhala-first heritage library and citation-linked knowledge gra
 - GitHub Pages: https://dhammaatlas.github.io/jataka-knowledge-graph/
 - Full-text provisional reader (Sinhala): https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja28&lang=si#reader
 - Full-text provisional reader (English): https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja28&lang=en#reader
-- Summary-only example: https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja12&lang=si#reader
+- Summary-only example: https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja13&lang=si#reader
 - Report: https://github.com/DhammaAtlas/jataka-knowledge-graph/blob/main/graph/verification_report.json
 
 ## Released UI/UX changes
@@ -711,3 +712,13 @@ The [reproducibility report](OCR_PREPARATION_BENCHMARK.md) records 71 visually c
 - 181 Node checks, 5 OCR tests, 8/8 native EN/SI ×1440/390 ×day/night exact recombined text, minimum contrast13.4286 and no overflow; full hosted legacy and lazy-load gates passed. Both public hosts verified.
 - Static 103 files / 9,967,974 bytes; 208 routes: Pages 104 exact, Site 102 exact + 2 strictly recognized host HTML suffix; 1 index alias. Report `cebba01ab64b5a2af26641e87e6696794e9e1bc8435429bea3c3527e84b76c5b`, inventory `fbb482edc16dc8c18f6a9680bfb566377792d9b925005d1b6350b5fb6bc3b760`.
 - Coverage: 30 indexed and illustrated, 10 complete English underlying narratives, 9 complete modern Sinhala drafts, 1 historic provisional full reader, 1 abridged JA8 + separate JA462, 19 summary-only, 520 queued and 84 staged unpromoted; zero certified. No prior reader bytes or source flags changed.
+
+## Verified JA12 Nigrodhamiga reader — 25 December 2026 01:26 UK (Site v71)
+
+[PR #51](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/51) · [Main CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51698234574) · [Pages CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51698234497) · [JA12 reader](https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja12&lang=si#reader). Code `751fefd0d05d8f2e41102327ad27ec3744eb7e97` / tree `383b9d33caea4c99b880f342c7a8bf17ef7b3fe0`; Site source `fc47be262ac6d41985f2a085db5ea3684aea76a5`, deployment `appgdep_6b2dc5af58488191b7ff70a8b5f26a1b`.
+
+- 34 exact Chalmers 1895 English paragraphs, 34 independently AI-reviewed new Sinhala draft paragraphs (two material and seven clarity amendments, zero remaining material errors found), four separate canonical Pāli lines. Paragraph30 English rendering and traditional commentary remain distinct; family excerpt and explicit opt-in.
+- Historic Sinhala PDF 102:31–109:36 link-only: 296 reviewed rows, 214 provisional,72 uncertain,8 nontext,2 boundaries,0 certified; all 286 narrative rows pending and 29 proposals unaccepted. Existing mural paragraph23 and original source/graph/OCR records unchanged. No new indexed title or early crosswalk promotion.
+- 183 Node checks, 5 OCR tests, 8/8 native EN/SI ×1440/390 ×day/night exact recombined text, minimum contrast13.4286 and no overflow; full hosted legacy and lazy-load gates passed. Both public hosts verified.
+- Static 105 files / 10,112,412 bytes; 212 routes: Pages 106 exact, Site 104 exact + 2 strictly recognized host HTML suffix; 1 index alias. Report `53b3daa4a9cdf4b97dfe6bc559d5aa05aee4eb3910f8f77e03e4062cd8883101`, inventory `ec130fd1f9c0cfc5cec8bf6b94b874613c57b3e2d2b82a7dd9d9b4f42ed57629`.
+- Coverage: 30 indexed and illustrated, 11 complete English underlying narratives, 10 complete modern Sinhala drafts, 1 historic provisional full reader, 1 abridged JA8 + separate JA462, 18 summary-only, 520 queued and 84 staged unpromoted; zero certified. No prior reader bytes or source flags changed.

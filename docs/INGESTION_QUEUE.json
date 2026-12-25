@@ -70,15 +70,31 @@
       "sinhala_catalog_no": 16,
       "status": "verified_pilot",
       "quality_flags": [
-        "summary_only",
-        "missing_translation",
-        "missing_illustrations",
+        "historic_sinhala_transcription_needs_review",
+        "modern_sinhala_translation_draft_needs_specialist_review",
         "missing_graph_edges"
       ],
       "text_status": {
-        "si": "editorial_summary",
-        "en": "editorial_summary",
-        "pi": "exact_selected_stanza"
+        "si": "complete_modern_translation_draft_not_historical",
+        "en": "complete_public_domain_1895",
+        "pi": "exact_selected_stanza",
+        "historical_si": "link_only_needs_manual_review"
+      },
+      "reader_status": "complete_english_modern_sinhala_draft",
+      "historical_sinhala_review": {
+        "rows": 296,
+        "provisional": 214,
+        "uncertain": 72,
+        "nontext": 8,
+        "boundaries": 2,
+        "certified": 0
+      },
+      "reader_release": {
+        "status": "verified_main_and_both_hosts",
+        "pr": 51,
+        "commit": "751fefd0d05d8f2e41102327ad27ec3744eb7e97",
+        "site_version": 71,
+        "verified_at": "25 December 2026 01:26 UK"
       }
     },
     {
