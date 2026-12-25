@@ -470,15 +470,31 @@
       "paragraph_pinned_appearances": 5,
       "review_note": "MS Ja 13 is Kaṇḍijātaka; Chalmers uses Kaṇḍina. Literal Sinhala catalogue row 017. Original family excerpt addresses listening to warnings; the verse and commentary are separate, with a content note.",
       "quality_flags": [
-        "summary_only",
-        "missing_translation",
-        "missing_illustrations",
+        "historic_sinhala_transcription_needs_review",
+        "modern_sinhala_translation_draft_needs_specialist_review",
         "missing_graph_edges"
       ],
       "text_status": {
-        "si": "editorial_summary",
-        "en": "editorial_summary",
-        "pi": "exact_selected_stanza"
+        "si": "complete_modern_translation_draft_not_historical",
+        "en": "complete_public_domain_1895",
+        "pi": "exact_selected_stanza",
+        "historical_si": "link_only_needs_manual_review"
+      },
+      "reader_status": "complete_english_modern_sinhala_draft",
+      "historical_sinhala_review": {
+        "rows": 66,
+        "provisional": 51,
+        "uncertain": 10,
+        "nontext": 3,
+        "boundaries": 2,
+        "certified": 0
+      },
+      "reader_release": {
+        "status": "verified_main_and_both_hosts",
+        "pr": 52,
+        "commit": "072d017fc4603ebb5f6aff0375ec8c453bf652de",
+        "site_version": 72,
+        "verified_at": "2026-12-25T02:47:49.182853+00:00"
       }
     },
     {
