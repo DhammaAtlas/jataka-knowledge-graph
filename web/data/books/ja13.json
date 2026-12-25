@@ -1,0 +1,291 @@
+{
+  "schema_version": 1,
+  "id": "ja13",
+  "quality": "full_english_modern_sinhala_draft",
+  "source_en": {
+    "title": "Robert Chalmers (trans.), E.B. Cowell (ed.), The Jātaka, vol. I (Cambridge, 1895)",
+    "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja13.html",
+    "sha256": "1eb9759870986daeadb9cf45b91335a7cbe5c378b46ad2e32183c5035fef302d",
+    "archive": {
+      "title": "13. Kandina Jātaka",
+      "pages": [
+        154,
+        155,
+        156
+      ],
+      "englishPages": [
+        43
+      ],
+      "paragraphs": [
+        "“Cursed be the dart of love.”—This story was told by the Master while at Jetavana about the temptation caused to Brethren by the wives of their mundane life. This will be related in the Indriya-jataka in the Eighth Book. Said the Blessed One to the Brother, “Brother, it was because of this very woman that in bygone days you met your death and were roasted over glowing embers.” The Brethren asked the Blessed One to explain this. The Blessed One made clear what had been concealed from them by re-birth.",
+        "(Henceforth we shall omit the words respecting the Brethren’s request for an explanation and the making clear what had been concealed by re-birth; and we shall only say “told this story of the past.” When only this is said, all the rest is to be supplied and repeated as above,—the request, the simile of setting free the moon from the clouds, and the making clear what had been concealed by re-birth.)",
+        "Once on a time in the kingdom of Magadha the king was reigning in Rajagaha, and when the crops were grown the deer were exposed to great perils, so that they retired to the forest. Now a certain mountain-stag of the forest, having become attached to a doe who came from near a village, was moved by his love for her to accompany her when the deer returned home from the forest. Said she, “You, sir, are but a simple stag of the forest, and the neighbourhood of villages is beset with peril and danger.",
+        "So don’t come down with us.” But he because of his great love for her would not stay, but came with her.",
+        "When they knew that it was the time for the deer to cone down from the hills, the Magadha folk posted themselves in ambush by the road; and a hunter was lying in wait just by the road along which the pair were travelling. Scenting a man, the young doe suspected that a hunter was in ambush, and let the stag go on first, following herself at some distance. With a single arrow the hunter laid the stag low, and the doe seeing him struck was off like the wind. Then that hunter came forth from his hiding place and skinned the stag and lighting a fire cooked the sweet flesh over the embers. Having eaten and drunk, he took off home the remainder of the bleeding carcass on his carrying-pole to regale his children.",
+        "Now in those clays the Bodhisatta was a fairy dwelling in that very grove of trees, and he marked what had come to pass. “’Twas not father or mother, but passion alone that destroyed this foolish deer . The dawn of passion is bliss, but its end is sorrow and suffering,—the painful loss of hands, and the misery of the five forms of bonds and blows. To cause another’s death is accounted infamy in this world; infamous too is the land which owns a woman’s sway and rule; and infamous are the men who yield themselves to women’s dominion.” And therewithal, while the other fairies of the wood applauded and offered perfumes and flowers and the like in homage, the Bodhisatta wove the three infamies into a single stanza, and made the wood re-echo with his sweet tones as he taught the truth in these lines:",
+        "Cursed be the dart of love that works men pain! Cursed be the land where women rule supreme! And cursed the fool that bows to woman’s sway!",
+        "Thus in a single stanza were the three infamies comprised by the Bodhisatta, and the woods re-echoed as he taught the Truth with all the mastery and grace of a Buddha .",
+        "His lesson ended, the Master preached the Four Truths, at the close whereof the love-sick Brother was established in the Fruit of the First Path. Having told the two stories, the Master shewed the connexion linking the two together, and identified the Birth.",
+        "(Henceforward, we shall omit the words ‘Having told the two stories,’ and simply say ‘shewed the connexion...;’ the words omitted are to be supplied as before.)",
+        "“In those days,” said the Master, “the love-sick Brother was the mountain-stag; his mundane wife was the young doe, and I was myself the fairy who preached the Truth shewing the sin of passion.”"
+      ]
+    },
+    "rights": "1895 public-domain translation; exact bounded archive witness, not an editorial retelling."
+  },
+  "modern_sinhala": {
+    "status": "complete_modern_translation_draft_ai_reviewed_not_certified",
+    "source_sha256": "1eb9759870986daeadb9cf45b91335a7cbe5c378b46ad2e32183c5035fef302d",
+    "label": {
+      "si": "1895 ඉංග්‍රීසි සංස්කරණය ඇසුරෙන් කළ නව සිංහල පරිවර්තන කෙටුම්පතකි. මෙය 1928 සිංහල මුල් පොතේ වචනයෙන් වචනයට පිටපතක් නොවේ.",
+      "en": "New Sinhala translation draft from the 1895 English edition, not a transcription of the historical Sinhala print."
+    },
+    "paragraphs": [
+      {
+        "n": 1,
+        "source_paragraph_sha256": "52636c19fa9cfb1be8ac238e59c08ad41be99bb1a91633124e317567cd6b2cad",
+        "si": "“ප්‍රේමයේ ඊතලයට ශාප වේවා.” ජේතවනයෙහි වැඩ සිටියදී ශාස්තෘන් වහන්සේ, භික්ෂූන් ගිහි කාලයේ භාර්යාවන් නිසා ඇති වූ පෙළඹීම අරභයා මේ කතාව වදාළ සේක. මෙය අටවැනි පොතෙහි ඉන්ද්‍රිය ජාතකයෙහි විස්තර කරනු ලැබේ. භාග්‍යවතුන් වහන්සේ එම භික්ෂුවට මෙසේ වදාළ සේක: “මහණ, පෙර කාලයේදී ඔබ මරණයට පත්ව රත් වූ ගිනි අඟුරු මත පුලුස්සනු ලැබුවේ මේ කාන්තාව නිසාමය.” මේ කරුණ පැහැදිලි කරන ලෙස භික්ෂූහු භාග්‍යවතුන් වහන්සේගෙන් ඉල්ලා සිටියහ. නැවත උපත නිසා ඔවුන්ට සැඟවී තිබූ කරුණ භාග්‍යවතුන් වහන්සේ පැහැදිලි කළ සේක."
+      },
+      {
+        "n": 2,
+        "source_paragraph_sha256": "324d50a15620c6e245b52026710c8302dd7e7e4223233b78ad4f2bfc31ab18a2",
+        "si": "(මෙතැන් පටන් භික්ෂූන් පැහැදිලි කිරීමක් ඉල්ලා සිටීමත්, නැවත උපත නිසා සැඟවී තිබූ කරුණ පැහැදිලි කිරීමත් පිළිබඳ වචන අපි අත්හරින්නෙමු. ඒ වෙනුවට “අතීතයේ මේ කතාව වදාළ සේක” යනුවෙන් පමණක් කියන්නෙමු. මෙපමණක් කියන ස්ථානයකදී ඉතිරි සියල්ල ඉහත පරිදි එක් කොට නැවත කිය යුතුය. එනම් ඉල්ලීම, වලාකුළුවලින් සඳ මිදවීමේ උපමාව සහ නැවත උපත නිසා සැඟවී තිබූ කරුණ පැහැදිලි කිරීම යන ඒවාය.)"
+      },
+      {
+        "n": 3,
+        "source_paragraph_sha256": "44e4e0e5b9d705e9f691ed2d4d61369de6274647c79db9265c2165cc18ddcba2",
+        "si": "පෙර එක් කාලයක මගධ රාජ්‍යයෙහි රජු රජගහනුවර රාජ්‍යය කළේය. කෙත්වල බෝග වැඩී තිබූ විට මුවන්ට මහත් අනතුරුවලට මුහුණ දීමට සිදු වූ බැවින් ඔවුහු වනාන්තරයට ගියහ. වනයෙහි වාසය කළ එක්තරා කඳුකර පිරිමි මුවෙක් ගමක් අසල සිට පැමිණි මුවදෙනකට ඇලුම් කළේය. මුවෝ වනයෙන් ආපසු තම වාසස්ථාන බලා යන විට ඇය කෙරෙහි ඇති ආදරයෙන් පෙළඹුණු ඔහු ඇය සමඟ යාමට සැරසුණේය. ඕ මෙසේ කීවාය: “ස්වාමීනි, ඔබ වනයෙහි වාසය කරන අත්දැකීම් අඩු මුවකු පමණි. ගම්මාන අසල ප්‍රදේශ අනතුරු හා උවදුරුවලින් පිරී තිබේ."
+      },
+      {
+        "n": 4,
+        "source_paragraph_sha256": "a30766bd27ab72251eebeddfedf3725f4b9abc3767d9068003f248f601f7299d",
+        "si": "එබැවින් අප සමඟ පහළට එන්න එපා.” එහෙත් ඇය කෙරෙහි වූ මහත් ආදරය නිසා ඔහු එහි රැඳී සිටීමට අකමැති වී ඇය සමඟ පැමිණියේය."
+      },
+      {
+        "n": 5,
+        "source_paragraph_sha256": "7258e701b50cdb3db744d86c8d400a5a8b429ecb1ad819b4d5a847987cad7b00",
+        "si": "මුවන් කඳුකරයෙන් පහළට බසින කාලය පැමිණි බව දත් මගධ වැසියෝ මාර්ගය අසල සැඟවී රැක සිටියහ. මුවන් දෙදෙනා ගමන් ගත් මාර්ගය අසලම දඩයක්කාරයෙක් සැඟවී රැක සිටියේය. මිනිසකුගේ ගඳ දැනුණු තරුණ මුවදෙන දඩයක්කාරයකු සැඟවී සිටින බවට සැක කොට පිරිමි මුවාට පළමුව යන්නට හැර තමා ඔහුට මඳක් ඈතින් පසුපසින් ගියාය. දඩයක්කාරයා එක් ඊතලයකින් පිරිමි මුවා බිම හෙළීය. ඔහුට ඊතලය වැදුණු බව දුටු මුවදෙන සුළඟක් මෙන් දිව ගියාය. ඉන්පසු දඩයක්කාරයා සැඟවී සිටි තැනින් පිටතට පැමිණ මුවාගේ සම ගලවා, ගින්නක් දල්වා රසවත් මස් ගිනි අඟුරු මත පුලුස්සා ගත්තේය. කා බී අවසන් කළ ඔහු ලේ වැගිරෙන මළ සිරුරේ ඉතිරි කොටස තම කදෙහි එල්ලා දරුවන්ට රස ආහාරයක් දීම සඳහා නිවෙසට ගෙන ගියේය."
+      },
+      {
+        "n": 6,
+        "source_paragraph_sha256": "74599b33193e50fa5b902aa2ff5baa7ca2b9b4f23b00778bd4bf60e1a55ed0bb",
+        "si": "ඒ කාලයේ බෝධිසත්ත්වයෝ එම වන ලැහැබෙහිම වාසය කළ දෙවියකු වූහ. උන් වහන්සේ සිදු වූ දේ දුටුවහ. “මේ අනුවණ මුවා විනාශ කළේ පියා හෝ මව හෝ නොව කාමරාගය පමණි. කාමරාගයේ ආරම්භය සැපය; එහෙත් එහි අවසානය ශෝකය හා දුකය. එනම් වේදනාකාරී ලෙස අත් අහිමි වීමත්, බැඳ තැබීම් හා පහරදීම් පස් ආකාරයකින් ඇති වන පීඩාවත්ය. අනෙකකුගේ මරණයට හේතු වීම මෙලොව නින්දාවක් ලෙස සලකනු ලැබේ. කාන්තාවකගේ අණසකට හා පාලනයට යටත් රට ද නින්දිතය. කාන්තාවන්ගේ අණසකට තමන්ම යටත් වන පිරිමි ද නින්දිතය.” මෙසේ පවසන විට වනයෙහි සිටි අනෙකුත් දෙවිවරු උන් වහන්සේට ප්‍රශංසා කරමින් සුවඳ ද්‍රව්‍ය, මල් ආදියෙන් ගෞරව දැක්වූහ. එවිට බෝධිසත්ත්වයෝ ඒ නින්දා තුන එක් ගාථාවකට එක් කොට පහත වචනවලින් ධර්මය ඉගැන්වූහ. උන් වහන්සේගේ මිහිරි හඬින් වනය ප්‍රතිරාවය විය:"
+      },
+      {
+        "n": 7,
+        "source_paragraph_sha256": "b4758f891a93c0d33ab0cf6258e1482b43773cff834881f2d30f27ce75b0999e",
+        "si": "මිනිසුන්ට වේදනාව ගෙන දෙන ප්‍රේමයේ ඊතලයට ශාප වේවා! කාන්තාවන් උත්තරීතර ලෙස පාලනය කරන රටට ශාප වේවා! කාන්තාවගේ අණසකට හිස නමන අනුවණයාට ද ශාප වේවා!"
+      },
+      {
+        "n": 8,
+        "source_paragraph_sha256": "ff35956535d9e13104c1880bff827657afb3ed53607d77d328ffc373e938ef5d",
+        "si": "මෙසේ බෝධිසත්ත්වයන් විසින් එක් ගාථාවකට නින්දා තුන එක් කරන ලදී. බුදුවරයකුගේ සියලු නිපුණතාවෙන් හා උතුම් ලීලාවෙන් උන් වහන්සේ ධර්මය ඉගැන්වූ විට වනාන්තරය ප්‍රතිරාවය විය."
+      },
+      {
+        "n": 9,
+        "source_paragraph_sha256": "d85119bc9a0793938ced9d49a606ff1df4514b00c5240b4dae7f4097040fb7ba",
+        "si": "තම දේශනාව නිම කළ ශාස්තෘන් වහන්සේ සතර සත්‍යයන් දේශනා කළ සේක. එම දේශනාව අවසානයේ ප්‍රේමයෙන් පෙළුණු භික්ෂුව පළමු මාර්ග ඵලයෙහි පිහිටියේය. කතා දෙක වදාළ ශාස්තෘන් වහන්සේ ඒ දෙක අතර සම්බන්ධය පෙන්වා ජාතක සමෝධානය කළ සේක."
+      },
+      {
+        "n": 10,
+        "source_paragraph_sha256": "0ac1fafa0d63fa4ace1d5dc3c466d77df95df8cfcd14aea0a395157422aee507",
+        "si": "(මෙතැන් පටන් “කතා දෙක වදාළ” යන වචන අපි අත්හරින්නෙමු. ඒ වෙනුවට “සම්බන්ධය පෙන්වා...” යනුවෙන් පමණක් කියන්නෙමු. අත්හළ වචන පෙර පරිදි එක් කොට කිය යුතුය.)"
+      },
+      {
+        "n": 11,
+        "source_paragraph_sha256": "b4d87aa7134aeb7ba362679d092aa977be1bb5376aa8981ba17325c9650453a5",
+        "si": "“එදා කඳුකර පිරිමි මුවා වූයේ ප්‍රේමයෙන් පෙළුණු මේ භික්ෂුවය. තරුණ මුවදෙන වූයේ ඔහු ගිහි කාලයේ භාර්යාවය. කාමරාගයේ වරද පෙන්වමින් ධර්මය දේශනා කළ දෙවියා වූයේ මමය” යි ශාස්තෘන් වහන්සේ වදාළ සේක."
+      }
+    ],
+    "notes": [
+      "All 11 exact Chalmers 1895 archive paragraphs; traditional commentary and identifications are not verified historic events.",
+      "Paragraphs 2 and 10 are the English edition’s editorial abbreviation instructions; paragraph 7 is the English rendering, exact canonical Pāli is separate. Paragraphs 3 and 4 retain the archive quotation boundary.",
+      "The historical narrative contains attributed gender prejudice and descriptions of animal death; these are not endorsed. Family reading defaults to the existing warning-only excerpt, with explicit opt-in.",
+      "Historical 1928 printing link-only: 61 narrative rows pending (51 provisional lexical support, 10 uncertain); 10 unaccepted proposals including one boundary, zero certified.",
+      "Independently AI-reviewed modern Sinhala draft, not a specialist-reviewed historical transcription."
+    ]
+  },
+  "source_si": {
+    "title": "බුද්ධවංශ සහිත පන්සිය පණස් ජාතක පොත - 1928",
+    "url": "https://tipitaka.lk/library/1878",
+    "year": 1928,
+    "pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+    "ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+    "scope": {
+      "start": [
+        110,
+        2
+      ],
+      "end": [
+        111,
+        22
+      ],
+      "next_heading": [
+        111,
+        25
+      ]
+    },
+    "review": {
+      "rows": 66,
+      "provisional": 51,
+      "uncertain": 10,
+      "nontext": 3,
+      "boundaries": 2,
+      "certified": 0
+    },
+    "status": "link_only_ocr_needs_manual_review"
+  },
+  "verse": {
+    "text": "“Dhiratthu kaṇḍinaṁ sallaṁ,\npurisaṁ gāḷhavedhinaṁ;\nDhiratthu taṁ janapadaṁ,\nyatthitthī pariṇāyikā;\nTe cāpi dhikkitā sattā,\nye itthīnaṁ vasaṅgatā”ti.",
+    "ref": "ja13:1.1",
+    "segments": [
+      {
+        "ref": "ja13:1.1",
+        "text": "“Dhiratthu kaṇḍinaṁ sallaṁ, "
+      },
+      {
+        "ref": "ja13:1.2",
+        "text": "purisaṁ gāḷhavedhinaṁ; "
+      },
+      {
+        "ref": "ja13:1.3",
+        "text": "Dhiratthu taṁ janapadaṁ, "
+      },
+      {
+        "ref": "ja13:1.4",
+        "text": "yatthitthī pariṇāyikā; "
+      },
+      {
+        "ref": "ja13:1.5",
+        "text": "Te cāpi dhikkitā sattā, "
+      },
+      {
+        "ref": "ja13:1.6",
+        "text": "ye itthīnaṁ vasaṅgatā”ti. "
+      }
+    ],
+    "scope": "selected_complete_stanza"
+  },
+  "scenes": [
+    {
+      "id": "occasion",
+      "title": {
+        "en": "The framing story and editorial note",
+        "si": "කතාවට මුල් වූ සිදුවීම හා සංස්කාරක සටහන"
+      },
+      "english_paragraphs": [
+        1,
+        2
+      ],
+      "artwork": []
+    },
+    {
+      "id": "warning",
+      "title": {
+        "en": "The doe’s warning",
+        "si": "මුවදෙනගේ අනතුරු ඇඟවීම"
+      },
+      "english_paragraphs": [
+        3,
+        4
+      ],
+      "artwork": [
+        "mural"
+      ]
+    },
+    {
+      "id": "danger",
+      "title": {
+        "en": "The danger near the village",
+        "si": "ගම අසල අනතුර"
+      },
+      "english_paragraphs": [
+        5
+      ],
+      "artwork": []
+    },
+    {
+      "id": "grove-deity",
+      "title": {
+        "en": "The grove deity’s speech and stanza",
+        "si": "වන දෙවියාගේ ප්‍රකාශය හා ගාථාව"
+      },
+      "english_paragraphs": [
+        6,
+        7,
+        8
+      ],
+      "artwork": []
+    },
+    {
+      "id": "conclusion",
+      "title": {
+        "en": "Conclusion, editorial note and traditional identifications",
+        "si": "නිමාව, සංස්කාරක සටහන හා අටුවාවේ පෙරභව හඳුනාගැනීම්"
+      },
+      "english_paragraphs": [
+        9,
+        10,
+        11
+      ],
+      "artwork": []
+    }
+  ],
+  "cover_image": "illustrations/ja13/ja13-doe-warning-mural.webp",
+  "artwork": {
+    "mural": {
+      "kind": "ai_editorial_illustration",
+      "path": "illustrations/ja13/ja13-doe-warning-mural.webp",
+      "asset": {
+        "sha256": "31b332cb7f991cae4c1405a84607b4a918280983593c98e54c797c71f2c08c45",
+        "bytes": 151470,
+        "width": 960,
+        "height": 640
+      },
+      "alt": {
+        "si": "වනයේ කෙළවර සිටින මුවදෙන කඳුකර මුවා දෙසට හැරී අනතුර ගැන කියයි. ඈතින් ගම්මානයක් පෙනේ.",
+        "en": "At the forest edge, a doe turns to warn the mountain stag; a village appears in the distance."
+      },
+      "label": {
+        "en": "AI illustration · not historical evidence",
+        "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+      },
+      "credit": {
+        "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+        "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+      },
+      "grounding": {
+        "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja13.html",
+        "source_sha256": "1eb9759870986daeadb9cf45b91335a7cbe5c378b46ad2e32183c5035fef302d",
+        "fingerprint": "sc2016-story-content-v1",
+        "paragraphs": [
+          {
+            "ordinal": 3,
+            "sha256": "44e4e0e5b9d705e9f691ed2d4d61369de6274647c79db9265c2165cc18ddcba2"
+          },
+          {
+            "ordinal": 4,
+            "sha256": "a30766bd27ab72251eebeddfedf3725f4b9abc3767d9068003f248f601f7299d"
+          }
+        ],
+        "crosscheck": {
+          "kind": "existing_character_evidence",
+          "anchors": [
+            {
+              "paragraph": 3,
+              "character_ids": [
+                "village-doe"
+              ]
+            },
+            {
+              "paragraph": 4,
+              "character_ids": [
+                "mountain-stag"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "relations": []
+}

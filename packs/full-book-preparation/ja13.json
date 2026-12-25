@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "id": "ja13",
+  "status": "source_prepared_modern_draft_only",
+  "source_en": {
+    "title": "Robert Chalmers (trans.), E.B. Cowell (ed.), The Jātaka, vol. I (Cambridge, 1895)",
+    "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja13.html",
+    "sha256": "1eb9759870986daeadb9cf45b91335a7cbe5c378b46ad2e32183c5035fef302d",
+    "archive": {
+      "title": "13. Kandina Jātaka",
+      "pages": [
+        154,
+        155,
+        156
+      ],
+      "englishPages": [
+        43
+      ],
+      "paragraphs": [
+        "“Cursed be the dart of love.”—This story was told by the Master while at Jetavana about the temptation caused to Brethren by the wives of their mundane life. This will be related in the Indriya-jataka in the Eighth Book. Said the Blessed One to the Brother, “Brother, it was because of this very woman that in bygone days you met your death and were roasted over glowing embers.” The Brethren asked the Blessed One to explain this. The Blessed One made clear what had been concealed from them by re-birth.",
+        "(Henceforth we shall omit the words respecting the Brethren’s request for an explanation and the making clear what had been concealed by re-birth; and we shall only say “told this story of the past.” When only this is said, all the rest is to be supplied and repeated as above,—the request, the simile of setting free the moon from the clouds, and the making clear what had been concealed by re-birth.)",
+        "Once on a time in the kingdom of Magadha the king was reigning in Rajagaha, and when the crops were grown the deer were exposed to great perils, so that they retired to the forest. Now a certain mountain-stag of the forest, having become attached to a doe who came from near a village, was moved by his love for her to accompany her when the deer returned home from the forest. Said she, “You, sir, are but a simple stag of the forest, and the neighbourhood of villages is beset with peril and danger.",
+        "So don’t come down with us.” But he because of his great love for her would not stay, but came with her.",
+        "When they knew that it was the time for the deer to cone down from the hills, the Magadha folk posted themselves in ambush by the road; and a hunter was lying in wait just by the road along which the pair were travelling. Scenting a man, the young doe suspected that a hunter was in ambush, and let the stag go on first, following herself at some distance. With a single arrow the hunter laid the stag low, and the doe seeing him struck was off like the wind. Then that hunter came forth from his hiding place and skinned the stag and lighting a fire cooked the sweet flesh over the embers. Having eaten and drunk, he took off home the remainder of the bleeding carcass on his carrying-pole to regale his children.",
+        "Now in those clays the Bodhisatta was a fairy dwelling in that very grove of trees, and he marked what had come to pass. “’Twas not father or mother, but passion alone that destroyed this foolish deer . The dawn of passion is bliss, but its end is sorrow and suffering,—the painful loss of hands, and the misery of the five forms of bonds and blows. To cause another’s death is accounted infamy in this world; infamous too is the land which owns a woman’s sway and rule; and infamous are the men who yield themselves to women’s dominion.” And therewithal, while the other fairies of the wood applauded and offered perfumes and flowers and the like in homage, the Bodhisatta wove the three infamies into a single stanza, and made the wood re-echo with his sweet tones as he taught the truth in these lines:",
+        "Cursed be the dart of love that works men pain! Cursed be the land where women rule supreme! And cursed the fool that bows to woman’s sway!",
+        "Thus in a single stanza were the three infamies comprised by the Bodhisatta, and the woods re-echoed as he taught the Truth with all the mastery and grace of a Buddha .",
+        "His lesson ended, the Master preached the Four Truths, at the close whereof the love-sick Brother was established in the Fruit of the First Path. Having told the two stories, the Master shewed the connexion linking the two together, and identified the Birth.",
+        "(Henceforward, we shall omit the words ‘Having told the two stories,’ and simply say ‘shewed the connexion...;’ the words omitted are to be supplied as before.)",
+        "“In those days,” said the Master, “the love-sick Brother was the mountain-stag; his mundane wife was the young doe, and I was myself the fairy who preached the Truth shewing the sin of passion.”"
+      ]
+    },
+    "rights": "1895 public-domain translation; exact bounded archive witness, not an editorial retelling."
+  },
+  "source_pali": {
+    "url": "https://suttacentral.net/ja13/pli/ms",
+    "pin_url": "https://raw.githubusercontent.com/suttacentral/bilara-data/8105c9fa86e604e7aa7399fc3b2453faceac9686/root/pli/ms/sutta/kn/ja/ja13_root-pli-ms.json",
+    "sha256": "139da081f57b364eb31eb5be52f284bffab0399a9d252e9c09b62a7d9077a045",
+    "license": "CC0-1.0",
+    "verse_segments": [
+      {
+        "ref": "ja13:1.1",
+        "text": "“Dhiratthu kaṇḍinaṁ sallaṁ, "
+      },
+      {
+        "ref": "ja13:1.2",
+        "text": "purisaṁ gāḷhavedhinaṁ; "
+      },
+      {
+        "ref": "ja13:1.3",
+        "text": "Dhiratthu taṁ janapadaṁ, "
+      },
+      {
+        "ref": "ja13:1.4",
+        "text": "yatthitthī pariṇāyikā; "
+      },
+      {
+        "ref": "ja13:1.5",
+        "text": "Te cāpi dhikkitā sattā, "
+      },
+      {
+        "ref": "ja13:1.6",
+        "text": "ye itthīnaṁ vasaṅgatā”ti. "
+      }
+    ],
+    "nonverse_segments": [
+      {
+        "ref": "ja13:0.1",
+        "text": "Jātaka "
+      },
+      {
+        "ref": "ja13:0.2",
+        "text": "Ekakanipāta "
+      },
+      {
+        "ref": "ja13:0.3",
+        "text": "Sīlavagga "
+      },
+      {
+        "ref": "ja13:0.4",
+        "text": "3. Kaṇḍijātaka "
+      },
+      {
+        "ref": "ja13:2.1",
+        "text": "Kaṇḍijātakaṁ tatiyaṁ. "
+      }
+    ]
+  },
+  "source_si": {
+    "title": "බුද්ධවංශ සහිත පන්සිය පණස් ජාතක පොත - 1928",
+    "url": "https://tipitaka.lk/library/1878",
+    "year": 1928,
+    "pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+    "ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+    "ocr_header_bytes": 4180,
+    "pdf_pages": 914,
+    "rights": "Underlying anonymous premodern Sinhala narrative in the 1928 printing; no modern publisher annotations or USJ text copied.",
+    "scope": {
+      "start": {
+        "page": 110,
+        "line": 2
+      },
+      "end": {
+        "page": 111,
+        "line": 22
+      },
+      "next_heading": {
+        "page": 111,
+        "line": 25
+      }
+    },
+    "review": {
+      "rows": 66,
+      "provisional": 51,
+      "uncertain": 10,
+      "nontext": 3,
+      "boundaries": 2,
+      "certified": 0
+    },
+    "source_ocr_rows_sha256": "a65c0ad3fe4c35da5fef3e01991b17084f46d207ebc96d506d1a5cdcce3a9d50",
+    "row_hashes_sha256": "30760bd90db83aadc90e13e7f8fc4b54966ff06e403bf08040a8383db56fd6b7",
+    "visual_boundary_review": {
+      "status": "boundaries_and_rows_triaged_not_proofread",
+      "dpi": 280,
+      "pages": [
+        110,
+        111
+      ],
+      "note": "Existing ledger: 51 provisional lexical-support lines, 10 uncertain narrative, 3 non-narrative, 2 boundaries; 10 unaccepted proposals on 10 rows including title boundary. All 61 narrative rows pending; zero certified."
+    },
+    "scope_note": "Existing 280 DPI source review ledger unchanged; link-only historical source, no raw OCR, corrections or facsimile redistributed. Provisional lexical support is not verified historical transcription.",
+    "status": "link_only_ocr_needs_manual_review"
+  },
+  "quality": {
+    "historic_sinhala_verified": false,
+    "english_complete": true,
+    "canonical_stanza_verified": true
+  }
+}
