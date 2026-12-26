@@ -1,5 +1,5 @@
 # Jātaka Cosmos — full UI/UX engineering log
-26 December 2026 | Site v75 and both public websites verified
+26 December 2026 | Site v76 and both public websites verified
 
 ## Project and scope
 An interactive, Sinhala-first heritage library and citation-linked knowledge graph for the Jātaka tales. The goal is a warm, scholarly and family-friendly Sri Lankan storybook, not a generic AI dashboard.
@@ -9,10 +9,10 @@ An interactive, Sinhala-first heritage library and citation-linked knowledge gra
 - GitHub Pages: https://dhammaatlas.github.io/jataka-knowledge-graph/
 - Full-text provisional reader (Sinhala): https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja28&lang=si#reader
 - Full-text provisional reader (English): https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja28&lang=en#reader
-- Summary-only example: https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja17&lang=si#reader
+- Summary-only example: https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja18&lang=si#reader
 - Report: https://github.com/DhammaAtlas/jataka-knowledge-graph/blob/main/graph/verification_report.json
 
-**Current verified reader coverage:** 15 complete English readers, 14 separate modern Sinhala drafts, one historic provisional reader (included in the English count), one abridged JA8 with separate JA462 appendix, 14 summary-only. All 30 indexed stories illustrated. [JA16 release](JA16_MODERN_READER.md), [coverage](DATA_COVERAGE.md).
+**Current verified reader coverage:** 16 complete English readers, 15 separate modern Sinhala drafts, one historic provisional reader (included in the English count), one abridged JA8 with separate JA462 appendix, 13 summary-only. All 30 indexed stories illustrated. [JA17 release](JA17_MODERN_READER.md), [coverage](DATA_COVERAGE.md).
 
 ## Released UI/UX changes
 | Previous problem | Implemented | Validation |
@@ -541,3 +541,13 @@ Reuse the existing physical reader, exact 37-paragraph source separation, existi
 - 198 local Node checks (hosted 197 pass plus one optional snapshot test skipped), 5 OCR tests, 8/8 native EN/SI ×1440/390 ×day/night family gate and reader state, minimum contrast >= 4.5 and no overflow; full hosted legacy and lazy-load gates passed. Both public hosts verified.
 - Static 113 files / 10,344,007 bytes; 228 routes: Pages 114 exact, Site 112 exact + 2 strictly recognized host HTML suffix; 1 index alias. Report `d2e6481cf0b6b80ad4fcd3b566fca6558c8ec3eae60695a9cd6d4e7ffe7922f0`, inventory `0128d96ba7851702d5c12c2e09a5efb10bde2dabc2e023af97a74160aa6d2eff`.
 - Coverage: 30 indexed and illustrated, 15 complete English underlying narratives, 14 complete modern Sinhala drafts, 1 historic provisional full reader, 1 abridged JA8 + separate JA462, 14 summary-only, 520 queued and 84 staged unpromoted; zero certified. No prior reader bytes or source flags changed.
+
+## Verified JA17 Māluta reader — 2026-12-26T18:51:57.874435+00:00 (Site v76)
+
+[PR #57](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/57) · [Main CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51989817048) · [Pages CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51989817050) · [JA17 reader](https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja17&lang=si#reader). Code `9c814f4c02da111944e7f7d56fafd5f9f54cdb46` / tree `9879414ba7d342ab469a0449eadf203773448301`; Site source `6eaaefe505f8ff2bfd5b20ea0b9d311bbf6e1b6b`, deployment `appgdep_6b300c3cefec8191aeb88c6d817464d3`.
+
+- Eight exact Chalmers 1895 English paragraphs, eight independently AI-reviewed new Sinhala draft paragraphs, four separate canonical Pāli lines. Canonical JA17 and Sinhala catalogue slot 012 remain distinct. English rendering at paragraph 6 remains distinct from Pāli; no new historical identifications.
+- Historic Sinhala PDF 118:0–118:40 link-only: 41 reviewed rows, 15 provisional, 21 uncertain, 3 nontext, 2 boundaries, zero certified. All 36 narrative rows remain pending; no proposals accepted. Existing reconciliation mural and five pinned character appearances unchanged. No new indexed title or crosswalk promotion.
+- 200 local Node checks passed (zero skips); 8/8 actual native EN/SI ×1440/390 ×day/night reader combinations, min contrast 13.4286 and no overflow. Full desktop/mobile lazy-loading regression passed; original source, prior reader and family disclosure gates preserved. Both public hosts verified.
+- Static 115 files / 10,385,178 bytes; 232 routes: Pages 116 exact, Site 114 exact + 2 strictly recognized host HTML suffix; 1 index alias. Report `7c53947d9bdf6cac6404eebe887679933f343c485832ac9ca677dec75aa6521d`, inventory `6d3be8f75cbb450bf5e07765ac98fd5542756d973f26f225d2e19ad832ce96d0`.
+- Coverage: 30 indexed and illustrated, 16 complete English underlying narratives, 15 complete modern Sinhala drafts, one historic provisional full reader included in English count, one abridged JA8 + separate JA462, 13 summary-only, 520 queued and 84 staged unpromoted; zero certified. No prior reader bytes or source flags changed.
