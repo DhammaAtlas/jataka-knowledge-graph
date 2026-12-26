@@ -4,6 +4,7 @@ import {validateThreads} from '../web/samsara-thread.mjs';
 import {sha256,commentaryContent,archivedCommentaryContent,archivedJa14Content,catalogueContent,attest,verifyCanonicalStanza,fixtureName,verifyAppearanceEvidence,verifyEditionAlignment,extractEnglishPdfStanza,verifyEnglishPublisherIdentity} from './source-content.mjs';
 import {verifyEpubPin,checkedEpubMember,extractEnglishEpubStanza} from './english-epub.mjs';
 import {retrieveChecked,mapBounded} from './source-retrieval.mjs';
+import {fetchPublisherWitness,diagnosePublisherBytes} from './english-publisher-transport.mjs';
 import {readFile,writeFile,mkdtemp,rm} from 'node:fs/promises';
 import {execFile} from 'node:child_process';
 import {promisify} from 'node:util';
@@ -28,10 +29,12 @@ const alignments=new Map(alignmentRegistry.alignments.map(a=>[a.story,a]));
 const options=snapshotsDir?{attempts:1}:undefined;
 async function loadEnglishAlignment(alignment,attempt){
  if(snapshotsDir)return readFile(snapshotsDir+'/cowell-rouse-ja547.html','utf8');
- if(attempt===2)return (await curlExactUrl(alignment.englishUrl,2*1024*1024)).toString('utf8');
- const res=await fetch(alignment.englishUrl,{signal:AbortSignal.timeout(25000),redirect:'error'});
- if(!res.ok)throw Error('English publisher HTML HTTP '+res.status);
- return (await boundedBody(res,2*1024*1024,'English publisher HTML')).toString('utf8');
+ if(attempt===2){
+  const bytes=await curlExactUrl(alignment.englishUrl,2*1024*1024);
+  diagnosePublisherBytes('HTML',alignment.englishUrl,attempt,bytes);
+  return bytes.toString('utf8');
+ }
+ return (await fetchPublisherWitness('HTML',alignment.englishUrl,attempt)).toString('utf8');
 }
 async function boundedBody(res,max,label){
  const reader=res.body.getReader(),chunks=[];
@@ -45,11 +48,9 @@ async function boundedBody(res,max,label){
  }
  return Buffer.concat(chunks);
 }
-async function loadEnglishPdf(alignment){
+async function loadEnglishPdf(alignment,attempt){
  const pin=alignment.publisherPdf;
- const res=await fetch(pin.url,{signal:AbortSignal.timeout(75000),redirect:'error'});
- if(!res.ok)throw Error('English publisher PDF HTTP '+res.status);
- const bytes=await boundedBody(res,28*1024*1024,'English publisher PDF');
+ const bytes=await fetchPublisherWitness('PDF',pin.url,attempt);
  if(sha256(bytes)!==pin.sha256)throw Error('Unpinned English publisher PDF bytes');
  const dir=await mkdtemp(join(tmpdir(),'jataka-witness-'));
  try {
@@ -60,11 +61,9 @@ async function loadEnglishPdf(alignment){
   return stdout;
  } finally { await rm(dir,{recursive:true,force:true}); }
 }
-async function loadEnglishEpub(alignment){
+async function loadEnglishEpub(alignment,attempt){
  const pin=alignment.publisherEpub;verifyEpubPin(pin);
- const res=await fetch(pin.url,{signal:AbortSignal.timeout(40000),redirect:'error',headers:{Accept:'application/epub+zip'}});
- if(!res.ok)throw Error('English publisher EPUB HTTP '+res.status);
- return checkedEpubMember(await boundedBody(res,pin.bytes,'English publisher EPUB'),pin);
+ return checkedEpubMember(await fetchPublisherWitness('EPUB',pin.url,attempt),pin);
 }
 const load=async (story,receipt)=>{
  const snapshot=fixtureName(story.id,receipt);
@@ -149,12 +148,12 @@ const output=await mapBounded(corpus.stories,6,async story=>{
      } catch(htmlError){
       if(snapshotsDir)throw htmlError;
       try{
-       const pages=await loadEnglishPdf(alignment);
+       const pages=await loadEnglishPdf(alignment,attempt);
        return verifyEditionAlignment(story,result,pages,alignment,
         (text,section,number)=>extractEnglishPdfStanza(text,alignment.publisherPdf,section,number));
       }catch(pdfError){
        try{
-        const epub=await loadEnglishEpub(alignment);
+        const epub=await loadEnglishEpub(alignment,attempt);
         return verifyEditionAlignment(story,result,epub,alignment,extractEnglishEpubStanza);
        }catch(epubError){
         throw new AggregateError([htmlError,pdfError,epubError],'No exact English edition witness passed');
