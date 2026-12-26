@@ -4,7 +4,7 @@ A Sinhala-first explorer for discovering Jātaka stories, exploring story charac
 
 [Live ChatGPT Site](https://jataka-cosmos.laceypigeon64.chatgpt.site/) · [GitHub Pages](https://dhammaatlas.github.io/jataka-knowledge-graph/) · [AI review log](docs/UI_UX_REVIEW_LOG.md) · [Full UI/UX review pack](docs/FULL_UI_UX_REVIEW_PACK.md) · [Staged roadmap](docs/ROADMAP.md) · [Data coverage dashboard](docs/DATA_COVERAGE.md) · [Per-story loader architecture](docs/BOOK_LOADER.md) · [OCR benchmark](docs/OCR_PREPARATION_BENCHMARK.md)
 
-## Current verified public coverage (25 December 2026) (Site v74)
+## Current verified public coverage (26 December 2026) (Site v75)
 
 | Metric | Coverage |
 |---|---:|
@@ -15,11 +15,11 @@ A Sinhala-first explorer for discovering Jātaka stories, exploring story charac
 | Story-scoped commentary appearances / paragraph pinned | 142 / 138 |
 | Fully verified complete books | 0 |
 | Source-complete provisional historical Sinhala reader | 1 (JA28) |
-| Complete English edition / new complete Sinhala translation draft | 14 / 13 (JA1 + JA3 + JA4 + JA5 + JA6 + JA7 + JA9 + JA10 + JA11 + JA12 + JA13 + JA14 + JA15 modern drafts) |
+| Complete English edition / new complete Sinhala translation draft | 15 / 14 (JA1 + JA3 + JA4 + JA5 + JA6 + JA7 + JA9 + JA10 + JA11 + JA12 + JA13 + JA14 + JA15 + JA16 modern drafts) |
 | Abridged entry with separate linked narrative / modern Sinhala draft | 1 (JA8 with JA462 linked separately) |
-| Summary-only readers | 15 |
+| Summary-only readers | 14 |
 
-**Reader release scope:** [JA15 Kharādiya](docs/JA15_MODERN_READER.md) live v74: 8 exact English paragraphs and 8 modern Sinhala draft paragraphs, four separate Pāli lines, family-first explicit opt-in; historical 13 provisional, 19 uncertain and zero certified. JA8/JA462 remain distinct.
+**Reader release scope:** [JA16 Tipallatthamiga](docs/JA16_MODERN_READER.md) live v75: 16 exact English paragraphs and 16 modern Sinhala draft paragraphs, four separate Pāli lines, family-first explicit opt-in; historical 47 provisional, 70 uncertain and zero certified. JA8/JA462 remain distinct.
 
 The [data coverage log](docs/DATA_COVERAGE.md) contains all 30 per-story rows, source scope and progress. Catalogue titles are not verified narratives.
 
@@ -349,5 +349,16 @@ Eight complete 1895 English commentary paragraphs, eight AI-reviewed modern Sinh
 - Static 111 files / 10,265,497 bytes; 224 routes: Pages 112 exact, Site 110 exact + 2 strictly recognized host HTML suffix; 1 index alias. Report `0a810f9bb2dd011dd35121dee920136b75fa62399fbfc682a89b1e285e55defc`, inventory `22fe1e5ecfd93a51910189f853bd466381eb85ed6ff91c3e9cfe60728a8c1273`.
 - Coverage: 30 indexed and illustrated, 14 complete English underlying narratives, 13 complete modern Sinhala drafts, 1 historic provisional full reader, 1 abridged JA8 + separate JA462, 15 summary-only, 520 queued and 84 staged unpromoted; zero certified. No prior reader bytes or source flags changed.
 
-### JA16 · Tipallatthamiga reader candidate
+### JA16 · Tipallatthamiga verified reader
 Sixteen exact 1895 English commentary paragraphs and sixteen independently AI-reviewed modern Sinhala draft paragraphs, four separately pinned canonical Pāli lines. Historic 1928 Sinhala source remains link-only (47 provisional lexical-support, 70 uncertain narrative rows, zero certified). Existing source-grounded artwork and family opt-in preserved. [Source and scope](docs/JA16_MODERN_READER.md).
+
+## Verified JA16 Tipallatthamiga reader — 2026-12-26T17:07:33.861722+00:00 (Site v75)
+
+[PR #55](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/55) · [Transport fix PR #56](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/56) · [Main CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51978740277) · [Pages CI](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/51978740267) · [JA16 reader](https://jataka-cosmos.laceypigeon64.chatgpt.site/?story=ja16&lang=si#reader). Code `c6656d4bce4f89217f54ad4306ee666e0d834534` / tree `05bd97c8ebc7449391d048c5675e9c5c72f879bb`; Site source `cb7fb0fc1e85b626081dcbb64e597169a06e8f97`, deployment `appgdep_6b2ff38a5a94819189580389842a00f3`.
+
+- 16 exact Chalmers 1895 English paragraphs, 16 AI-reviewed new Sinhala draft paragraphs, four separate canonical Pāli lines. Paragraph 13 English rendering (including six tricks) and canonical Pāli remain distinct. Family excerpt and explicit opt-in.
+- Historic Sinhala PDF 115:0–117:41 link-only: 120 reviewed rows, 47 provisional,70 uncertain,1 nontext,2 boundaries,0 certified; all 117 narrative rows pending and no proposals. Existing mural paragraph 15 (source pins 11 and 15) and original source/graph/OCR records unchanged. No new indexed title or early crosswalk promotion.
+- Source transport PR #56 added standard MIME negotiation and quote-free response status/type/length/hash/title diagnostics for the same official URLs. All original witness pins, negative control stanzas, source hashes and gate semantics unchanged. The earlier JA547 hosted retrieval failure was not treated as source proof.
+- 198 local Node checks (hosted 197 pass plus one optional snapshot test skipped), 5 OCR tests, 8/8 native EN/SI ×1440/390 ×day/night family gate and reader state, minimum contrast >= 4.5 and no overflow; full hosted legacy and lazy-load gates passed. Both public hosts verified.
+- Static 113 files / 10,344,007 bytes; 228 routes: Pages 114 exact, Site 112 exact + 2 strictly recognized host HTML suffix; 1 index alias. Report `d2e6481cf0b6b80ad4fcd3b566fca6558c8ec3eae60695a9cd6d4e7ffe7922f0`, inventory `0128d96ba7851702d5c12c2e09a5efb10bde2dabc2e023af97a74160aa6d2eff`.
+- Coverage: 30 indexed and illustrated, 15 complete English underlying narratives, 14 complete modern Sinhala drafts, 1 historic provisional full reader, 1 abridged JA8 + separate JA462, 14 summary-only, 520 queued and 84 staged unpromoted; zero certified. No prior reader bytes or source flags changed.
