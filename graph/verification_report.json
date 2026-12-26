@@ -261,11 +261,11 @@
   "full_book_audit": {
     "reference_story": "ja28",
     "full_verified_stories": 0,
-    "full_english_edition": 15,
-    "modern_sinhala_draft_complete": 14,
+    "full_english_edition": 16,
+    "modern_sinhala_draft_complete": 15,
     "complete_sinhala_facsimile": 1,
     "sinhala_transcription_needs_manual_review": 1,
-    "summary_only_stories": 14,
+    "summary_only_stories": 13,
     "complete_abridged_entries": 1,
     "modern_sinhala_abridged_drafts": 1,
     "linked_external_narratives": 1,
@@ -594,6 +594,27 @@
       "historic_source_link_only": true,
       "illustrations": 1,
       "source_scope": "1895 Chalmers archive complete paragraphs 1–16; independently AI-reviewed modern Sinhala draft, not 1928 text. Historic PDF 115:0–117:41 link-only; 47 provisional lexical-support and 70 uncertain narrative rows, all 117 require review; no historical OCR certification."
+    },
+    "ja17_modern_translation_reader": {
+      "story": "ja17",
+      "quality": "full_english_modern_sinhala_draft",
+      "complete_english_paragraphs": 8,
+      "modern_sinhala_draft_paragraphs": 8,
+      "canonical_pali_lines": 4,
+      "source_english_sha256": "265d140d092d9ac596061cf75fbd827ce2f195cf47275545e048b604e7b2e1cf",
+      "modern_sinhala_draft_sha256": "83c67bd2125d534d77b0c236e296a80b75e7f4848fc886366ab239af423f7efd",
+      "historic_sinhala": {
+        "rows": 41,
+        "provisional": 15,
+        "uncertain": 21,
+        "nontext": 3,
+        "boundaries": 2,
+        "certified": 0
+      },
+      "historic_sinhala_transcription_certified": false,
+      "historic_source_link_only": true,
+      "illustrations": 1,
+      "source_scope": "1895 Chalmers archive complete paragraphs 1–8; independently AI-reviewed modern Sinhala draft, not 1928 text. Historic PDF 118:0–118:40 link-only; 15 provisional lexical-support and 21 uncertain narrative rows, all 36 require review; no historical OCR certification."
     },
     "illustrated_scenes": 6,
     "unique_ai_illustrations": 4,
