@@ -933,6 +933,71 @@ export const bookManifest={
       "en": "The complete commentary includes trapping and hunting, but the young deer survives. Paragraph 13 preserves Chalmers’ English rendering of the verse, including his interpretation of six tricks. Canonical Pāli is separate; the 1928 Sinhala print is link-only."
     }
   }
+},
+ ja17:{
+  "path": "data/books/ja17.json",
+  "legacyPath": "books/ja17.json",
+  "bytes": 18643,
+  "sha256": "5b923a2bbd60651063481dc9cc092ef563101e5098f96f929a9aa3ff92e08565",
+  "quality": "full_english_modern_sinhala_draft",
+  "adapter": "modern-draft",
+  "layers": {
+    "english": "complete_public_domain",
+    "pali": "canonical_pinned",
+    "sinhala": "modern_draft_historic_link_only"
+  },
+  "policy": {
+    "historic": {
+      "url": "https://tipitaka.lk/library/1878",
+      "pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+      "ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+      "scope": {
+        "start": [
+          118,
+          0
+        ],
+        "end": [
+          118,
+          40
+        ],
+        "next_heading": [
+          119,
+          0
+        ]
+      },
+      "review": {
+        "rows": 41,
+        "provisional": 15,
+        "uncertain": 21,
+        "nontext": 3,
+        "boundaries": 2,
+        "certified": 0
+      },
+      "status": "link_only_ocr_needs_manual_review"
+    },
+    "englishParagraphs": 8,
+    "artwork": {
+      "mural": "illustrations/ja17/ja17-hermit-reconciles-friends-mural.webp"
+    },
+    "cover": "mural",
+    "verseParagraph": 6,
+    "teachingScene": "teaching",
+    "sceneArt": "mural",
+    "sourceCaption": "Chalmers 1895",
+    "sourceLink": {
+      "si": "1895 ඉංග්‍රීසි මුල් පිටපත ↗",
+      "en": "1895 English edition ↗"
+    },
+    "readerLabel": {
+      "si": "මාලුත ජාතක සම්පූර්ණ කතාව",
+      "en": "Complete Māluta narrative"
+    },
+    "englishDisclosure": "Complete 1895 English edition. Sinhala is a separately labelled new translation draft; the 1928 Sinhala source remains under review.",
+    "editionNote": {
+      "si": "1895 සංස්කරණයේ 6 ඡේදය ඉංග්‍රීසි ගාථා අර්ථයයි; කැනොනික පාලි ගාථාව වෙනමයි. මෙය කාලගුණය පිළිබඳ පොදු නීතියක් නොවේ. අටුවාවේ පෙරභව හඳුනාගැනීම් සහ පළමු මාර්ග ඵලය පිළිබඳ විස්තර සම්ප්‍රදායික කතාවට අයත් වන අතර තහවුරු කළ ඓතිහාසික කරුණු නොවේ. 1928 මුල් සිංහල පොතට සබැඳිය පමණි.",
+      "en": "Paragraph 6 is Chalmers’ English verse; canonical Pāli is separate. The weather statement is traditional narrative, not a general weather law. Attainments and rebirth identifications are commentary-scoped, not historical authentication. The 1928 Sinhala print remains link-only."
+    }
+  }
 }
 };
 const SHA=/^[a-f0-9]{64}$/;

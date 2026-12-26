@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "id": "ja17",
+  "quality": "full_english_modern_sinhala_draft",
+  "source_en": {
+    "title": "Robert Chalmers (trans.), E.B. Cowell (ed.), The Jātaka, vol. I (Cambridge, 1895)",
+    "url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja17.html",
+    "sha256": "265d140d092d9ac596061cf75fbd827ce2f195cf47275545e048b604e7b2e1cf",
+    "archive": {
+      "title": "17. Maluta Jātaka",
+      "pages": [
+        165,
+        166
+      ],
+      "englishPages": [
+        51
+      ],
+      "paragraphs": [
+        "“In light or dark.”—This story was told by the Master while at Jetavana about two Brethren who had joined the Brotherhood in their old age. Tradition says that they were living in a forest-dwelling in the Kosala country, and that one was named the Elder Dark and the other the Elder Light. Now one day Light said to Dark, “Sir, at what time does what is called cold appear?” “It appears in the dark half of the month.” And one day Dark said to Light, “Sir, at what time does what is called cold appear?” “It appears in the light half of the month.”",
+        "As the pair of them together could not solve the question, they went to the Master and with due salutation asked, saying, “Sir, at what time does what is called cold appear?”",
+        "After the Master had heard what they had to say, he said, “Brethren, in bygone days also, I answered for you this same question; but your previous existences have become confused in your minds.” And so saying, he told this story of the past.",
+        "Once on a time at the foot of a certain mountain there were living together in one and the same cave two friends, a lion and a tiger. The Bodhisatta too was living at the foot of the same hill, as a hermit.",
+        "Now one day a dispute arose between the two friends about the cold. The tiger said it was cold in the dark half of the month, whilst the lion maintained that it was cold in the light half. As the two of them together could not settle the question, they put it to the Bodhisatta. He repeated this stanza",
+        "In light or dark half, whensoe’er the wind Doth blow, ’Tis cold. For cold is caused by wind. And, therefore, I decide you both are right.",
+        "Thus did the Bodhisatta make peace between those friends.",
+        "When the Master had ended his lesson in support of what he had said as to his having answered the same question in bygone days, he preached the Four Truths, at the close whereof both of the Elders won the Fruit of the First Path. The Master shewed the connexion and identified the Birth, by saying, “Dark was the tiger of those days, Light the lion, and I myself the ascetic who answered the question.”"
+      ]
+    },
+    "rights": "1895 public-domain translation; exact bounded archive witness, not an editorial retelling."
+  },
+  "modern_sinhala": {
+    "status": "complete_modern_translation_draft_ai_reviewed_not_certified",
+    "source_sha256": "265d140d092d9ac596061cf75fbd827ce2f195cf47275545e048b604e7b2e1cf",
+    "label": {
+      "si": "1895 ඉංග්‍රීසි සංස්කරණය ඇසුරෙන් කළ නව සිංහල පරිවර්තන කෙටුම්පතකි. මෙය 1928 සිංහල මුල් පොතේ වචනයෙන් වචනයට පිටපතක් නොවේ.",
+      "en": "New Sinhala translation draft from the 1895 English edition, not a transcription of the historical Sinhala print."
+    },
+    "paragraphs": [
+      {
+        "n": 1,
+        "source_paragraph_sha256": "fded8dedba6527d8d33bf99311a909ad0c84466b04f4cc300a41065dd3e0de2e",
+        "si": "“එළියෙහි හෝ අඳුරෙහි.” ජේතවනයෙහි වැඩ සිටියදී ශාස්තෘන් වහන්සේ, වයස්ගත වූ පසු පැවිදි වූ භික්ෂූන් වහන්සේලා දෙදෙනකු අරභයා මේ කතාව වදාළ සේක. සම්ප්‍රදායේ කියැවෙන පරිදි උන් වහන්සේලා කොසොල් රටේ වනගත ආවාසයක වැඩ සිටි අතර, එක් නමක් අඳුර නම් තෙරුන් ලෙසත් අනෙක් නම එළිය නම් තෙරුන් ලෙසත් හැඳින්විණි. දිනක් එළිය තෙරුන් අඳුර තෙරුන්ගෙන් “ආයුෂ්මතුනි, සීතල යැයි කියන දෙය ඇති වන්නේ කවර කාලයකදී ද?” යි ඇසූහ. “එය මාසයේ අඳුරු අඩමාසයේදී ඇති වේ” යි පිළිතුරු ලැබිණි. තවත් දිනක අඳුර තෙරුන් එළිය තෙරුන්ගෙන් “ආයුෂ්මතුනි, සීතල යැයි කියන දෙය ඇති වන්නේ කවර කාලයකදී ද?” යි ඇසූහ. “එය මාසයේ එළිය ඇති අඩමාසයේදී ඇති වේ” යි පිළිතුරු ලැබිණි."
+      },
+      {
+        "n": 2,
+        "source_paragraph_sha256": "98bb4ffbf4d8efe06e2fd7c1c930dc696ad80a13f1f6c1724510ce5baeb3d027",
+        "si": "දෙදෙනා එක්ව උත්සාහ කළත් මේ ප්‍රශ්නය විසඳා ගැනීමට නොහැකි වූ බැවින්, ශාස්තෘන් වහන්සේ වෙත ගොස් නිසි ලෙස වැඳ නමස්කාර කොට, “ස්වාමීනි, සීතල යැයි කියන දෙය ඇති වන්නේ කවර කාලයකදී ද?” යි ඇසූහ."
+      },
+      {
+        "n": 3,
+        "source_paragraph_sha256": "0fc0715b41a808fda492a9627da05d367a66089e808554d37b931cebfa3f9822",
+        "si": "ඔවුන් කී දේ අසා නිම කළ ශාස්තෘන් වහන්සේ, “මහණෙනි, පෙර කාලයේදීත් මම ඔබ දෙදෙනාට මේ ප්‍රශ්නයටම පිළිතුරු දුනිමි. එහෙත් ඔබ දෙදෙනාගේ පෙර භවයන් පිළිබඳ ඔබේ සිත්වල අවුලක් ඇති වී තිබේ” යි වදාළ සේක. මෙසේ වදාරා උන් වහන්සේ අතීතයේ මේ කතාව වදාළ සේක."
+      },
+      {
+        "n": 4,
+        "source_paragraph_sha256": "5152917c6ab4574169ca5403960125609fd652e3956152d22c059e8cd0f5639f",
+        "si": "පෙර එක් කාලයක, එක්තරා කන්දක් පාමුල එකම ගුහාවක සිංහයෙක් හා කොටියෙක් දෙමිතුරන් ලෙස එක්ව වාසය කළහ. බෝධිසත්ත්වයෝ ද තවුසකු ලෙස ඒ කන්ද පාමුලම වාසය කළහ."
+      },
+      {
+        "n": 5,
+        "source_paragraph_sha256": "8ae4dcadd874f462ed7414424d40f3c2f4df83f9bba283501454e07afc3ab264",
+        "si": "දිනක් සීතල පිළිබඳව දෙමිතුරන් අතර මතභේදයක් ඇති විය. මාසයේ අඳුරු අඩමාසයේදී සීතල ඇති වන බව කොටියා කීවේය. සිංහයා තරයේ කියා සිටියේ එළිය ඇති අඩමාසයේදී සීතල ඇති වන බවයි. දෙදෙනාට එක්ව මේ ප්‍රශ්නය නිරවුල් කරගත නොහැකි වූයෙන් ඔවුහු එය බෝධිසත්ත්වයන්ගෙන් විමසූහ. උන් වහන්සේ මේ ගාථාව පැවසූහ:"
+      },
+      {
+        "n": 6,
+        "source_paragraph_sha256": "d39feacfe78be6ceb25bbe36f1f135946aae1905bf9dacca780301bc5f7e5033",
+        "si": "එළිය ඇති අඩමාසයේ හෝ අඳුරු අඩමාසයේ හෝ සුළඟ හමන විට සීතල ඇති වේ. මන්ද, සීතල සුළඟ නිසා ඇති වේ. එබැවින් ඔබ දෙදෙනාම නිවැරදි යැයි මම තීරණය කරමි."
+      },
+      {
+        "n": 7,
+        "source_paragraph_sha256": "efb44777dcac68711e59509cc4f706dd0578e9d26756daa64878f3696937bc37",
+        "si": "මෙසේ බෝධිසත්ත්වයෝ ඒ දෙමිතුරන් අතර සමගිය ඇති කළහ."
+      },
+      {
+        "n": 8,
+        "source_paragraph_sha256": "7f1d04c54c0d5e7eb22c3428ef574b1d6b40306339f71c2ae3dd35b6fdfbd2c8",
+        "si": "පෙර කාලයේදීත් මේ ප්‍රශ්නයටම පිළිතුරු දුන් බව තමන් වදාළ කරුණ තහවුරු කරමින් ශාස්තෘන් වහන්සේ දේශනාව නිම කළ පසු, සතර සත්‍යය දේශනා කළ සේක. එය අවසානයේ තෙරුන් වහන්සේලා දෙදෙනාම පළමු මාර්ග ඵලය ලැබූහ. ශාස්තෘන් වහන්සේ කතා දෙක අතර සම්බන්ධය පෙන්වා මෙසේ ජාතක සමෝධානය කළ සේක: “එදා කොටියා වූයේ අඳුර තෙරුන්ය. සිංහයා වූයේ එළිය තෙරුන්ය. ප්‍රශ්නයට පිළිතුරු දුන් තවුසා වූයේ මමය.”"
+      }
+    ],
+    "notes": [
+      "All eight exact Chalmers 1895 English paragraphs; traditional commentary and identifications are not verified historical facts.",
+      "Paragraph 6 is Chalmers English verse; exact canonical Pāli is separate. The story is not a general law of weather.",
+      "Historical 1928 printing link-only: 36 narrative rows pending (15 provisional lexical support,21 uncertain); zero certified.",
+      "Independently AI-reviewed modern Sinhala draft; not a specialist-reviewed historic transcription."
+    ]
+  },
+  "source_si": {
+    "title": "බුද්ධවංශ සහිත පන්සිය පණස් ජාතක පොත - 1928",
+    "url": "https://tipitaka.lk/library/1878",
+    "year": 1928,
+    "pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+    "ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+    "scope": {
+      "start": [
+        118,
+        0
+      ],
+      "end": [
+        118,
+        40
+      ],
+      "next_heading": [
+        119,
+        0
+      ]
+    },
+    "review": {
+      "rows": 41,
+      "provisional": 15,
+      "uncertain": 21,
+      "nontext": 3,
+      "boundaries": 2,
+      "certified": 0
+    },
+    "status": "link_only_ocr_needs_manual_review"
+  },
+  "verse": {
+    "ref": "ja17:1.1",
+    "segments": [
+      {
+        "ref": "ja17:1.1",
+        "text": "“Kāḷe vā yadi vā juṇhe, "
+      },
+      {
+        "ref": "ja17:1.2",
+        "text": "yadā vāyati māluto; "
+      },
+      {
+        "ref": "ja17:1.3",
+        "text": "Vātajāni hi sītāni, "
+      },
+      {
+        "ref": "ja17:1.4",
+        "text": "ubhotthamaparājitā”ti. "
+      }
+    ],
+    "text": "“Kāḷe vā yadi vā juṇhe,\nyadā vāyati māluto;\nVātajāni hi sītāni,\nubhotthamaparājitā”ti.",
+    "scope": "selected_complete_stanza"
+  },
+  "scenes": [
+    {
+      "id": "occasion",
+      "title": {
+        "en": "The two elders’ question",
+        "si": "තෙරුන් දෙදෙනාගේ ප්‍රශ්නය"
+      },
+      "english_paragraphs": [
+        1,
+        2,
+        3
+      ],
+      "artwork": []
+    },
+    {
+      "id": "friends",
+      "title": {
+        "en": "The friends in the cave",
+        "si": "ගුහාවේ සිටි මිතුරන් දෙදෙනා"
+      },
+      "english_paragraphs": [
+        4
+      ],
+      "artwork": []
+    },
+    {
+      "id": "teaching",
+      "title": {
+        "en": "The hermit resolves the dispute",
+        "si": "තවුසා මතභේදය විසඳයි"
+      },
+      "english_paragraphs": [
+        5,
+        6,
+        7
+      ],
+      "artwork": [
+        "mural"
+      ]
+    },
+    {
+      "id": "conclusion",
+      "title": {
+        "en": "The Four Truths and traditional identifications",
+        "si": "චතුරාර්ය සත්‍ය හා අටුවාවේ පෙරභව හඳුනාගැනීම්"
+      },
+      "english_paragraphs": [
+        8
+      ],
+      "artwork": []
+    }
+  ],
+  "cover_image": "illustrations/ja17/ja17-hermit-reconciles-friends-mural.webp",
+  "artwork": {
+    "mural": {
+      "kind": "ai_editorial_illustration",
+      "path": "illustrations/ja17/ja17-hermit-reconciles-friends-mural.webp",
+      "asset": {
+        "sha256": "65df29f758ea79c74768c4384b1365df2db8d7f317f3d31b05b6dc30b516950f",
+        "bytes": 161260,
+        "width": 960,
+        "height": 640
+      },
+      "title": {
+        "si": "දෙමිතුරන් සමගි කළ තවුසා",
+        "en": "The hermit reconciles the two friends"
+      },
+      "alt": {
+        "si": "ගුහාවක් අසල තවුසා වාඩි වී දෙපස සන්සුන්ව වැතිර සිටින සිංහයාට සහ කොටියාට කරුණු පැහැදිලි කරයි.",
+        "en": "A seated hermit explains to a lion and a tiger resting calmly on either side, near a cave."
+      },
+      "caption": {
+        "si": "සිංහයා සහ කොටියා සීතල දැනෙන කාලය ගැන එකඟ නොවී තවුසාගෙන් විමසති. තවුසා දෙමිතුරන් සමගි කරයි.",
+        "en": "The lion and tiger disagree about when it feels cold and consult the hermit, who reconciles the two friends."
+      },
+      "label": {
+        "en": "AI illustration · not historical evidence",
+        "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+      },
+      "credit": {
+        "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+        "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+      },
+      "disclaimer": {
+        "en": "Modern editorial illustration of the commentary narrative; not an ancient image, historical evidence, or a facsimile of the Sinhala text. Visual details are artistic interpretation. The animal forms and landscape are artistic interpretation.",
+        "si": "අටුවා කතාව පදනම් කරගත් නූතන චිත්‍රයකි. පුරාණ සිතුවමක්, ඓතිහාසික සාක්ෂියක් හෝ සිංහල පාඨයේ ඡායා පිටපතක් නොවේ. රූපමය විස්තර කලාත්මක අර්ථකථනයකි. සතුන්ගේ ස්වරූපය සහ භූ දර්ශනය කලාත්මක නිරූපණයකි."
+      },
+      "attribution": {
+        "origin": "Built-in OpenAI ImageGen, original editorial art, generated 2026-12-23 UTC; no source image copied",
+        "baseline_commit": "dc2fde50d63c62475b725e45b9e67353083a6065",
+        "generated_png": {
+          "sha256": "6dbdc6690afc2ed4857e2a124c6850e1fd2c1c285cfe543fcc406129d45f3760",
+          "bytes": 3899672,
+          "width": 1536,
+          "height": 1024
+        },
+        "optimization": "Pillow RGB, Lanczos 960x640, WebP quality 75 / method 6",
+        "prompt": "Use case: illustration-story. Original family-friendly Jātaka Cosmos illustration for JA17 Mālutajātaka, based on Chalmers 1895 archive paragraphs 5 and 7: a lion and a tiger consult a hermit about when it feels cold; the wise hermit settles their disagreement and restores friendship. Show a seated modestly robed woodland ascetic at center, open hands calmly explaining, a peaceful adult lion with a natural mane to one side and a naturally striped adult tiger to the other, both resting attentively on the ground like friends. Exactly two animals, entirely natural feline anatomy, no human animal hands, no extra legs, no anthropomorphic clothing; no aggression or fighting. A cave mouth in rocky hill behind leafy forest clearing, bent foliage gently suggests wind, no scientific diagram, astronomical symbolism or speech bubbles. Original Sri Lankan Kandyan temple mural-inspired art, warm ochre linework, antique terracotta, muted green jade, ivory mineral pigment and fine hand-painted textures, lyrical floral liyawela border, landscape 3:2 readable at 960 pixels. No text or watermark. Modern editorial interpretation of the traditional commentary, not historical evidence, no actual location/portrait claim or copied mural."
+      },
+      "grounding": {
+        "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja17.html",
+        "source_sha256": "265d140d092d9ac596061cf75fbd827ce2f195cf47275545e048b604e7b2e1cf",
+        "fingerprint": "sc2016-story-content-v1",
+        "paragraphs": [
+          {
+            "ordinal": 5,
+            "sha256": "8ae4dcadd874f462ed7414424d40f3c2f4df83f9bba283501454e07afc3ab264"
+          },
+          {
+            "ordinal": 7,
+            "sha256": "efb44777dcac68711e59509cc4f706dd0578e9d26756daa64878f3696937bc37"
+          }
+        ],
+        "crosscheck": {
+          "kind": "existing_character_evidence",
+          "anchors": [
+            {
+              "paragraph": 5,
+              "character_ids": [
+                "lion-ja17",
+                "tiger-ja17"
+              ]
+            },
+            {
+              "paragraph": 7,
+              "character_ids": [
+                "hermit-ja17"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "relations": []
+}
