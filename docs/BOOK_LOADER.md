@@ -191,3 +191,7 @@ The verified local build contains 83 static files / 9,169,433 bytes, compared wi
 - 200 local Node checks passed (zero skips); 8/8 actual native EN/SI ×1440/390 ×day/night reader combinations, min contrast 13.4286 and no overflow. Full desktop/mobile lazy-loading regression passed; original source, prior reader and family disclosure gates preserved. Both public hosts verified.
 - Static 115 files / 10,385,178 bytes; 232 routes: Pages 116 exact, Site 114 exact + 2 strictly recognized host HTML suffix; 1 index alias. Report `7c53947d9bdf6cac6404eebe887679933f343c485832ac9ca677dec75aa6521d`, inventory `6d3be8f75cbb450bf5e07765ac98fd5542756d973f26f225d2e19ad832ce96d0`.
 - Coverage: 30 indexed and illustrated, 16 complete English underlying narratives, 15 complete modern Sinhala drafts, one historic provisional full reader included in English count, one abridged JA8 + separate JA462, 13 summary-only, 520 queued and 84 staged unpromoted; zero certified. No prior reader bytes or source flags changed.
+
+### Pending cleanup candidate — reader audit schema 2 and JA3 paragraph pins
+
+See [normalized reader audit and JA10 diagnostic](READER_AUDIT_SCHEMA.md). Local candidate 142/142 traditional commentary paragraph receipts, 30 normalized reader records, 17 lazy payloads and 13 summary-only; existing deployed v76 still 138/142 until full source and all release gates pass. JA10 OCR source flags unchanged (0 provisional,72 uncertain,0 certified). No new title or historical identifications.

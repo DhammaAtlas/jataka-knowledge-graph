@@ -1,3 +1,4 @@
+import {validateReaderAudit} from './reader-audit-model.mjs';
 // The release report attests source coverage, not historical identities.
 export function bindVerification(corpus,report){
  if(report?.schema_version!==1||report.audit!=='passed'||!Array.isArray(report.stories))throw Error('Invalid release report');
@@ -13,6 +14,7 @@ export function bindVerification(corpus,report){
  }
  if(report.exact_pali_segments!==lines||report.source_receipts!==sources||report.paragraph_pinned_appearances!==pins||
     report.commentary_appearances!==appearances)throw Error('Report totals mismatch');
+ validateReaderAudit(corpus,report.full_book_audit);
  return rows;
 }
 export function filterLibrary(stories,rows,{pinned=false,length='',character='',animal=false}={}){

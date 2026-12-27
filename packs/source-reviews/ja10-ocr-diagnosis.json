@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "story": "ja10",
+  "status": "diagnostic_only_no_ocr_promotions",
+  "scope": {
+    "start": "98:16",
+    "end": "100:14",
+    "next_heading_exclusive": "100:15",
+    "printed_pages": [
+      32,
+      33,
+      34
+    ],
+    "note": "PDF98:1 running header excluded (JA9 continues through 98:14); decorated title 98:16 starts JA10. PDF100 running header names next tale but narrative continues to 100:14. Actual next decorated title is 100:15, not the running header."
+  },
+  "ledger_sha256": "970a8195c1e3d2b88de7ab6cfdf94bec5f6ff8a7770b84a576aa78f14afa3515",
+  "source_pdf_sha256": "cb2745a7bf29eec2461d0b10d792c394a3b021a3f776fbc8ee3a82a9aaf84390",
+  "source_ocr_sha256": "7a9dc09fd20493af49fa771a3cc1be6330a427d7f416dc221c423e22265bd49d",
+  "prior_page_image_hashes_280dpi": {
+    "98": "32819ba1d26210695a99453df3d8944e177a89bd09ecbe0c1d4060a589e84c99",
+    "99": "048a1024247ef35666d6ed47a047297326385565a30bd7f4cf342298bdc1a860",
+    "100": "897c65cf3bcb5b779b025b2e8fbcb0742790243b99c31329ce0a630eda559b2b"
+  },
+  "classification_counts": {
+    "story_boundary": 2,
+    "non_narrative_margin_or_ornament": 7,
+    "provisional_character_change": 12,
+    "visually_triaged_needs_manual_review": 60,
+    "running_header": 1
+  },
+  "narrative_confidence": {
+    "count": 72,
+    "minimum": 0.911,
+    "median": 0.97,
+    "below_0_9": 0
+  },
+  "pages": {
+    "98": {
+      "narrative_rows": 20,
+      "confidence_min": 0.954,
+      "confidence_median": 0.973,
+      "confidence_max": 0.991,
+      "bbox_width_median": 1490.0,
+      "bbox_height_median": 58.0,
+      "strictly_increasing_bbox_top": true,
+      "first_ref": "98:20",
+      "last_ref": "98:39"
+    },
+    "99": {
+      "narrative_rows": 38,
+      "confidence_min": 0.943,
+      "confidence_median": 0.9704999999999999,
+      "confidence_max": 0.993,
+      "bbox_width_median": 1483.0,
+      "bbox_height_median": 56.0,
+      "strictly_increasing_bbox_top": true,
+      "first_ref": "99:3",
+      "last_ref": "99:40"
+    },
+    "100": {
+      "narrative_rows": 14,
+      "confidence_min": 0.911,
+      "confidence_median": 0.9644999999999999,
+      "confidence_max": 0.981,
+      "bbox_width_median": 1490.0,
+      "bbox_height_median": 55.5,
+      "strictly_increasing_bbox_top": true,
+      "first_ref": "100:0",
+      "last_ref": "100:13"
+    }
+  },
+  "unaccepted_proposals": 14,
+  "proposal_rows": 12,
+  "review_status_unchanged": {
+    "rows": 82,
+    "provisional": 0,
+    "uncertain": 72,
+    "nontext": 8,
+    "boundaries": 2,
+    "certified": 0
+  },
+  "finding": "Ledger classification, rather than low OCR confidence, explains 0 provisional/72 uncertain: 60 visually triaged rows and 12 unaccepted character-change rows are pending. Native coordinate order, wide narrative rows, and prior source boundary review do not show a gross page/crop shift; four low-confidence rows are non-narrative ornaments. Exact printed-glyph agreement and any subtle offset cannot be established without the original pinned facsimile image and independently reviewed transcription. Confidence is OCR metadata, not accuracy or proof. No OCR correction or certification accepted.",
+  "limitations": "Existing quote-free coordinate/hash ledger and prior 280 DPI audit only; original facsimile not freshly accessed. No CER/WER or page-offset diagnosis asserted as definitive."
+}
