@@ -1,6 +1,6 @@
 {
   "hosting": {
-    "site": "dhamma-atlas-jataka",
+    "target": "jataka",
     "public": "dist",
     "ignore": [
       "firebase.json",
