@@ -186,3 +186,4 @@ main>.content-section, main>.readiness{width:100%;min-width:0}
 .shelf-witness code{font-size:.63rem;word-break:break-all;color:var(--muted)}
 
 .atlas-source-links{display:flex;flex-direction:column;gap:.45rem;margin-top:.7rem;overflow-wrap:anywhere}
+.ecosystem-nav{display:flex;flex-wrap:wrap;gap:.45rem 1.2rem;margin-top:.75rem;padding-top:.75rem;border-top:1px solid var(--line);font-size:.86rem}.ecosystem-nav a{text-decoration:none}.ecosystem-nav a:hover{text-decoration:underline;text-underline-offset:.25em}
