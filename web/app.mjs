@@ -80,6 +80,7 @@ function decorate(){
  if(!saved.length)d.append(E('p',si?'තවම පොත් සලකුණු නැත.':'No bookmarks yet.'));
  for(const x of saved)d.append(click(s(x.title),()=>{d.close();select(x.id)}))};
  $('#mode').setAttribute('aria-label',t(dark?'light':'dark'));
+ const q=$('#query');if(q)q.placeholder=si?'කතාව, චරිතය හෝ 001–550…':'Title, character or 001–550…';
 }
 function applyUrl(){
  fullReading=null;fullBookReading=null;linkedOpen=false;
@@ -111,10 +112,13 @@ function catalogue(){
  $('#search-status').textContent=result.length===0?t('none'):String(result.length)+' / '+report.verified_stories;
  const marks=bookmarkSet();
  const cards=result.map(story=>{
-   const card=E('article',null,{class:'card'}),head=E('div');
-   const identity=coverIdentity(story,lang);
-   head.append(E('small',identity.heading,{'data-cover-heading':''}),E('span',identity.number,{class:'catalog-code','data-cover-number':''}), E('h3',(marks.has(story.id)?'★ ':'')+identity.title,{'data-cover-title':''}), E('p',story.title.pi,{lang:'pi-Latn',class:'quiet'}), E('p',story.themes.map(s).join(' · '),{class:'quiet'}));
-   head.append(E('span',t(verified.get(story.id).paragraph_pinned_appearances?'pinned':'storyLevel'),{class:'stamp'}));head.append(E('small',readerQuality(story.id,lang),{class:'quiet quality-tag'}));card.append(head,linkFor(story,t('read')));return card;
+   const card=E('article',null,{class:'card'}),head=E('div',null,{class:'card-body'});
+   const identity=coverIdentity(story,lang),meta=E('div',null,{class:'card-meta'});
+   meta.append(E('small',identity.heading,{'data-cover-heading':''}),E('span',identity.number,{class:'catalog-code','data-cover-number':''}));
+   head.append(meta, E('h3',(marks.has(story.id)?'★ ':'')+identity.title,{'data-cover-title':''}), E('p',story.title.pi,{lang:'pi-Latn',class:'quiet card-pali'}), E('p',story.themes.map(s).join(' · '),{class:'quiet card-themes'}));
+   const badges=E('div',null,{class:'card-foot-meta'});
+   badges.append(E('span',t(verified.get(story.id).paragraph_pinned_appearances?'pinned':'storyLevel'),{class:'stamp'}),E('small',readerQuality(story.id,lang),{class:'quiet quality-tag'}));
+   head.append(badges);card.append(head,linkFor(story,t('read')));return card;
  });
  $('#cards').replaceChildren(...cards);
 }
@@ -130,7 +134,7 @@ function drawShelf(all){
  const paramiBar=E('div',null,{class:'parami-filter','aria-label':si?'පාරමී කියවීම් පෙරහන්':'Pāramī reading filters'});
  for(const [id,label] of [['',si?'සියලු කතා':'All stories'],...paramiNames.map(x=>[x.id,s(x)])]){
    const count=id?filterParami(slots,id).length:slots.length;
-   const b=click(label+' · '+count,()=>{parami=id;shelfPage=0;shelfOpen=true;catalogue();host.querySelector('[data-parami="'+id+'"]')?.focus();},{'data-parami':id,'aria-pressed':String(parami===id)});paramiBar.append(b);
+   const b=click(label+' · '+count,()=>{parami=id;shelfPage=0;shelfOpen=true;catalogue();host.querySelector('[data-parami="'+id+'"]')?.focus();},{'data-parami':id,'data-empty':String(count===0),'aria-pressed':String(parami===id)});paramiBar.append(b);
  }
  host.append(paramiBar,E('p',si?'පාරමී නාම කියවීම් මාර්ග පමණි. දැනට තිබෙන සංස්කාරක තේමාව හරියටම ගැළපෙන කතා පමණක් පෙන්වයි. මෙය පාරමී බව තහවුරු කිරීමක් නොවේ.':'Pāramī names are reading-navigation headings only. Only matching existing editorial themes are included, not canonical classifications or attestations of attainment.',{class:'quiet parami-note'}));
  if(!shelfOpen)return;
@@ -191,7 +195,8 @@ function sourceCard(source){
  detail.append(head,text,E('p',source.locator,{class:'quiet'}),E('p',source.license,{class:'quiet'}),E('code','SHA-256 '+(source.fingerprint?source.fingerprint+' · ':'')+source.sha256,{class:'quiet'}),E('br'),link);
  return detail;
 }
-const readerStyle=document.createElement('link');readerStyle.rel='stylesheet';readerStyle.href='./reader.css';readerStyle.onload=()=>{const current=$('#reader');current?.querySelector('.puskola-book,.summary-book')?.relayout?.();heroBook?.relayout();if(selected&&viewMode==='book')focusReader();};document.head.append(readerStyle);
+const existingReaderStyle=document.querySelector('link[href$="reader.css"]');
+if(!existingReaderStyle){const readerStyle=document.createElement('link');readerStyle.rel='stylesheet';readerStyle.href='./reader.css';readerStyle.onload=()=>{const current=$('#reader');current?.querySelector('.puskola-book,.summary-book')?.relayout?.();heroBook?.relayout();if(selected&&viewMode==='book')focusReader();};document.head.append(readerStyle);}
 function focusReader(){
  const panel=$('#reader');if(panel.hidden)return;
  panel.focus({preventScroll:true});panel.scrollIntoView({block:'start',behavior:'instant'});
@@ -253,7 +258,11 @@ function reader(){
  const back=click(si?'← පුස්තකාලයට':'← Back to library',closeReader,{'data-reader-back':'true'});
  const prev=neighbors.previous?linkFor(neighbors.previous,si?'← පෙර ජාතකය':'← Previous book'):click(si?'← පෙර ජාතකය':'← Previous book',()=>{}, {disabled:''});
  const next=neighbors.next?linkFor(neighbors.next,si?'මීළඟ ජාතකය →':'Next book →'):click(si?'මීළඟ ජාතකය →':'Next book →',()=>{}, {disabled:''});
- prev.dataset.readerPrev='true';next.dataset.readerNext='true';bookNav.append(back,prev,next,click(si?'English':'සිංහල',()=>$('#lang').click(),{'data-reader-lang':'true'}),controls,click(si?'දිවා / රාත්‍රී':'Day / night',()=>$('#mode').click(),{'data-reader-theme':'true'}));
+ const navLeft=E('div',null,{class:'reader-nav-group'}),navRight=E('div',null,{class:'reader-nav-group'});
+ prev.dataset.readerPrev='true';next.dataset.readerNext='true';
+ navLeft.append(back,prev,next);
+ navRight.append(click(si?'English':'සිංහල',()=>$('#lang').click(),{'data-reader-lang':'true'}),controls,click(si?'දිවා / රාත්‍රී':'Day / night',()=>$('#mode').click(),{'data-reader-theme':'true'}));
+ bookNav.append(navLeft,navRight);
  panel.replaceChildren(bookNav,heading,lanes,adj);
  if(requiresFullConsent(story)&&hasFamilyReader(story)){
   const opened=canOpenFullBook(story),gate=E('section',null,{class:'family-reader family-book-gate','data-family-book-gate':opened?'open':'excerpt'});
@@ -443,7 +452,7 @@ function feature(){
   nextFlip.textContent=page.index===0?(si?'කවරය පෙරළන්න →':'Turn cover →'):(si?'ඊළඟ පිටුව →':'Next page →');
   flipNote.textContent=page.index===0?(si?'කවරයේ කොන අල්ලා පෙරළන්න · Enter':'Turn the cover at its corner · Enter'):(si?'පිටු පෙරළන්න · වම / දකුණ':'Turn pages · Left / Right');
  }});
- stage.append(heroBook.host,flipControls,flipNote);const artNote=artworkNotes(featured);if(artNote)stage.append(artNote);
+ stage.append(heroBook.host,flipControls,flipNote);const artNote=artworkNotes(featured);
  const browse=delta=>{railNumber=null;featuredId=navigateFeatured(corpus.stories,featured.id,delta).id;feature();};
  const info=E('div',null,{class:'featured-info'});
  info.append(E('h1',(si?'පන්සිය පනස් ජාතක පොත':'PANSIYA PANAS JĀTAKA')+' · '+identity.number,{id:'hero-title'}));
@@ -461,7 +470,7 @@ function feature(){
  const match=threads.find(x=>x.stops.some(y=>y.story.id===featured.id));
  threadId=match?.id??'';threadIndex=match?match.stops.findIndex(y=>y.story.id===featured.id):0;setUniverse(true,featured);$('[data-thread-select]').focus();
  }),nav);rail(featured);
- info.append(actions);$('#featured').replaceChildren(row);
+ info.append(actions);if(artNote)info.append(artNote);$('#featured').replaceChildren(row);
  const mountedBook=heroBook;requestAnimationFrame(()=>mountedBook.mount());
  const seen=new Map(corpus.stories.flatMap(x=>x.themes).map(x=>[x.id,x]));
  $('#virtue-grid').replaceChildren(...[...seen.values()].map(v=>click(s(v),()=>{theme=v.id;catalogue();location.hash='library';$('#themes button[aria-pressed=true]')?.focus();})));
@@ -666,11 +675,11 @@ function drawSky(featured){
 
 }
 function draw(){decorate();catalogue();reader();atlas();feature();}
-$('#view-mode').onclick=()=>{if(viewMode==='universe'){setUniverse(false,readLocator(featuredId,corpus.stories)??corpus.stories[0]);return;}viewMode=viewMode==='cosmos'?'book':'cosmos';const u=new URL(location.href);if(viewMode==='cosmos')u.searchParams.set('view','cosmos');else u.searchParams.delete('view');history.replaceState({},'',u);decorate();const target=viewMode==='cosmos'?$('#astrolabe'):(!$('#reader').hidden?$('#reader'):$('#featured'));target.scrollIntoView({block:'start',behavior:'instant'});};
+$('#view-mode').onclick=()=>{if(viewMode==='universe'){setUniverse(false,readLocator(featuredId,corpus.stories)??corpus.stories[0]);return;}viewMode=viewMode==='cosmos'?'book':'cosmos';const u=new URL(location.href);if(viewMode==='cosmos'){u.searchParams.set('view','cosmos');u.hash='astrolabe';}else{u.searchParams.delete('view');u.hash=selected?'reader':'';}history.replaceState({},'',u);decorate();const target=viewMode==='cosmos'?$('#astrolabe'):(!$('#reader').hidden?$('#reader'):$('#featured'));target.scrollIntoView({block:'start',behavior:'instant'});};
 document.querySelector('.views a[href="#astrolabe"]').addEventListener('click',ev=>{
  if(selected&&viewMode==='book'){ev.preventDefault();$('#view-mode').click();}
 });
-$('#mode').onclick=()=>{dark=!dark;safeSet('color',dark?'dark':'light');decorate();};
+$('#mode').onclick=()=>{dark=!dark;safeSet('color',dark?'dark':'light');const book=$('#puskola-book');if(book?.syncPaper)book.syncPaper(dark);decorate();};
 $('#lang').onclick=()=>{lang=lang==='si'?'en':'si';safeSet('language',lang);const u=new URL(location.href);u.searchParams.set('lang',lang);history.replaceState({},'',u);if(corpus){const y=window.scrollY;draw();requestAnimationFrame(()=>window.scrollTo(0,y));}else decorate();};
 $('#query').oninput=()=>{if(corpus)catalogue();};
 for(const a of document.querySelectorAll('.views a:not([href="#astrolabe"])'))a.addEventListener('click',()=>{if(viewMode==='universe'){viewMode='cosmos';const u=new URL(location.href);u.searchParams.set('view','cosmos');history.replaceState({},'',u);decorate();feature();}if(a.getAttribute('href')==='#library'){shelfOpen=true;catalogue();}});

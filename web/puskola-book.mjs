@@ -53,7 +53,7 @@ export function renderBook(book,story,{lang,font,get,set,onScene}){
  const button=(text,fn,attrs={})=>{const b=e('button',text,{type:'button',...attrs});b.onclick=fn;return b;};
  const link=(text,url)=>e('a',text,{href:url,target:'_blank',rel:'noopener noreferrer'});
  const key=book.id+':page',partKey=book.id+':leaf',themeKey=book.id+':paper',markKey=book.id+':bookmark';
- const stored=get(key,'-1');let active=stored==='-1'?-1:sceneIndex(book,stored),night=get(themeKey,'day')==='night';
+ const stored=get(key,'-1');let active=stored==='-1'?-1:sceneIndex(book,stored),night=get(themeKey,document.documentElement.dataset.color==='dark'?'night':'day')==='night';
  const root=e('section',null,{class:'puskola-book',id:'puskola-book','aria-label':w.book,tabindex:'0'});
  root.dataset.paper=night?'night':'day';
  const mast=e('div',null,{class:'puskola-mast'}),nav=e('div',null,{class:'puskola-controls'}),footer=e('div',null,{class:'puskola-footer'}),find=e('input',null,{type:'search',placeholder:w.find,'aria-label':w.find}),results=e('div',null,{class:'puskola-results','aria-live':'polite'}),toc=e('select',null,{'aria-label':w.toc}),margin=e('div',null,{class:'puskola-source-margin'});
@@ -71,7 +71,9 @@ export function renderBook(book,story,{lang,font,get,set,onScene}){
  let bookView;
  const previous=button(w.prev,()=>bookView.turn(-1)),next=button(w.next,()=>bookView.turn(1));
  const mark=button(w.bookmark,()=>{set(markKey,get(markKey,'')===String(active)?'':String(active));paintMark();});
- const theme=button(w.day,()=>{night=!night;set(themeKey,night?'night':'day');root.dataset.paper=night?'night':'day';theme.setAttribute('aria-pressed',String(night));},{'aria-pressed':String(night)});
+ const applyPaper=isNight=>{night=Boolean(isNight);set(themeKey,night?'night':'day');root.dataset.paper=night?'night':'day';theme.setAttribute('aria-pressed',String(night));};
+ const theme=button(w.day,()=>applyPaper(!night),{'aria-pressed':String(night)});
+ root.syncPaper=applyPaper;
  const full=button(w.fullscreen,async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await root.requestFullscreen();}catch{root.classList.toggle('expanded');}});
  function paintMark(){const marked=get(markKey,'')===String(active);mark.textContent=marked?w.marked:w.bookmark;mark.setAttribute('aria-pressed',String(marked));}
  function paintEvidence(scene){
@@ -120,7 +122,7 @@ export function renderBook(book,story,{lang,font,get,set,onScene}){
   desk=renderScholarDesk(book,story,{lang,initial:state,onState:deskURL,onClose:closeDesk});
   if(!desk)return;
   desk.id='scholar-desk';root.append(desk);root.dataset.scholar='open';launch.setAttribute('aria-expanded','true');
-  if(initial===null)requestAnimationFrame(()=>desk?.querySelector('[data-scholar-close]')?.focus());
+  if(initial===null)requestAnimationFrame(()=>{desk?.scrollIntoView({block:'start',behavior:'instant'});desk?.querySelector('[data-scholar-close]')?.focus({preventScroll:true});});
  }
  const url=new URL(location.href);
  if(url.searchParams.get('desk')==='scholar')openDesk({scene:url.searchParams.get('deskScene'),page:url.searchParams.get('deskPage'),line:url.searchParams.get('proof')});

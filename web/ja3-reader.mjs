@@ -46,7 +46,7 @@ export function renderModernBook(book,story,{lang,get,set,onScene},entry=bookEnt
  validateModernBook(book,story,entry);const policy=entry.policy;const si=lang==='si',key=book.id+':page',partKey=book.id+':leaf',nightKey=book.id+':paper',markKey=book.id+':bookmark';
  const t=(s,en)=>si?s:en;const texts=si?book.modern_sinhala.paragraphs.map(p=>p.si):book.source_en.archive.paragraphs;
  const root=e('section',null,{class:'puskola-book',id:'puskola-book','data-reader-edition':book.id+'-modern-translation','aria-label':policy.readerLabel?.[lang]??story.title[lang],tabindex:'0'});
- let night=get(nightKey,'day')==='night',active=Number(get(key,'-1')),bookView;root.dataset.paper=night?'night':'day';
+ let night=get(nightKey,document.documentElement.dataset.color==='dark'?'night':'day')==='night',active=Number(get(key,'-1')),bookView;root.dataset.paper=night?'night':'day';
  const mast=e('div',null,{class:'puskola-mast'}),nav=e('div',null,{class:'puskola-controls'}),footer=e('div',null,{class:'puskola-footer'}),toc=e('select',null,{'aria-label':t('පටුන','Contents')}),find=e('input',null,{type:'search',placeholder:t('මේ පොත තුළ සොයන්න','Search within this book'),'aria-label':t('මේ පොත තුළ සොයන්න','Search within this book')}),results=e('div',null,{class:'puskola-results','aria-live':'polite'});
  const coverNote=t(book.modern_sinhala.label.si,policy.englishDisclosure??book.modern_sinhala.label.en);
  mast.append(e('h3',policy.entryScope==='abridged_cross_reference'?t('පුස්කොළ පොත · සංක්ෂිප්ත සටහන','Puskola Potha · Complete abridged entry'):t('පුස්කොළ පොත · සම්පූර්ණ කතාව','Puskola Potha · Complete narrative')),e('p',story.title[lang],{class:'puskola-title'}),e('p',coverNote,{class:'puskola-status',role:'note','data-edition-disclosure':''}));
@@ -70,7 +70,9 @@ export function renderModernBook(book,story,{lang,get,set,onScene},entry=bookEnt
  const prev=btn(t('← පෙර පිටුව','← Previous page'),()=>bookView.turn(-1)),next=btn(t('ඊළඟ පිටුව →','Next page →'),()=>bookView.turn(1));
  const mark=btn(t('☆ පිටු සලකුණ','☆ Bookmark page'),()=>{set(markKey,get(markKey,'')===String(active)?'':String(active));paintMark();});
  function paintMark(){mark.textContent=get(markKey,'')===String(active)?t('★ සලකුණු කළා','★ Bookmarked'):t('☆ පිටු සලකුණ','☆ Bookmark page');mark.setAttribute('aria-pressed',String(get(markKey,'')===String(active)));}
- const theme=btn(t('දිවා / රාත්‍රී','Day / night'),()=>{night=!night;set(nightKey,night?'night':'day');root.dataset.paper=night?'night':'day';theme.setAttribute('aria-pressed',String(night));},{'aria-pressed':String(night)});
+ const applyPaper=isNight=>{night=Boolean(isNight);set(nightKey,night?'night':'day');root.dataset.paper=night?'night':'day';theme.setAttribute('aria-pressed',String(night));};
+ const theme=btn(t('දිවා / රාත්‍රී','Day / night'),()=>applyPaper(!night),{'aria-pressed':String(night)});
+ root.syncPaper=applyPaper;
  const full=btn(t('පූර්ණ තිරය','Full screen'),async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await root.requestFullscreen();}catch{root.classList.toggle('expanded');}});
  bookView=physicalBook({story,title:story.title[lang],subtitle:book.verse.ref,lang,chapters,coverImage:'./'+book.cover_image,start:{scene:Number.isInteger(active)&&active>=-1&&active<chapters.length?active:-1,part:Number(get(partKey,'-1'))},onChange:meta=>{
    active=meta.scene;set(key,String(active));set(partKey,String(meta.part));root.dataset.scene=active<0?'cover':book.scenes[active]?.id??'end';if(active>=0)toc.value=String(active);
