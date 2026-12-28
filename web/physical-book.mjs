@@ -20,9 +20,9 @@ export function splitMeasuredText(text,fits,locale='en'){
 }
 export function physicalBook({title,subtitle,lang,chapters,story=null,coverImage=null,preview=false,start={scene:-1,part:0},onChange=()=>{}}){
  const host=e('div',null,{class:'physical-book-host'+(preview?' living-book-host':''),tabindex:'0','aria-label':lang==='si'?'පිටු පෙරළන පොත · Enter / ඊතල':'Page-turning book · Enter / arrow keys'});
- let disposed=false,engine=null,leafs=[],pageMap=[],current=0,stage=null,ro=null,frame=0,lastWidth=0,lastHeight=0,lastFont='',fallback=false,cornerControl=null,cornerTimer=0,cornerPending=false,cornerCleanup=null;
+ let disposed=false,engine=null,leafs=[],pageMap=[],current=0,stage=null,ro=null,frame=0,retries=0,lastWidth=0,lastHeight=0,lastLeaf=0,lastMobile=null,lastFont='',fallback=false,cornerControl=null,cornerTimer=0,cornerPending=false,cornerCleanup=null;
  const motion=matchMedia('(prefers-reduced-motion: reduce)');
- const metrics=()=>{if(preview){const available=Math.max(180,Math.min(580,host.clientWidth||window.innerWidth-36)),mobile=window.innerWidth<731||available<420,leaf=Math.floor(mobile?Math.min(300,available):available/2);return {leaf,height:Math.round(leaf*4/3),mobile,width:available};}const width=Math.min(1040,Math.max(240,host.clientWidth||Math.min(1040,window.innerWidth-36))),mobile=width<700;const naturalLeaf=Math.floor(mobile?Math.min(510,width):width/2);const height=mobile?Math.max(440,Math.min(600,Math.round(naturalLeaf*1.58))):Math.max(300,Math.min(640,Math.floor(window.innerHeight*.57),Math.floor(window.innerHeight-280),Math.round(naturalLeaf*1.19)));const leaf=mobile?naturalLeaf:naturalLeaf;return{leaf,height,mobile,width};};
+ const metrics=()=>{if(preview){const available=Math.max(180,Math.min(580,host.clientWidth||window.innerWidth-36)),mobile=window.innerWidth<731||available<420,leaf=Math.floor(mobile?Math.min(280,available):available/2);return {leaf,height:Math.round(leaf*4/3),mobile,width:available};}const width=Math.min(1040,Math.max(240,host.clientWidth||Math.min(1040,window.innerWidth-36))),mobile=width<700;const naturalLeaf=Math.floor(mobile?Math.min(510,width):width/2);const height=mobile?Math.max(430,Math.min(550,Math.round(naturalLeaf*1.52))):Math.max(300,Math.min(600,Math.floor(window.innerHeight*.56),Math.floor(window.innerHeight-280),Math.round(naturalLeaf*1.16)));return{leaf:naturalLeaf,height,mobile,width};};
  const anchor=()=>pageMap[current]??start;
  function report(index){
   current=Math.max(0,Math.min(pageMap.length-1,index));host.dataset.page=String(current);host.dataset.count=String(pageMap.length);host.dataset.cover=String(Boolean(pageMap[current]?.cover));
@@ -157,10 +157,12 @@ export function physicalBook({title,subtitle,lang,chapters,story=null,coverImage
   host.append(button);positionCorner();requestAnimationFrame(positionCorner);
  }
  function rebuild(){
-  if(disposed||!host.isConnected||host.clientWidth<100)return;
+  if(disposed||!host.isConnected)return;
+  if(host.clientWidth<100){if(retries++<15)schedule();return;}
+  retries=0;
   const m=metrics(),fontStyle=getComputedStyle(host).getPropertyValue('--reading').trim(),at=anchor();
-  if(stage&&lastWidth===m.width&&lastHeight===m.height&&lastFont===fontStyle&&fallback===motion.matches)return;
-  lastWidth=m.width;lastHeight=m.height;lastFont=fontStyle;fallback=motion.matches;
+  if(stage&&lastWidth===m.width&&lastHeight===m.height&&lastLeaf===m.leaf&&lastMobile===m.mobile&&lastFont===fontStyle&&fallback===motion.matches)return;
+  lastWidth=m.width;lastHeight=m.height;lastLeaf=m.leaf;lastMobile=m.mobile;lastFont=fontStyle;fallback=motion.matches;
   clearTimeout(cornerTimer);cornerCleanup?.();cornerCleanup=null;cornerPending=false;cornerControl=null;
   if(engine){engine.destroy();engine=null;}
   host.replaceChildren();leafs=[];pageMap=[];
@@ -190,7 +192,7 @@ export function physicalBook({title,subtitle,lang,chapters,story=null,coverImage
  host.addEventListener('touchcancel',()=>{touchStart=null;},{passive:true});
  if(preview)host.addEventListener('click',ev=>{if(!engine&&current===0&&ev.target.closest('.hero-book-cover'))turn(1);});
  host.addEventListener('keydown',ev=>{if(ev.key==='ArrowLeft'||ev.key==='ArrowRight'||(preview&&(ev.key==='Enter'||ev.key===' '))){ev.preventDefault();turn(ev.key==='ArrowLeft'?-1:1);}});
- function mount(){if(disposed)return;ro=new ResizeObserver(schedule);ro.observe(host);motion.addEventListener('change',schedule);window.addEventListener('resize',schedule);document.fonts.ready.then(schedule);schedule();}
+ function mount(){if(disposed)return;ro=new ResizeObserver(schedule);ro.observe(host);motion.addEventListener('change',schedule);window.addEventListener('resize',schedule);document.fonts.ready.then(schedule);rebuild();}
  function dispose(){disposed=true;clearTimeout(cornerTimer);cornerCleanup?.();cancelAnimationFrame(frame);ro?.disconnect();motion.removeEventListener('change',schedule);window.removeEventListener('resize',schedule);engine?.destroy();engine=null;}
  return {host,mount,dispose,goScene,turn,go,relayout:()=>{lastFont='';schedule();}};
 }
