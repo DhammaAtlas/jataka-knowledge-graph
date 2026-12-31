@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Jātaka Cosmos Social Card">
+  <rect width="1200" height="630" fill="#faf6ee"/>
+  <rect x="32" y="32" width="1136" height="566" fill="none" stroke="#6b3e1f" stroke-width="2"/>
+  <rect x="42" y="42" width="1116" height="546" fill="none" stroke="#d8c7ab" stroke-width="1"/>
+  <text x="84" y="114" fill="#912b1e" font-family="Consolas, monospace" font-size="18" letter-spacing="3">LANKAATLAS.ORG · PUSKOLA DIGITAL LIBRARY</text>
+  <line x1="84" y1="136" x2="820" y2="136" stroke="#6b3e1f" stroke-width="1.2"/>
+  <text x="84" y="246" fill="#231810" font-family="Georgia, serif" font-size="78" font-weight="600">Jātaka Cosmos</text>
+  <text x="84" y="304" fill="#6b3e1f" font-family="Segoe UI, Nirmala UI, sans-serif" font-size="30">පන්සිය පනස් ජාතක කතා — 550 Jātaka Catalogue</text>
+  <text x="84" y="394" fill="#4a3c30" font-family="Georgia, serif" font-size="24">550-Title Catalogue · 30 Verified Illustrated Stories</text>
+  <text x="84" y="432" fill="#4a3c30" font-family="Georgia, serif" font-size="24">48-Stop Saṃsāra Thread · Pāramī Explorer · Scholar Desk</text>
+  <line x1="84" y1="490" x2="820" y2="490" stroke="#d8c7ab" stroke-width="1"/>
+  <text x="84" y="534" fill="#231810" font-family="Consolas, monospace" font-size="20">https://jataka.lankaatlas.org</text>
+  <g transform="translate(970, 315)" stroke="#912b1e" fill="none">
+    <circle r="115" stroke-width="2" stroke-opacity="0.7"/>
+    <circle r="76" stroke-width="1.2" stroke-opacity="0.45"/>
+    <circle r="22" fill="#912b1e" fill-opacity="0.15" stroke-width="1.5"/>
+    <line x1="0" y1="-115" x2="0" y2="115" stroke-width="1.2" stroke-opacity="0.5"/>
+    <line x1="-115" y1="0" x2="115" y2="0" stroke-width="1.2" stroke-opacity="0.5"/>
+    <line x1="-81" y1="-81" x2="81" y2="81" stroke-width="1.2" stroke-opacity="0.5"/>
+    <line x1="-81" y1="81" x2="81" y2="-81" stroke-width="1.2" stroke-opacity="0.5"/>
+  </g>
+</svg>
