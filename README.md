@@ -2,7 +2,7 @@
 
 A Sinhala-first explorer for discovering Jātaka stories, exploring story characters, and reading the underlying sources. Traditional Sinhala catalogue numbers are kept separate from Pāli edition identifiers. Canonical Pāli verses, public-domain English commentary editions, the Sinhala catalogue, and newly written reading summaries are visibly distinguished.
 
-[Firebase Hosting](https://jataka.lankaatlas.org/) · [Live ChatGPT Site](https://jataka-cosmos.laceypigeon64.chatgpt.site/) · [GitHub Pages](https://dhammaatlas.github.io/jataka-knowledge-graph/) · [AI review log](docs/UI_UX_REVIEW_LOG.md) · [Full UI/UX review pack](docs/FULL_UI_UX_REVIEW_PACK.md) · [Staged roadmap](docs/ROADMAP.md) · [Data coverage dashboard](docs/DATA_COVERAGE.md) · [Per-story loader architecture](docs/BOOK_LOADER.md) · [OCR benchmark](docs/OCR_PREPARATION_BENCHMARK.md)
+[Live Jātaka Cosmos](https://jataka.lankaatlas.org/) · [DhammaAtlas Portal](https://dhamma.lankaatlas.org/) · [LankaAtlas Main Portal](https://lankaatlas.org/) · [Public MCP Endpoint](https://mcp.lankaatlas.org/api/mcp) · [AI review log](docs/UI_UX_REVIEW_LOG.md) · [Full UI/UX review pack](docs/FULL_UI_UX_REVIEW_PACK.md) · [Staged roadmap](docs/ROADMAP.md) · [Data coverage dashboard](docs/DATA_COVERAGE.md) · [Per-story loader architecture](docs/BOOK_LOADER.md) · [OCR benchmark](docs/OCR_PREPARATION_BENCHMARK.md)
 
 ## Current verified public coverage (26 December 2026) (Site v76)
 
@@ -372,3 +372,10 @@ Sixteen exact 1895 English commentary paragraphs and sixteen independently AI-re
 - 200 local Node checks passed (zero skips); 8/8 actual native EN/SI ×1440/390 ×day/night reader combinations, min contrast 13.4286 and no overflow. Full desktop/mobile lazy-loading regression passed; original source, prior reader and family disclosure gates preserved. Both public hosts verified.
 - Static 115 files / 10,385,178 bytes; 232 routes: Pages 116 exact, Site 114 exact + 2 strictly recognized host HTML suffix; 1 index alias. Report `7c53947d9bdf6cac6404eebe887679933f343c485832ac9ca677dec75aa6521d`, inventory `6d3be8f75cbb450bf5e07765ac98fd5542756d973f26f225d2e19ad832ce96d0`.
 - Coverage: 30 indexed and illustrated, 16 complete English underlying narratives, 15 complete modern Sinhala drafts, one historic provisional full reader included in English count, one abridged JA8 + separate JA462, 13 summary-only, 520 queued and 84 staged unpromoted; zero certified. No prior reader bytes or source flags changed.
+
+## Machine-Readable & AI Access
+
+- **Subdomain Discovery:** [`https://jataka.lankaatlas.org/llms.txt`](https://jataka.lankaatlas.org/llms.txt) · [`https://jataka.lankaatlas.org/sitemap.xml`](https://jataka.lankaatlas.org/sitemap.xml)
+- **Ecosystem Discovery:** [`https://lankaatlas.org/llms.txt`](https://lankaatlas.org/llms.txt) · [`https://lankaatlas.org/llms-full.txt`](https://lankaatlas.org/llms-full.txt) · [`https://lankaatlas.org/ecosystem.json`](https://lankaatlas.org/ecosystem.json)
+- **Public Read-Only MCP Endpoint (No API Key):** `https://mcp.lankaatlas.org/api/mcp` ([Health](https://mcp.lankaatlas.org/healthz))
+- **Ecosystem Portals:** [LankaAtlas Main Portal](https://lankaatlas.org/) · [DhammaAtlas Portal](https://dhamma.lankaatlas.org/) · [Quote Verifier](https://dhamma.lankaatlas.org/verify/)
