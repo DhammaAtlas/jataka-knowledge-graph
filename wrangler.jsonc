@@ -1,0 +1,14 @@
+{
+  "name": "lankaatlas-jataka",
+  "compatibility_date": "2026-01-01",
+  "workers_dev": false,
+  "assets": {
+    "directory": "./dist"
+  },
+  "routes": [
+    {
+      "pattern": "jataka.lankaatlas.org",
+      "custom_domain": true
+    }
+  ]
+}
