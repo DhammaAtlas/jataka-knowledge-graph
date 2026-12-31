@@ -251,7 +251,12 @@
             "si": "බඳුනේ රන් වටිනාකම දැන සිටියත් එය සඟවයි.",
             "en": "He recognises the gold but hides the bowl’s value."
           },
-          "source": "commentary"
+          "source": "commentary",
+          "locator": "Chalmers I, story 3, archived commentary paragraph 8.",
+          "evidence": {
+            "paragraph": 8,
+            "sha256": "d367776c53ba61b452aa27113cd4807ff5dea2321e8c43bde12503ddf6b7b66c"
+          }
         },
         {
           "id": "second-hawker",
@@ -263,7 +268,12 @@
             "si": "බඳුන රන් බව හෙළි කර එකඟතාවෙන් හුවමාරු කරගනී.",
             "en": "He discloses what it is and exchanges for the bowl by agreement."
           },
-          "source": "commentary"
+          "source": "commentary",
+          "locator": "Chalmers I, story 3, archived commentary paragraph 10.",
+          "evidence": {
+            "paragraph": 10,
+            "sha256": "608335e4086752c72c6f6b4a262acb0f4f5c7f147bac314f6d4949afef78d1b6"
+          }
         },
         {
           "id": "grandmother",
@@ -275,7 +285,12 @@
             "si": "මිණිබිරිය සමඟ බඳුන රැකගෙන සිටි මහලු කාන්තාවයි.",
             "en": "The elderly woman who keeps the household bowl with her granddaughter."
           },
-          "source": "commentary"
+          "source": "commentary",
+          "locator": "Chalmers I, story 3, archived commentary paragraph 5.",
+          "evidence": {
+            "paragraph": 5,
+            "sha256": "721ea873f05607e857fbe16f6fc41bfa1ec9f49120da749e2f41979bfa95d2a7"
+          }
         },
         {
           "id": "granddaughter",
@@ -287,7 +302,12 @@
             "si": "බඳුන වෙනුවට යමක් ලබා ගත හැකිදැයි කතා කළ දැරියයි.",
             "en": "The girl who raises exchanging the bowl for something she wants."
           },
-          "source": "commentary"
+          "source": "commentary",
+          "locator": "Chalmers I, story 3, archived commentary paragraph 6.",
+          "evidence": {
+            "paragraph": 6,
+            "sha256": "14eb53dd1ed6eec69fb45ab5a4f78e671de62297ce56e81c909f9d395292946b"
+          }
         }
       ],
       "verse": {

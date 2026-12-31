@@ -21,6 +21,6 @@ test('library filters use report paragraph counts, not editorial guesses',()=>{
  const rows=bindVerification(corpus,report);
  const pinned=filterLibrary(corpus.stories,rows,{pinned:true});
  assert(pinned.length>0&&pinned.every(s=>rows.get(s.id).paragraph_pinned_appearances>0));
- assert(pinned.length<report.verified_stories);
+ assert.equal(pinned.length,report.verified_stories);assert.equal(report.paragraph_pinned_appearances,report.commentary_appearances);
  assert.equal(filterLibrary(corpus.stories,rows,{character:corpus.stories[0].characters[0].id})[0].id,corpus.stories[0].id);
 });

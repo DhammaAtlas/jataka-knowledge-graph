@@ -32,7 +32,9 @@
         "commit": "2da30fdfa7dc93f6702213c3a841b970a5d52eae",
         "site_version": 62,
         "verified_at": "2026-12-24T14:25:45.679118+00:00"
-      }
+      },
+      "reader_audit_ref": "graph/verification_report.json#/full_book_audit/readers/ja1",
+      "reader_audit_status": "complete_english_modern_sinhala_draft"
     },
     {
       "id": "ja3",
@@ -63,7 +65,10 @@
         "commit": "f40336fbff6981d4d1c1f3c75013c74572e05448",
         "site_version": 60,
         "verified_at": "2026-12-24T11:23:27Z"
-      }
+      },
+      "reader_audit_ref": "graph/verification_report.json#/full_book_audit/readers/ja3",
+      "reader_audit_status": "complete_english_modern_sinhala_draft",
+      "paragraph_pinned_appearances": 4
     },
     {
       "id": "ja12",
@@ -95,7 +100,9 @@
         "commit": "751fefd0d05d8f2e41102327ad27ec3744eb7e97",
         "site_version": 71,
         "verified_at": "25 December 2026 01:26 UK"
-      }
+      },
+      "reader_audit_ref": "graph/verification_report.json#/full_book_audit/readers/ja12",
+      "reader_audit_status": "complete_english_modern_sinhala_draft"
     },
     {
       "id": "ja316",
@@ -115,7 +122,9 @@
         "si": "editorial_summary",
         "en": "editorial_summary",
         "pi": "exact_selected_stanza"
-      }
+      },
+      "reader_audit_ref": "graph/verification_report.json#/full_book_audit/readers/ja316",
+      "reader_audit_status": "summary_only"
     },
     {
       "id": "ja407",
@@ -135,7 +144,9 @@
         "si": "editorial_summary",
         "en": "editorial_summary",
         "pi": "exact_selected_stanza"
-      }
+      },
+      "reader_audit_ref": "graph/verification_report.json#/full_book_audit/readers/ja407",
+      "reader_audit_status": "summary_only"
     },
     {
       "id": "ja547",
@@ -157,7 +168,9 @@
         "si": "editorial_summary",
         "en": "editorial_summary",
         "pi": "exact_selected_stanza"
-      }
+      },
+      "reader_audit_ref": "graph/verification_report.json#/full_book_audit/readers/ja547",
+      "reader_audit_status": "summary_only"
     },
     {
       "id": "ja4",
@@ -194,7 +207,9 @@
         "commit": "d36ea344122aff7e15aa04b9c4fe77b0da97fb69",
         "site_version": 63,
         "verified_at": "2026-12-24T15:58:54.408379+00:00"
-      }
+      },
+      "reader_audit_ref": "graph/verification_report.json#/full_book_audit/readers/ja4",
+      "reader_audit_status": "complete_english_modern_sinhala_draft"
     },
     {
       "id": "ja5",
@@ -231,7 +246,9 @@
         "commit": "7ac92299d1a3ce6c192efc3de8195061bd19f4e0",
         "site_version": 64,
         "verified_at": "2026-12-24T17:19:38.120862+00:00"
-      }
+      },
+      "reader_audit_ref": "graph/verification_report.json#/full_book_audit/readers/ja5",
+      "reader_audit_status": "complete_english_modern_sinhala_draft"
     },
     {
       "id": "ja6",
@@ -268,7 +285,9 @@
         "commit": "ba02d2f41561271814ec4e3dc61b52f40122d9ed",
         "site_version": 65,
         "verified_at": "2026-12-24T18:25:03.524322+00:00"
-      }
+      },
+      "reader_audit_ref": "graph/verification_report.json#/full_book_audit/readers/ja6",
+      "reader_audit_status": "complete_english_modern_sinhala_draft"
     },
     {
       "id": "ja7",
@@ -306,7 +325,9 @@
         "site_version": 66,
         "verified_at": "2026-12-24T19:22:39.942Z",
         "family_opt_in": true
-      }
+      },
+      "reader_audit_ref": "graph/verification_report.json#/full_book_audit/readers/ja7",
+      "reader_audit_status": "complete_english_modern_sinhala_draft"
     },
     {
       "id": "ja8",
@@ -347,7 +368,9 @@
         "verified_at": "2026-12-24T20:49:35.057318+00:00",
         "linked_external_source": "ja462",
         "linked_source_not_indexed": true
-      }
+      },
+      "reader_audit_ref": "graph/verification_report.json#/full_book_audit/readers/ja8",
+      "reader_audit_status": "complete_abridged_entry_modern_sinhala_draft"
     },
     {
       "id": "ja9",
@@ -384,7 +407,9 @@
         "commit": "3bd42f62d0fe2ad5c94405405ff7264fcb7d408a",
         "site_version": 68,
         "verified_at": "2026-12-24T21:58:49.892035+00:00"
-      }
+      },
+      "reader_audit_ref": "graph/verification_report.json#/full_book_audit/readers/ja9",
+      "reader_audit_status": "complete_english_modern_sinhala_draft"
     },
     {
       "id": "ja10",
@@ -421,7 +446,9 @@
         "commit": "6f0fba5b11640f41b8ca1c6a3f0b791e5a4cf373",
         "site_version": 69,
         "verified_at": "2026-12-24T22:58:56.767629+00:00"
-      }
+      },
+      "reader_audit_ref": "graph/verification_report.json#/full_book_audit/readers/ja10",
+      "reader_audit_status": "complete_english_modern_sinhala_draft"
     },
     {
       "id": "ja11",
@@ -458,7 +485,9 @@
         "commit": "0c9b96221def596d74f0e8490fcbdaec2ec2803f",
         "site_version": 70,
         "verified_at": "2026-12-24T23:57:00Z"
-      }
+      },
+      "reader_audit_ref": "graph/verification_report.json#/full_book_audit/readers/ja11",
+      "reader_audit_status": "complete_english_modern_sinhala_draft"
     },
     {
       "id": "ja13",
@@ -495,7 +524,9 @@
         "commit": "072d017fc4603ebb5f6aff0375ec8c453bf652de",
         "site_version": 72,
         "verified_at": "2026-12-25T02:47:49.182853+00:00"
-      }
+      },
+      "reader_audit_ref": "graph/verification_report.json#/full_book_audit/readers/ja13",
+      "reader_audit_status": "complete_english_modern_sinhala_draft"
     },
     {
       "id": "ja14",
@@ -532,7 +563,9 @@
         "commit": "8f522905fb1745a76d29c8adcc4ab41d14a6045e",
         "site_version": 73,
         "verified_at": "2026-12-25T04:18:36.245948+00:00"
-      }
+      },
+      "reader_audit_ref": "graph/verification_report.json#/full_book_audit/readers/ja14",
+      "reader_audit_status": "complete_english_modern_sinhala_draft"
     },
     {
       "id": "ja15",
@@ -569,7 +602,9 @@
         "commit": "3cf376664c41f9c4807a0212b4edb97021967421",
         "site_version": 74,
         "verified_at": "2026-12-25T05:24:31.669572+00:00"
-      }
+      },
+      "reader_audit_ref": "graph/verification_report.json#/full_book_audit/readers/ja15",
+      "reader_audit_status": "complete_english_modern_sinhala_draft"
     },
     {
       "id": "ja16",
@@ -606,7 +641,9 @@
         "commit": "c6656d4bce4f89217f54ad4306ee666e0d834534",
         "site_version": 75,
         "verified_at": "2026-12-26T17:07:33.861722+00:00"
-      }
+      },
+      "reader_audit_ref": "graph/verification_report.json#/full_book_audit/readers/ja16",
+      "reader_audit_status": "complete_english_modern_sinhala_draft"
     },
     {
       "id": "ja17",
@@ -643,7 +680,9 @@
         "commit": "9c814f4c02da111944e7f7d56fafd5f9f54cdb46",
         "site_version": 76,
         "verified_at": "2026-12-26T18:51:57.874435+00:00"
-      }
+      },
+      "reader_audit_ref": "graph/verification_report.json#/full_book_audit/readers/ja17",
+      "reader_audit_status": "complete_english_modern_sinhala_draft"
     },
     {
       "id": "ja18",
@@ -664,7 +703,9 @@
         "si": "editorial_summary",
         "en": "editorial_summary",
         "pi": "exact_selected_stanza"
-      }
+      },
+      "reader_audit_ref": "graph/verification_report.json#/full_book_audit/readers/ja18",
+      "reader_audit_status": "summary_only"
     },
     {
       "id": "ja19",
@@ -685,7 +726,9 @@
         "si": "editorial_summary",
         "en": "editorial_summary",
         "pi": "exact_selected_stanza"
-      }
+      },
+      "reader_audit_ref": "graph/verification_report.json#/full_book_audit/readers/ja19",
+      "reader_audit_status": "summary_only"
     },
     {
       "id": "ja20",
@@ -706,7 +749,9 @@
         "si": "editorial_summary",
         "en": "editorial_summary",
         "pi": "exact_selected_stanza"
-      }
+      },
+      "reader_audit_ref": "graph/verification_report.json#/full_book_audit/readers/ja20",
+      "reader_audit_status": "summary_only"
     },
     {
       "id": "ja21",
@@ -727,7 +772,9 @@
         "si": "editorial_summary",
         "en": "editorial_summary",
         "pi": "exact_selected_stanza"
-      }
+      },
+      "reader_audit_ref": "graph/verification_report.json#/full_book_audit/readers/ja21",
+      "reader_audit_status": "summary_only"
     },
     {
       "id": "ja22",
@@ -748,7 +795,9 @@
         "si": "editorial_summary",
         "en": "editorial_summary",
         "pi": "exact_selected_stanza"
-      }
+      },
+      "reader_audit_ref": "graph/verification_report.json#/full_book_audit/readers/ja22",
+      "reader_audit_status": "summary_only"
     },
     {
       "id": "ja23",
@@ -769,7 +818,9 @@
         "si": "editorial_summary",
         "en": "editorial_summary",
         "pi": "exact_selected_stanza"
-      }
+      },
+      "reader_audit_ref": "graph/verification_report.json#/full_book_audit/readers/ja23",
+      "reader_audit_status": "summary_only"
     },
     {
       "id": "ja24",
@@ -790,7 +841,9 @@
         "si": "editorial_summary",
         "en": "editorial_summary",
         "pi": "exact_selected_stanza"
-      }
+      },
+      "reader_audit_ref": "graph/verification_report.json#/full_book_audit/readers/ja24",
+      "reader_audit_status": "summary_only"
     },
     {
       "id": "ja25",
@@ -811,7 +864,9 @@
         "si": "editorial_summary",
         "en": "editorial_summary",
         "pi": "exact_selected_stanza"
-      }
+      },
+      "reader_audit_ref": "graph/verification_report.json#/full_book_audit/readers/ja25",
+      "reader_audit_status": "summary_only"
     },
     {
       "id": "ja26",
@@ -832,7 +887,9 @@
         "si": "editorial_summary",
         "en": "editorial_summary",
         "pi": "exact_selected_stanza"
-      }
+      },
+      "reader_audit_ref": "graph/verification_report.json#/full_book_audit/readers/ja26",
+      "reader_audit_status": "summary_only"
     },
     {
       "id": "ja27",
@@ -853,7 +910,9 @@
         "si": "editorial_summary",
         "en": "editorial_summary",
         "pi": "exact_selected_stanza"
-      }
+      },
+      "reader_audit_ref": "graph/verification_report.json#/full_book_audit/readers/ja27",
+      "reader_audit_status": "summary_only"
     },
     {
       "id": "ja28",
@@ -872,7 +931,9 @@
         "si": "complete_source_facsimile_visually_compared_four_unresolved_lines",
         "en": "complete_1895_source_verified",
         "pi": "exact_selected_complete_stanza"
-      }
+      },
+      "reader_audit_ref": "graph/verification_report.json#/full_book_audit/readers/ja28",
+      "reader_audit_status": "historic_provisional_full_reader"
     }
   ]
 }

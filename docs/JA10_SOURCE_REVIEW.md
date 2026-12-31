@@ -17,3 +17,7 @@
 All 72 narrative rows remain pending specialist review. Four rows have low OCR confidence. Fourteen tentative changes across twelve rows were checked against the exact raw witness, but none is accepted into the reader. PDF99:19–20 contains an abrupt printed transition; do not reconstruct missing material from another edition. PDF99:40–100:5 commentary elaborates the four Pāli stanzas; this is not an exact one-to-one bilingual alignment. Traditional final identifications are not independently proven historical events.
 
 The [quote-free ledger](../packs/source-reviews/ja10-row-ledger.json) contains coordinates, original hashes, confidence scores, classification and proposal references only; no original or proposed text, raw OCR, facsimiles or source quotations are redistributed. Specialist adjudication and reuse-rights review remain required. JA10 remains a modern summary-only reader.
+
+### Additional quote-free diagnostic (candidate)
+
+[Reader audit cleanup and coordinate/confidence analysis](READER_AUDIT_SCHEMA.md#ja10-ocr-diagnosis) reconciles all 72 uncertain narrative rows, including 12 unaccepted character-change rows, and shows high existing OCR confidence (median .970, min .911) without certifying readings or excluding subtle crop offset. Original ledger and source scope unchanged.

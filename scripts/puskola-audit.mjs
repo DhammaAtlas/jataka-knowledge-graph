@@ -19,6 +19,8 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {sha256,attest} from './source-content.mjs';
 import {validateBook} from '../web/puskola-book.mjs';
+import {bookManifest} from '../web/book-manifest.mjs';
+import {readerStatus,summarizeReaders,validateReaderAudit} from '../web/reader-audit-model.mjs';
 const web=new URL('../web/',import.meta.url);
 export async function auditReferenceBook(corpus,commentary=null){
  const story=corpus.stories.find(x=>x.id==='ja28');
@@ -38,12 +40,20 @@ export async function auditReferenceBook(corpus,commentary=null){
  assert.equal(book.source_si.facsimiles.length,3);assert.equal(illustrations.size,4);
  assert.equal(book.quality,'full_coverage_ocr_needs_review','do not silently promote OCR');
  assert.equal(book.proofreading.reviewed_rows,75);assert.equal(book.proofreading.unresolved_rows,4);
- const modern=await auditJa3Reader(corpus);
- const ja1=await auditJa1Reader(corpus);
- const ja4=await auditJa4Reader(corpus);
- const ja5=await auditJa5Reader(corpus);
- const ja6=await auditJa6Reader(corpus);
- const ja7=await auditJa7Reader(corpus);
- const ja8=await auditJa8Reader(corpus),ja462=await auditJa462Linked(corpus),ja9=await auditJa9Reader(corpus),ja10=await auditJa10Reader(corpus),ja11=await auditJa11Reader(corpus),ja12=await auditJa12Reader(corpus),ja13=await auditJa13Reader(corpus),ja14=await auditJa14Reader(corpus),ja15=await auditJa15Reader(corpus),ja16=await auditJa16Reader(corpus),ja17=await auditJa17Reader(corpus);
- return {reference_story:'ja28',full_verified_stories:0,full_english_edition:16,modern_sinhala_draft_complete:15,complete_sinhala_facsimile:1,sinhala_transcription_needs_manual_review:1,summary_only_stories:corpus.stories.length-17,complete_abridged_entries:1,modern_sinhala_abridged_drafts:1,linked_external_narratives:1,ja8_abridged_reader:ja8,ja8_linked_source:ja462,modern_translation_reader:modern,ja1_modern_translation_reader:ja1,ja4_modern_translation_reader:ja4,ja5_modern_translation_reader:ja5,ja6_modern_translation_reader:ja6,ja7_modern_translation_reader:ja7,ja9_modern_translation_reader:ja9,ja10_modern_translation_reader:ja10,ja11_modern_translation_reader:ja11,ja12_modern_translation_reader:ja12,ja13_modern_translation_reader:ja13,ja14_modern_translation_reader:ja14,ja15_modern_translation_reader:ja15,ja16_modern_translation_reader:ja16,ja17_modern_translation_reader:ja17,illustrated_scenes:book.scenes.length,unique_ai_illustrations:illustrations.size,complete_english_paragraphs:archive.paragraphs.length,sinhala_source_lines:rows.length,sinhala_visually_compared_lines:book.proofreading.reviewed_rows,sinhala_unresolved_lines:book.proofreading.reviewed_lines.filter(r=>r.status==='uncertain').map(r=>r.pdf_page+':'+r.ocr_line),sinhala_review_sha256:sha256(JSON.stringify(book.proofreading.reviewed_lines)),canonical_pali_lines:book.verse.segments.length,directed_commentary_links:book.relations.length,editorial_thematic_links:book.related.length,source_scope:'Sinhala original PDF pages 137–139, printed 71–73, complete source boundaries. All 75 narrative rows visually compared at 280 DPI; four source readings unresolved. No claim of full proofread verification.',sinhala_ocr_rows_sha256:sha256(JSON.stringify(rows))};
+ const auditors={ja3:auditJa3Reader,ja1:auditJa1Reader,ja4:auditJa4Reader,ja5:auditJa5Reader,ja6:auditJa6Reader,ja7:auditJa7Reader,ja8:auditJa8Reader,ja9:auditJa9Reader,ja10:auditJa10Reader,ja11:auditJa11Reader,ja12:auditJa12Reader,ja13:auditJa13Reader,ja14:auditJa14Reader,ja15:auditJa15Reader,ja16:auditJa16Reader,ja17:auditJa17Reader};
+ const historical={story:'ja28',quality:book.quality,complete_english_paragraphs:archive.paragraphs.length,source_english_sha256:story.sources[1].sha256,historic_sinhala_transcription_certified:false,historic_source_link_only:false,illustrated_scenes:book.scenes.length,unique_ai_illustrations:illustrations.size,sinhala_source_lines:rows.length,sinhala_visually_compared_lines:book.proofreading.reviewed_rows,sinhala_unresolved_lines:book.proofreading.reviewed_lines.filter(r=>r.status==='uncertain').map(r=>r.pdf_page+':'+r.ocr_line),sinhala_review_sha256:sha256(JSON.stringify(book.proofreading.reviewed_lines)),canonical_pali_lines:book.verse.segments.length,directed_commentary_links:book.relations.length,editorial_thematic_links:book.related.length,source_scope:'Sinhala original PDF pages 137–139, printed 71–73, complete source boundaries. All 75 narrative rows visually compared at 280 DPI; four source readings unresolved. No claim of full proofread verification.',sinhala_ocr_rows_sha256:sha256(JSON.stringify(rows))};
+ const readers={};
+ for(const s of corpus.stories){
+  const entry=Object.hasOwn(bookManifest,s.id)?bookManifest[s.id]:null, status=readerStatus(entry);
+  let audited;
+  if(s.id==='ja28')audited=historical;
+  else if(entry){assert.ok(Object.hasOwn(auditors,s.id),'Manifest reader missing deterministic source audit: '+s.id);audited=await auditors[s.id](corpus);}
+  else audited={story:s.id,quality:'summary_only',canonical_pali_lines:s.verse.segments.length,historic_sinhala_transcription_certified:false,historic_source_link_only:null,source_scope:'Existing verified selected canonical stanza, source receipts and editorial summary; no complete reader released.'};
+  assert.equal(audited.story,s.id);
+  readers[s.id]={...audited,reader_status:status,reader_available:Boolean(entry),adapter:entry?.adapter??null,english_paragraph_count:audited.complete_english_paragraphs??audited.complete_abridged_english_paragraphs??0,modern_sinhala_paragraph_count:audited.modern_sinhala_draft_paragraphs??audited.modern_sinhala_abridged_draft_paragraphs??0};
+ }
+ const linked_sources={ja462:await auditJa462Linked(corpus)};
+ const report={schema_version:2,reference_story:'ja28',...summarizeReaders(readers,linked_sources),readers,linked_sources};
+ validateReaderAudit(corpus,report);
+ return report;
 }
