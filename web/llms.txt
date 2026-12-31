@@ -1,0 +1,15 @@
+# Jātaka Cosmos (පන්සිය පනස් ජාතක කතා)
+
+> Sinhala-first Puskola (palm-leaf) digital library uniting the 550-title Pansiyapanas Jātaka catalogue, 30 verified illustrated stories, 48-stop Saṃsāra Thread, Pāramī Explorer, and Scholar Desk OCR proofs.
+
+- **Canonical URL:** https://jataka.lankaatlas.org/
+- **Repository:** https://github.com/DhammaAtlas/jataka-knowledge-graph
+- **Parent Ecosystem:** https://lankaatlas.org/ (Full AI Guide: https://lankaatlas.org/llms-full.txt)
+- **Public MCP Endpoint:** https://mcp.lankaatlas.org/api/mcp
+- **License:** MIT
+
+## Related LankaAtlas Platforms
+
+- https://dhamma.lankaatlas.org/ — DhammaAtlas Universal Search & Quote Verifier
+- https://tipitaka.lankaatlas.org/ — Tipiṭaka Cosmos (214 Canonical Concepts, 30,000+ Links)
+- https://history.lankaatlas.org/ — Buddhist Historical Atlas (30 Classical Sites)
