@@ -1,12 +1,15 @@
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
-import {attest,sha256} from './source-content.mjs';
+import {attest,sha256,verifyAppearanceEvidence} from './source-content.mjs';
 import {validateJa3Book} from '../web/ja3-reader.mjs';
 const root=new URL('../',import.meta.url);
 export async function auditJa3Reader(corpus,provided=null){
  const story=corpus.stories.find(s=>s.id==='ja3'),book=validateJa3Book(provided??JSON.parse(await readFile(new URL('web/data/books/ja3.json',root),'utf8')),story);
  const en=story.sources.find(r=>r.kind==='commentary');
  assert.equal(attest(book.source_en.archive),en.sha256,'exact complete archived English edition');
+ const pins={'first-hawker':8,'second-hawker':10,'grandmother':5,'granddaughter':6};assert.equal(story.characters.length,4);assert.equal(new Set(story.characters.map(c=>c.id)).size,4);
+ for(const actor of story.characters){assert.ok(Object.hasOwn(pins,actor.id));assert.equal(actor.evidence?.paragraph,pins[actor.id]);assert.equal(actor.locator,'Chalmers I, story 3, archived commentary paragraph '+pins[actor.id]+'.');}
+ assert.equal(verifyAppearanceEvidence(story,book.source_en.archive),4,'all four existing JA3 role receipts');
  for(const row of book.modern_sinhala.paragraphs)assert.equal(row.source_paragraph_sha256,sha256(book.source_en.archive.paragraphs[row.n-1]),'translation source paragraph fingerprint');
  const registry=JSON.parse(await readFile(new URL('web/illustration-index.json',root),'utf8')).stories.ja3.entries;
  for(const [k,art]of Object.entries(book.artwork)){
