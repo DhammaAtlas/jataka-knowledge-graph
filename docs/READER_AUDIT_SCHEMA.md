@@ -1,6 +1,6 @@
 # Normalized reader audit (schema 2) and JA3 pin cleanup
 
-**Candidate only:** this change is prepared locally on the released JA17 v76 code. It is not a new production release. Exact full source verification and feature/PR/main native gates are mandatory before publishing. The last verified deployed release still has 138 paragraph pins out of 142 traditional commentary appearances.
+**Released:** Released 1 January 2027 as Site v77 from verified code `64c4083c19aaca1f657205607ac1dab3b6944a6a` via [PR #60](https://github.com/DhammaAtlas/jataka-knowledge-graph/pull/60). All 142/142 traditional commentary appearances have paragraph pins; 30 normalized reader records, 17 full/abridged lazy payloads and 13 summary-only. JA10 remains 0 provisional, 72 uncertain and 0 certified; no new title or historical identification. [Main verification](https://github.com/DhammaAtlas/jataka-knowledge-graph/actions/runs/53061729542) passed its unchanged rerun (203 passed, one optional skip; complete desktop/mobile native smoke). 121 static files (10,491,588 B); 366 actual route checks across ChatGPT Site, Pages and Firebase: 364 byte-exact and two strictly recognized host-only HTML suffixes. One stale rollout response was rechecked byte-exact on the ordinary route. The custom-domain workflow succeeded; independent custom-host readback remains unverified.
 
 ## One lookup shape
 
@@ -24,7 +24,7 @@ The existing 1895 Robert Chalmers public-domain archive (title, native markers, 
 | grandmother | 5 | Surviving household members and the family's bowl. |
 | granddaughter | 6 | Dialogue proposing the bowl exchange, following the girl's request in paragraph 5. |
 
-Candidate 142/142 paragraph receipts; 90 source receipts, 126 exact canonical Pāli segments, 30 indexed stories and 520 queued unchanged. Every prior pin, complete reader payload, illustration, OCR row, thread and source hash stays byte-identical. The final full live source verifier is still required; the offline candidate report is not proof of new hosted source access.
+Verified release: 142/142 paragraph receipts; 90 source receipts, 126 exact canonical Pāli segments, 30 indexed stories and 520 queued unchanged. Every prior pin, complete reader payload, illustration, OCR row, thread and source hash stays byte-identical. The original offline candidate was not proof of hosted source access; the feature, PR and main CI subsequently passed the unchanged full source verifier.
 
 ## JA10 OCR diagnosis
 
@@ -42,4 +42,4 @@ No evidence for a gross page/crop offset in the existing ledger; however, exact 
 
 ## Gates
 
-Offline checks use the already-attested sources, exact source hash and receipt matching, deterministic reader registry audit, all local unit tests, and byte-consistent build. The existing JA17 final-document independent source rechecks failed externally (HTTP503 / publisher challenge), and must not be bypassed or hidden. Historical proof requirements are unchanged. All full source and hosted feature/PR/main, Pages, ChatGPT Site and actual bilingual live checks are required before release. JA18 remains pending. No new catalogue titles promoted.
+Offline checks use the already-attested sources, exact source hash and receipt matching, deterministic reader registry audit, all local unit tests, and byte-consistent build. The existing JA17 final-document independent source rechecks failed externally (HTTP503 / publisher challenge), and must not be bypassed or hidden. Historical proof requirements are unchanged. All full source and hosted feature/PR/main, Pages, ChatGPT Site and actual bilingual live checks remain mandatory. For v77, all required CI checks and three hosted asset readbacks passed. The earlier main native browser timeout is recorded; its unchanged rerun passed. JA18 remains pending. No new catalogue titles promoted.
