@@ -4525,7 +4525,7 @@
     "verified_at": "2026-12-26T18:51:57.874435+00:00"
   },
   "reader_audit_cleanup_candidate": {
-    "status": "local_candidate_not_deployed_waiting_full_source_CI",
+    "status": "verified_and_deployed_v77",
     "base": "11aaa758bbe34233ab38ac19970c56595d713dcd",
     "previous_verified_public_site_version": 76,
     "previous_public_paragraph_pins": 138,
@@ -4539,6 +4539,30 @@
     "candidate_report_sha256": "a591fce94b39ad308caca2c210a98fd9461f60168555d75bb250fed7dcdd0e3b",
     "prior_reader_payloads_unchanged": true,
     "ocr_flags_unchanged": true,
-    "fresh_source_recheck": "not performed; required for release"
+    "fresh_source_recheck": "passed exact native feature, PR and main rerun"
+  },
+  "reader_audit_cleanup_release": {
+    "site_version": 77,
+    "verified_at": "2027-01-01T01:20:09Z",
+    "code": "64c4083c19aaca1f657205607ac1dab3b6944a6a",
+    "tree": "fc73c01a7642be65e7ff48243aaa5ab36442e869",
+    "pr": 60,
+    "main_ci": 53061729542,
+    "main_successful_rerun_job": 164309170431,
+    "pages_ci": 53061729584,
+    "firebase_ci": 53061729502,
+    "cloudflare_ci": 53061729472,
+    "site_source": "f64fa851550db07293ae7d724fb7ffb38a343efc",
+    "deployment_id": "appgdep_6b36ff3dcfc481919ffecb86d643df2a",
+    "tests_passed": 203,
+    "optional_skipped": 1,
+    "static_files": 121,
+    "static_bytes": 10491588,
+    "report_sha256": "a591fce94b39ad308caca2c210a98fd9461f60168555d75bb250fed7dcdd0e3b",
+    "live_routes": 366,
+    "live_exact": 364,
+    "recognized_host_suffix": 2,
+    "live_proof_sha256": "45560531456215b6cde793c62abe2205e0c2f4d1b127e3a9c01f5d32e5c2e0cd",
+    "custom_host_readback": "not independently verified"
   }
 }
