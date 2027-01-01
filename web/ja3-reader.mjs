@@ -42,6 +42,11 @@ export function validateJa3Book(book,story){if(story?.id!=='ja3')throw Error('In
 const e=(tag,text,attrs={})=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;for(const [k,v]of Object.entries(attrs))n.setAttribute(k,v);return n;};
 const btn=(text,fn,attrs={})=>{const b=e('button',text,{type:'button',...attrs});b.onclick=fn;return b;};
 const link=(text,url)=>e('a',text,{href:url,target:'_blank',rel:'noopener noreferrer'});
+// Preserve legacy preference; use only grounded, explicitly mapped same-scene additions.
+export function selectSceneArtwork(book,scene,preferred){
+ const match=k=>{const art=book.artwork[k];return art?.grounding?.paragraphs?.length&&art.grounding.paragraphs.every(p=>scene.english_paragraphs.includes(p.ordinal))?art:null;};
+ return (scene.artwork.includes(preferred)?book.artwork[preferred]:null)??scene.artwork.map(match).find(Boolean)??null;
+}
 export function renderModernBook(book,story,{lang,get,set,onScene},entry=bookEntry(story.id)){
  validateModernBook(book,story,entry);const policy=entry.policy;const si=lang==='si',key=book.id+':page',partKey=book.id+':leaf',nightKey=book.id+':paper',markKey=book.id+':bookmark';
  const t=(s,en)=>si?s:en;const texts=si?book.modern_sinhala.paragraphs.map(p=>p.si):book.source_en.archive.paragraphs;
@@ -55,7 +60,7 @@ export function renderModernBook(book,story,{lang,get,set,onScene},entry=bookEnt
    const blocks=s.english_paragraphs.map(n=>({text:texts[n-1],label:n===policy.verseParagraph?t('නව සිංහල අර්ථය · ගාථාව','Chalmers English verse'):s.title[lang],kind:'puskola-paragraph',lang}));
    if(s.id===policy.teachingScene)blocks.push({text:book.verse.text,label:t('කැනොනික පාලි ගාථාව · '+book.verse.ref,'Canonical Pāli verse · '+book.verse.ref),kind:'puskola-verse',lang:'pi-Latn'});
    const preferred=policy.sceneArt??policy.archivalArt;
-   const art=s.artwork.includes(preferred)?book.artwork[preferred]:null;
+   const art=selectSceneArtwork(book,s,preferred);
    return {title:s.title[lang],blocks,...(art?{image:'./'+art.path,imageAlt:art.alt[lang],imageCaption:art.label[lang],imageKind:art.kind,imageStory:book.id,imageWidth:art.asset.width,imageHeight:art.asset.height}:{})};
  });
  const margin=e('div',null,{class:'puskola-source-margin'}),sourcePanel=e('details',null,{class:'puskola-source-panel'});
