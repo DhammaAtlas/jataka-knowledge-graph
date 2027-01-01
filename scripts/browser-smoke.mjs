@@ -613,4 +613,26 @@ assert.equal(await evalJS("document.querySelector('.shelf-pending [data-cover-he
 await evalJS("document.querySelector('#lang').click()");
 assert.equal(await evalJS("document.querySelector('.shelf-pending [data-cover-number]').textContent"),'Catalogue 550');
 assert.equal(await evalJS("document.querySelector('.shelf-pending [data-cover-heading]').textContent"),'THE JĀTAKA TALES');
+// The newly pinned JA3 actors and normalized report must work through the
+// real public reader at both breakpoints, without reusing stale locale labels.
+const normalized=(await (await fetch(new URL('verification_report.json',origin))).json()).full_book_audit;
+assert.equal(normalized.schema_version,2);assert.equal(Object.keys(normalized.readers).length,30);
+assert.equal(normalized.readers.ja3.reader_status,'complete_english_modern_sinhala_draft');
+const ja3=(await (await fetch(new URL('stories.json',origin))).json()).stories.find(s=>s.id==='ja3');
+for(const width of [1440,390]){
+ await command('Emulation.setDeviceMetricsOverride',{width,height:844,deviceScaleFactor:1,mobile:width===390});
+ for(const locale of ['si','en']){
+  const oldDoc=await evalJS("performance.timeOrigin");
+  await command('Page.navigate',{url:new URL('?story=ja3&lang='+locale+'&proof='+width+'#reader',origin).href});
+  await wait("performance.timeOrigin!=="+oldDoc+"&&document.documentElement?.lang==="+JSON.stringify(locale)+"&&document.querySelector('#puskola-book[data-reader-edition=ja3-modern-translation]')&&document.querySelector('[data-character=first-hawker]')");
+  for(const actor of ja3.characters){
+   await evalJS("document.querySelector('[data-character="+actor.id+"]').click()");
+   assert.equal(await evalJS("document.querySelector('[data-evidence-paragraph]').dataset.evidenceParagraph"),String(actor.evidence.paragraph));
+   assert.equal(await evalJS("document.querySelector('[data-commentary-locator]').textContent"),locale==='si'?'චාමර්ස් I සංස්කරණය · කතාව 3 · පිරික්සූ අටුවා ඡේදය '+actor.evidence.paragraph:actor.locator);
+   assert.equal(await evalJS("document.querySelector('[data-atlas-source=commentary]').href"),ja3.sources.find(s=>s.kind==='commentary').url);
+  }
+  assert.ok(await evalJS("document.documentElement.scrollWidth<=document.documentElement.clientWidth+1"));
+ }
+}
+console.log('JA3 all four paragraph receipts, normalized complete-reader metadata, EN/SI 1440/390 exact locators and overflow checked');
 socket.close();
