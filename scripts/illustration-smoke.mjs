@@ -29,16 +29,16 @@ async function navigateFresh(path,ready){
  await cmd('Page.navigate',{url:url.href});
  await wait(`performance.timeOrigin!==${selector(previous)}&&location.href===${selector(url.href)}&&document.readyState==='complete'&&(${ready})`);
 }
-async function inspect(host,story,lang,entry,{coverImages=0}={}){
+async function inspect(host,story,lang,entry,{coverImages=0,sceneEntries=null,activeScene=null}={}){
  const sel=selector(host);
  // StPageFlip reports the new page index before its curl finishes and
  // can briefly leave cloned leaves hidden. Wait for the actual visible,
  // loaded and fitting paper, not just the new index or decoded image.
  const settled=`(()=>{const h=document.querySelector(${sel});return Number(h?.dataset.page)>0&&[...h.querySelectorAll('figure[data-artwork-story]')].some(f=>{const i=f.querySelector('img'),r=f.getBoundingClientRect(),l=f.closest('.physical-leaf');return i.complete&&i.naturalWidth>0&&r.width>0&&r.height>0&&getComputedStyle(f).visibility!=='hidden'&&getComputedStyle(l).display!=='none'&&l.clientHeight>0&&l.scrollHeight<=l.clientHeight+3})})()`;
  try{await wait(settled);}catch(error){throw Error('Artwork did not settle in visible paper: '+JSON.stringify({story:story.id,lang,host,metrics:await ev(`(()=>{let h=document.querySelector(${sel});return {viewport:[innerWidth,innerHeight],page:h?.dataset.page,leaves:[...h?.querySelectorAll('figure[data-artwork-story]')??[]].map(f=>{let l=f.closest('.physical-leaf');return {rect:f.getBoundingClientRect().toJSON(),visibility:getComputedStyle(f).visibility,display:getComputedStyle(l).display,scroll:l.scrollHeight,client:l.clientHeight}})}})()`)}),{cause:error});}
- const state=await ev(`(()=>{const h=document.querySelector(${sel}),figures=[...h.querySelectorAll('figure[data-artwork-story]')];return {engine:h.dataset.engine,page:Number(h.dataset.page),images:figures.map(f=>({story:f.dataset.artworkStory,kind:f.dataset.artworkKind,src:f.querySelector('img').getAttribute('src'),width:f.querySelector('img').naturalWidth,height:f.querySelector('img').naturalHeight,alt:f.querySelector('img').alt,caption:f.querySelector('figcaption').textContent})),coverImages:h.querySelectorAll('.physical-cover img').length,visible:figures.some(f=>{const r=f.getBoundingClientRect(),s=getComputedStyle(f),l=f.closest('.physical-leaf');return r.width>0&&r.height>0&&s.visibility!=='hidden'&&getComputedStyle(l).display!=='none'&&l.scrollHeight<=l.clientHeight+3}),overflow:document.documentElement.scrollWidth>document.documentElement.clientWidth+1};})()`);
+ const state=await ev(`(()=>{const h=document.querySelector(${sel}),figures=[...h.querySelectorAll('figure[data-artwork-story]')];return {engine:h.dataset.engine,page:Number(h.dataset.page),images:figures.map(f=>({scene:Number(f.closest('.physical-leaf')?.dataset.sceneIndex),story:f.dataset.artworkStory,kind:f.dataset.artworkKind,src:f.querySelector('img').getAttribute('src'),width:f.querySelector('img').naturalWidth,height:f.querySelector('img').naturalHeight,alt:f.querySelector('img').alt,caption:f.querySelector('figcaption').textContent})),coverImages:h.querySelectorAll('.physical-cover img').length,visible:figures.some(f=>{const r=f.getBoundingClientRect(),s=getComputedStyle(f),l=f.closest('.physical-leaf');return r.width>0&&r.height>0&&s.visibility!=='hidden'&&getComputedStyle(l).display!=='none'&&l.scrollHeight<=l.clientHeight+3}),overflow:document.documentElement.scrollWidth>document.documentElement.clientWidth+1};})()`);
  assert.equal(state.engine,'stpageflip');assert.ok(state.page>0&&state.visible&&!state.overflow,JSON.stringify(state));assert.equal(state.coverImages,coverImages);
- assert.ok(state.images.length>0);for(const a of state.images){assert.equal(a.story,story.id);assert.equal(a.kind,entry.kind);assert.equal(a.src,'./'+entry.path);assert.equal(a.alt,entry.alt[lang]);assert.equal(a.caption,entry.label[lang]);}
+ assert.ok(state.images.length>0);for(const a of state.images){const expected=sceneEntries?sceneEntries[a.scene]:entry;assert.ok(expected,'Unexpected artwork in scene '+a.scene);assert.equal(a.story,story.id);assert.equal(a.kind,expected.kind);assert.equal(a.src,'./'+expected.path);assert.equal(a.alt,expected.alt[lang]);assert.equal(a.caption,expected.label[lang]);}if(sceneEntries){for(const [scene,x] of Object.entries(sceneEntries))assert.ok(state.images.some(a=>a.scene===Number(scene)&&a.src==='./'+x.path),'Missing artwork for scene '+scene);assert.ok(state.images.some(a=>a.scene===activeScene&&a.src==='./'+entry.path),'Missing active source illustration');}
  assert.ok(state.images.some(a=>a.width===entry.asset.width&&a.height===entry.asset.height),'No loaded, correctly sized source artwork');
 }
 async function notes(sel,story,lang,entry){
@@ -82,7 +82,11 @@ try{
     const artKey=policy.sceneArt??policy.archivalArt,scene=book.scenes.findIndex(s=>s.artwork.includes(artKey));assert.ok(scene>=0);
     await ev("(()=>{const t=document.querySelector('#puskola-book select');t.value='"+scene+"';t.dispatchEvent(new Event('change'));})()");
     await wait("document.querySelector('#puskola-book').dataset.scene==="+selector(book.scenes[scene].id));
-    await inspect('#reader #puskola-book .physical-book-host',story,lang,record.entries[artKey],{coverImages:1});
+    if(id==='ja1'){
+     const sceneEntries={};for(const [i,s] of book.scenes.entries()){const key=s.artwork.includes(artKey)?artKey:s.artwork.find(k=>k==='scene-'+s.id);if(key)sceneEntries[i]=record.entries[key];}
+     assert.equal(Object.keys(sceneEntries).length,6);
+     await inspect('#reader #puskola-book .physical-book-host',story,lang,record.entries[artKey],{coverImages:1,sceneEntries,activeScene:scene});
+    }else await inspect('#reader #puskola-book .physical-book-host',story,lang,record.entries[artKey],{coverImages:1});
     assert.equal(await ev("document.querySelector('#puskola-book .physical-cover img').getAttribute('src')"),'./'+entry.path);
     assert.ok(await ev("document.querySelector('[data-historic-review]')?.dataset.historicReview==='"+String(bookManifest[id].policy.historic.review.uncertain)+"'&&Array.from(document.querySelectorAll('.puskola-source-margin a')).some(a=>a.href==='https://tipitaka.lk/library/1878')"));
     await notes('#reader .artwork-notes',story,lang,entry);

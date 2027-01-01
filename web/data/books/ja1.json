@@ -347,7 +347,9 @@
         9,
         10
       ],
-      "artwork": []
+      "artwork": [
+        "scene-occasion"
+      ]
     },
     {
       "id": "refuges",
@@ -366,7 +368,9 @@
         18,
         19
       ],
-      "artwork": []
+      "artwork": [
+        "scene-refuges"
+      ]
     },
     {
       "id": "transition",
@@ -380,7 +384,9 @@
         22,
         23
       ],
-      "artwork": []
+      "artwork": [
+        "scene-transition"
+      ]
     },
     {
       "id": "foolish",
@@ -396,7 +402,9 @@
         28,
         29
       ],
-      "artwork": []
+      "artwork": [
+        "scene-foolish"
+      ]
     },
     {
       "id": "wise",
@@ -427,7 +435,9 @@
         36,
         37
       ],
-      "artwork": []
+      "artwork": [
+        "scene-teaching"
+      ]
     }
   ],
   "cover_image": "illustrations/ja1/ja1-wise-caravan-mural.webp",
@@ -502,6 +512,251 @@
           {
             "ordinal": 32,
             "sha256": "5e84f6394e181e0b59c49e3f865a807a39ad4a217c1b9644e0fa0f2f8198905d"
+          }
+        ]
+      }
+    },
+    "scene-foolish": {
+      "kind": "ai_editorial_illustration",
+      "path": "illustrations/ja1/ja1-foolish-mural.webp",
+      "asset": {
+        "sha256": "066a488b437f6451c68d85e3f50d8cde009224bba3b60c2a33442fbadb7bc8e2",
+        "bytes": 170028,
+        "width": 960,
+        "height": 640
+      },
+      "title": {
+        "si": "අනුවණ වෙළෙන්දාගේ ගමන",
+        "en": "The foolish merchant’s journey"
+      },
+      "alt": {
+        "en": "The foolish merchant orders water jars emptied before continuing.",
+        "si": "අනුවණ වෙළෙන්දා ගමන ඉදිරියට ගෙන යාමට පෙර වතුර භාජන හිස් කිරීමට අණ කරයි."
+      },
+      "caption": {
+        "en": "The foolish merchant orders water jars emptied before continuing.",
+        "si": "අනුවණ වෙළෙන්දා ගමන ඉදිරියට ගෙන යාමට පෙර වතුර භාජන හිස් කිරීමට අණ කරයි."
+      },
+      "label": {
+        "en": "AI illustration · not historical evidence",
+        "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+      },
+      "credit": {
+        "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+        "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+      },
+      "disclaimer": {
+        "en": "Modern editorial interpretation of the commentary; visual details are artistic, not a historic record or facsimile.",
+        "si": "අටුවා කතාවේ නූතන කලාත්මක අර්ථකථනයකි. රූපමය විස්තර ඓතිහාසික වාර්තාවක් හෝ ඡායා පිටපතක් නොවේ."
+      },
+      "attribution": {
+        "origin": "Original AI-generated editorial artwork; visually reviewed and source-paragraph pinned, optimized WebP.",
+        "baseline_commit": "64c4083c19aaca1f657205607ac1dab3b6944a6a"
+      },
+      "grounding": {
+        "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja1.html",
+        "source_sha256": "f61cc9543b86e1f284618060f205c8c374941c3cd6b570e5124520f353f8b936",
+        "fingerprint": "sc2016-story-content-v1",
+        "paragraphs": [
+          {
+            "ordinal": 29,
+            "sha256": "59953841224a2d71b8349fea8aa8bb1419c761bf363df22fbb4393d428b68f42"
+          }
+        ]
+      }
+    },
+    "scene-occasion": {
+      "kind": "ai_editorial_illustration",
+      "path": "illustrations/ja1/ja1-occasion-mural.webp",
+      "asset": {
+        "sha256": "9be5bd6a5742655981573d58dc11ca0dd64631c09750f4269022cb9e7d8eabd6",
+        "bytes": 175164,
+        "width": 960,
+        "height": 640
+      },
+      "title": {
+        "si": "දේශනාවේ නිමිත්ත",
+        "en": "The occasion"
+      },
+      "alt": {
+        "en": "Anāthapiṇḍika offers garlands at Jetavana.",
+        "si": "අනාථපිණ්ඩික සිටුතුමා ජේතවනයේ මල්මාලා පූජා කරයි."
+      },
+      "caption": {
+        "en": "Anāthapiṇḍika offers garlands at Jetavana.",
+        "si": "අනාථපිණ්ඩික සිටුතුමා ජේතවනයේ මල්මාලා පූජා කරයි."
+      },
+      "label": {
+        "en": "AI illustration · not historical evidence",
+        "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+      },
+      "credit": {
+        "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+        "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+      },
+      "disclaimer": {
+        "en": "Modern editorial interpretation of the commentary; visual details are artistic, not a historic record or facsimile.",
+        "si": "අටුවා කතාවේ නූතන කලාත්මක අර්ථකථනයකි. රූපමය විස්තර ඓතිහාසික වාර්තාවක් හෝ ඡායා පිටපතක් නොවේ."
+      },
+      "attribution": {
+        "origin": "Original AI-generated editorial artwork; visually reviewed and source-paragraph pinned, optimized WebP.",
+        "baseline_commit": "64c4083c19aaca1f657205607ac1dab3b6944a6a"
+      },
+      "grounding": {
+        "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja1.html",
+        "source_sha256": "f61cc9543b86e1f284618060f205c8c374941c3cd6b570e5124520f353f8b936",
+        "fingerprint": "sc2016-story-content-v1",
+        "paragraphs": [
+          {
+            "ordinal": 3,
+            "sha256": "d710b9205af9e6744c2453541352b73d7b3993b077b3ce1a41eb476f38402b66"
+          }
+        ]
+      }
+    },
+    "scene-refuges": {
+      "kind": "ai_editorial_illustration",
+      "path": "illustrations/ja1/ja1-refuges-mural.webp",
+      "asset": {
+        "sha256": "dd79282dc11366c7cbed5f3fefca6b098613d22cc6f987dea134fc0fec9a6593",
+        "bytes": 164552,
+        "width": 960,
+        "height": 640
+      },
+      "title": {
+        "si": "සරණ හා උතුම් සත්‍යය",
+        "en": "The Refuges and truth"
+      },
+      "alt": {
+        "en": "The Buddha addresses listeners about recollection of the Three Gems.",
+        "si": "බුදුරජාණන් වහන්සේ තෙරුවන් සිහි කිරීම ගැන ශ්‍රාවකයන්ට දේශනා කරති."
+      },
+      "caption": {
+        "en": "The Buddha addresses listeners about recollection of the Three Gems.",
+        "si": "බුදුරජාණන් වහන්සේ තෙරුවන් සිහි කිරීම ගැන ශ්‍රාවකයන්ට දේශනා කරති."
+      },
+      "label": {
+        "en": "AI illustration · not historical evidence",
+        "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+      },
+      "credit": {
+        "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+        "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+      },
+      "disclaimer": {
+        "en": "Modern editorial interpretation of the commentary; visual details are artistic, not a historic record or facsimile.",
+        "si": "අටුවා කතාවේ නූතන කලාත්මක අර්ථකථනයකි. රූපමය විස්තර ඓතිහාසික වාර්තාවක් හෝ ඡායා පිටපතක් නොවේ."
+      },
+      "attribution": {
+        "origin": "Original AI-generated editorial artwork; visually reviewed and source-paragraph pinned, optimized WebP.",
+        "baseline_commit": "64c4083c19aaca1f657205607ac1dab3b6944a6a"
+      },
+      "grounding": {
+        "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja1.html",
+        "source_sha256": "f61cc9543b86e1f284618060f205c8c374941c3cd6b570e5124520f353f8b936",
+        "fingerprint": "sc2016-story-content-v1",
+        "paragraphs": [
+          {
+            "ordinal": 18,
+            "sha256": "725b6ed951643401395fccf4a719dbce99b180fffbb309ad879431572c57faa5"
+          }
+        ]
+      }
+    },
+    "scene-teaching": {
+      "kind": "ai_editorial_illustration",
+      "path": "illustrations/ja1/ja1-teaching-mural.webp",
+      "asset": {
+        "sha256": "676a97268b8741aefa6f93be04b95c7f4d7b43b100fb743ec9eee126a2e6b278",
+        "bytes": 159064,
+        "width": 960,
+        "height": 640
+      },
+      "title": {
+        "si": "අවසාන ධර්මෝපදේශය",
+        "en": "The teaching"
+      },
+      "alt": {
+        "en": "The Buddha explains the lesson of the story.",
+        "si": "බුදුරජාණන් වහන්සේ කතාවේ ධර්මෝපදේශය පැහැදිලි කරති."
+      },
+      "caption": {
+        "en": "The Buddha explains the lesson of the story.",
+        "si": "බුදුරජාණන් වහන්සේ කතාවේ ධර්මෝපදේශය පැහැදිලි කරති."
+      },
+      "label": {
+        "en": "AI illustration · not historical evidence",
+        "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+      },
+      "credit": {
+        "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+        "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+      },
+      "disclaimer": {
+        "en": "Modern editorial interpretation of the commentary; visual details are artistic, not a historic record or facsimile.",
+        "si": "අටුවා කතාවේ නූතන කලාත්මක අර්ථකථනයකි. රූපමය විස්තර ඓතිහාසික වාර්තාවක් හෝ ඡායා පිටපතක් නොවේ."
+      },
+      "attribution": {
+        "origin": "Original AI-generated editorial artwork; visually reviewed and source-paragraph pinned, optimized WebP.",
+        "baseline_commit": "64c4083c19aaca1f657205607ac1dab3b6944a6a"
+      },
+      "grounding": {
+        "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja1.html",
+        "source_sha256": "f61cc9543b86e1f284618060f205c8c374941c3cd6b570e5124520f353f8b936",
+        "fingerprint": "sc2016-story-content-v1",
+        "paragraphs": [
+          {
+            "ordinal": 34,
+            "sha256": "81c5947261fe1a1e767ac92867deb1e87c3048ef9cdac2866baa25d754cb1502"
+          }
+        ]
+      }
+    },
+    "scene-transition": {
+      "kind": "ai_editorial_illustration",
+      "path": "illustrations/ja1/ja1-transition-mural.webp",
+      "asset": {
+        "sha256": "dd1e658cd2f5151ce934910cdcea7f0c4b268dfdabb426ecec13a8024faa1408",
+        "bytes": 149754,
+        "width": 960,
+        "height": 640
+      },
+      "title": {
+        "si": "අතීත කතාවට පිවිසීම",
+        "en": "The past-life narrative"
+      },
+      "alt": {
+        "en": "Anāthapiṇḍika respectfully asks about the past story.",
+        "si": "අනාථපිණ්ඩික සිටුතුමා ගෞරවයෙන් අතීත කතාව විමසයි."
+      },
+      "caption": {
+        "en": "Anāthapiṇḍika respectfully asks about the past story.",
+        "si": "අනාථපිණ්ඩික සිටුතුමා ගෞරවයෙන් අතීත කතාව විමසයි."
+      },
+      "label": {
+        "en": "AI illustration · not historical evidence",
+        "si": "කෘත්‍රිම බුද්ධියෙන් නිම කළ චිත්‍රය · ඓතිහාසික සාක්ෂියක් නොවේ"
+      },
+      "credit": {
+        "en": "Jātaka Cosmos · AI-generated editorial illustration, Sri Lankan temple-mural inspired",
+        "si": "ජාතක කොස්මෝස් · ශ්‍රී ලාංකික විහාර සිතුවම් ආභාසයෙන් නිම කළ කෘත්‍රිම බුද්ධි චිත්‍රය"
+      },
+      "disclaimer": {
+        "en": "Modern editorial interpretation of the commentary; visual details are artistic, not a historic record or facsimile.",
+        "si": "අටුවා කතාවේ නූතන කලාත්මක අර්ථකථනයකි. රූපමය විස්තර ඓතිහාසික වාර්තාවක් හෝ ඡායා පිටපතක් නොවේ."
+      },
+      "attribution": {
+        "origin": "Original AI-generated editorial artwork; visually reviewed and source-paragraph pinned, optimized WebP.",
+        "baseline_commit": "64c4083c19aaca1f657205607ac1dab3b6944a6a"
+      },
+      "grounding": {
+        "source_url": "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/ja1.html",
+        "source_sha256": "f61cc9543b86e1f284618060f205c8c374941c3cd6b570e5124520f353f8b936",
+        "fingerprint": "sc2016-story-content-v1",
+        "paragraphs": [
+          {
+            "ordinal": 21,
+            "sha256": "7cc9cde1e04214b68a992eb35be0173974837f503da7a2a5282b039c4f2ae6cc"
           }
         ]
       }

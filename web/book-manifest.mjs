@@ -19,8 +19,8 @@ export const bookManifest={
  ja1:{
   "path": "data/books/ja1.json",
   "legacyPath": "books/ja1.json",
-  "bytes": 77995,
-  "sha256": "46465fd9ec68f5cc1d922d8aa6fcc0523cf31ffff90c981f7ea51e2a9f867dd2",
+  "bytes": 91651,
+  "sha256": "c1b1fda016f74711605cbf4d6a8b45c9e86e8465cd5ee0cd73a0c00a89a5ddfc",
   "quality": "full_english_modern_sinhala_draft",
   "adapter": "modern-draft",
   "layers": {
@@ -60,7 +60,12 @@ export const bookManifest={
     "englishParagraphs": 37,
     "artwork": {
       "archival": "illustrations/ja1/ja1-babbitt-young-1912-p050.webp",
-      "mural": "illustrations/ja1/ja1-wise-caravan-mural.webp"
+      "mural": "illustrations/ja1/ja1-wise-caravan-mural.webp",
+      "scene-foolish": "illustrations/ja1/ja1-foolish-mural.webp",
+      "scene-occasion": "illustrations/ja1/ja1-occasion-mural.webp",
+      "scene-refuges": "illustrations/ja1/ja1-refuges-mural.webp",
+      "scene-teaching": "illustrations/ja1/ja1-teaching-mural.webp",
+      "scene-transition": "illustrations/ja1/ja1-transition-mural.webp"
     },
     "cover": "mural",
     "verseParagraph": 35,
